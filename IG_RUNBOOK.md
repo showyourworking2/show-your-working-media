@@ -4,7 +4,8 @@ One run posts ONE Reel. Runs twice a day (`ig_slots` in runs.json). Work quietly
 
 1. `git clone --depth 1 --branch pipeline https://github.com/showyourworking2/show-your-working-media syw` (add_repo with push if refused).
 2. If today is before `config.ig_start` in runs.json, stop. In queue.json, find Shorts with `ig_status: "queued"` whose **long video is already live** (its `publish_at`
-   is in the past). Oldest `publish_at` first. If none: log nothing, stop.
+   is in the past). Oldest `publish_at` first. Reels go out at the same two times every day (12:23pm, 7:23pm)
+   so followers learn when to expect them; there is always a backlog, because videos are made 4 a day. If none: log nothing, stop.
 3. Post with Windsor (connector `instagram`, account `17841426130000596`, action `create_video_post`):
    `video_url` = the Short's `ig_url` (raw.githubusercontent.com URL on its `upload/<ID>` branch),
    `caption` = `ig_caption` from the Short's json file, exactly, `share_to_feed: true`.

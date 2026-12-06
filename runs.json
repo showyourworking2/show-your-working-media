@@ -1,27 +1,48 @@
 {
  "config": {
-  "videos_per_day": 3,
+  "videos_per_day": 4,
   "publish_slots": [
    "15:30",
-   "18:00",
+   "17:00",
+   "18:30",
    "20:00"
   ],
   "review_hours": 18,
   "ig_slots": [
-   "12:30",
-   "19:00"
+   "12:23",
+   "19:23"
   ],
   "running": true,
-  "ig_start": "2026-12-07"
+  "ig_start": "2026-12-07",
+  "short_slots": [
+   "07:15",
+   "12:30",
+   "16:30"
+  ],
+  "run_times": [
+   "08:17",
+   "11:17",
+   "14:17",
+   "17:17"
+  ]
  },
  "attention": [
   {
    "level": "warn",
-   "text": "Keep your Mac awake with the Claude desktop app open from about 9am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
+   "text": "Verify your channel in YouTube Studio (Settings › Channel › Feature eligibility › Advanced features: a one-time phone check). Without it, Shorts can't link to their full lesson with YouTube's 'Related video' button, the main way Shorts send viewers to the long videos that count toward watch hours.",
+   "link": "https://studio.youtube.com?d=sd&sds=channel&sdst=features"
   },
   {
    "level": "warn",
-   "text": "Instagram posting uses your Windsor.ai trial. Check when the trial ends; after that, Reels stop posting until it's renewed."
+   "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
+  },
+  {
+   "level": "warn",
+   "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
+  },
+  {
+   "level": "info",
+   "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
   }
  ],
  "log": [
@@ -32,6 +53,10 @@
   {
    "at": "2026-12-06T18:05:00+10:00",
    "text": "Short 'Find k without solving the quadratic' scheduled for 7:30pm tonight."
+  },
+  {
+   "at": "2026-12-06T18:10:00+10:00",
+   "text": "Switched to 4 videos a day; Shorts on fixed daily slots (7:15am, 12:30pm, 4:30pm); end screen added to The Discriminant."
   }
  ]
 }

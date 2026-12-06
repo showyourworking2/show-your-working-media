@@ -28,15 +28,25 @@ per_day = CFG["videos_per_day"]
 # ---- projected timeline: each production run makes one video that goes public at the next free slot
 slots = [dt.time.fromisoformat(t) for t in CFG["publish_slots"]]
 taken = {pdt(v["publish_at"]) for v in sched}
-def slot_iter(start):
-    d = start.date()
+runs_t = [dt.time.fromisoformat(t) for t in CFG.get("run_times", ["09:00"])]
+def run_iter():
+    d = now.date()
+    while True:
+        for t in runs_t:
+            s = dt.datetime.combine(d, t, BNE)
+            if s > now: yield s
+        d += dt.timedelta(days=1)
+def slot_after(t0):
+    d = t0.date()
     while True:
         for t in slots:
             s = dt.datetime.combine(d, t, BNE)
-            if s > start + dt.timedelta(hours=CFG["review_hours"]) and s not in taken: yield s
+            if s >= t0 and s not in taken: return s
         d += dt.timedelta(days=1)
-it = slot_iter(now)
-proj = [(next(it), v) for v in (working + queued)]
+ri = run_iter(); proj = []
+for v in (working + queued):
+    made = next(ri) + dt.timedelta(minutes=70)
+    s = slot_after(made + dt.timedelta(hours=CFG["review_hours"])); taken.add(s); proj.append((s, v))
 paused = not CFG.get("running", True)
 last_date = proj[-1][0] if proj else None
 
@@ -108,6 +118,22 @@ for ready, title in pending:
     while slot < ready: slot = next(gi)
     if slot.date() > (now + dt.timedelta(days=13)).date(): break
     igplan.setdefault(slot.date(), []).append((slot.strftime("%-I:%M%p").lower(), title)); slot = next(gi)
+# projected Shorts on the fixed daily Shorts slots
+sslots = [dt.time.fromisoformat(t) for t in CFG.get("short_slots", [])]
+staken = {pdt(s_["publish_at"]) for v in V for s_ in v.get("shorts", []) if s_.get("publish_at")}
+def s_iter():
+    d = now.date()
+    while True:
+        for t in sslots:
+            s = dt.datetime.combine(d, t, BNE)
+            if s > now and s not in staken: yield s
+        d += dt.timedelta(days=1)
+if sslots:
+    si_ = s_iter(); ss = next(si_)
+    for sl, v in proj:
+        while ss < sl + dt.timedelta(minutes=30): ss = next(si_)
+        if ss.date() > (now + dt.timedelta(days=13)).date(): break
+        days.setdefault(ss.date(), []).append(("short proj", ss, dict(v, yt_title="Short · " + v["title"]))); ss = next(si_)
 tl_html = []
 for i in range(14):
     d = (now + dt.timedelta(days=i)).date()
@@ -153,7 +179,7 @@ ul{{list-style:none}}
 .tl{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}}
 .day{{background:rgba(255,255,255,.82);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;min-height:90px}}
 .day.today{{border-color:var(--maroon);box-shadow:4px 4px 0 var(--maroon)}}
-.dh{{font-weight:800;margin-bottom:6px}} .day li{{font-size:13px;margin-bottom:4px}} .day li.proj{{color:var(--mute)}} .day li.short{{color:var(--pen)}} .day li.ig{{color:var(--maroon)}}
+.dh{{font-weight:800;margin-bottom:6px}} .day li{{font-size:13px;margin-bottom:4px}} .day li.proj{{color:var(--mute)}} .day li.short{{color:var(--pen)}} .day li.short.proj{{color:#7C8BB0}} .day li.ig{{color:var(--maroon)}}
 .tm{{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--mute);margin-right:4px}}
 .cov{{display:grid;grid-template-columns:minmax(120px,190px) 1fr 54px;gap:10px;align-items:center;margin-bottom:6px;font-size:13px}}
 .bar{{height:12px;border:1.5px solid var(--ink);border-radius:7px;background:#fff;overflow:hidden}} .bar i{{display:block;height:100%;background:var(--maroon)}}
@@ -178,7 +204,7 @@ details summary{{cursor:pointer;font-weight:700;margin-top:6px}}
 <p class="note">Each video is uploaded privately and scheduled at least {CFG["review_hours"]} hours ahead, so you can watch it in Studio and stop it before it goes public.</p></div>
 </div>
 <div class="section card"><h2>Next 14 days</h2><div class="tl">{"".join(tl_html)}</div>
-<p class="note">Black: already uploaded and scheduled. Blue: Shorts. Grey: planned, at {per_day} a day. Maroon: Instagram Reels (planned or posted).</p></div>
+<p class="note">Black: already uploaded and scheduled. Blue: Shorts (7:15am, 12:30pm, 4:30pm every day). Grey: planned, at {per_day} a day. Maroon: Instagram Reels (planned or posted).</p></div>
 <div class="grid section">
 <div class="card"><h2>In the works</h2><ul>{"".join(vrow(v) for v in working) or '<li class="vs">Nothing in production right now.</li>'}</ul>
 <h2 style="margin-top:14px">Up next in the queue</h2><ul>{"".join(vrow(v, fday(s)) for s, v in proj[len(working):len(working)+8])}</ul></div>

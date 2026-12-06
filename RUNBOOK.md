@@ -13,7 +13,8 @@ Project page artifact: slug `8a718395-ad9f-492a-862f-9dba7071ee5f`
 
 Hard rules
 - Never publish anything immediately. Long videos and Shorts are uploaded **private and scheduled**, at least
-  `review_hours` (runs.json) ahead, so Yushan can stop them.
+  `review_hours` (runs.json) ahead, so Yushan can stop them. Yushan has approved the computer, VoiceStudio and
+  browser access these runs need: don't stop to ask about access; if a system prompt blocks you, log it and stop cleanly.
 - Maths must be right. Every number, answer and graph in the spec is checked with sympy (step 3) and by a
   fresh reviewer agent before any narration is recorded.
 - Australian spelling and terms ("maths", "factorise", "colour"). No year level in titles, thumbnails or
@@ -41,6 +42,10 @@ with the attribution lines your session gives you.
 
 - Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
 - Update statuses first: any `scheduled` video (or Short) whose `publish_at` is in the past → `live`.
+- Shorts packaging matters as much as the long video: the Short's `caption_hook` and `SHORTS.title` must make a
+  student stop scrolling in the first second (a mistake they make, a shortcut, "don't do this"). The Short gives
+  one complete quick win (the hook + the scene that answers it), never the whole lesson, so the full video is the
+  obvious next step.
 - Count videos already `scheduled` for the next 3 days. If ≥ `videos_per_day × 3`, there's enough buffer:
   log it, republish the page, stop (this keeps the review window real and avoids racing ahead).
 - Take the `queued` video with the lowest `order` (skip `manual`). A `failed` video is retried once
@@ -158,27 +163,42 @@ Push `final.mp4`, `short0.mp4`, `thumbnail.jpg`, `captions.srt` to a new orphan 
 
 Load the built-in-browser skill. Open a NEW tab at https://studio.youtube.com/ and confirm it says
 "Your channel · Show Your Working" (never upload to another channel; if signed out, stop and add an
-attention item: "Sign in to YouTube Studio in the built-in browser").
+attention item: "Sign in to YouTube Studio in the built-in browser"). Call `page.setViewportSize({width:1400,height:900})`
+first (narrow panes hide Studio's Save buttons) and `setViewportSize(null)` when you finish.
 Paste `engine/studio.js` into one browser_repl call, then run its steps (comments at the top of the file),
-one script per step, reading the page between them:
-1. Long video: `open` → `details` (youtube.json) → `thumbnail` → `playlists` (youtube.json `playlists`;
-   missing ones are created public with manual order) → `advanced` → `next` → `captions` → `next` → `next`
-   (read the Checks result: if a copyright or policy issue shows, don't schedule — leave it private, mark
-   the video `failed` with the reason and an attention item) → `schedule(p, "<D Mon YYYY>", "<HH:MM>")` →
-   read the values → click **Schedule** → confirm "Video scheduled". Read the video id from the
-   `youtu.be/<id>` link.
-   Slot: the first `publish_slots` time that is ≥ `review_hours` from now and not already taken by a
-   scheduled video in queue.json.
-2. Short: `open` (short0.mp4) → `details` with short0.json (`yt_title`, `yt_description`) → Made for Kids "No"
-   → `advanced`-style: tags `yt_tags`, English (Australia), Education, type "Problem walkthrough" (no problems
-   list) → Next ×3 → `schedule` for the long video's slot + 60 minutes → Schedule. The link is
-   `youtube.com/shorts/<id>`.
+one script per step, reading the page between them.
+
+**Long video**
+1. `open` → `details` (youtube.json) → `thumbnail` → `playlists` (youtube.json `playlists`; missing ones are
+   created public with manual order) → `advanced` → `next` (Video elements).
+2. `captions`. Then **End screen → Add**, click the grid cell "1 video, 1 subscribe" (the second one: video
+   top-left, subscribe right), and Save the editor (it defaults to "Video: Best for viewer", last 20 s).
+3. `next` → `next` (read the Checks result: if a copyright or policy issue shows, don't schedule — leave it
+   private, mark the video `failed` with the reason and an attention item).
+4. Slot: the first `publish_slots` time that is ≥ `review_hours` from now and not already taken by a
+   scheduled long video in queue.json. `schedule(p, "<D Mon YYYY>", "<HH:MM>")` → read the values → click
+   **Schedule** → confirm "Video scheduled". Read the id from the `youtu.be/<id>` link.
+
+**Short** (this is what brings people to the channel, so its slot is fixed and consistent)
+1. Slot: the first `short_slots` time (7:15am before school, 12:30pm lunch, 4:30pm after school) that is
+   ≥ 30 min after its long video's public time and not taken by another scheduled Short in queue.json.
+   Shorts therefore go out 3 a day, every day, at the same times, even on days a production run fails.
+2. `open` (short0.mp4) → `details` with short0.json (`yt_title`, `yt_description`) → Made for Kids "No" →
+   Show advanced settings: tags `yt_tags`, English (Australia), Education, type "Problem walkthrough"
+   (no problems list) → Next ×3 → `schedule` for the slot → Schedule. The link is `youtube.com/shorts/<id>`.
+3. **Related video** (links the Short to its full lesson; the main route from Shorts to long-form watch
+   hours, which are what count for monetisation): open `https://studio.youtube.com/video/<short id>/edit`,
+   click "Related video", choose the long video. If Studio shows "One-time verification needed", press
+   Cancel, keep the attention item about verifying the channel in runs.json, and record
+   `related: "pending"` on the Short so a later run can add it once Yushan has verified. Every run, before
+   finishing, also adds the related video to any earlier Shorts still marked `pending` (stop at the first
+   verification prompt).
 Close your tab when done.
 
 ## 10. Record, page, push
 
 - queue.json: the video → `status: "scheduled"`, `yt_id`, `yt_title`, `publish_at` (ISO with +10:00);
-  `shorts: [{n:0, status:"scheduled", yt_id, publish_at, ig_status:"queued", ig_posted_at:null, ig_url:"<raw short0.mp4 URL>", ig_caption_file:"work/<ID>/short0.json"}]`.
+  `shorts: [{n:0, title, status:"scheduled", yt_id, publish_at, related:"done"|"pending", ig_status:"queued", ig_posted_at:null, ig_url:"<raw short0.mp4 URL>", ig_caption_file:"work/<ID>/short0.json"}]`.
 - Commit `specs/<ID>.py`, `work/<ID>/check.py`, `work/<ID>/{youtube.json,short0.json,captions.srt,timeline.json,beats.json}`.
 - runs.json `log`: append `{at, text}` like "Scheduled 'Title' for Mon 3:30pm (+ Short 4:30pm)". Keep the last 60.
 - `python3 tools/page.py`, then publish `status/page.html` as `index.html` to the project page artifact

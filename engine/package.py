@@ -101,8 +101,9 @@ def cmd_meta(vid):
 def cmd_shortmeta(vid, n):
     spec = importlib.import_module(vid); sh = spec.SHORTS[n]; e = entry(vid)
     title = sh["title"][:90] + " #shorts"
-    ytdesc = f"{sh['caption_hook']}\n\nFull lesson on the channel: {spec.YT['title']}\n\n#maths #{spec.YT['hashtags'][1]} #shorts"
-    ig = (f"{sh['caption_hook']}\n\n{spec.YT['hook']}\n\nFull lesson on YouTube: Show Your Working (link in bio).\n\n"
+    ytdesc = (f"{sh['caption_hook']}\n\nWatch the full lesson: {spec.YT['title']} (tap the video link above, or find it on the channel)."
+              f"\nNew senior maths lessons every day for every Australian state. Subscribe so you don't miss them.\n\n#maths #{spec.YT['hashtags'][1]} #shorts")
+    ig = (f"{sh['caption_hook']}\n\n{spec.YT['hook']}\n\nThe full lesson, with more examples and the exam question, is on YouTube: Show Your Working (link in bio). Save this for revision and follow for a new one every day.\n\n"
           f"Senior maths for every Australian state ({COURSES}).\n\n#mathstips #studytips #" + " #".join(spec.YT["hashtags"]))
     out = dict(yt_title=title, yt_description=ytdesc, yt_tags=spec.YT["tags"][:8] + ["shorts"], ig_caption=ig)
     json.dump(out, open(os.path.join(ROOT, "work", vid, f"short{n}.json"), "w"), indent=1, ensure_ascii=False)
