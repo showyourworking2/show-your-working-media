@@ -106,3 +106,8 @@ body { font-family:"Inter Tight", sans-serif; color:var(--ink); }
 
 .scene.mistakes .pen { font-size:72px; }
 .scene.mistakes .mono.gap { margin-top:30px; }
+.tbl { border-collapse:collapse; font-size:40px; font-weight:700; background:rgba(255,255,255,.78); }
+.tbl th, .tbl td { border:3px solid var(--ink); padding:10px 28px; text-align:center; }
+.tbl th { background:rgba(246,217,107,.45); }
+.tbl td:first-child, .tbl th:first-child { font-family:"JetBrains Mono", monospace; font-size:28px; font-weight:500; }
+.unitbox { height:330px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px; text-align:center; }
