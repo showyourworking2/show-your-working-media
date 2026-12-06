@@ -15,6 +15,9 @@
 //   Short:       await SYW.shortA(p, SMETA, BASE) // upload short0.mp4, details, advanced -> Checks result -> Public ticked
 //                console.log(await SYW.publish(p)) // prints the youtube.com/shorts link
 //   Related:     await SYW.related(p, SHORT_ID, LONG_TITLE)   // returns "done" or "pending" (verification not finished)
+//   Daily upload run (scheduled, not published now): longA, longB, then
+//                await SYW.toScheduled(p, {date: "7 Dec 2026", time: "5:30 pm"}); console.log(await SYW.schedule(p))
+//                Short: await SYW.shortSched(p, SMETA, BASE, WHEN); console.log(await SYW.schedule(p))
 // META = work/<ID>/youtube.json, SMETA = {title: yt_title, description: yt_description, tags: yt_tags,
 // type: "Problem walkthrough", problems: []} from short0.json, BASE = raw.githubusercontent.com/.../<SHA>/
 // Finish with: await p.setViewportSize(null); await tab.close();
@@ -172,6 +175,47 @@ var SYW = {
     const pub = SYW.dlg(p).getByRole("radio", { name: "Public" });
     await pub.click();
     console.log("public ticked:", await pub.isChecked(), "| link:", await SYW.dlg(p).getByRole("link", { name: /youtu\.be\/|youtube\.com\/shorts\// }).first().innerText().catch(() => "?"));
+  },
+  // Daily upload run: schedule instead of publishing now. when = {date: "7 Dec 2026", time: "5:30 pm"} in Brisbane time
+  // (the channel's time zone). NOT YET RUN ON THE REAL UI (written 7 Dec 2026): if a step throws, read
+  // SYW.dlg(p).ariaSnapshot({depth: 6}) on the Visibility step, fix this helper, commit the fix to the pipeline branch.
+  async toScheduled(p, when) {
+    await SYW.next(p);                 // -> Visibility
+    const d = SYW.dlg(p);
+    const expand = d.locator('#second-container-expand-button, #schedule-radio-button').first();
+    if (await expand.count()) await expand.click(); else await d.getByText("Schedule", { exact: true }).first().click();
+    await p.waitForTimeout(600);
+    await d.locator('#datepicker-trigger, ytcp-text-dropdown-trigger#datepicker-trigger').first().click();
+    const dateIn = p.locator('ytcp-date-picker input, tp-yt-paper-dialog input[aria-label*="date" i]').filter({ visible: true }).first();
+    await dateIn.fill(when.date); await dateIn.press("Enter");
+    await p.waitForTimeout(500);
+    const timeIn = d.locator('#time-of-day-container input, ytcp-form-input-container#time-of-day-container input').first();
+    await timeIn.click(); await timeIn.fill(when.time); await timeIn.press("Enter");
+    await p.waitForTimeout(500);
+    const shown = await d.locator('ytcp-datetime-picker, #schedule-container, #second-container').first().innerText().catch(() => "?");
+    const btn = await d.locator('#done-button').innerText().catch(() => "?");
+    console.log("schedule shows:", shown.replace(/\s+/g, " ").slice(0, 120), "| button:", btn.trim(), "| link:",
+      await d.getByRole("link", { name: /youtu\.be\/|youtube\.com\/shorts\// }).first().innerText().catch(() => "?"));
+  },
+  async schedule(p) {   // irreversible once the time arrives: confirms the schedule, prints the link
+    await SYW.dlg(p).locator('#done-button').click();
+    await p.waitForTimeout(1500);
+    const gotIt = p.getByRole("button", { name: "Got it" });
+    if (await gotIt.isVisible().catch(() => false)) { await gotIt.click(); await SYW.dlg(p).locator('#done-button').click(); }
+    const done = p.getByRole("dialog").filter({ hasText: /Video scheduled|Video published/ }).filter({ visible: true });
+    await done.waitFor({ timeout: 20000 });
+    const t = await done.innerText();
+    const link = t.match(/https:\/\/(youtu\.be|youtube\.com\/shorts)\/[A-Za-z0-9_-]+/);
+    await done.getByRole("button", { name: "Close" }).last().click().catch(() => {});
+    return (/scheduled/i.test(t) ? "scheduled " : "PUBLISHED NOW (not scheduled) ") + (link ? link[0] : "(link not read)");
+  },
+  async shortSched(p, meta, base, when) {   // like shortA, but scheduled
+    await SYW.open(p, base + "short0.mp4");
+    await SYW.details(p, meta);
+    await SYW.advanced(p, meta);
+    await SYW.next(p); await SYW.next(p);   // -> Checks
+    await SYW.checks(p);
+    await SYW.toScheduled(p, when);
   },
   async shortA(p, meta, base) {
     await SYW.open(p, base + "short0.mp4");

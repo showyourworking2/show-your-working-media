@@ -20,7 +20,7 @@ def fday(d): return d.strftime("%a %-d %b")
 V = Q["videos"]
 live = [v for v in V if v["status"] == "live"]
 sched = sorted([v for v in V if v["status"] == "scheduled"], key=lambda v: v["publish_at"] or "")
-working = [v for v in V if v["status"] in ("scripting", "scripted", "narrating", "rendering", "uploading", "failed")]
+working = [v for v in V if v["status"] in ("scripting", "scripted", "narrating", "rendering", "rendered", "uploading", "failed")]
 queued = sorted([v for v in V if v["status"] == "queued"], key=lambda v: v["order"])
 manual = [v for v in V if v["status"] == "manual"]
 per_day = CFG["videos_per_day"]
@@ -43,12 +43,20 @@ def slot_after(t0):
             s = dt.datetime.combine(d, t, BNE)
             if s >= t0 and s not in taken: return s
         d += dt.timedelta(days=1)
-# each production run makes videos_per_run videos, one after another (~60 min each), public as soon as it's done
+# production runs make videos_per_run videos each (~60 min each); the daily upload run (upload_time) schedules
+# every finished video into the next free publish slot after it
+up_t = dt.time.fromisoformat(CFG.get("upload_time", "16:43"))
+def upload_after(t0):
+    u = dt.datetime.combine(t0.date(), up_t, BNE)
+    return u if u >= t0 else u + dt.timedelta(days=1)
 ri = run_iter(); proj = []; per_run = CFG.get("videos_per_run", 1); run_at = None; k = per_run
 for v in (working + queued):
     if v["status"] == "failed": continue
-    if k >= per_run: run_at = next(ri); k = 0
-    k += 1; proj.append((run_at + dt.timedelta(minutes=60 * k), v))
+    if v["status"] == "rendered": done = now
+    else:
+        if k >= per_run: run_at = next(ri); k = 0
+        k += 1; done = run_at + dt.timedelta(minutes=60 * k)
+    s_ = slot_after(upload_after(done) + dt.timedelta(minutes=20)); taken.add(s_); proj.append((s_, v))
 paused = not CFG.get("running", True)
 last_date = proj[-1][0] if proj else None
 
@@ -67,7 +75,7 @@ if manual:
 
 def status_chip(s):
     lab = {"live": "Live", "scheduled": "Scheduled", "queued": "Queued", "scripting": "Writing", "scripted": "Script ready", "narrating": "Narrating",
-           "rendering": "Rendering", "uploading": "Uploading", "failed": "Failed", "manual": "Yours"}.get(s, s)
+           "rendering": "Rendering", "rendered": "Ready to upload", "uploading": "Uploading", "failed": "Failed", "manual": "Yours"}.get(s, s)
     return f'<span class="chip {e(s)}">{lab}</span>'
 
 def vrow(v, when=None):
@@ -180,7 +188,7 @@ ul{{list-style:none}}
 .vt{{font-weight:700}} .vs{{color:var(--mute);font-size:13px}} .when{{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--maroon)}}
 .chip{{font:600 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;padding:2px 7px;border-radius:6px;border:1.5px solid var(--ink);margin-left:6px;white-space:nowrap}}
 .chip.live{{background:#DDEFE2}} .chip.scheduled{{background:var(--hl)}} .chip.failed{{background:#F9E2E6;color:var(--maroon)}}
-.chip.rendering,.chip.narrating,.chip.scripting,.chip.scripted,.chip.uploading{{background:#E3E8F4;color:var(--pen)}}
+.chip.rendering,.chip.rendered,.chip.narrating,.chip.scripting,.chip.scripted,.chip.uploading{{background:#E3E8F4;color:var(--pen)}}
 .tl{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}}
 .day{{background:rgba(255,255,255,.82);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;min-height:90px}}
 .day.today{{border-color:var(--maroon);box-shadow:4px 4px 0 var(--maroon)}}

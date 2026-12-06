@@ -2,10 +2,10 @@
  "config": {
   "videos_per_day": 4,
   "publish_slots": [
-   "15:30",
-   "17:00",
+   "17:30",
    "18:30",
-   "20:00"
+   "19:30",
+   "20:30"
   ],
   "review_hours": 0,
   "ig_slots": [
@@ -25,7 +25,8 @@
   "script_run_times": [
    "06:43",
    "12:43"
-  ]
+  ],
+  "upload_time": "16:43"
  },
  "attention": [
   {
@@ -90,6 +91,10 @@
   {
    "at": "2026-12-07T00:45:00+10:00",
    "text": "Published 'Venn Diagram Probability: Union & Intersection, 3 Examples' (+ Short). First video narrated in 2 takes."
+  },
+  {
+   "at": "2026-12-07T01:33:39+10:00",
+   "text": "Uploads now happen once a day (4:43pm) in one YouTube Studio session; videos are scheduled for 5:30, 6:30, 7:30 and 8:30pm, each Short 5 minutes after its video. Production runs stop at 'ready to upload'."
   }
  ]
 }
