@@ -17,14 +17,14 @@
   "short_slots": [],
   "run_times": [
    "09:17",
-   "13:47"
+   "14:17"
   ],
   "videos_per_run": 2,
   "scripts_per_run": 4,
   "scripted_buffer": 6,
   "script_run_times": [
    "06:43",
-   "15:43"
+   "12:43"
   ]
  },
  "attention": [
@@ -44,6 +44,10 @@
   {
    "level": "info",
    "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
+  },
+  {
+   "level": "warn",
+   "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
   }
  ],
  "log": [
@@ -78,6 +82,10 @@
   {
    "at": "2026-12-06T22:55:00+10:00",
    "text": "Channel verification submitted; YouTube is reviewing it (about 24 h). Related-video links for both Shorts will be added after that."
+  },
+  {
+   "at": "2026-12-06T23:15:00+10:00",
+   "text": "To save usage: scripts are now written by a separate task (6:43am, 12:43pm); videos are made 2 per run at 9:17am and 2:17pm; narration is recorded in 2 takes instead of 9; uploads use fewer steps. Still 4 videos a day."
   }
  ]
 }
