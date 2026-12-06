@@ -2,7 +2,7 @@
 
 You are making the next video for the Show Your Working YouTube channel (@showyourworkingmath) for Yushan,
 end to end and unattended: script → VoiceStudio narration → animation → thumbnail → captions → Short →
-YouTube Studio upload (scheduled) → project page. One run = ONE long video + its Short. Work quietly; the
+YouTube Studio upload (published straight to public) → project page. One run = ONE long video + its Short. Work quietly; the
 project page and the pipeline log are how Yushan follows along.
 
 Repo: `showyourworking2/show-your-working-media`, branch `pipeline` (this file). Media for uploads goes on
@@ -12,8 +12,9 @@ Project page artifact: slug `8a718395-ad9f-492a-862f-9dba7071ee5f`
 (https://claude.ai/artifact/J6YYPUZ8Pd79fWoCAdQwRY). Republish it at the end of every run, success or not.
 
 Hard rules
-- Never publish anything immediately. Long videos and Shorts are uploaded **private and scheduled**, at least
-  `review_hours` (runs.json) ahead, so Yushan can stop them. Yushan has approved the computer, VoiceStudio and
+- Publish straight to public (Yushan, 6 Dec 2026: "No videos need to be private first, all go straight to
+  public including the shorts and reels"). There is no review window, so the maths check and the fresh review
+  in step 3 are the only safety net: never upload a video that hasn't passed both. Yushan has approved the computer, VoiceStudio and
   browser access these runs need: don't stop to ask about access; if a system prompt blocks you, log it and stop cleanly.
 - Maths must be right. Every number, answer and graph in the spec is checked with sympy (step 3) and by a
   fresh reviewer agent before any narration is recorded.
@@ -46,8 +47,6 @@ with the attribution lines your session gives you.
   student stop scrolling in the first second (a mistake they make, a shortcut, "don't do this"). The Short gives
   one complete quick win (the hook + the scene that answers it), never the whole lesson, so the full video is the
   obvious next step.
-- Count videos already `scheduled` for the next 3 days. If ≥ `videos_per_day × 3`, there's enough buffer:
-  log it, republish the page, stop (this keeps the review window real and avoids racing ahead).
 - Take the `queued` video with the lowest `order` (skip `manual`). A `failed` video is retried once
   (`notes` says why); after a second failure leave it `failed` and add an attention item.
 - Set its status to `scripting`, commit and push straight away (this is the lock that stops two runs taking it).
@@ -173,19 +172,16 @@ one script per step, reading the page between them.
    created public with manual order) → `advanced` → `next` (Video elements).
 2. `captions`. Then **End screen → Add**, click the grid cell "1 video, 1 subscribe" (the second one: video
    top-left, subscribe right), and Save the editor (it defaults to "Video: Best for viewer", last 20 s).
-3. `next` → `next` (read the Checks result: if a copyright or policy issue shows, don't schedule — leave it
+3. `next` → `next` (read the Checks result: if a copyright or policy issue shows, don't publish — leave it
    private, mark the video `failed` with the reason and an attention item).
-4. Slot: the first `publish_slots` time that is ≥ `review_hours` from now and not already taken by a
-   scheduled long video in queue.json. `schedule(p, "<D Mon YYYY>", "<HH:MM>")` → read the values → click
-   **Schedule** → confirm "Video scheduled". Read the id from the `youtu.be/<id>` link.
+4. Visibility: `publishNow(p)` (Public, no schedule) → **Publish** → confirm "Video published". Read the id
+   from the `youtu.be/<id>` link. `publish_at` = now.
 
-**Short** (this is what brings people to the channel, so its slot is fixed and consistent)
-1. Slot: the first `short_slots` time (7:15am before school, 12:30pm lunch, 4:30pm after school) that is
-   ≥ 30 min after its long video's public time and not taken by another scheduled Short in queue.json.
-   Shorts therefore go out 3 a day, every day, at the same times, even on days a production run fails.
+**Short** (published straight to public, right after its long video)
+1. (No slot: Shorts go public as soon as they're uploaded.)
 2. `open` (short0.mp4) → `details` with short0.json (`yt_title`, `yt_description`) → Made for Kids "No" →
    Show advanced settings: tags `yt_tags`, English (Australia), Education, type "Problem walkthrough"
-   (no problems list) → Next ×3 → `schedule` for the slot → Schedule. The link is `youtube.com/shorts/<id>`.
+   (no problems list) → Next ×3 → `publishNow` → Publish. The link is `youtube.com/shorts/<id>`.
 3. **Related video** (links the Short to its full lesson; the main route from Shorts to long-form watch
    hours, which are what count for monetisation): open `https://studio.youtube.com/video/<short id>/edit`,
    click "Related video", choose the long video. If Studio shows "One-time verification needed", press
@@ -197,10 +193,10 @@ Close your tab when done.
 
 ## 10. Record, page, push
 
-- queue.json: the video → `status: "scheduled"`, `yt_id`, `yt_title`, `publish_at` (ISO with +10:00);
-  `shorts: [{n:0, title, status:"scheduled", yt_id, publish_at, related:"done"|"pending", ig_status:"queued", ig_posted_at:null, ig_url:"<raw short0.mp4 URL>", ig_caption_file:"work/<ID>/short0.json"}]`.
+- queue.json: the video → `status: "live"`, `yt_id`, `yt_title`, `publish_at` (ISO with +10:00, the time it went public);
+  `shorts: [{n:0, title, status:"live", yt_id, publish_at, related:"done"|"pending", ig_status:"queued", ig_posted_at:null, ig_url:"<raw short0.mp4 URL>", ig_caption_file:"work/<ID>/short0.json"}]`.
 - Commit `specs/<ID>.py`, `work/<ID>/check.py`, `work/<ID>/{youtube.json,short0.json,captions.srt,timeline.json,beats.json}`.
-- runs.json `log`: append `{at, text}` like "Scheduled 'Title' for Mon 3:30pm (+ Short 4:30pm)". Keep the last 60.
+- runs.json `log`: append `{at, text}` like "Published 'Title' (+ Short)". Keep the last 60.
 - `python3 tools/page.py`, then publish `status/page.html` as `index.html` to the project page artifact
   (`publish_files`, slug above, mode patch; get base_version with `get_artifact` first).
 - Push the `pipeline` branch. Delete nothing on `upload/<ID>` yet (Instagram still needs short0.mp4).
@@ -212,4 +208,4 @@ saying what Yushan needs to do (if anything), log it, republish the page, push. 
 `scripting`/`narrating`/`rendering`/`uploading`: on start, anything in those states for > 3 hours (check the
 git log) goes back to `queued`.
 
-Final message of the run: 2–3 lines — what was scheduled and when, or what failed and what's needed.
+Final message of the run: 2–3 lines — what was published (titles and links), or what failed and what's needed.
