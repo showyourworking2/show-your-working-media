@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face {{ font-family:"Inter Tight"; font-weight:800; src:url(assets/inter-tight-latin-800-normal.woff2) format("woff2"); }}
+@font-face {{ font-family:"Inter Tight"; font-weight:800; src:url(assets/inter-tight-greek-800-normal.woff2) format("woff2"); unicode-range:U+0370-03FF; }}
+@font-face {{ font-family:"JetBrains Mono"; font-weight:500; src:url(assets/jetbrains-mono-latin-500-normal.woff2) format("woff2"); }}
+@font-face {{ font-family:"Patrick Hand"; src:url(assets/patrick-hand-latin-400-normal.woff2) format("woff2"); }}
+:root {{ --paper:#F7F6F1; --grid:#E4E1D6; --ink:#161616; --maroon:#7A1F3D; --hl:#F6D96B; --pen:#1F3A7A; }}
+* {{ margin:0; padding:0; box-sizing:border-box; }}
+html, body {{ width:1920px; height:1080px; overflow:hidden; background:var(--paper); }}
+#root {{ position:relative; width:1920px; height:1080px; overflow:hidden; font-family:"Inter Tight",sans-serif; color:var(--ink);
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 3px,transparent 3px),linear-gradient(90deg,var(--grid) 3px,transparent 3px);
+  background-size:54px 54px; background-position:-1px -1px; }}
+.brand {{ position:absolute; left:110px; top:86px; font-family:"JetBrains Mono",monospace; font-weight:500; font-size:36px; letter-spacing:.12em; text-transform:uppercase; color:#3D3D3D; }}
+.brand i {{ display:inline-block; width:26px; height:26px; background:var(--maroon); margin-right:18px; vertical-align:-3px; }}
+.pen {{ position:absolute; left:104px; top:270px; font-family:"Patrick Hand",cursive; color:var(--pen); -webkit-text-stroke:.03em var(--pen); font-size:112px; line-height:1; }}
+.head {{ position:absolute; left:92px; top:430px; font-size:218px; line-height:.88; font-weight:800; letter-spacing:-.055em; }}
+.strike {{ position:relative; display:inline-block; }}
+.strike b {{ position:absolute; left:-14px; right:-18px; top:47%; height:30px; background:var(--maroon); border-radius:15px; transform:rotate(-3deg); }}
+.hlwrap {{ position:relative; display:inline-block; isolation:isolate; margin-left:46px; }}
+.hlwrap b {{ position:absolute; left:-18px; right:-14px; top:50%; height:36%; background:var(--hl); z-index:-1; }}
+.stamp {{ position:absolute; right:120px; top:330px; width:520px; height:520px; border-radius:50%; background:var(--maroon);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; transform:rotate(-5deg); box-shadow:0 24px 0 rgba(22,22,22,.12); }}
+.stamp .d {{ font-size:300px; line-height:.9; font-weight:800; color:var(--paper); }}
+.stamp .f {{ font-size:66px; font-weight:800; letter-spacing:-.03em; color:var(--hl); margin-top:10px; }}
+
+.title {{ position:absolute; left:96px; top:58px; font-size:178px; line-height:1; font-weight:800; letter-spacing:-.05em; color:var(--maroon); }}
+.title span {{ color:var(--ink); }}
+.brand {{ top:auto; bottom:64px; font-size:32px; }}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1920" data-height="1080">
+  <div class="title" style="font-size:{TSIZE}px">{TA}<span>{TB}</span></div>
+  <div class="brand"><i></i>Show your working</div>
+  <div class="pen">{PEN}</div>
+  <div class="head" style="font-size:{HSIZE}px">{HEAD}</div>
+  <div class="stamp"><div class="d" style="font-size:{DSIZE}px">{SB}</div><div class="f">{SS}</div></div>
+</div>
+<script>
+const tl = gsap.timeline({{ paused:true }}); tl.set({{}}, {{}}, 1);
+window.__timelines = window.__timelines || {{}}; window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

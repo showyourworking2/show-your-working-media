@@ -1,0 +1,8 @@
+{"config": {"videos_per_day": 3, "publish_slots": ["15:30", "18:00", "20:00"], "review_hours": 18,
+            "ig_slots": ["12:30", "19:00"], "running": true},
+ "attention": [
+  {"level": "warn", "text": "Keep your Mac awake with the Claude desktop app open from about 9am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."},
+  {"level": "warn", "text": "Instagram posting uses your Windsor.ai trial. Check when the trial ends; after that, Reels stop posting until it's renewed."}
+ ],
+ "ig_plan": {},
+ "log": [{"at": "2026-12-06T17:40:00+10:00", "text": "The Discriminant published (first video)."}]}

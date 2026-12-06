@@ -1,0 +1,9 @@
+work/*/hf/
+work/*/hf_short*/
+work/*/thumb/
+work/*/vs/
+work/*.wav
+work/**/*.wav
+work/**/*.mp4
+__pycache__/
+*.log
