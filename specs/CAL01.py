@@ -97,7 +97,7 @@ SCENES.append(dict(padtop=40, beats=[
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">[1, 1.1]: h(1.1) = 15.95 → 0.95 ÷ 0.1 = 9.5 m/s</span></div>', "h of one point one", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">[1, 1.01]: 9.95 · [1, 1.001]: 9.995</span></div>', "Smaller again", ""),
   (5, "stamp", '<div class="answer">' + hl('10 m/s at t = 1') + '</div>', "closing in on ten", ""),
-  (6, "up",  '<div class="res s">' + CROSS + '<span class="sm mr">15 ÷ 1 is height ÷ time, not a rate of change</span></div>', None, ""),]))
+  (6, "up",  '<div class="res s">' + CROSS + '<span class="sm mr">15 ÷ 1 is height ÷ time, not a rate of change</span></div>', None, "hidev"),]))
 
 SCENES.append(dict(padtop=110, beats=[
     "Now, the mistakes that cost marks.",

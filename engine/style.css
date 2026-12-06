@@ -111,3 +111,4 @@ body { font-family:"Inter Tight", sans-serif; color:var(--ink); }
 .tbl th { background:rgba(246,217,107,.45); }
 .tbl td:first-child, .tbl th:first-child { font-family:"JetBrains Mono", monospace; font-size:28px; font-weight:500; }
 .unitbox { height:330px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px; text-align:center; }
+.scene:has(.qbox) .rightwrap { align-items:flex-end; }
