@@ -44,8 +44,9 @@ def slot_after(t0):
             if s >= t0 and s not in taken: return s
         d += dt.timedelta(days=1)
 ri = run_iter(); proj = []
+extra = [now + dt.timedelta(minutes=5), now + dt.timedelta(minutes=80)][:CFG.get("extra_runs_tonight", 0)]
 for v in (working + queued):
-    made = next(ri) + dt.timedelta(minutes=70)
+    made = (extra.pop(0) if extra else next(ri)) + dt.timedelta(minutes=70)
     s = slot_after(made + dt.timedelta(hours=CFG["review_hours"])); taken.add(s); proj.append((s, v))
 paused = not CFG.get("running", True)
 last_date = proj[-1][0] if proj else None

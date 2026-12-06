@@ -7,7 +7,7 @@
    "18:30",
    "20:00"
   ],
-  "review_hours": 18,
+  "review_hours": 6,
   "ig_slots": [
    "12:23",
    "19:23"
@@ -57,6 +57,10 @@
   {
    "at": "2026-12-06T18:10:00+10:00",
    "text": "Switched to 4 videos a day; Shorts on fixed daily slots (7:15am, 12:30pm, 4:30pm); end screen added to The Discriminant."
+  },
+  {
+   "at": "2026-12-06T18:08:00+10:00",
+   "text": "Review window set to 6 h so 4 videos go out every day from Mon 7 Dec; 2 extra runs started tonight."
   }
  ]
 }
