@@ -28,9 +28,9 @@
  },
  "attention": [
   {
-   "level": "warn",
-   "text": "Verify your channel in YouTube Studio (Settings › Channel › Feature eligibility › Advanced features: a one-time phone check). Without it, Shorts can't link to their full lesson with YouTube's 'Related video' button, the main way Shorts send viewers to the long videos that count toward watch hours.",
-   "link": "https://studio.youtube.com?d=sd&sds=channel&sdst=features"
+   "level": "info",
+   "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
+   "link": "https://myaccount.google.com/video-verification"
   },
   {
    "level": "warn",
@@ -73,6 +73,10 @@
   {
    "at": "2026-12-06T22:33:00+10:00",
    "text": "Switched to publishing straight to public (no private review window), at Yushan's request."
+  },
+  {
+   "at": "2026-12-06T22:55:00+10:00",
+   "text": "Channel verification submitted; YouTube is reviewing it (about 24 h). Related-video links for both Shorts will be added after that."
   }
  ]
 }
