@@ -95,6 +95,10 @@
   {
    "at": "2026-12-07T01:33:39+10:00",
    "text": "Uploads now happen once a day (4:43pm) in one YouTube Studio session; videos are scheduled for 5:30, 6:30, 7:30 and 8:30pm, each Short 5 minutes after its video. Production runs stop at 'ready to upload'."
+  },
+  {
+   "at": "2026-12-07T06:55:47+10:00",
+   "text": "Scripted 4 videos (sympy check + fresh review passed): Introduction to complex numbers; Index laws; Types of data; Proof techniques. Ready for production."
   }
  ]
 }

@@ -207,11 +207,11 @@
     }
    ],
    "order": 2,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-06; sympy check + fresh review passed"
   },
   {
    "id": "FUN01",
@@ -271,11 +271,11 @@
     }
    ],
    "order": 3,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-06; sympy check + fresh review passed"
   },
   {
    "id": "STA01",
@@ -349,11 +349,11 @@
     }
    ],
    "order": 4,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-06; sympy check + fresh review passed"
   },
   {
    "id": "SPR01",
@@ -413,11 +413,11 @@
     }
    ],
    "order": 5,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-06; sympy check + fresh review passed"
   },
   {
    "id": "FIN01",
