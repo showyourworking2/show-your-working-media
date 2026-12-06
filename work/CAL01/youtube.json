@@ -1,0 +1,40 @@
+{
+ "title": "Rate of Change: Average vs Instantaneous in 4 Examples",
+ "description": "How to find the average rate of change (the gradient of a secant, f(b) − f(a) over b − a) from a table, a graph or a function, and how the instantaneous rate of change is the gradient of the tangent at one point. Includes units, signs and an exam-style velocity question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:28 Average rate of change: gradient of a secant\n0:59 Average vs instantaneous rate\n1:40 Example 1: rate from a table\n2:23 Example 2: rate from a function\n3:04 Back to the ball: shrinking the interval\n4:05 Common mistakes that cost marks\n4:48 Exam-style velocity question\n6:11 Summary\n\nWhat's covered\n• Average rate of change as the gradient of a secant (chord): (f(b) − f(a)) / (b − a)\n• Instantaneous rate of change as the gradient of the tangent at a point\n• Finding rates from tables, graphs and functions, with units\n• Estimating an instantaneous rate by shrinking the interval\n• Average velocity vs instantaneous velocity\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know gradient of a straight line and function notation.\n\nShow your working.\n\n#maths #calculus #rateofchange",
+ "tags": [
+  "average rate of change",
+  "instantaneous rate of change",
+  "rate of change",
+  "secant gradient",
+  "gradient of a chord",
+  "gradient of a tangent",
+  "average velocity",
+  "instantaneous velocity",
+  "introduction to differentiation",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:40 A tank holds 400 L at t = 0 and 300 L at t = 10 min. Find the average rate of change of volume.",
+  "2:23 Find the average rate of change of f(x) = x² + 3x between x = 1 and x = 4.",
+  "3:04 A ball's height is h = 20t − 5t² m. How fast is it rising at t = 1 s?",
+  "4:49 x = t³ − 6t. Find the average velocity from t = 1 to t = 3, and the instantaneous velocity at t = 2 from the tangent."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 2"
+ ]
+}

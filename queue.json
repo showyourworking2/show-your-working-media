@@ -58,11 +58,25 @@
     }
    ],
    "order": 0,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "7FScgt1SUW8",
+   "publish_at": "2026-12-06T22:28:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How fast is the ball at 1 second? (Not 15 m/s)",
+     "status": "live",
+     "yt_id": "O1EfJ4o0IM4",
+     "publish_at": "2026-12-06T22:30:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/097d2cb640fd46f958d2fafad123bee34833608c/short0.mp4",
+     "ig_caption_file": "work/CAL01/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Rate of Change: Average vs Instantaneous in 4 Examples"
   },
   {
    "id": "PRB01",
@@ -3889,7 +3903,7 @@
    "shorts": [
     {
      "n": 0,
-     "status": "scheduled",
+     "status": "live",
      "yt_id": "AGWcdJtlFSo",
      "publish_at": "2026-12-06T19:30:00+10:00",
      "ig_status": "queued",

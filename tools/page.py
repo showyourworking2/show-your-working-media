@@ -202,7 +202,7 @@ details summary{{cursor:pointer;font-weight:700;margin-top:6px}}
 <div class="grid">
 <div class="card"><h2>Needs your attention</h2><ul>{att_html}</ul></div>
 <div class="card"><h2>Coming up</h2><ul>{"".join(vrow(v, "Public " + fmt(pdt(v["publish_at"]))) for v in sched[:8]) or '<li class="vs">Nothing scheduled yet.</li>'}</ul>
-<p class="note">Each video is uploaded privately and scheduled at least {CFG["review_hours"]} hours ahead, so you can watch it in Studio and stop it before it goes public.</p></div>
+<p class="note">Videos, Shorts and Reels go straight to public as soon as each run finishes (no private review window).</p></div>
 </div>
 <div class="section card"><h2>Next 14 days</h2><div class="tl">{"".join(tl_html)}</div>
 <p class="note">Black: already uploaded and scheduled. Blue: Shorts (7:15am, 12:30pm, 4:30pm every day). Grey: planned, at {per_day} a day. Maroon: Instagram Reels (planned or posted).</p></div>
