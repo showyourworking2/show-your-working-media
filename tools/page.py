@@ -20,7 +20,7 @@ def fday(d): return d.strftime("%a %-d %b")
 V = Q["videos"]
 live = [v for v in V if v["status"] == "live"]
 sched = sorted([v for v in V if v["status"] == "scheduled"], key=lambda v: v["publish_at"] or "")
-working = [v for v in V if v["status"] in ("scripting", "narrating", "rendering", "uploading", "failed")]
+working = [v for v in V if v["status"] in ("scripting", "scripted", "narrating", "rendering", "uploading", "failed")]
 queued = sorted([v for v in V if v["status"] == "queued"], key=lambda v: v["order"])
 manual = [v for v in V if v["status"] == "manual"]
 per_day = CFG["videos_per_day"]
@@ -43,11 +43,12 @@ def slot_after(t0):
             s = dt.datetime.combine(d, t, BNE)
             if s >= t0 and s not in taken: return s
         d += dt.timedelta(days=1)
-ri = run_iter(); proj = []
-extra = [now + dt.timedelta(minutes=5), now + dt.timedelta(minutes=80)][:CFG.get("extra_runs_tonight", 0)]
+# each production run makes videos_per_run videos, one after another (~60 min each), public as soon as it's done
+ri = run_iter(); proj = []; per_run = CFG.get("videos_per_run", 1); run_at = None; k = per_run
 for v in (working + queued):
-    made = (extra.pop(0) if extra else next(ri)) + dt.timedelta(minutes=70)
-    s = slot_after(made + dt.timedelta(hours=CFG["review_hours"])); taken.add(s); proj.append((s, v))
+    if v["status"] == "failed": continue
+    if k >= per_run: run_at = next(ri); k = 0
+    k += 1; proj.append((run_at + dt.timedelta(minutes=60 * k), v))
 paused = not CFG.get("running", True)
 last_date = proj[-1][0] if proj else None
 
@@ -65,7 +66,7 @@ if manual:
     att.append(dict(level="info", text=f"{len(manual)} calculator videos need a real screen recording, so they're left for you (see Manual below)."))
 
 def status_chip(s):
-    lab = {"live": "Live", "scheduled": "Scheduled", "queued": "Queued", "scripting": "Writing", "narrating": "Narrating",
+    lab = {"live": "Live", "scheduled": "Scheduled", "queued": "Queued", "scripting": "Writing", "scripted": "Script ready", "narrating": "Narrating",
            "rendering": "Rendering", "uploading": "Uploading", "failed": "Failed", "manual": "Yours"}.get(s, s)
     return f'<span class="chip {e(s)}">{lab}</span>'
 
@@ -129,6 +130,9 @@ def s_iter():
             s = dt.datetime.combine(d, t, BNE)
             if s > now and s not in staken: yield s
         d += dt.timedelta(days=1)
+for sl, v in proj:   # Shorts go public right after their long video
+    if sl.date() <= (now + dt.timedelta(days=13)).date():
+        days.setdefault(sl.date(), []).append(("short proj", sl + dt.timedelta(minutes=10), dict(v, yt_title="Short · " + v["title"])))
 if sslots:
     si_ = s_iter(); ss = next(si_)
     for sl, v in proj:
@@ -176,7 +180,7 @@ ul{{list-style:none}}
 .vt{{font-weight:700}} .vs{{color:var(--mute);font-size:13px}} .when{{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--maroon)}}
 .chip{{font:600 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;padding:2px 7px;border-radius:6px;border:1.5px solid var(--ink);margin-left:6px;white-space:nowrap}}
 .chip.live{{background:#DDEFE2}} .chip.scheduled{{background:var(--hl)}} .chip.failed{{background:#F9E2E6;color:var(--maroon)}}
-.chip.rendering,.chip.narrating,.chip.scripting,.chip.uploading{{background:#E3E8F4;color:var(--pen)}}
+.chip.rendering,.chip.narrating,.chip.scripting,.chip.scripted,.chip.uploading{{background:#E3E8F4;color:var(--pen)}}
 .tl{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}}
 .day{{background:rgba(255,255,255,.82);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;min-height:90px}}
 .day.today{{border-color:var(--maroon);box-shadow:4px 4px 0 var(--maroon)}}
@@ -205,7 +209,7 @@ details summary{{cursor:pointer;font-weight:700;margin-top:6px}}
 <p class="note">Videos, Shorts and Reels go straight to public as soon as each run finishes (no private review window).</p></div>
 </div>
 <div class="section card"><h2>Next 14 days</h2><div class="tl">{"".join(tl_html)}</div>
-<p class="note">Black: already uploaded and scheduled. Blue: Shorts (7:15am, 12:30pm, 4:30pm every day). Grey: planned, at {per_day} a day. Maroon: Instagram Reels (planned or posted).</p></div>
+<p class="note">Black: already live. Blue: Shorts (straight after their video). Grey: planned, {per_day} a day (2 runs a day, 2 videos each). Maroon: Instagram Reels (planned or posted).</p></div>
 <div class="grid section">
 <div class="card"><h2>In the works</h2><ul>{"".join(vrow(v) for v in working) or '<li class="vs">Nothing in production right now.</li>'}</ul>
 <h2 style="margin-top:14px">Up next in the queue</h2><ul>{"".join(vrow(v, fday(s)) for s, v in proj[len(working):len(working)+8])}</ul></div>

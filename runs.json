@@ -7,23 +7,24 @@
    "18:30",
    "20:00"
   ],
-  "review_hours": 6,
+  "review_hours": 0,
   "ig_slots": [
    "12:23",
    "19:23"
   ],
   "running": true,
   "ig_start": "2026-12-07",
-  "short_slots": [
-   "07:15",
-   "12:30",
-   "16:30"
-  ],
+  "short_slots": [],
   "run_times": [
-   "08:17",
-   "11:17",
-   "14:17",
-   "17:17"
+   "09:17",
+   "13:47"
+  ],
+  "videos_per_run": 2,
+  "scripts_per_run": 4,
+  "scripted_buffer": 6,
+  "script_run_times": [
+   "06:43",
+   "15:43"
   ]
  },
  "attention": [

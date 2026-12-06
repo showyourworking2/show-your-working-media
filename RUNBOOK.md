@@ -1,9 +1,19 @@
 # Show Your Working — production runbook
 
-You are making the next video for the Show Your Working YouTube channel (@showyourworkingmath) for Yushan,
-end to end and unattended: script → VoiceStudio narration → animation → thumbnail → captions → Short →
-YouTube Studio upload (published straight to public) → project page. One run = ONE long video + its Short. Work quietly; the
-project page and the pipeline log are how Yushan follows along.
+You make videos for the Show Your Working YouTube channel (@showyourworkingmath) for Yushan, unattended:
+script → VoiceStudio narration → animation → thumbnail → captions → Short → YouTube Studio upload (published
+straight to public) → project page. Work quietly; the project page and the pipeline log are how Yushan follows along.
+
+**Two scheduled tasks share this runbook** (set up 6 Dec 2026 to save usage):
+- **Script run** ("SYW: write scripts", strongest model, cloud only, no Mac): steps 0–3 only. Writes and checks
+  specs until there are `scripted_buffer` (runs.json) videos with status `scripted`, at most `scripts_per_run`
+  per run. Each finished spec → status `scripted`. Then step 10's page + push.
+- **Production run** ("SYW: make the next video", cheaper model, needs the Mac): steps 0, 1b, 4–10 for
+  `videos_per_run` (runs.json) `scripted` videos, one after another. Never writes or changes the maths in a
+  spec: if a spec looks wrong, set it back to `queued` with a note and skip it. Layout-only fixes (padtop,
+  graph size, a `hidev` class) are fine.
+Save usage everywhere: don't print big files or page snapshots you don't need, read only the lines you need,
+and prefer one script/batch over many small calls.
 
 Repo: `showyourworking2/show-your-working-media`, branch `pipeline` (this file). Media for uploads goes on
 throw-away orphan branches `upload/<ID>`.
@@ -26,7 +36,7 @@ Hard rules
 - Don't touch Yushan's other tabs, apps or drafts. In VoiceStudio, if the script box already holds text that
   isn't yours, copy it first and put it back exactly when you finish.
 - If the Mac, VoiceStudio or the built-in browser can't be reached, stop cleanly: set the video back to
-  `queued`, add a pipeline log line, republish the page, push, end.
+  `scripted`, add a pipeline log line, republish the page, push, end.
 
 ## 0. Setup (fresh session)
 
@@ -39,7 +49,7 @@ npx --yes hyperframes@0.10.15 --version
 Commit as `-c user.name="Show Your Working" -c user.email="noreply@anthropic.com"` and end commit messages
 with the attribution lines your session gives you.
 
-## 1. Pick and claim
+## 1. Pick and claim (script run)
 
 - Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
 - Update statuses first: any `scheduled` video (or Short) whose `publish_at` is in the past → `live`.
@@ -50,6 +60,14 @@ with the attribution lines your session gives you.
 - Take the `queued` video with the lowest `order` (skip `manual`). A `failed` video is retried once
   (`notes` says why); after a second failure leave it `failed` and add an attention item.
 - Set its status to `scripting`, commit and push straight away (this is the lock that stops two runs taking it).
+- After step 3 passes: status `scripted`, commit `specs/<ID>.py` + `work/<ID>/check.py`, push. Then the next one,
+  until the buffer is full or `scripts_per_run` are done.
+
+## 1b. Pick and claim (production run)
+
+- Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
+- Take the `scripted` video with the lowest `order`; set it `narrating`, commit and push (the lock). Do steps
+  4–10 for it, then the next, up to `videos_per_run`. If none are `scripted`, log "no scripts ready", stop.
 
 ## 2. Write the spec `specs/<ID>.py`
 
@@ -98,21 +116,28 @@ Spec format (see FUN04): each scene is `dict(label, layout, padtop, beats=[narra
   any mathematical error, any step a student couldn't follow, narration that doesn't match the screen, and
   anything outside Australian senior maths conventions. Reply with a list of problems or 'none'." Fix what's real.
 
-## 4. Narrate in VoiceStudio (computer use on Yushan's Mac)
+## 4. Narrate in VoiceStudio (computer use on Yushan's Mac) — as few takes as possible
 
-Load the computer-use skill; request access to VoiceStudio (background `app_*` tools).
-For each scene i:
-1. Voice: the saved voice **"SYW Narrator"** (Saved voices).
-2. Script box (around x=600, y=300): replace its text with the scene's beats joined by ` [pause 1200ms] `.
-   (Check the box first; keep Yushan's own text if any, see hard rules.)
-3. **Synthesize** (around x=720, y=714); wait until it finishes (screenshot to confirm).
-4. **Save as…** (around x=760, y=448) → filename `<ID>_scene<NN>` (field around x=740, y=217) → find the
-   Save button with `app_ax_find` (role AXButton, title "Save") and click it by element index (clicking by
-   coordinate is sometimes ignored). It saves to the connected folder
+`cd engine && python3 audio.py script <ID> 3200` writes `work/<ID>/take00.txt`, `take01.txt`… (scenes joined by
+` [pause 2500ms] `, beats by ` [pause 1200ms] `) and `takes.json`. 3200 characters per take is a safe size;
+a 5,600-character take didn't go in (Dec 2026). Usually 2 takes per video.
+
+Load the computer-use skill; request access to VoiceStudio (background `app_*` tools). If an action says the
+window is on another Space, call `app_bring_to_current_space` once. Use small screenshots (`scale` 0.4).
+1. Check once: voice is **"SYW Narrator"**, and read the script box. If it holds text that isn't a SYW script
+   (Yushan's own), save it exactly to `work/<ID>/yushan_vs_text.txt` first and put it back at the very end.
+2. For each take k: one `app_batch` = [type the take text into the script box (around x=600, y=300, mode
+   "replace", overwrite_existing), click **Synthesize** (around x=720, y=714)]. Confirm the type result says the
+   text was set (if it says "ineffective" or "not confirmed", stop the batch habit: screenshot and check before
+   synthesizing). Wait (~1 s per 150 characters), zoom the "Latest take" strip to confirm the new take, then
+   **Save as…** (around x=760, y=448) → filename `<ID>_take<NN>` (field around x=740, y=217) → `app_ax_find`
+   (AXButton "Save") → click by element index. It saves to the connected folder
    `/Users/yushan/Documents/untitled folder/Show Your Working Audio/`.
-Coordinates are from Dec 2026; always screenshot and adapt if the layout moved.
-Then `device_stage_files` all `<ID>_scene*.wav` and copy them to `work/<ID>/vs/scene<NN>.wav`.
-Set status `narrating` → done.
+3. `device_stage_files` the `<ID>_take*.wav` files, copy to `work/<ID>/vs/take<NN>.wav`, then
+   `python3 audio.py split <ID>` (cuts each take into `vs/scene<NN>.wav` at the long pauses). If it says the
+   scene pauses aren't clear, run `audio.py script <ID> 1` (one scene per take) and record again.
+If screenshots stop changing or the window refuses input, don't retype blindly: stop cleanly (hard rules).
+Coordinates are from Dec 2026; adapt if the layout moved.
 
 ## 5. Build, review frames, render
 
@@ -160,36 +185,25 @@ Push `final.mp4`, `short0.mp4`, `thumbnail.jpg`, `captions.srt` to a new orphan 
 
 ## 9. YouTube Studio (built-in browser on the Mac)
 
-Load the built-in-browser skill. Open a NEW tab at https://studio.youtube.com/ and confirm it says
-"Your channel · Show Your Working" (never upload to another channel; if signed out, stop and add an
-attention item: "Sign in to YouTube Studio in the built-in browser"). Call `page.setViewportSize({width:1400,height:900})`
-first (narrow panes hide Studio's Save buttons) and `setViewportSize(null)` when you finish.
-Paste `engine/studio.js` into one browser_repl call, then run its steps (comments at the top of the file),
-one script per step, reading the page between them.
-
-**Long video**
-1. `open` → `details` (youtube.json) → `thumbnail` → `playlists` (youtube.json `playlists`; missing ones are
-   created public with manual order) → `advanced` → `next` (Video elements).
-2. `captions`. Then **End screen → Add**, click the grid cell "1 video, 1 subscribe" (the second one: video
-   top-left, subscribe right), and Save the editor (it defaults to "Video: Best for viewer", last 20 s).
-3. `next` → `next` (read the Checks result: if a copyright or policy issue shows, don't publish — leave it
-   private, mark the video `failed` with the reason and an attention item).
-4. Visibility: `publishNow(p)` (Public, no schedule) → **Publish** → confirm "Video published". Read the id
-   from the `youtu.be/<id>` link. `publish_at` = now.
-
-**Short** (published straight to public, right after its long video)
-1. (No slot: Shorts go public as soon as they're uploaded.)
-2. `open` (short0.mp4) → `details` with short0.json (`yt_title`, `yt_description`) → Made for Kids "No" →
-   Show advanced settings: tags `yt_tags`, English (Australia), Education, type "Problem walkthrough"
-   (no problems list) → Next ×3 → `publishNow` → Publish. The link is `youtube.com/shorts/<id>`.
-3. **Related video** (links the Short to its full lesson; the main route from Shorts to long-form watch
-   hours, which are what count for monetisation): open `https://studio.youtube.com/video/<short id>/edit`,
-   click "Related video", choose the long video. If Studio shows "One-time verification needed", press
-   Cancel, keep the attention item about verifying the channel in runs.json, and record
-   `related: "pending"` on the Short so a later run can add it once Yushan has verified. Every run, before
-   finishing, also adds the related video to any earlier Shorts still marked `pending` (stop at the first
-   verification prompt).
-Close your tab when done.
+Load the built-in-browser skill. The whole upload is about 6 browser_repl calls; follow the usage notes at the
+top of `engine/studio.js`:
+1. One call: paste all of `engine/studio.js`, open the tab blank (`browser.tabs.create("about:blank")`, so the
+   huge Studio snapshot isn't printed), `goto` https://studio.youtube.com/, `SYW.channelCheck(p)` (must print
+   "Show Your Working"; never upload to another channel; if signed out, stop and add an attention item "Sign in
+   to YouTube Studio in the built-in browser"), `setViewportSize({width:1400,height:900})`.
+2. `SYW.longA(p, META, BASE)` → read: title, description ok, not made for kids, thumb, "playlists ticked: N of N"
+   (playlists missing on the channel are created public with manual order). Fix anything MISSING before going on.
+3. `SYW.longB(p, META, BASE)` → read: captions published, end screen saved, checks. If a copyright or policy
+   issue shows, don't publish: leave it private, mark the video `failed` with the reason and an attention item.
+4. `SYW.toPublic(p)` → "public ticked: true". Then, in its own call, `SYW.publish(p)` → the `youtu.be/<id>`
+   link. `publish_at` = now.
+5. Short: `SYW.shortA(p, SMETA, BASE)` → read checks + "public ticked: true"; then `SYW.publish(p)` → the
+   `youtube.com/shorts/<id>` link. Made for Kids is always "No" (senior maths; Yushan confirmed).
+6. **Related video** (links the Short to its full lesson; the main route from Shorts to long-form watch hours):
+   `SYW.related(p, SHORT_ID, LONG_TITLE)` → "done", or "pending" while channel verification isn't finished
+   (submitted 6 Dec 2026, in review). Record it on the Short. Also retry every earlier Short still `pending`
+   (stop at the first "pending").
+Finish: `setViewportSize(null)`, close your tab.
 
 ## 10. Record, page, push
 
@@ -205,7 +219,7 @@ Close your tab when done.
 
 Any step fails twice → set the video `failed` with a one-line `notes`, add an attention item in runs.json
 saying what Yushan needs to do (if anything), log it, republish the page, push. Never leave a video stuck in
-`scripting`/`narrating`/`rendering`/`uploading`: on start, anything in those states for > 3 hours (check the
-git log) goes back to `queued`.
+`scripting` for > 3 hours (check the git log) goes back to `queued`; anything in `narrating`/`rendering`/
+`uploading` for > 3 hours goes back to `scripted`.
 
 Final message of the run: 2–3 lines — what was published (titles and links), or what failed and what's needed.

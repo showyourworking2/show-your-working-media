@@ -100,6 +100,58 @@ def cmd_short(vid, n):
     print("short", n, "total", round(len(audio) / SR, 2), "s")
 
 
+BEAT_PAUSE, SCENE_PAUSE = " [pause 1200ms] ", " [pause 2500ms] "
+
+
+def cmd_script(vid, max_chars=5000):
+    """Group scenes into as few VoiceStudio takes as fit in max_chars -> work/<ID>/takeNN.txt + takes.json."""
+    spec = importlib.import_module(vid); work = os.path.join(ROOT, "work", vid); os.makedirs(work, exist_ok=True)
+    texts = [BEAT_PAUSE.join(sc["beats"]) for sc in spec.SCENES]
+    takes, cur = [], []
+    for i, t in enumerate(texts):
+        if cur and len(SCENE_PAUSE.join([texts[j] for j in cur] + [t])) > max_chars:
+            takes.append(cur); cur = []
+        cur.append(i)
+    takes.append(cur)
+    for k, g in enumerate(takes):
+        txt = SCENE_PAUSE.join(texts[j] for j in g)
+        open(os.path.join(work, f"take{k:02d}.txt"), "w").write(txt)
+        print(f"take{k:02d}: scenes {g[0]}-{g[-1]}, {len(txt)} chars")
+    json.dump(takes, open(os.path.join(work, "takes.json"), "w"))
+
+
+def cmd_split(vid):
+    """Cut vs/takeNN.wav into vs/sceneNN.wav at the longest silences (the 2.5 s scene pauses)."""
+    work = os.path.join(ROOT, "work", vid); takes = json.load(open(os.path.join(work, "takes.json")))
+    for k, g in enumerate(takes):
+        a, sr = mono(os.path.join(work, "vs", f"take{k:02d}.wav"))
+        if len(g) == 1:
+            sf.write(os.path.join(work, "vs", f"scene{g[0]:02d}.wav"), a, sr); print(f"take{k:02d} -> scene{g[0]:02d}"); continue
+        hop = 0.01; w = int(hop * sr); fr = len(a) // w
+        rms = np.array([np.sqrt(np.mean(a[i * w:(i + 1) * w] ** 2) + 1e-12) for i in range(fr)])
+        voiced = 20 * np.log10(rms / (rms.max() + 1e-12)) > -38.0
+        sil, i = [], 0
+        while i < fr:
+            if not voiced[i]:
+                j = i
+                while j < fr and not voiced[j]: j += 1
+                if i > 0 and j < fr: sil.append((j - i, i, j))
+                i = j
+            else: i += 1
+        cuts = sorted(sorted(sil, reverse=True)[:len(g) - 1], key=lambda s: s[1])
+        if len(cuts) < len(g) - 1: raise SystemExit(f"take{k:02d}: found {len(cuts)} scene pauses, need {len(g) - 1}")
+        lens = [c[0] * hop for c in cuts]
+        nxt = sorted(sil, reverse=True)[len(g) - 1][0] * hop if len(sil) >= len(g) else 0
+        print(f"take{k:02d}: scene pauses {[round(x, 2) for x in lens]} s, next longest {nxt:.2f} s")
+        if min(lens) < nxt + 0.4: raise SystemExit(f"take{k:02d}: scene pauses aren't clearly longer than beat pauses; record those scenes separately")
+        edges = [0] + [(c[1] + c[2]) // 2 * w for c in cuts] + [len(a)]
+        for n, sc in enumerate(g):
+            sf.write(os.path.join(work, "vs", f"scene{sc:02d}.wav"), a[edges[n]:edges[n + 1]], sr)
+        print(f"take{k:02d} -> scenes {g}")
+
+
 if __name__ == "__main__":
     c, vid = sys.argv[1], sys.argv[2]
-    {"beats": lambda: cmd_beats(vid), "build": lambda: cmd_build(vid), "short": lambda: cmd_short(vid, int(sys.argv[3]))}[c]()
+    {"beats": lambda: cmd_beats(vid), "build": lambda: cmd_build(vid), "short": lambda: cmd_short(vid, int(sys.argv[3])),
+     "script": lambda: cmd_script(vid, int(sys.argv[3]) if len(sys.argv) > 3 else 5000),
+     "split": lambda: cmd_split(vid)}[c]()

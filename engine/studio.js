@@ -1,24 +1,29 @@
 // YouTube Studio upload helpers for browser_repl (built-in browser, signed in to the Show Your Working channel).
-// Paste this whole file into one browser_repl call, then call the steps one script at a time, reading the page between them.
-// Everything here was worked out on the real Studio UI (Dec 2026). If Studio changes, read the ariaSnapshot and adapt.
+// Worked out on the real Studio UI (Dec 2026). If Studio changes, read the ariaSnapshot and adapt.
 //
-//   const tab = await browser.tabs.create("https://studio.youtube.com/");   // must show "Your channel / Show Your Working"
-//   const p = tab.page;
-//   await SYW.open(p, VIDEO_URL);                // VIDEO_URL: raw.githubusercontent.com URL of the mp4
-//   await SYW.details(p, META);                  // META: work/<ID>/youtube.json (title, description, tags, problems...)
-//   await SYW.thumbnail(p, THUMB_URL);
-//   await SYW.playlists(p, META.playlists);      // creates missing playlists (public, manual order)
-//   await SYW.advanced(p, META);                 // tags, language, Education category + type + problems
-//   await SYW.next(p);                           // -> Video elements
-//   await SYW.captions(p, SRT_URL);
-//   await SYW.next(p); await SYW.next(p);        // -> Checks -> Visibility (read the Checks result first!)
-//   await SYW.schedule(p, "2026-12-07", "3:30 pm");   // or SYW.publishNow(p) when the user asked for that
-//   -> returns the video link; read it from the dialog.
+// Paste this whole file into ONE browser_repl call together with the first step. Open the tab blank so its huge
+// snapshot isn't printed:   var tab = await browser.tabs.create("about:blank"); var p = tab.page;
+//   await p.goto("https://studio.youtube.com/"); await SYW.channelCheck(p);   // must print "Show Your Working"
+//   await p.setViewportSize({ width: 1400, height: 900 });
+// Then each step is ONE call (each fits in browser_repl's 45 s). Read what it prints before the next one.
+//   Long video:  await SYW.longA(p, META, BASE)   // upload, title, description, kids, thumbnail, playlists
+//                await SYW.longB(p, META, BASE)   // advanced settings, captions, end screen -> Checks result
+//                await SYW.toPublic(p)            // Visibility -> Public ticked (does NOT publish)
+//                console.log(await SYW.publish(p)) // irreversible: publishes, prints the youtu.be link
+//   Short:       await SYW.shortA(p, SMETA, BASE) // upload short0.mp4, details, advanced -> Checks result -> Public ticked
+//                console.log(await SYW.publish(p)) // prints the youtube.com/shorts link
+//   Related:     await SYW.related(p, SHORT_ID, LONG_TITLE)   // returns "done" or "pending" (verification not finished)
+// META = work/<ID>/youtube.json, SMETA = {title: yt_title, description: yt_description, tags: yt_tags,
+// type: "Problem walkthrough", problems: []} from short0.json, BASE = raw.githubusercontent.com/.../<SHA>/
+// Finish with: await p.setViewportSize(null); await tab.close();
 
 var SYW = {
   dlg(p) { return p.locator('ytcp-uploads-dialog'); },
+  async channelCheck(p) {
+    const t = await p.locator('body').innerText();
+    console.log(/Your channel\s*\n?\s*Show Your Working/.test(t) ? "channel: Show Your Working" : "WRONG CHANNEL OR SIGNED OUT");
+  },
   async pageFile(p, url, name, type) {
-    // fetch a public file into the page and remember it as a File (raw.githubusercontent.com allows CORS)
     return await p.evaluate(async ([url, name, type]) => {
       const r = await fetch(url); if (!r.ok) return "HTTP " + r.status;
       const b = await r.blob(); window.__sywFiles = window.__sywFiles || {};
@@ -27,8 +32,8 @@ var SYW = {
   },
   async setInput(p, name, acceptPart) {
     return await p.evaluate(([name, acceptPart]) => {
-      const inp = [...document.querySelectorAll('input[type=file]')].find(i => (i.accept || '').includes(acceptPart)) ||
-                  [...document.querySelectorAll('input[type=file]')][0];
+      const ins = [...document.querySelectorAll('input[type=file]')];
+      const inp = ins.find(i => (i.accept || '').includes(acceptPart)) || ins[0];
       if (!inp) return "no input";
       const dt = new DataTransfer(); dt.items.add(window.__sywFiles[name]); inp.files = dt.files;
       inp.dispatchEvent(new Event('change', { bubbles: true })); return "set " + (inp.accept || '*');
@@ -39,7 +44,7 @@ var SYW = {
     await p.locator('input[type=file]').first().waitFor({ state: "attached", timeout: 8000 });
     console.log("fetch", await SYW.pageFile(p, videoUrl, "video.mp4", "video/mp4"));
     console.log(await SYW.setInput(p, "video.mp4", "video"));
-    await p.locator('#textbox[contenteditable]').first().waitFor({ timeout: 25000 });
+    await SYW.dlg(p).locator('#textbox[contenteditable]').filter({ visible: true }).first().waitFor({ timeout: 25000 });
   },
   async replaceText(p, box, text) {
     await box.click();
@@ -53,48 +58,45 @@ var SYW = {
     await SYW.replaceText(p, boxes.nth(0), meta.title);
     await SYW.replaceText(p, boxes.nth(1), meta.description);
     await p.getByRole("heading", { name: "Details" }).click();   // closes the hashtag suggestion popup
-    console.log("title:", await boxes.nth(0).innerText());
     const d = (await boxes.nth(1).innerText()).trim();
-    console.log("description ok:", d.length, d.endsWith(meta.description.trim().slice(-20)));
-    await p.getByRole("radio", { name: "No, it's not Made for Kids" }).click();
-  },
-  async thumbnail(p, url) {
-    console.log("thumb", await SYW.pageFile(p, url, "thumbnail.jpg", "image/jpeg"));
-    console.log(await SYW.setInput(p, "thumbnail.jpg", "image"));
+    console.log("title:", await boxes.nth(0).innerText(), "| description ok:", d.endsWith(meta.description.trim().slice(-20)));
+    const nk = p.getByRole("radio", { name: "No, it's not Made for Kids" });
+    if (!(await nk.isChecked())) await nk.click({ force: true });
+    console.log("not made for kids:", await nk.isChecked());
   },
   async playlists(p, names) {
     await p.getByRole("button", { name: "Select", exact: true }).click();
     const pick = p.getByRole("dialog", { name: "Choose playlists" });
-    await pick.waitFor();
-    await p.waitForTimeout(600);
+    await pick.waitFor(); await p.waitForTimeout(600);
     for (const n of names) {
       const cb = pick.getByRole("checkbox", { name: n, exact: true });
-      if (await cb.count()) { if (!(await cb.isChecked())) await cb.click(); console.log("ticked", n); continue; }
-      await pick.getByRole("button", { name: /New playlist|Create playlist/ }).click();
-      await p.getByRole("menuitem", { name: "New playlist" }).click();
-      const d = p.getByRole("dialog", { name: "Create a new playlist" });
-      await d.getByRole("textbox", { name: "Add title" }).fill(n);
-      await d.locator('ytcp-dropdown-trigger').filter({ hasText: 'Default video order' }).click();
-      await p.getByRole("option", { name: "Manually sorted in YouTube" }).click();
-      await d.getByRole("button", { name: "Create" }).click();
-      await d.waitFor({ state: "hidden", timeout: 10000 });
-      console.log("created", n);
+      if (!(await cb.count())) {
+        await pick.getByRole("button", { name: /New playlist|Create playlist/ }).click();
+        await p.getByRole("menuitem", { name: "New playlist" }).click();
+        const d = p.getByRole("dialog", { name: "Create a new playlist" });
+        await d.getByRole("textbox", { name: "Add title" }).fill(n);
+        await d.locator('ytcp-dropdown-trigger').filter({ hasText: 'Default video order' }).click();
+        await p.getByRole("option", { name: "Manually sorted in YouTube" }).click();
+        await d.getByRole("button", { name: "Create" }).click();
+        await d.waitFor({ state: "hidden", timeout: 10000 }); await p.waitForTimeout(500);
+        console.log("created", n);
+      }
     }
-    const checked = await pick.getByRole("checkbox", { checked: true }).count();
-    console.log("checked playlists:", checked, "of", names.length);
+    // creating a playlist can untick earlier ones, so tick everything at the end (the checkbox's container
+    // intercepts normal clicks, hence force)
+    for (const n of names) { const cb = pick.getByRole("checkbox", { name: n, exact: true }); if (!(await cb.isChecked())) await cb.click({ force: true }); }
+    const missing = []; for (const n of names) if (!(await pick.getByRole("checkbox", { name: n, exact: true }).isChecked())) missing.push(n);
+    console.log("playlists ticked:", names.length - missing.length, "of", names.length, missing.length ? "MISSING " + missing.join(" | ") : "");
     await p.getByRole("button", { name: "Done" }).click();
   },
   async advanced(p, meta) {
     await p.getByRole("button", { name: "Show advanced settings" }).click();
     await p.waitForTimeout(500);
-    const tb = p.getByRole("textbox", { name: "Tags" });
-    await tb.click();
+    await p.getByRole("textbox", { name: "Tags" }).click();
     for (const t of meta.tags) { await p.keyboard.insertText(t); await p.keyboard.press("Enter"); }
-    console.log("tag chips:", await SYW.dlg(p).locator('ytcp-chip').count());
     await p.locator('ytcp-dropdown-trigger').filter({ hasText: 'Video language' }).click();
     await p.waitForTimeout(400);
     await p.getByRole("option").filter({ hasText: /^\s*English \(Australia\)/ }).first().click();
-    // category: the trigger's accessible name is its current value ("People and blogs")
     const cat = SYW.dlg(p).getByRole("button", { name: /^(People and blogs|Education)$/ }).first();
     if ((await cat.innerText()).trim() !== "Education") {
       await cat.click(); await p.waitForTimeout(400);
@@ -104,21 +106,18 @@ var SYW = {
     await p.waitForTimeout(400);
     await p.getByText(meta.type || "Concept overview", { exact: true }).filter({ visible: true }).first().click();
     if (meta.problems && meta.problems.length) {
-      const pbox = p.getByRole("textbox", { name: /Help learners/ });
-      await pbox.click();
+      await p.getByRole("textbox", { name: /Help learners/ }).click();
       for (let i = 0; i < meta.problems.length; i++) { await p.keyboard.insertText(meta.problems[i]); if (i < meta.problems.length - 1) await p.keyboard.press("Shift+Enter"); }
     }
-    console.log("advanced done");
+    console.log("advanced: tags", await SYW.dlg(p).locator('ytcp-chip').count());
   },
   async next(p) {
     await SYW.dlg(p).getByRole("button", { name: "Next", exact: true }).click();
     await p.waitForTimeout(900);
-    const h = await SYW.dlg(p).getByRole("heading", { level: 1 }).allInnerTexts();
-    console.log("now on:", h.join(" / "));
   },
   async captions(p, srtUrl) {
-    const resp = await p.evaluate(async (url) => {
-      const r = await fetch(url); const txt = await r.text();
+    await p.evaluate(async (url) => {
+      const txt = await (await fetch(url)).text();
       const f = new File([txt], "captions.srt", { type: "application/x-subrip" });
       const orig = HTMLInputElement.prototype.click;
       HTMLInputElement.prototype.click = function () {   // answer the native file chooser with our file
@@ -126,49 +125,82 @@ var SYW = {
           this.dispatchEvent(new Event('change', { bubbles: true })); HTMLInputElement.prototype.click = orig; window.__srtIn = true; return; }
         return orig.call(this);
       };
-      return txt.length;
     }, srtUrl);
-    console.log("srt bytes", resp);
-    await SYW.dlg(p).getByRole("button", { name: "Add" }).first().click();       // Subtitles: Add
+    await SYW.dlg(p).getByRole("button", { name: "Add" }).first().click();   // Subtitles: Add (first Add on Video elements)
     await p.getByRole("button", { name: /^Upload file/ }).first().click({ timeout: 15000 });
-    await p.getByRole("button", { name: "Continue" }).click();                    // "With timing" is preselected
+    await p.getByRole("button", { name: "Continue" }).click();
     await p.waitForTimeout(2500);
-    console.log("injected:", await p.evaluate(() => window.__srtIn === true));
     await p.getByRole("dialog", { name: /English/ }).getByRole("button", { name: "Done" }).click();
     await p.getByRole("dialog", { name: "Subtitles" }).waitFor({ state: "hidden", timeout: 20000 });
-    console.log("captions published");
+    console.log("captions:", await p.evaluate(() => window.__srtIn === true) ? "published" : "NOT injected");
   },
-  async schedule(p, dateText, time24) {
-    // dateText like "7 Dec 2026", time24 like "15:30" (Studio uses the Mac's time zone, GMT+10)
-    const dlg = SYW.dlg(p);
-    const exp = dlg.getByRole("button", { name: "Click to expand" });
-    if (await exp.count()) await exp.first().click();
-    await p.waitForTimeout(600);
-    await dlg.getByRole("button", { name: /^\d{1,2} [A-Z][a-z]{2} \d{4}$/ }).first().click();
-    const dtb = p.getByRole("dialog", { name: "Select date" }).getByRole("textbox");
-    await dtb.fill(dateText); await dtb.press("Enter");
-    await p.waitForTimeout(500);
-    let tb = null;
-    for (const c of await dlg.getByRole("textbox").all()) {
-      const v = await c.inputValue().catch(() => c.innerText().catch(() => ""));
-      if (/^\d{1,2}:\d{2}/.test((v || "").trim())) { tb = c; break; }
-    }
-    if (!tb) throw new Error("time box not found: read the ariaSnapshot of the Schedule section");
-    await tb.click(); await tb.fill(time24); await tb.press("Enter");
-    await p.waitForTimeout(600);
-    console.log("date shows:", await dlg.getByRole("button", { name: /^\d{1,2} [A-Z][a-z]{2} \d{4}$/ }).first().innerText(), "time:", await tb.inputValue().catch(() => tb.innerText()));
-    // Read those two values, then: await SYW.dlg(p).getByRole("button", { name: "Schedule", exact: true }).click();
-    // A "Got it" notice may appear first: click it and press Schedule again. Success = dialog "Video scheduled".
+  async endScreen(p) {
+    // after captions, Subtitles shows "Edit", so the first Add is End screen's (worked Dec 2026)
+    await SYW.dlg(p).getByRole("button", { name: "Add" }).first().click();
+    await p.getByText("1 video, 1 subscribe", { exact: true }).filter({ visible: true }).first().click({ timeout: 15000 });
+    await p.waitForTimeout(1200);
+    await p.getByRole("button", { name: "Save", exact: true }).filter({ visible: true }).first().click();
+    await p.waitForTimeout(2500);
+    console.log("end screen:", (await SYW.dlg(p).innerText()).includes("End screen") ? "saved" : "check");
   },
-  async publishNow(p) {
-    await SYW.dlg(p).getByRole("radio", { name: "Public" }).click();
+  async checks(p) {
+    await p.waitForFunction(() => { const d = document.querySelector('ytcp-uploads-dialog'); return d && !/Checking if your video|Checks will not be run until/.test(d.innerText); }, null, { timeout: 30000 }).catch(() => {});
+    const t = await SYW.dlg(p).innerText(); const i = t.indexOf("Copyright");
+    console.log("checks:", t.slice(i, i + 60).replace(/\n/g, " "));
+  },
+  async longA(p, meta, base) {
+    await SYW.open(p, base + "final.mp4");
+    await SYW.details(p, meta);
+    console.log("thumb", await SYW.pageFile(p, base + "thumbnail.jpg", "thumbnail.jpg", "image/jpeg"), await SYW.setInput(p, "thumbnail.jpg", "image"));
+    await SYW.playlists(p, meta.playlists);
+  },
+  async longB(p, meta, base) {
+    await SYW.advanced(p, meta);
+    await SYW.next(p);                 // -> Video elements
+    await SYW.captions(p, base + "captions.srt");
+    await SYW.endScreen(p);
+    await SYW.next(p);                 // -> Checks
+    await SYW.checks(p);               // if a copyright or policy issue shows: don't publish (runbook step 9)
+  },
+  async toPublic(p) {
+    await SYW.next(p);                 // -> Visibility
+    const pub = SYW.dlg(p).getByRole("radio", { name: "Public" });
+    await pub.click();
+    console.log("public ticked:", await pub.isChecked(), "| link:", await SYW.dlg(p).getByRole("link", { name: /youtu\.be\/|youtube\.com\/shorts\// }).first().innerText().catch(() => "?"));
+  },
+  async shortA(p, meta, base) {
+    await SYW.open(p, base + "short0.mp4");
+    await SYW.details(p, meta);
+    await SYW.advanced(p, meta);
+    await SYW.next(p); await SYW.next(p);   // -> Checks
+    await SYW.checks(p);
+    await SYW.toPublic(p);
+  },
+  async publish(p) {   // irreversible
     await SYW.dlg(p).getByRole("button", { name: "Publish" }).click();
+    await p.waitForTimeout(1500);
     const gotIt = p.getByRole("button", { name: "Got it" });
     if (await gotIt.isVisible().catch(() => false)) { await gotIt.click(); await SYW.dlg(p).getByRole("button", { name: "Publish" }).click(); }
+    const done = p.getByRole("dialog").filter({ hasText: "Video published" }).filter({ visible: true });
+    await done.waitFor({ timeout: 20000 });
+    const link = (await done.innerText()).match(/https:\/\/(youtu\.be|youtube\.com\/shorts)\/[A-Za-z0-9_-]+/);
+    await done.getByRole("button", { name: "Close" }).last().click().catch(() => {});
+    return link ? link[0] : "published (link not read)";
   },
-  async link(p) {
-    const a = SYW.dlg(p).getByRole("link", { name: /youtu\.be\// }).first();
-    return (await a.innerText()).trim();
+  async related(p, shortId, longTitle) {   // the picker after verification is untested: if it fails, read the dialog's ariaSnapshot and adapt
+    await p.goto(`https://studio.youtube.com/video/${shortId}/edit`);
+    await p.getByText("Related video", { exact: true }).filter({ visible: true }).first().click({ timeout: 10000 });
+    await p.waitForTimeout(1500);
+    const body = await p.locator('body').innerText();
+    if (/One-time verification needed|verification in review/i.test(body)) {
+      await p.getByRole("dialog").filter({ visible: true }).getByRole("button", { name: /^(Cancel|OK)$/ }).first().click().catch(() => {});
+      return "pending";
+    }
+    await p.getByRole("dialog").filter({ visible: true }).getByText(longTitle, { exact: false }).first().click({ timeout: 10000 });
+    await p.waitForTimeout(800);
+    await p.getByRole("button", { name: "Save", exact: true }).filter({ visible: true }).first().click();
+    await p.waitForTimeout(1500);
+    return "done";
   },
 };
 console.log("SYW helpers loaded");
