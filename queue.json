@@ -58,11 +58,11 @@
     }
    ],
    "order": 0,
-   "status": "scripting",
+   "status": "queued",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written and maths-checked (specs/CAL01.py); narration not recorded because the Mac screen was locked (Sun 6 Dec 9:52pm)."
   },
   {
    "id": "PRB01",
