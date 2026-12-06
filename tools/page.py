@@ -80,15 +80,41 @@ cov_rows = "".join(f'<div class="cov"><div class="cl">{e(k)}</div><div class="ba
 # ---- 14-day timeline
 days = {}
 for v in sched: days.setdefault(pdt(v["publish_at"]).date(), []).append(("sched", pdt(v["publish_at"]), v))
+for v in V:
+    for s_ in v.get("shorts", []):
+        if s_.get("status") == "scheduled" and s_.get("publish_at"):
+            t = pdt(s_["publish_at"]); days.setdefault(t.date(), []).append(("short", t, dict(v, yt_title="Short · " + (s_.get("title") or v["title"]))))
 for s, v in proj:
     if s.date() <= (now + dt.timedelta(days=13)).date(): days.setdefault(s.date(), []).append(("proj", s, v))
+# Reels: posted ones on their day; queued ones fill the next ig_slots once their long video is live
+igplan = {}
+for v in V:
+    for s_ in v.get("shorts", []):
+        if s_.get("ig_status") == "posted" and s_.get("ig_posted_at"):
+            t = pdt(s_["ig_posted_at"]); igplan.setdefault(t.date(), []).append((t.strftime("%-I:%M%p").lower(), s_.get("title") or v["title"]))
+pending = sorted([(pdt(v["publish_at"]), s_.get("title") or v["title"]) for v in V for s_ in v.get("shorts", [])
+                  if s_.get("ig_status") == "queued" and v.get("publish_at")] +
+                 [(sl, v["title"]) for sl, v in proj], key=lambda x: x[0])
+igslots = [dt.time.fromisoformat(t) for t in CFG["ig_slots"]]
+def ig_iter():
+    d = max(now.date(), dt.date.fromisoformat(CFG.get("ig_start", now.date().isoformat())))
+    while True:
+        for t in igslots:
+            s = dt.datetime.combine(d, t, BNE)
+            if s > now: yield s
+        d += dt.timedelta(days=1)
+gi = ig_iter(); slot = next(gi)
+for ready, title in pending:
+    while slot < ready: slot = next(gi)
+    if slot.date() > (now + dt.timedelta(days=13)).date(): break
+    igplan.setdefault(slot.date(), []).append((slot.strftime("%-I:%M%p").lower(), title)); slot = next(gi)
 tl_html = []
 for i in range(14):
     d = (now + dt.timedelta(days=i)).date()
     items = sorted(days.get(d, []), key=lambda x: x[1])
     lis = "".join(f'<li class="{k}"><span class="tm">{s.strftime("%-I:%M%p").lower()}</span> {e(v.get("yt_title") or v["title"])}</li>' for k, s, v in items)
-    ig = R.get("ig_plan", {}).get(d.isoformat(), [])
-    lis += "".join(f'<li class="ig"><span class="tm">{e(t)}</span> Reel: {e(x)}</li>' for t, x in ig)
+    ig = igplan.get(d, [])
+    lis += "".join(f'<li class="ig"><span class="tm">{e(t)}</span> Reel · {e(x)}</li>' for t, x in ig)
     tl_html.append(f'<div class="day{" today" if i == 0 else ""}"><div class="dh">{fday(dt.datetime.combine(d, dt.time(), BNE))}</div><ul>{lis or "<li class=empty>—</li>"}</ul></div>')
 
 att_html = "".join(f'<li class="att {e(a.get("level","info"))}">{e(a["text"])}' + (f' <a href="{e(a["link"])}" target="_blank" rel="noopener">Open</a>' if a.get("link") else "") + "</li>" for a in att) \
@@ -127,7 +153,7 @@ ul{{list-style:none}}
 .tl{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}}
 .day{{background:rgba(255,255,255,.82);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;min-height:90px}}
 .day.today{{border-color:var(--maroon);box-shadow:4px 4px 0 var(--maroon)}}
-.dh{{font-weight:800;margin-bottom:6px}} .day li{{font-size:13px;margin-bottom:4px}} .day li.proj{{color:var(--mute)}} .day li.ig{{color:var(--maroon)}}
+.dh{{font-weight:800;margin-bottom:6px}} .day li{{font-size:13px;margin-bottom:4px}} .day li.proj{{color:var(--mute)}} .day li.short{{color:var(--pen)}} .day li.ig{{color:var(--maroon)}}
 .tm{{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--mute);margin-right:4px}}
 .cov{{display:grid;grid-template-columns:minmax(120px,190px) 1fr 54px;gap:10px;align-items:center;margin-bottom:6px;font-size:13px}}
 .bar{{height:12px;border:1.5px solid var(--ink);border-radius:7px;background:#fff;overflow:hidden}} .bar i{{display:block;height:100%;background:var(--maroon)}}
@@ -152,7 +178,7 @@ details summary{{cursor:pointer;font-weight:700;margin-top:6px}}
 <p class="note">Each video is uploaded privately and scheduled at least {CFG["review_hours"]} hours ahead, so you can watch it in Studio and stop it before it goes public.</p></div>
 </div>
 <div class="section card"><h2>Next 14 days</h2><div class="tl">{"".join(tl_html)}</div>
-<p class="note">Black: already uploaded and scheduled. Grey: planned, at {per_day} a day. Maroon: Instagram Reels.</p></div>
+<p class="note">Black: already uploaded and scheduled. Blue: Shorts. Grey: planned, at {per_day} a day. Maroon: Instagram Reels (planned or posted).</p></div>
 <div class="grid section">
 <div class="card"><h2>In the works</h2><ul>{"".join(vrow(v) for v in working) or '<li class="vs">Nothing in production right now.</li>'}</ul>
 <h2 style="margin-top:14px">Up next in the queue</h2><ul>{"".join(vrow(v, fday(s)) for s, v in proj[len(working):len(working)+8])}</ul></div>

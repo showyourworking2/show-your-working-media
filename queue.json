@@ -3889,14 +3889,18 @@
    "shorts": [
     {
      "n": 0,
-     "status": "queued",
-     "yt_id": null,
-     "publish_at": null,
+     "status": "scheduled",
+     "yt_id": "AGWcdJtlFSo",
+     "publish_at": "2026-12-06T19:30:00+10:00",
      "ig_status": "queued",
-     "ig_posted_at": null
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d0fa39d4efde0b754715999695cf6562dcb7c74a/short0.mp4",
+     "ig_caption_file": "work/FUN04/short0.json",
+     "title": "Find k without solving the quadratic"
     }
    ],
-   "notes": ""
+   "notes": "",
+   "yt_title": "The Discriminant: Find k in 10 Seconds"
   },
   {
    "id": "STA04",

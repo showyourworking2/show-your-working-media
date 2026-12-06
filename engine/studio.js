@@ -138,6 +138,28 @@ var SYW = {
     await p.getByRole("dialog", { name: "Subtitles" }).waitFor({ state: "hidden", timeout: 20000 });
     console.log("captions published");
   },
+  async schedule(p, dateText, time24) {
+    // dateText like "7 Dec 2026", time24 like "15:30" (Studio uses the Mac's time zone, GMT+10)
+    const dlg = SYW.dlg(p);
+    const exp = dlg.getByRole("button", { name: "Click to expand" });
+    if (await exp.count()) await exp.first().click();
+    await p.waitForTimeout(600);
+    await dlg.getByRole("button", { name: /^\d{1,2} [A-Z][a-z]{2} \d{4}$/ }).first().click();
+    const dtb = p.getByRole("dialog", { name: "Select date" }).getByRole("textbox");
+    await dtb.fill(dateText); await dtb.press("Enter");
+    await p.waitForTimeout(500);
+    let tb = null;
+    for (const c of await dlg.getByRole("textbox").all()) {
+      const v = await c.inputValue().catch(() => c.innerText().catch(() => ""));
+      if (/^\d{1,2}:\d{2}/.test((v || "").trim())) { tb = c; break; }
+    }
+    if (!tb) throw new Error("time box not found: read the ariaSnapshot of the Schedule section");
+    await tb.click(); await tb.fill(time24); await tb.press("Enter");
+    await p.waitForTimeout(600);
+    console.log("date shows:", await dlg.getByRole("button", { name: /^\d{1,2} [A-Z][a-z]{2} \d{4}$/ }).first().innerText(), "time:", await tb.inputValue().catch(() => tb.innerText()));
+    // Read those two values, then: await SYW.dlg(p).getByRole("button", { name: "Schedule", exact: true }).click();
+    // A "Got it" notice may appear first: click it and press Schedule again. Success = dialog "Video scheduled".
+  },
   async publishNow(p) {
     await SYW.dlg(p).getByRole("radio", { name: "Public" }).click();
     await SYW.dlg(p).getByRole("button", { name: "Publish" }).click();
