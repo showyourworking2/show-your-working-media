@@ -118,9 +118,14 @@ Spec format (see FUN04): each scene is `dict(label, layout, padtop, beats=[narra
 
 ## 4. Narrate in VoiceStudio (computer use on Yushan's Mac) — as few takes as possible
 
-`cd engine && python3 audio.py script <ID> 3200` writes `work/<ID>/take00.txt`, `take01.txt`… (scenes joined by
-` [pause 2500ms] `, beats by ` [pause 1200ms] `) and `takes.json`. 3200 characters per take is a safe size;
-a 5,600-character take didn't go in (Dec 2026). Usually 2 takes per video.
+`cd engine && python3 audio.py script <ID> 1100` writes `work/<ID>/take00.txt`, `take01.txt`… (scenes joined by
+` [pause 2500ms] `, beats by ` [pause 1200ms] `) and `takes.json`. Keep takes at most 1,100 characters: takes of
+2,800+ characters stalled VoiceStudio on "Generating audio…" and froze its window (6 Dec 2026); ~1,000 is proven.
+That's usually 7–8 takes per video (short scenes get grouped). Batch each take's type + Synthesize, and its
+Save-as steps, so each take is ~3 tool calls.
+If an action says the window is on another Space and `app_bring_to_current_space` says the current Space is a
+full-screen app, Yushan is using an app full screen: VoiceStudio can't be reached (and generation may stall).
+Stop cleanly with an attention item: "Don't leave an app in full screen during run times (9:17am, 2:17pm)".
 
 Load the computer-use skill; request access to VoiceStudio (background `app_*` tools). If an action says the
 window is on another Space, call `app_bring_to_current_space` once. Use small screenshots (`scale` 0.4).
