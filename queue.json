@@ -129,11 +129,25 @@
     }
    ],
    "order": 1,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "Y7m4N06zLl4",
+   "publish_at": "2026-12-07T00:42:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "18 sport, 12 music, 5 both. How many do neither?",
+     "status": "live",
+     "yt_id": "tRst05Hihxc",
+     "publish_at": "2026-12-07T00:44:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9568c97f912960363242e002b34a401f3f0aa289/short0.mp4",
+     "ig_caption_file": "work/PRB01/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Venn Diagram Probability: Union & Intersection, 3 Examples"
   },
   {
    "id": "SCX01",

@@ -118,10 +118,10 @@ Spec format (see FUN04): each scene is `dict(label, layout, padtop, beats=[narra
 
 ## 4. Narrate in VoiceStudio (computer use on Yushan's Mac) — as few takes as possible
 
-`cd engine && python3 audio.py script <ID> 1100` writes `work/<ID>/take00.txt`, `take01.txt`… (scenes joined by
-` [pause 2500ms] `, beats by ` [pause 1200ms] `) and `takes.json`. Keep takes at most 1,100 characters: takes of
-2,800+ characters stalled VoiceStudio on "Generating audio…" and froze its window (6 Dec 2026); ~1,000 is proven.
-That's usually 7–8 takes per video (short scenes get grouped). Batch each take's type + Synthesize, and its
+`cd engine && python3 audio.py script <ID> 3200` writes `work/<ID>/take00.txt`, `take01.txt`… (scenes joined by
+` [pause 2500ms] `, beats by ` [pause 1200ms] `) and `takes.json`. 2 takes of ~2,600–2,900 characters each worked
+on 7 Dec 2026 (each renders in ~30 s) once no app was full screen; a 5,600-character take didn't go in. If a take
+sits on "Generating audio…" for over 2 minutes, cancel it and re-run `audio.py script <ID> 1100` (smaller takes). Batch each take's type + Synthesize, and its
 Save-as steps, so each take is ~3 tool calls.
 If an action says the window is on another Space and `app_bring_to_current_space` says the current Space is a
 full-screen app, Yushan is using an app full screen: VoiceStudio can't be reached (and generation may stall).
@@ -192,8 +192,8 @@ Push `final.mp4`, `short0.mp4`, `thumbnail.jpg`, `captions.srt` to a new orphan 
 
 Load the built-in-browser skill. The whole upload is about 6 browser_repl calls; follow the usage notes at the
 top of `engine/studio.js`:
-1. One call: paste all of `engine/studio.js`, open the tab blank (`browser.tabs.create("about:blank")`, so the
-   huge Studio snapshot isn't printed), `goto` https://studio.youtube.com/, `SYW.channelCheck(p)` (must print
+1. One call: load `engine/studio.js` straight from GitHub as its header shows (tab opened on
+   studio.youtube.com/robots.txt so no big snapshot prints, then `goto` https://studio.youtube.com/ and eval), `SYW.channelCheck(p)` (must print
    "Show Your Working"; never upload to another channel; if signed out, stop and add an attention item "Sign in
    to YouTube Studio in the built-in browser"), `setViewportSize({width:1400,height:900})`.
 2. `SYW.longA(p, META, BASE)` → read: title, description ok, not made for kids, thumb, "playlists ticked: N of N"

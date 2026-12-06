@@ -1,8 +1,10 @@
 // YouTube Studio upload helpers for browser_repl (built-in browser, signed in to the Show Your Working channel).
 // Worked out on the real Studio UI (Dec 2026). If Studio changes, read the ariaSnapshot and adapt.
 //
-// Paste this whole file into ONE browser_repl call together with the first step. Open the tab blank so its huge
-// snapshot isn't printed:   var tab = await browser.tabs.create("about:blank"); var p = tab.page;
+// Load it without pasting (saves usage): open the tab on a tiny page so no big snapshot is printed, then
+//   var tab = await browser.tabs.create("https://studio.youtube.com/robots.txt"); var p = tab.page;
+//   await p.goto("https://studio.youtube.com/");
+//   (0, eval)(await p.evaluate(async () => (await fetch("https://raw.githubusercontent.com/showyourworking2/show-your-working-media/pipeline/engine/studio.js")).text()));
 //   await p.goto("https://studio.youtube.com/"); await SYW.channelCheck(p);   // must print "Show Your Working"
 //   await p.setViewportSize({ width: 1400, height: 900 });
 // Then each step is ONE call (each fits in browser_repl's 45 s). Read what it prints before the next one.
@@ -135,17 +137,20 @@ var SYW = {
     console.log("captions:", await p.evaluate(() => window.__srtIn === true) ? "published" : "NOT injected");
   },
   async endScreen(p) {
-    // after captions, Subtitles shows "Edit", so the first Add is End screen's (worked Dec 2026)
-    await SYW.dlg(p).getByRole("button", { name: "Add" }).first().click();
-    await p.getByText("1 video, 1 subscribe", { exact: true }).filter({ visible: true }).first().click({ timeout: 15000 });
+    // wait until no subtitles editor is open, then the first exact "Add" on Video elements is End screen's
+    await p.getByRole("dialog", { name: /English/ }).waitFor({ state: "hidden", timeout: 15000 }).catch(() => {});
+    await p.waitForTimeout(1500);
+    await SYW.dlg(p).getByRole("button", { name: "Add", exact: true }).first().click();
+    await p.getByRole("gridcell", { name: "1 video, 1 subscribe" }).click({ timeout: 15000 });
     await p.waitForTimeout(1200);
     await p.getByRole("button", { name: "Save", exact: true }).filter({ visible: true }).first().click();
     await p.waitForTimeout(2500);
     console.log("end screen:", (await SYW.dlg(p).innerText()).includes("End screen") ? "saved" : "check");
   },
   async checks(p) {
-    await p.waitForFunction(() => { const d = document.querySelector('ytcp-uploads-dialog'); return d && !/Checking if your video|Checks will not be run until/.test(d.innerText); }, null, { timeout: 30000 }).catch(() => {});
+    await p.waitForFunction(() => { const d = document.querySelector('ytcp-uploads-dialog'); return d && !/Checking if your video|Checks will not be run until/.test(d.innerText); }, null, { timeout: 40000 }).catch(() => {});
     const t = await SYW.dlg(p).innerText(); const i = t.indexOf("Copyright");
+    if (/Checking if your video/.test(t)) console.log("checks: STILL RUNNING - before publish, wait for 'Checks complete' in the dialog footer");
     console.log("checks:", t.slice(i, i + 60).replace(/\n/g, " "));
   },
   async longA(p, meta, base) {
