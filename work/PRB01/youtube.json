@@ -1,0 +1,39 @@
+{
+ "title": "Venn Diagram Probability: Union & Intersection, 3 Examples",
+ "description": "How to use set notation and Venn diagrams in probability: the sample space, complement (A′), union (A ∪ B, or) and intersection (A ∩ B, and). Fill a Venn diagram from the overlap out, read probabilities off it and off a two-way table.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:32 Sample spaces and events as sets\n1:17 Complement, union and intersection\n2:07 Example 1: a die in a Venn diagram\n2:51 Example 2: filling a Venn diagram\n3:38 Two-way tables\n4:25 Common mistakes that cost marks\n5:10 Exam-style Venn diagram question\n6:16 Summary\n\nWhat's covered\n• Sample space ξ (or S) and events as sets\n• Complement A′, union A ∪ B and intersection A ∩ B\n• Filling a Venn diagram from the overlap out\n• Reading probabilities from Venn diagrams and two-way tables\n• The double-counting and ∪/∩ mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know basic probability as favourable outcomes over total outcomes.\n\nShow your working.\n\n#maths #probability #venndiagram",
+ "tags": [
+  "venn diagrams probability",
+  "venn diagram",
+  "union and intersection",
+  "set notation probability",
+  "complement probability",
+  "two way table",
+  "two way tables probability",
+  "sample space",
+  "maths methods probability",
+  "probability notation",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:08 A die is rolled. A = even, B = more than 3. Find P(A ∪ B), P(A ∩ B) and P(A′).",
+  "2:51 30 students: 18 play sport, 12 play music, 5 do both. Find P(neither).",
+  "3:38 Use a two-way table to find P(S ∩ M′) and P(S ∪ M).",
+  "5:11 40 students: 22 study chemistry, 15 physics, 9 neither. How many study both? Find P(C ∪ P) and P(C ∩ P′)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}

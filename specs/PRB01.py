@@ -55,7 +55,7 @@ SCENES.append(dict(padtop=70, beats=[
     "When every outcome is equally likely, the probability of A is the number of outcomes in A, over the number in the sample space. That's three over six, which is a half."],
   label="The idea", els=[
   (0, "up",  '<div class="mono">The idea · events are sets</div>', None, ""),
-  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">sample space: ξ (or ε, S) = every outcome</span></div>', "The sample space", ""),
+  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">sample space ξ (or ε, S): all outcomes</span></div>', "The sample space", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">ξ = {1, 2, 3, 4, 5, 6}</span></div>', "Roll a normal die", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">A = even = {2, 4, 6}</span></div>', "Let A be", ""),
   (3, "up",  '<div class="big gap">P(A) = ' + frac('n(A)', 'n(ξ)') + ' = ' + frac('3', '6') + ' = ' + hl(frac('1', '2')) + '</div>', "the number of outcomes", ""),]))
