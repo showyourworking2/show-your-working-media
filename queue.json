@@ -457,7 +457,7 @@
     }
    ],
    "order": 6,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -500,7 +500,7 @@
     }
    ],
    "order": 7,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
