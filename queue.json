@@ -457,11 +457,11 @@
     }
    ],
    "order": 6,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-07; sympy check + fresh review passed"
   },
   {
    "id": "ALG01",
@@ -500,11 +500,11 @@
     }
    ],
    "order": 7,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "Spec written 2026-12-07; sympy check + fresh review passed"
   },
   {
    "id": "STR01",
