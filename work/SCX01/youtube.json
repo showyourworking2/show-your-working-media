@@ -1,0 +1,40 @@
+{
+ "title": "Complex Numbers: How to Divide and Solve (4 Examples)",
+ "description": "How to work with complex numbers: the imaginary unit i (i² = −1), Cartesian form a + bi, adding and multiplying complex numbers, conjugates and dividing complex numbers. Then solve quadratics with complex roots, like x² − 4x + 13 = 0.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:25 The imaginary unit i\n1:00 Cartesian form: real and imaginary parts\n1:37 Adding, subtracting and multiplying\n2:44 Conjugates and dividing\n3:46 Solving a quadratic with complex roots\n4:53 Common mistakes that cost marks\n5:37 Exam-style question: equating parts\n6:56 Summary\n\nWhat's covered\n• The imaginary unit i, where i² = −1, and square roots of negative numbers\n• Cartesian form z = a + bi, Re(z) and Im(z), and equal complex numbers\n• Adding, subtracting and multiplying complex numbers\n• The conjugate and dividing complex numbers\n• Solving quadratics with complex roots (conjugate pairs)\n• Equating real and imaginary parts to find unknowns\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. It assumes you know the quadratic formula and the discriminant.\n\nShow your working.\n\n#maths #complexnumbers #specialistmaths",
+ "tags": [
+  "complex numbers",
+  "introduction to complex numbers",
+  "imaginary numbers",
+  "i squared = -1",
+  "dividing complex numbers",
+  "complex conjugate",
+  "complex roots quadratic",
+  "specialist maths complex numbers",
+  "extension 2 complex numbers",
+  "cartesian form",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:38 Simplify (3 + 2i) + (1 − 5i) and (3 + 2i)(1 − 5i).",
+  "2:45 Express (7 + 4i)/(2 − i) in the form a + bi.",
+  "3:46 Solve x² − 4x + 13 = 0.",
+  "5:37 Find the real numbers a and b such that (a + bi)(2 − i) = 7 − i."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2"
+ ]
+}

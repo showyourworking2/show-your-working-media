@@ -1,0 +1,483 @@
+1
+00:00:00,750 --> 00:00:05,580
+Solve x squared, minus four x, plus thirteen equals zero.
+
+2
+00:00:07,020 --> 00:00:11,803
+Put it into the quadratic formula and you hit the square root of negative thirty
+
+3
+00:00:11,803 --> 00:00:12,042
+six.
+
+4
+00:00:12,042 --> 00:00:15,390
+It's tempting to stop there and write no real solutions.
+
+5
+00:00:16,930 --> 00:00:19,600
+That's true, but there are still two solutions.
+
+6
+00:00:19,600 --> 00:00:21,305
+They're just not real numbers.
+
+7
+00:00:21,305 --> 00:00:24,600
+By the end of this video, you'll find them in a few lines.
+
+8
+00:00:26,020 --> 00:00:27,037
+Here's the idea.
+
+9
+00:00:27,037 --> 00:00:29,706
+No real number squares to give a negative.
+
+10
+00:00:29,706 --> 00:00:32,630
+So mathematicians made a new number that does.
+
+11
+00:00:34,090 --> 00:00:35,125
+It's called i.
+
+12
+00:00:35,125 --> 00:00:37,640
+And i squared equals negative one.
+
+13
+00:00:39,370 --> 00:00:40,721
+That's all you need.
+
+14
+00:00:40,721 --> 00:00:46,262
+The square root of negative thirty six is six i, because six i, squared, is thirty
+
+15
+00:00:46,262 --> 00:00:49,640
+six times i squared, which is negative thirty six.
+
+16
+00:00:51,050 --> 00:00:54,906
+And powers of i go round in a cycle of four.
+
+17
+00:00:54,906 --> 00:00:59,200
+i, negative one, negative i, one, then back to i.
+
+18
+00:01:00,620 --> 00:01:05,530
+Every complex number can be written as a plus b i, where a and b are real.
+
+19
+00:01:05,530 --> 00:01:09,710
+That's called Cartesian form, and we usually call the number z.
+
+20
+00:01:11,210 --> 00:01:13,954
+a is the real part, written Re of z.
+
+21
+00:01:13,954 --> 00:01:17,080
+b is the imaginary part, written Im of z.
+
+22
+00:01:18,520 --> 00:01:25,005
+So for z equals three minus two i, the real part is three, and the imaginary part is
+
+23
+00:01:25,005 --> 00:01:26,009
+negative two.
+
+24
+00:01:26,009 --> 00:01:27,244
+Just the number.
+
+25
+00:01:27,244 --> 00:01:27,630
+No i.
+
+26
+00:01:29,160 --> 00:01:33,721
+Two complex numbers are equal only when their real parts match and their imaginary
+
+27
+00:01:33,721 --> 00:01:34,388
+parts match.
+
+28
+00:01:34,388 --> 00:01:36,780
+That's how you'll solve for unknowns later.
+
+29
+00:01:38,200 --> 00:01:41,702
+Adding and subtracting is just collecting like terms.
+
+30
+00:01:41,702 --> 00:01:44,412
+Real with real, imaginary with imaginary.
+
+31
+00:01:44,412 --> 00:01:46,460
+Subtracting works the same way.
+
+32
+00:01:47,980 --> 00:01:51,583
+Three plus two i, plus one minus five i.
+
+33
+00:01:51,583 --> 00:01:53,655
+Three plus one is four.
+
+34
+00:01:53,655 --> 00:01:57,168
+Two i minus five i is negative three i.
+
+35
+00:01:57,168 --> 00:01:59,600
+So it's four minus three i.
+
+36
+00:02:01,030 --> 00:02:04,466
+Multiplying works like expanding brackets.
+
+37
+00:02:04,466 --> 00:02:07,820
+Three plus two i, times one minus five i.
+
+38
+00:02:09,290 --> 00:02:11,402
+Three times one is three.
+
+39
+00:02:11,402 --> 00:02:15,627
+Three times negative five i is negative fifteen i.
+
+40
+00:02:15,627 --> 00:02:17,739
+Two i times one is two i.
+
+41
+00:02:17,739 --> 00:02:22,640
+And two i times negative five i is negative ten i squared.
+
+42
+00:02:24,070 --> 00:02:25,256
+Now the key move.
+
+43
+00:02:25,256 --> 00:02:31,046
+i squared is negative one, so negative ten i squared is negative ten times negative
+
+44
+00:02:31,046 --> 00:02:32,650
+one, which is plus ten.
+
+45
+00:02:34,140 --> 00:02:40,442
+Three plus ten is thirteen, and negative fifteen i plus two i is negative thirteen
+
+46
+00:02:40,442 --> 00:02:40,596
+i.
+
+47
+00:02:40,596 --> 00:02:43,670
+The answer is thirteen minus thirteen i.
+
+48
+00:02:45,090 --> 00:02:49,802
+The conjugate of a complex number flips the sign of the imaginary part.
+
+49
+00:02:49,802 --> 00:02:52,656
+The conjugate of a plus b i is a minus b i.
+
+50
+00:02:52,656 --> 00:02:54,050
+We write it as z bar.
+
+51
+00:02:55,530 --> 00:02:57,272
+Here's why it matters.
+
+52
+00:02:57,272 --> 00:03:02,498
+Multiply a complex number by its conjugate, and the i's disappear.
+
+53
+00:03:02,498 --> 00:03:07,170
+a plus b i, times a minus b i, is a squared plus b squared.
+
+54
+00:03:07,170 --> 00:03:08,120
+Always real.
+
+55
+00:03:09,550 --> 00:03:11,064
+That's how we divide.
+
+56
+00:03:11,064 --> 00:03:14,092
+Seven plus four i, divided by two minus i.
+
+57
+00:03:14,092 --> 00:03:19,500
+Multiply the top and the bottom by the conjugate of the bottom, two plus i.
+
+58
+00:03:21,000 --> 00:03:24,286
+Top: seven plus four i, times two plus i.
+
+59
+00:03:24,286 --> 00:03:30,939
+That's fourteen, plus seven i, plus eight i, plus four i squared, which is ten plus
+
+60
+00:03:30,939 --> 00:03:31,740
+fifteen i.
+
+61
+00:03:33,210 --> 00:03:37,010
+Bottom: two squared plus one squared, which is five.
+
+62
+00:03:38,430 --> 00:03:42,713
+Ten over five is two, and fifteen over five is three.
+
+63
+00:03:42,713 --> 00:03:45,460
+So the answer is two plus three i.
+
+64
+00:03:46,837 --> 00:03:49,394
+Now back to the opening question.
+
+65
+00:03:49,394 --> 00:03:53,347
+x squared, minus four x, plus thirteen equals zero.
+
+66
+00:03:54,827 --> 00:03:58,752
+a is one, b is negative four, and c is thirteen.
+
+67
+00:03:58,752 --> 00:04:04,802
+The discriminant is sixteen minus fifty two, which is negative thirty six.
+
+68
+00:04:04,802 --> 00:04:07,010
+Negative, so no real roots.
+
+69
+00:04:07,010 --> 00:04:10,117
+The parabola never touches the x axis.
+
+70
+00:04:11,577 --> 00:04:13,517
+But now we can keep going.
+
+71
+00:04:13,517 --> 00:04:19,637
+x equals four, plus or minus the square root of negative thirty six, all over two.
+
+72
+00:04:21,107 --> 00:04:27,362
+Using i, the square root of negative thirty six is six i, because six i, squared, is
+
+73
+00:04:27,362 --> 00:04:31,607
+thirty six times i squared, which is negative thirty six.
+
+74
+00:04:31,607 --> 00:04:35,107
+So x equals four plus or minus six i, over two.
+
+75
+00:04:36,497 --> 00:04:38,583
+Divide both parts by two.
+
+76
+00:04:38,583 --> 00:04:42,587
+x equals two plus three i, or two minus three i.
+
+77
+00:04:44,217 --> 00:04:47,466
+Notice the two answers are conjugates of each other.
+
+78
+00:04:47,466 --> 00:04:52,402
+When a quadratic has real coefficients, non-real roots always come in conjugate
+
+79
+00:04:52,402 --> 00:04:52,777
+pairs.
+
+80
+00:04:54,197 --> 00:04:56,517
+Now, the mistakes that cost marks.
+
+81
+00:04:57,957 --> 00:04:58,762
+Mistake one.
+
+82
+00:04:58,762 --> 00:05:01,579
+Forgetting that i squared is negative one.
+
+83
+00:05:01,579 --> 00:05:06,675
+In the multiplication earlier, some students write negative ten i squared as
+
+84
+00:05:06,675 --> 00:05:10,297
+negative ten, and get negative seven minus thirteen i.
+
+85
+00:05:11,747 --> 00:05:16,847
+But i squared is negative one, so negative ten i squared is plus ten.
+
+86
+00:05:16,847 --> 00:05:20,247
+The right answer is thirteen minus thirteen i.
+
+87
+00:05:21,667 --> 00:05:22,579
+Mistake two.
+
+88
+00:05:22,579 --> 00:05:27,517
+Saying the imaginary part of three minus two i is negative two i.
+
+89
+00:05:29,047 --> 00:05:31,611
+The imaginary part is a real number.
+
+90
+00:05:31,611 --> 00:05:34,388
+It's just the number in front of the i.
+
+91
+00:05:34,388 --> 00:05:36,097
+Im of z is negative two.
+
+92
+00:05:37,517 --> 00:05:41,059
+Here's an exam style question to finish.
+
+93
+00:05:41,059 --> 00:05:48,409
+Find the real numbers a and b such that a plus b i, times two minus i, equals seven
+
+94
+00:05:48,409 --> 00:05:49,117
+minus i.
+
+95
+00:05:50,557 --> 00:05:52,977
+Pause the video and have a go first.
+
+96
+00:05:54,427 --> 00:05:55,580
+Welcome back.
+
+97
+00:05:55,580 --> 00:05:57,442
+Expand the left side.
+
+98
+00:05:57,442 --> 00:06:01,877
+Two a, minus a i, plus two b i, minus b i squared.
+
+99
+00:06:03,327 --> 00:06:06,146
+Minus b i squared is plus b.
+
+100
+00:06:06,146 --> 00:06:12,187
+So group it: two a plus b, plus, two b minus a, all times i.
+
+101
+00:06:13,657 --> 00:06:15,436
+Now equate the parts.
+
+102
+00:06:15,436 --> 00:06:18,656
+Real parts: two a plus b equals seven.
+
+103
+00:06:18,656 --> 00:06:22,977
+Imaginary parts: two b minus a equals negative one.
+
+104
+00:06:24,437 --> 00:06:28,572
+From the second equation, a equals two b plus one.
+
+105
+00:06:28,572 --> 00:06:33,949
+Substitute into the first: four b plus two, plus b, equals seven.
+
+106
+00:06:33,949 --> 00:06:37,257
+So five b equals five, and b equals one.
+
+107
+00:06:38,757 --> 00:06:42,317
+Then a equals two times one, plus one, which is three.
+
+108
+00:06:43,787 --> 00:06:44,725
+Quick check.
+
+109
+00:06:44,725 --> 00:06:51,058
+Three plus i, times two minus i, is six minus three i plus two i minus i squared.
+
+110
+00:06:51,058 --> 00:06:55,123
+That's six minus i plus one, which is seven minus i.
+
+111
+00:06:55,123 --> 00:06:55,827
+It works.
+
+112
+00:06:57,247 --> 00:06:59,579
+So, complex numbers in one line.
+
+113
+00:06:59,579 --> 00:07:01,765
+i squared equals negative one.
+
+114
+00:07:01,765 --> 00:07:07,667
+Write every number as a plus b i, treat i like a variable, and swap i squared for
+
+115
+00:07:07,667 --> 00:07:10,071
+negative one whenever it appears.
+
+116
+00:07:10,071 --> 00:07:12,767
+To divide, multiply by the conjugate.
+
+117
+00:07:14,277 --> 00:07:18,435
+Next in the playlist is the Argand plane, where you'll draw complex numbers as
+
+118
+00:07:18,435 --> 00:07:20,727
+points and find their modulus and argument.
+
+119
+00:07:22,227 --> 00:07:26,345
+And if you want more practice questions like these, the Show Your Working study
+
+120
+00:07:26,345 --> 00:07:28,326
+guide for your course is linked below.
+
+121
+00:07:28,326 --> 00:07:29,577
+See you in the next one.

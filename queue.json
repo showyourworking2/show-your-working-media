@@ -653,12 +653,13 @@
     }
    ],
    "order": 72,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "Spec written 2026-12-06; sympy check + fresh review passed",
-   "claimed_at": "2026-12-13T14:21:05Z"
+   "claimed_at": null,
+   "upload_sha": "260322a34b56d3aca926e820159fb37909f8b37c"
   },
   {
    "id": "FUN02",
