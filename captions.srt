@@ -1,0 +1,547 @@
+1
+00:00:00,750 --> 00:00:01,122
+Quick.
+
+2
+00:00:01,122 --> 00:00:04,160
+What's eight to the power of negative two thirds?
+
+3
+00:00:05,650 --> 00:00:09,681
+If you said negative something, you've fallen for a really common trap.
+
+4
+00:00:09,681 --> 00:00:12,520
+A negative power doesn't make the answer negative.
+
+5
+00:00:13,930 --> 00:00:15,629
+The answer is one quarter.
+
+6
+00:00:15,629 --> 00:00:19,810
+By the end of this video, you'll get there in three quick moves.
+
+7
+00:00:21,230 --> 00:00:24,004
+Every index law comes from one idea.
+
+8
+00:00:24,004 --> 00:00:26,700
+A power is repeated multiplication.
+
+9
+00:00:28,150 --> 00:00:32,925
+Two cubed times two squared is three twos, times two more twos.
+
+10
+00:00:32,925 --> 00:00:35,730
+That's five twos, so two to the five.
+
+11
+00:00:35,730 --> 00:00:38,610
+When you multiply, you add the powers.
+
+12
+00:00:40,050 --> 00:00:42,470
+When you divide, you subtract them.
+
+13
+00:00:42,470 --> 00:00:46,410
+a to the m, divided by a to the n, is a to the m minus n.
+
+14
+00:00:47,890 --> 00:00:51,422
+A power of a power means you multiply the powers.
+
+15
+00:00:51,422 --> 00:00:54,450
+a to the m, all to the n, is a to the m n.
+
+16
+00:00:55,940 --> 00:00:59,378
+And a power of a product goes onto every factor.
+
+17
+00:00:59,378 --> 00:01:03,030
+a b, all to the n, is a to the n, times b to the n.
+
+18
+00:01:04,450 --> 00:01:06,670
+Those laws give us three more rules.
+
+19
+00:01:08,000 --> 00:01:08,829
+Zero power.
+
+20
+00:01:08,829 --> 00:01:11,391
+a cubed divided by a cubed is one.
+
+21
+00:01:11,391 --> 00:01:15,007
+But the subtraction law says it's a to the zero.
+
+22
+00:01:15,007 --> 00:01:18,850
+So anything, except zero, to the power zero is one.
+
+23
+00:01:20,190 --> 00:01:21,346
+Negative power.
+
+24
+00:01:21,346 --> 00:01:26,126
+a squared divided by a to the five is a to the negative three.
+
+25
+00:01:26,126 --> 00:01:29,365
+Cancel instead, and it's one over a cubed.
+
+26
+00:01:29,365 --> 00:01:32,063
+So a negative power means one over.
+
+27
+00:01:32,063 --> 00:01:32,757
+It flips.
+
+28
+00:01:32,757 --> 00:01:34,530
+It doesn't go negative.
+
+29
+00:01:35,850 --> 00:01:37,069
+Fractional power.
+
+30
+00:01:37,069 --> 00:01:42,948
+a to the half, squared, is a to the one, so a to the half is the square root of a.
+
+31
+00:01:42,948 --> 00:01:45,744
+The bottom of the fraction is the root.
+
+32
+00:01:45,744 --> 00:01:47,250
+The top is the power.
+
+33
+00:01:48,670 --> 00:01:49,957
+Let's use them.
+
+34
+00:01:49,957 --> 00:01:56,390
+Simplify two x cubed y squared, all cubed, divided by four x to the five y.
+
+35
+00:01:57,820 --> 00:01:59,869
+Start with the bracket.
+
+36
+00:01:59,869 --> 00:02:02,809
+The power goes onto every factor.
+
+37
+00:02:02,809 --> 00:02:04,501
+Two cubed is eight.
+
+38
+00:02:04,501 --> 00:02:07,441
+x cubed, cubed, is x to the nine.
+
+39
+00:02:07,441 --> 00:02:10,470
+y squared, cubed, is y to the six.
+
+40
+00:02:11,970 --> 00:02:12,895
+Now divide.
+
+41
+00:02:12,895 --> 00:02:14,830
+Eight over four is two.
+
+42
+00:02:16,380 --> 00:02:20,394
+x to the nine over x to the five is x to the four.
+
+43
+00:02:20,394 --> 00:02:22,000
+Subtract the powers.
+
+44
+00:02:23,470 --> 00:02:27,256
+y to the six over y to the one is y to the five.
+
+45
+00:02:27,256 --> 00:02:31,200
+So the answer is two x to the four, y to the five.
+
+46
+00:02:32,620 --> 00:02:33,065
+Next.
+
+47
+00:02:33,065 --> 00:02:39,480
+Write x squared root x, over the cube root of x, as a single power of x.
+
+48
+00:02:40,930 --> 00:02:44,438
+First, turn every root into a fractional power.
+
+49
+00:02:44,438 --> 00:02:46,230
+Root x is x to the half.
+
+50
+00:02:46,230 --> 00:02:49,290
+The cube root of x is x to the one third.
+
+51
+00:02:50,650 --> 00:02:51,964
+Multiply on top.
+
+52
+00:02:51,964 --> 00:02:56,810
+x squared, times x to the half, is x to the two and a half.
+
+53
+00:02:56,810 --> 00:02:59,110
+That's x to the five on two.
+
+54
+00:03:00,590 --> 00:03:02,972
+Now divide by x to the one third.
+
+55
+00:03:02,972 --> 00:03:05,066
+Five on two, minus one third.
+
+56
+00:03:05,066 --> 00:03:10,985
+Over a common denominator of six, that's fifteen sixths minus two sixths, which is
+
+57
+00:03:10,985 --> 00:03:12,140
+thirteen sixths.
+
+58
+00:03:13,550 --> 00:03:15,566
+So it's x to the thirteen on six.
+
+59
+00:03:15,566 --> 00:03:20,575
+You'll need this form before you differentiate or integrate, so it's worth getting
+
+60
+00:03:20,575 --> 00:03:20,880
+fast.
+
+61
+00:03:22,250 --> 00:03:25,408
+Index laws also run scientific notation.
+
+62
+00:03:25,408 --> 00:03:31,801
+Work out three times ten to the four, times five times ten to the negative seven.
+
+63
+00:03:31,801 --> 00:03:34,880
+Give the answer in scientific notation.
+
+64
+00:03:36,320 --> 00:03:37,991
+Multiply the numbers.
+
+65
+00:03:37,991 --> 00:03:40,220
+Three times five is fifteen.
+
+66
+00:03:41,610 --> 00:03:45,010
+Multiply the powers of ten, so add the indices.
+
+67
+00:03:45,010 --> 00:03:48,120
+Four plus negative seven is negative three.
+
+68
+00:03:49,690 --> 00:03:53,138
+That gives fifteen times ten to the negative three.
+
+69
+00:03:53,138 --> 00:03:58,613
+But in scientific notation, the first number has to be at least one and less than
+
+70
+00:03:58,613 --> 00:03:58,884
+ten.
+
+71
+00:03:58,884 --> 00:03:59,830
+Fifteen isn't.
+
+72
+00:04:01,270 --> 00:04:03,860
+Fifteen is one point five times ten.
+
+73
+00:04:03,860 --> 00:04:08,320
+So the answer is one point five times ten to the negative two.
+
+74
+00:04:09,740 --> 00:04:11,641
+Now back to the opening question.
+
+75
+00:04:11,641 --> 00:04:14,060
+Eight to the power of negative two thirds.
+
+76
+00:04:15,530 --> 00:04:16,222
+Move one.
+
+77
+00:04:16,222 --> 00:04:18,376
+The negative means one over.
+
+78
+00:04:18,376 --> 00:04:21,530
+So it's one over eight to the two thirds.
+
+79
+00:04:22,970 --> 00:04:23,648
+Move two.
+
+80
+00:04:23,648 --> 00:04:26,588
+The bottom of the fraction is the root.
+
+81
+00:04:26,588 --> 00:04:28,850
+The cube root of eight is two.
+
+82
+00:04:30,330 --> 00:04:31,160
+Move three.
+
+83
+00:04:31,160 --> 00:04:33,951
+The top of the fraction is the power.
+
+84
+00:04:33,951 --> 00:04:35,460
+Two squared is four.
+
+85
+00:04:36,890 --> 00:04:40,253
+So eight to the negative two thirds is one quarter.
+
+86
+00:04:40,253 --> 00:04:42,099
+Positive, and less than one.
+
+87
+00:04:42,099 --> 00:04:43,550
+And do the root first.
+
+88
+00:04:43,550 --> 00:04:45,330
+It keeps the numbers small.
+
+89
+00:04:46,750 --> 00:04:48,960
+Now, the mistakes that cost marks.
+
+90
+00:04:50,390 --> 00:04:51,280
+Mistake one.
+
+91
+00:04:51,280 --> 00:04:52,912
+Multiplying the bases.
+
+92
+00:04:52,912 --> 00:04:57,140
+Two cubed times two to the four is not four to the seven.
+
+93
+00:04:58,590 --> 00:05:00,140
+The base stays the same.
+
+94
+00:05:00,140 --> 00:05:01,431
+Only the powers add.
+
+95
+00:05:01,431 --> 00:05:05,370
+It's two to the seven, which is one hundred and twenty eight.
+
+96
+00:05:06,830 --> 00:05:07,649
+Mistake two.
+
+97
+00:05:07,649 --> 00:05:10,653
+Putting the number under the negative power.
+
+98
+00:05:10,653 --> 00:05:14,750
+Three x to the negative two is not one over three x squared.
+
+99
+00:05:16,220 --> 00:05:18,563
+The power only belongs to the x.
+
+100
+00:05:18,563 --> 00:05:22,590
+So three x to the negative two is three over x squared.
+
+101
+00:05:24,010 --> 00:05:26,803
+Here's an exam style question to finish.
+
+102
+00:05:26,803 --> 00:05:32,667
+Simplify twenty seven x to the six, y to the negative three, all to the power of two
+
+103
+00:05:32,667 --> 00:05:33,156
+thirds.
+
+104
+00:05:33,156 --> 00:05:38,671
+Write it with positive indices, then evaluate it when x equals two and y equals
+
+105
+00:05:38,671 --> 00:05:39,090
+three.
+
+106
+00:05:40,570 --> 00:05:42,780
+Pause the video and have a go first.
+
+107
+00:05:44,240 --> 00:05:45,087
+Welcome back.
+
+108
+00:05:45,087 --> 00:05:48,149
+The power of two thirds goes onto every factor.
+
+109
+00:05:49,639 --> 00:05:52,234
+Twenty seven to the two thirds.
+
+110
+00:05:52,234 --> 00:05:56,922
+Cube root first: the cube root of twenty seven is three.
+
+111
+00:05:56,922 --> 00:05:58,680
+Then square it: nine.
+
+112
+00:06:00,149 --> 00:06:02,902
+x to the six, to the two thirds.
+
+113
+00:06:02,902 --> 00:06:04,622
+Multiply the powers.
+
+114
+00:06:04,622 --> 00:06:07,117
+Six times two thirds is four.
+
+115
+00:06:07,117 --> 00:06:08,579
+So x to the four.
+
+116
+00:06:10,029 --> 00:06:13,254
+y to the negative three, to the two thirds.
+
+117
+00:06:13,254 --> 00:06:16,855
+Negative three times two thirds is negative two.
+
+118
+00:06:16,855 --> 00:06:18,730
+So y to the negative two.
+
+119
+00:06:20,220 --> 00:06:23,619
+That's nine x to the four, y to the negative two.
+
+120
+00:06:23,619 --> 00:06:27,990
+With positive indices, it's nine x to the four, over y squared.
+
+121
+00:06:29,450 --> 00:06:30,645
+Now substitute.
+
+122
+00:06:30,645 --> 00:06:34,549
+Nine times two to the four is nine times sixteen.
+
+123
+00:06:34,549 --> 00:06:35,983
+y squared is nine.
+
+124
+00:06:35,983 --> 00:06:39,329
+Nine times sixteen, over nine, is sixteen.
+
+125
+00:06:40,632 --> 00:06:42,883
+So, index laws in one breath.
+
+126
+00:06:42,883 --> 00:06:44,824
+Multiply, add the powers.
+
+127
+00:06:44,824 --> 00:06:46,531
+Divide, subtract them.
+
+128
+00:06:46,531 --> 00:06:49,015
+Power of a power, multiply them.
+
+129
+00:06:49,015 --> 00:06:52,430
+A power of a product goes onto every factor.
+
+130
+00:06:52,430 --> 00:06:56,156
+Anything except zero, to the power zero, is one.
+
+131
+00:06:56,156 --> 00:06:58,640
+A negative power means one over.
+
+132
+00:06:58,640 --> 00:07:04,772
+And a fractional power is a root: the bottom is the root, the top is the power.
+
+133
+00:07:06,202 --> 00:07:11,090
+Next in the playlist is surds, where you'll simplify and rationalise them, and these
+
+134
+00:07:11,090 --> 00:07:12,952
+fractional powers come in handy.
+
+135
+00:07:14,442 --> 00:07:18,739
+And if you want more practice questions like these, the Show Your Working study
+
+136
+00:07:18,739 --> 00:07:20,806
+guide for your course is linked below.
+
+137
+00:07:20,806 --> 00:07:22,112
+See you in the next one.
