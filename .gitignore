@@ -7,3 +7,4 @@ work/**/*.wav
 work/**/*.mp4
 __pycache__/
 *.log
+status/vd.json
