@@ -18,6 +18,7 @@
 //   Daily upload run (scheduled, not published now): longA, longB, then
 //                await SYW.toScheduled(p, {date: "7 Dec 2026", time: "5:30 pm"}); console.log(await SYW.schedule(p))
 //                Short: await SYW.shortSched(p, SMETA, BASE, WHEN); console.log(await SYW.schedule(p))
+// NOTE: the Studio time field is 24-hour: pass time "17:30", never "5:30 pm". A survey popup ("Help us improve policy checks") can block Next: click No, thanks.
 // META = work/<ID>/youtube.json, SMETA = {title: yt_title, description: yt_description, tags: yt_tags,
 // type: "Problem walkthrough", problems: []} from short0.json, BASE = raw.githubusercontent.com/.../<SHA>/
 // Finish with: await p.setViewportSize(null); await tab.close();
@@ -144,7 +145,7 @@ var SYW = {
     await p.getByRole("dialog", { name: /English/ }).waitFor({ state: "hidden", timeout: 15000 }).catch(() => {});
     await p.waitForTimeout(1500);
     await SYW.dlg(p).getByRole("button", { name: "Add", exact: true }).first().click();
-    await p.getByRole("gridcell", { name: "1 video, 1 subscribe" }).click({ timeout: 15000 });
+    await p.getByRole("gridcell", { name: "1 video, 1 subscribe" }).filter({ visible: true }).first().click({ timeout: 15000 });
     await p.waitForTimeout(1200);
     await p.getByRole("button", { name: "Save", exact: true }).filter({ visible: true }).first().click();
     await p.waitForTimeout(2500);

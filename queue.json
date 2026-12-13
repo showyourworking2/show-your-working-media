@@ -265,12 +265,26 @@
     }
    ],
    "order": 67,
-   "status": "uploading",
+   "status": "scheduled",
    "yt_id": "pfVnBaZckuE",
-   "publish_at": null,
-   "shorts": [],
-   "notes": "Upload run: long video SCHEDULED 2026-12-14T17:30+10:00 youtu.be/pfVnBaZckuE (Short 17:35 pending). Studio time field is 24h (17:30).",
-   "upload_sha": "b66f450fe171bb61d48729c37bd6acd638059904"
+   "publish_at": "2026-12-14T17:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't add the overtime hours #shorts",
+     "status": "scheduled",
+     "yt_id": "WE7TpMPkYCw",
+     "publish_at": "2026-12-14T17:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b66f450fe171bb61d48729c37bd6acd638059904/short0.mp4",
+     "ig_caption_file": "work/FIN01/short0.json"
+    }
+   ],
+   "notes": "Scheduled 2026-12-13 by upload run (24h time field in Studio)",
+   "upload_sha": "b66f450fe171bb61d48729c37bd6acd638059904",
+   "yt_title": "Wages & Overtime: Don't Lose $124 Adding the Hours"
   },
   {
    "id": "ALG01",
@@ -309,12 +323,26 @@
     }
    ],
    "order": 68,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": "Upload run 2026-12-13 ~22:05; WHEN 2026-12-14T18:30+10:00 (Short 18:35)",
-   "upload_sha": "75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e"
+   "status": "scheduled",
+   "yt_id": "FLlM2Ow3_Rs",
+   "publish_at": "2026-12-14T18:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't divide first when changing the subject #shorts",
+     "status": "scheduled",
+     "yt_id": "-SHGpfyNsqo",
+     "publish_at": "2026-12-14T18:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e/short0.mp4",
+     "ig_caption_file": "work/ALG01/short0.json"
+    }
+   ],
+   "notes": "Scheduled 2026-12-13 by upload run (24h time field in Studio)",
+   "upload_sha": "75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e",
+   "yt_title": "Rearranging Formulas: The 1 Rule for Changing the Subject"
   },
   {
    "id": "FUN01",
