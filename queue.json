@@ -402,11 +402,11 @@
     }
    ],
    "order": 69,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Spec written 2026-12-06; sympy check + fresh review passed"
+   "notes": "Claimed by production run 2026-12-13T22:20+10:00"
   },
   {
    "id": "STA01",
