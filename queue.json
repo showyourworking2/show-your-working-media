@@ -265,11 +265,12 @@
     }
    ],
    "order": 67,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Claimed by production run 2026-12-13T21:15+10:00"
+   "notes": "Rendered 2026-12-13; Short 92.6s",
+   "upload_sha": "b66f450fe171bb61d48729c37bd6acd638059904"
   },
   {
    "id": "ALG01",
@@ -308,11 +309,11 @@
     }
    ],
    "order": 68,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Spec written 2026-12-07; sympy check + fresh review passed"
+   "notes": "Claimed by production run 2026-12-13T21:40+10:00"
   },
   {
    "id": "FUN01",

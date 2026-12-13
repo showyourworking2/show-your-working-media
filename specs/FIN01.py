@@ -82,11 +82,11 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. Sa
   (6, "pen", '<div class="wl s">' + num(4) + '<span class="pen">$5200 + $910 =</span><span class="pen ans">' + hl('$6110') + '</span></div>', "Total pay", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, pay in one line each. Salary: divide by fifty two, twenty six or twelve. Overtime: times one and a half or two. Commission: a percentage of sales. Piecework: a rate per item. And leave loading: seventeen and a half percent extra on leave pay.", "Next up is income tax, where you'll see how much of this pay actually ends up in your bank account.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
-  (0, "up",  '<div class="srow"><span class="eq">Salary</span><span class="sm">÷ 52, 26 or 12</span></div>', "Salary:", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">Overtime</span><span class="sm">× 1.5 or × 2</span></div>', "Overtime:", ""),
-  (0, "up",  '<div class="srow"><span class="eq">Commission</span><span class="sm">% of sales</span></div>', "Commission:", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">Piecework</span><span class="sm">rate per item</span></div>', "Piecework:", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">Leave loading</span><span class="sm">17.5% extra on leave</span></div>', "leave loading:", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">Salary</span><span class="sm">÷ 52, 26 or 12</span></div>', "Salary:", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">Overtime</span><span class="sm">× 1.5 or × 2</span></div>', "Overtime:", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">Commission</span><span class="sm">% of sales</span></div>', "Commission:", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr" style="width:420px;white-space:nowrap">Piecework</span><span class="sm">rate per item</span></div>', "Piecework:", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">Leave loading</span><span class="sm">17.5% extra on leave</span></div>', "leave loading:", ""),
   (1, "stamp", '<div class="tag gap">Next up: Income tax, PAYG and the Medicare levy →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------
