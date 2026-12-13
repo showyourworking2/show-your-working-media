@@ -32,10 +32,16 @@ and prefer one script/batch over many small calls.
 Repo: `showyourworking2/show-your-working-media`, branch `pipeline` (this file). Media for uploads goes on
 throw-away orphan branches `upload/<ID>`.
 
-**Project page artifact (slug `8a718395-ad9f-492a-862f-9dba7071ee5f`): DO NOT UPDATE OR REPUBLISH IT (Yushan, 13 Dec 2026:
-"stop updating this artifact, i only want the command centre app being updated").** Everywhere below that says "republish the
-page" or "page + push", skip the page and just push `pipeline`. Only the Command Centre artifact
-(slug `c5678a2a-7822-4aa2-aa23-a1cc4f075736`) is updated, and only when Yushan asks.
+**Command Centre (slug `c5678a2a-7822-4aa2-aa23-a1cc4f075736`, https://claude.ai/artifact/RNq26bKXUdcuBDTwEB1veZ) is the ONLY artifact updated
+(Yushan, 13 Dec 2026: "update it each time"). The old project page (slug `8a718395-...`) is frozen: never update it. At the END of every
+run that changed `queue.json` (script, production, upload and Reel runs; success or not), after pushing `pipeline`:
+```bash
+cd /home/claude/syw && python3 tools/cc_data.py            # writes status/vd.json from queue.json
+mkdir -p /home/claude/show-your-working-media/cc && cp status/vd.json /home/claude/show-your-working-media/cc/vd.json
+```
+then `get_artifact` for the slug above and `publish_files` with `files: [{as: "vd.json", path: "/home/claude/show-your-working-media/cc/vd.json"}]`,
+`mode: "patch"`, `base_version` from get_artifact (publish_files can only read files under the working folder, not /home/claude/syw).
+Only vd.json is published; never touch the Command Centre's index.html. Where the steps below say "republish the page", this is that.
 
 Hard rules
 - Publish straight to public (Yushan, 6 Dec 2026: "No videos need to be private first, all go straight to

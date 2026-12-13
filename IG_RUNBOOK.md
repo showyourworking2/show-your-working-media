@@ -15,6 +15,5 @@ One run posts ONE Reel. Runs twice a day (`ig_slots` in runs.json). Work quietly
    last_3dT). Then set `ig_status: "posted"`, `ig_posted_at`, `ig_permalink`.
 5. If the Short's YouTube copy is also live, the `upload/<ID>` branch is no longer needed: delete it
    (`git push origin --delete upload/<ID>`).
-6. runs.json log line "Reel posted: <title>", push the `pipeline` branch. Do NOT update the project page artifact
-   (Yushan, 13 Dec 2026: only the Command Centre is updated).
+6. runs.json log line "Reel posted: <title>", push the `pipeline` branch. Then refresh the Command Centre as in RUNBOOK.md (cc_data.py + publish vd.json). Do NOT update the old project page.
 7. Final message: one line.

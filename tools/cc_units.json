@@ -1,0 +1,374 @@
+[
+{
+"id": "QLD-M1",
+"course": "QCE Mathematical Methods",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "QLD-M2",
+"course": "QCE Mathematical Methods",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "QLD-M3",
+"course": "QCE Mathematical Methods",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "QLD-M4",
+"course": "QCE Mathematical Methods",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "QLD-G1",
+"course": "QCE General Mathematics",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "QLD-G2",
+"course": "QCE General Mathematics",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "QLD-G3",
+"course": "QCE General Mathematics",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "QLD-G4",
+"course": "QCE General Mathematics",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "VIC-M1",
+"course": "VCE Mathematical Methods",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "VIC-M2",
+"course": "VCE Mathematical Methods",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "VIC-M34",
+"course": "VCE Mathematical Methods",
+"name": "Units 3 & 4",
+"half": true
+},
+{
+"id": "VIC-G1",
+"course": "VCE General Mathematics",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "VIC-G2",
+"course": "VCE General Mathematics",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "VIC-G34",
+"course": "VCE General Mathematics",
+"name": "Units 3 & 4",
+"half": true
+},
+{
+"id": "NSW-A11",
+"course": "NSW Mathematics Advanced (2024)",
+"name": "Year 11",
+"half": true
+},
+{
+"id": "NSW-A12",
+"course": "NSW Mathematics Advanced (2024)",
+"name": "Year 12",
+"half": true
+},
+{
+"id": "NSW-S11",
+"course": "NSW Mathematics Standard (2024)",
+"name": "Year 11",
+"half": true
+},
+{
+"id": "NSW-S12",
+"course": "NSW Mathematics Standard (2024)",
+"name": "Year 12 (Standard 2)",
+"half": true
+},
+{
+"id": "SA-M1",
+"course": "SACE Mathematics (Methods pathway)",
+"name": "Stage 1",
+"half": true
+},
+{
+"id": "SA-M2",
+"course": "SACE Mathematical Methods",
+"name": "Stage 2",
+"half": true
+},
+{
+"id": "SA-G1",
+"course": "SACE General Mathematics",
+"name": "Stage 1",
+"half": true
+},
+{
+"id": "SA-G2",
+"course": "SACE General Mathematics",
+"name": "Stage 2",
+"half": true
+},
+{
+"id": "WA-M1",
+"course": "WACE Mathematics Methods ATAR",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "WA-M2",
+"course": "WACE Mathematics Methods ATAR",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "WA-M3",
+"course": "WACE Mathematics Methods ATAR",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "WA-M4",
+"course": "WACE Mathematics Methods ATAR",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "WA-G1",
+"course": "WACE Mathematics Applications ATAR",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "WA-G2",
+"course": "WACE Mathematics Applications ATAR",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "WA-G3",
+"course": "WACE Mathematics Applications ATAR",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "WA-G4",
+"course": "WACE Mathematics Applications ATAR",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "ACT-M1",
+"course": "ACT BSSS Mathematical Methods",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "ACT-M2",
+"course": "ACT BSSS Mathematical Methods",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "ACT-M3",
+"course": "ACT BSSS Mathematical Methods",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "ACT-M4",
+"course": "ACT BSSS Mathematical Methods",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "ACT-G1",
+"course": "ACT BSSS Mathematical Applications",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "ACT-G2",
+"course": "ACT BSSS Mathematical Applications",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "ACT-G3",
+"course": "ACT BSSS Mathematical Applications",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "ACT-G4",
+"course": "ACT BSSS Mathematical Applications",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "TAS-M3",
+"course": "TASC Mathematics Methods \u2013 Foundation",
+"name": "Level 3 (MTM315117)",
+"half": true
+},
+{
+"id": "TAS-M4",
+"course": "TASC Mathematics Methods",
+"name": "Level 4 (MTM415117)",
+"half": true
+},
+{
+"id": "TAS-G3",
+"course": "TASC General Mathematics",
+"name": "Level 3 (MTG315123)",
+"half": true
+},
+{
+"id": "QLD-S1",
+"course": "QCE Specialist Mathematics",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "QLD-S2",
+"course": "QCE Specialist Mathematics",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "QLD-S3",
+"course": "QCE Specialist Mathematics",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "QLD-S4",
+"course": "QCE Specialist Mathematics",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "VIC-S1",
+"course": "VCE Specialist Mathematics",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "VIC-S2",
+"course": "VCE Specialist Mathematics",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "VIC-S34",
+"course": "VCE Specialist Mathematics",
+"name": "Units 3 & 4",
+"half": true
+},
+{
+"id": "NSW-E11",
+"course": "NSW Mathematics Extension 1 (2024)",
+"name": "Year 11",
+"half": true
+},
+{
+"id": "NSW-E12",
+"course": "NSW Mathematics Extension 1 (2024)",
+"name": "Year 12",
+"half": true
+},
+{
+"id": "NSW-X12",
+"course": "NSW Mathematics Extension 2 (2024)",
+"name": "Year 12",
+"half": true
+},
+{
+"id": "SA-S1",
+"course": "SACE Mathematics (Specialist pathway)",
+"name": "Stage 1",
+"half": true
+},
+{
+"id": "SA-S2",
+"course": "SACE Specialist Mathematics",
+"name": "Stage 2",
+"half": true
+},
+{
+"id": "WA-S1",
+"course": "WACE Mathematics Specialist ATAR",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "WA-S2",
+"course": "WACE Mathematics Specialist ATAR",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "WA-S3",
+"course": "WACE Mathematics Specialist ATAR",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "WA-S4",
+"course": "WACE Mathematics Specialist ATAR",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "ACT-S1",
+"course": "ACT BSSS Specialist Mathematics",
+"name": "Unit 1",
+"half": false
+},
+{
+"id": "ACT-S2",
+"course": "ACT BSSS Specialist Mathematics",
+"name": "Unit 2",
+"half": false
+},
+{
+"id": "ACT-S3",
+"course": "ACT BSSS Specialist Mathematics",
+"name": "Unit 3",
+"half": false
+},
+{
+"id": "ACT-S4",
+"course": "ACT BSSS Specialist Mathematics",
+"name": "Unit 4",
+"half": false
+},
+{
+"id": "TAS-S4",
+"course": "TASC Mathematics Specialised",
+"name": "Level 4 (MTS415118)",
+"half": true
+}
+]
