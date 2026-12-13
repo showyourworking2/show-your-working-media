@@ -402,12 +402,26 @@
     }
    ],
    "order": 69,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "CUqxG7STXE0",
+   "publish_at": "2026-12-13T23:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "8 to the power of \u22122/3 in 3 moves #shorts",
+     "status": "live",
+     "yt_id": "_LQxH33yN7s",
+     "publish_at": "2026-12-13T23:30:00+10:00",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d65aace6cddb050f4986b1c66d80e3f35f49afa0/short0.mp4",
+     "ig_caption_file": "work/FUN01/short0.json"
+    }
+   ],
    "notes": "",
-   "upload_sha": "d65aace6cddb050f4986b1c66d80e3f35f49afa0"
+   "upload_sha": "d65aace6cddb050f4986b1c66d80e3f35f49afa0",
+   "yt_title": "Index Laws: Negative & Fractional Indices (5 Examples)"
   },
   {
    "id": "STA01",
@@ -481,12 +495,26 @@
     }
    ],
    "order": 70,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "ooITdwkfKn8",
+   "publish_at": "2026-12-13T23:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Postcodes are numbers. So why aren't they numerical? #shorts",
+     "status": "live",
+     "yt_id": "HIFY_I9AEP0",
+     "publish_at": "2026-12-13T23:30:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/6364b22a459d4102d4a42e4f9f3713b610a5a6db/short0.mp4",
+     "ig_caption_file": "work/STA01/short0.json"
+    }
+   ],
    "notes": "",
-   "upload_sha": "6364b22a459d4102d4a42e4f9f3713b610a5a6db"
+   "upload_sha": "6364b22a459d4102d4a42e4f9f3713b610a5a6db",
+   "yt_title": "Types of Data: Categorical vs Numerical in 1 Quick Test"
   },
   {
    "id": "SPR01",
