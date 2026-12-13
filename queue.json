@@ -309,11 +309,12 @@
     }
    ],
    "order": 68,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Claimed by production run 2026-12-13T21:40+10:00"
+   "notes": "Rendered 2026-12-13; Short 81s",
+   "upload_sha": "75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e"
   },
   {
    "id": "FUN01",

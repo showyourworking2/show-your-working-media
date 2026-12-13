@@ -73,8 +73,8 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. Ki
   (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">v =</span><span class="pen ans">' + hl('7.5 m/s') + '</span></div>', "seven point five metres per second", ""),]))
 SCENES.append(dict(padtop=170, beats=["So, formulas in one line each. Substitute: swap letters for numbers, negatives in brackets. Rearrange: undo the last step first.", "Next up is solving linear equations, where the same undo-it-backwards idea solves any equation, including ones written in words.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
-  (0, "up",  '<div class="srow"><span class="eq">Substitute</span><span class="sm">negatives in ( )</span></div>', "Substitute:", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">Rearrange</span><span class="sm">undo the last step first</span></div>', "Rearrange:", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">Substitute</span><span class="sm">negatives in ( )</span></div>', "Substitute:", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">Rearrange</span><span class="sm">undo the last step first</span></div>', "Rearrange:", ""),
   (1, "stamp", '<div class="tag gap">Next up: Solving linear equations →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

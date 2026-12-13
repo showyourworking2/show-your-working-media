@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:03,472
+Here's a formula from physics.
+
+2
+00:00:03,472 --> 00:00:05,286
+v equals u plus a t.
+
+3
+00:00:05,286 --> 00:00:07,010
+Make t the subject.
+
+4
+00:00:08,440 --> 00:00:15,882
+A lot of students divide v by a, then take away u, and write t equals v over a,
+
+5
+00:00:15,882 --> 00:00:16,635
+minus u.
+
+6
+00:00:16,635 --> 00:00:17,954
+It looks fine.
+
+7
+00:00:17,954 --> 00:00:18,990
+It's wrong.
+
+8
+00:00:20,510 --> 00:00:23,757
+There's one simple rule that gets it right every time.
+
+9
+00:00:23,757 --> 00:00:28,748
+By the end of this video you'll substitute into formulas and rearrange them without
+
+10
+00:00:28,748 --> 00:00:29,530
+losing marks.
+
+11
+00:00:30,950 --> 00:00:32,447
+A formula is a recipe.
+
+12
+00:00:32,447 --> 00:00:36,190
+It tells you what to do to one quantity to get another.
+
+13
+00:00:37,640 --> 00:00:40,069
+Substituting means following the recipe.
+
+14
+00:00:40,069 --> 00:00:44,320
+Swap each letter for its number, and put negative numbers in brackets.
+
+15
+00:00:45,750 --> 00:00:48,742
+Take y equals three x plus five.
+
+16
+00:00:48,742 --> 00:00:54,540
+The recipe is: start with x, multiply by three, then add five.
+
+17
+00:00:55,990 --> 00:00:59,576
+Rearranging means running the recipe backwards.
+
+18
+00:00:59,576 --> 00:01:01,484
+Undo the last step first.
+
+19
+00:01:01,484 --> 00:01:04,460
+So subtract five, then divide by three.
+
+20
+00:01:05,940 --> 00:01:10,125
+That gives x equals y minus five, all over three.
+
+21
+00:01:10,125 --> 00:01:13,114
+Last step done first, undone first.
+
+22
+00:01:13,114 --> 00:01:14,480
+That's the rule.
+
+23
+00:01:15,900 --> 00:01:16,813
+Example one.
+
+24
+00:01:16,813 --> 00:01:20,463
+A ball is thrown up at twelve metres per second.
+
+25
+00:01:20,463 --> 00:01:24,875
+Its displacement is s equals u t, plus a half a t squared.
+
+26
+00:01:24,875 --> 00:01:30,960
+Find s when u is twelve metres per second, t is three seconds, and a is negative
+
+27
+00:01:30,960 --> 00:01:34,230
+nine point eight metres per second squared.
+
+28
+00:01:35,580 --> 00:01:38,406
+Substitute, with the negative in brackets.
+
+29
+00:01:38,406 --> 00:01:43,788
+s equals twelve times three, plus a half, times negative nine point eight, times
+
+30
+00:01:43,788 --> 00:01:44,730
+three squared.
+
+31
+00:01:46,180 --> 00:01:47,647
+Do the powers first.
+
+32
+00:01:47,647 --> 00:01:49,260
+Three squared is nine.
+
+33
+00:01:49,260 --> 00:01:51,093
+Then the multiplications.
+
+34
+00:01:51,093 --> 00:01:53,513
+Twelve times three is thirty six.
+
+35
+00:01:53,513 --> 00:01:59,600
+A half times negative nine point eight times nine is negative forty four point one.
+
+36
+00:02:01,060 --> 00:02:06,607
+So s equals thirty six minus forty four point one, which is negative eight point one
+
+37
+00:02:06,607 --> 00:02:07,070
+metres.
+
+38
+00:02:07,070 --> 00:02:10,900
+The ball is eight point one metres below where it started.
+
+39
+00:02:12,320 --> 00:02:13,177
+Example two.
+
+40
+00:02:13,177 --> 00:02:19,173
+An electrician charges a forty five dollar call out fee plus thirty dollars an hour.
+
+41
+00:02:19,173 --> 00:02:22,456
+The cost is C equals forty five plus thirty h.
+
+42
+00:02:22,456 --> 00:02:25,740
+Make a table of values for zero to four hours.
+
+43
+00:02:27,120 --> 00:02:29,183
+Substitute each value of h.
+
+44
+00:02:29,183 --> 00:02:34,380
+Zero hours: forty five plus thirty times zero is forty five dollars.
+
+45
+00:02:35,830 --> 00:02:38,415
+One hour is seventy five dollars.
+
+46
+00:02:38,415 --> 00:02:40,922
+Two hours, one hundred and five.
+
+47
+00:02:40,922 --> 00:02:44,135
+Three hours, one hundred and thirty five.
+
+48
+00:02:44,135 --> 00:02:47,190
+Four hours, one hundred and sixty five.
+
+49
+00:02:48,490 --> 00:02:51,840
+Notice the cost goes up by thirty dollars every hour.
+
+50
+00:02:51,840 --> 00:02:53,925
+That's the thirty in the formula.
+
+51
+00:02:53,925 --> 00:02:57,970
+Tables like this are how you'll draw straight line graphs later.
+
+52
+00:02:59,390 --> 00:03:00,450
+Example three.
+
+53
+00:03:00,450 --> 00:03:04,992
+The electrician's bill comes to two hundred and ten dollars.
+
+54
+00:03:04,992 --> 00:03:07,187
+How many hours did they work?
+
+55
+00:03:07,187 --> 00:03:09,080
+Make h the subject first.
+
+56
+00:03:10,530 --> 00:03:15,359
+Build it: start with h, times thirty, plus forty five.
+
+57
+00:03:15,359 --> 00:03:18,400
+So undo the plus forty five first.
+
+58
+00:03:18,400 --> 00:03:21,530
+C minus forty five equals thirty h.
+
+59
+00:03:23,080 --> 00:03:25,251
+Then undo the times thirty.
+
+60
+00:03:25,251 --> 00:03:28,870
+h equals C minus forty five, all over thirty.
+
+61
+00:03:30,340 --> 00:03:33,016
+Now substitute two hundred and ten.
+
+62
+00:03:33,016 --> 00:03:38,138
+Two hundred and ten minus forty five is one hundred and sixty five.
+
+63
+00:03:38,138 --> 00:03:40,967
+Divided by thirty is five point five.
+
+64
+00:03:40,967 --> 00:03:44,560
+So h is five point five: five and a half hours.
+
+65
+00:03:45,912 --> 00:03:47,998
+Now back to the hook.
+
+66
+00:03:47,998 --> 00:03:49,985
+v equals u plus a t.
+
+67
+00:03:49,985 --> 00:03:51,872
+Make t the subject.
+
+68
+00:03:53,242 --> 00:03:55,279
+How is v built from t?
+
+69
+00:03:55,279 --> 00:03:58,982
+Start with t, multiply by a, then add u.
+
+70
+00:04:00,392 --> 00:04:02,502
+So undo the add u first.
+
+71
+00:04:02,502 --> 00:04:04,876
+Subtract u from both sides.
+
+72
+00:04:04,876 --> 00:04:06,722
+v minus u equals a t.
+
+73
+00:04:08,192 --> 00:04:10,852
+Then undo the multiply by a.
+
+74
+00:04:10,852 --> 00:04:13,037
+Divide both sides by a.
+
+75
+00:04:13,037 --> 00:04:15,982
+t equals v minus u, all over a.
+
+76
+00:04:17,382 --> 00:04:19,226
+Check it with numbers.
+
+77
+00:04:19,226 --> 00:04:26,013
+If v is twenty five, u is seven and a is four, t is twenty five minus seven, over
+
+78
+00:04:26,013 --> 00:04:28,611
+four, which is four point five.
+
+79
+00:04:28,611 --> 00:04:33,388
+And seven plus four times four point five is twenty five.
+
+80
+00:04:33,388 --> 00:04:34,142
+It works.
+
+81
+00:04:35,562 --> 00:04:37,732
+Now, the mistakes that cost marks.
+
+82
+00:04:39,142 --> 00:04:40,253
+Mistake one.
+
+83
+00:04:40,253 --> 00:04:42,752
+Undoing in the wrong order.
+
+84
+00:04:42,752 --> 00:04:45,252
+t equals v over a, minus u.
+
+85
+00:04:46,702 --> 00:04:49,231
+Test it with the same numbers.
+
+86
+00:04:49,231 --> 00:04:55,890
+Twenty five over four, minus seven, is negative zero point seven five, not four
+
+87
+00:04:55,890 --> 00:04:56,817
+point five.
+
+88
+00:04:56,817 --> 00:05:01,622
+Undo the last step first: t equals v minus u, all over a.
+
+89
+00:05:03,032 --> 00:05:03,968
+Mistake two.
+
+90
+00:05:03,968 --> 00:05:07,165
+Substituting a negative without brackets.
+
+91
+00:05:07,165 --> 00:05:13,404
+In y equals x squared plus two x, with x equals negative three, writing negative
+
+92
+00:05:13,404 --> 00:05:15,822
+three squared as negative nine.
+
+93
+00:05:17,252 --> 00:05:20,032
+Squaring a negative gives a positive.
+
+94
+00:05:20,032 --> 00:05:23,488
+Negative three, in brackets, squared, is nine.
+
+95
+00:05:23,488 --> 00:05:28,372
+So y equals nine minus six, which is three, not negative fifteen.
+
+96
+00:05:29,792 --> 00:05:32,809
+Here's an exam style question to finish.
+
+97
+00:05:32,809 --> 00:05:36,279
+Kinetic energy is E equals a half m v squared.
+
+98
+00:05:36,279 --> 00:05:42,238
+Make v the subject, then find the speed v when E is two hundred and twenty five
+
+99
+00:05:42,238 --> 00:05:44,652
+joules and m is eight kilograms.
+
+100
+00:05:46,082 --> 00:05:48,582
+Pause the video and have a go first.
+
+101
+00:05:50,132 --> 00:05:51,226
+Welcome back.
+
+102
+00:05:51,226 --> 00:05:53,077
+How is E built from v?
+
+103
+00:05:53,077 --> 00:05:57,201
+Square v, multiply by m, then multiply by a half.
+
+104
+00:05:57,201 --> 00:06:01,998
+So undo the half first, by multiplying both sides by two.
+
+105
+00:06:01,998 --> 00:06:04,102
+Two E equals m v squared.
+
+106
+00:06:05,622 --> 00:06:07,925
+Next undo the times m.
+
+107
+00:06:07,925 --> 00:06:09,181
+Divide by m.
+
+108
+00:06:09,181 --> 00:06:12,322
+v squared equals two E over m.
+
+109
+00:06:13,972 --> 00:06:16,851
+Last, undo the square with a square root.
+
+110
+00:06:16,851 --> 00:06:19,731
+v equals the square root of two E over m.
+
+111
+00:06:19,731 --> 00:06:23,102
+Speed is positive, so we take the positive root.
+
+112
+00:06:24,522 --> 00:06:25,605
+Now substitute.
+
+113
+00:06:25,605 --> 00:06:30,224
+Two times two hundred and twenty five is four hundred and fifty.
+
+114
+00:06:30,224 --> 00:06:33,472
+Divided by eight is fifty six point two five.
+
+115
+00:06:34,952 --> 00:06:38,995
+The square root of fifty six point two five is seven point five.
+
+116
+00:06:38,995 --> 00:06:41,712
+So v is seven point five metres per second.
+
+117
+00:06:43,132 --> 00:06:45,511
+So, formulas in one line each.
+
+118
+00:06:45,511 --> 00:06:50,268
+Substitute: swap letters for numbers, negatives in brackets.
+
+119
+00:06:50,268 --> 00:06:53,122
+Rearrange: undo the last step first.
+
+120
+00:06:54,722 --> 00:07:00,175
+Next up is solving linear equations, where the same undo-it-backwards idea solves
+
+121
+00:07:00,175 --> 00:07:03,272
+any equation, including ones written in words.
+
+122
+00:07:04,762 --> 00:07:09,065
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:07:09,065 --> 00:07:11,135
+guide for your course is linked below.
+
+124
+00:07:11,135 --> 00:07:12,442
+See you in the next one.
