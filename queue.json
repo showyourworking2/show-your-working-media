@@ -402,11 +402,12 @@
     }
    ],
    "order": 69,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Claimed by production run 2026-12-13T22:28+10:00"
+   "notes": "",
+   "upload_sha": "d65aace6cddb050f4986b1c66d80e3f35f49afa0"
   },
   {
    "id": "STA01",
