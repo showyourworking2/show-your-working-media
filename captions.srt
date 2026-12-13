@@ -1,0 +1,567 @@
+1
+00:00:00,750 --> 00:00:01,933
+Four thousand.
+
+2
+00:00:01,933 --> 00:00:03,201
+Three thousand.
+
+3
+00:00:03,201 --> 00:00:04,300
+Two thousand.
+
+4
+00:00:04,300 --> 00:00:05,990
+Those are postcodes.
+
+5
+00:00:07,450 --> 00:00:08,593
+They're numbers.
+
+6
+00:00:08,593 --> 00:00:11,380
+So postcodes are numerical data, right?
+
+7
+00:00:12,730 --> 00:00:13,113
+Wrong.
+
+8
+00:00:13,113 --> 00:00:15,029
+It's a classic trick question.
+
+9
+00:00:15,029 --> 00:00:20,266
+One quick test tells you whether data is categorical or numerical, and you'll have
+
+10
+00:00:20,266 --> 00:00:21,990
+it in the next few minutes.
+
+11
+00:00:23,410 --> 00:00:26,176
+Data is just the values a variable takes.
+
+12
+00:00:26,176 --> 00:00:29,550
+And every variable belongs to one of two families.
+
+13
+00:00:30,980 --> 00:00:34,663
+Categorical data puts things into groups, or categories.
+
+14
+00:00:34,663 --> 00:00:37,030
+Like eye colour, or favourite sport.
+
+15
+00:00:38,540 --> 00:00:41,035
+Numerical data is a count or a measurement.
+
+16
+00:00:41,035 --> 00:00:44,110
+Like the number of siblings you have, or your height.
+
+17
+00:00:45,540 --> 00:00:46,887
+Here's the quick test.
+
+18
+00:00:46,887 --> 00:00:51,418
+Is it a count or a measurement, where an average actually means something?
+
+19
+00:00:51,418 --> 00:00:52,642
+Then it's numerical.
+
+20
+00:00:52,642 --> 00:00:57,357
+If the values are just labels, or ordered groups, it's categorical, even when
+
+21
+00:00:57,357 --> 00:00:59,010
+they're written as numbers.
+
+22
+00:01:00,430 --> 00:01:02,010
+Each family splits in two.
+
+23
+00:01:03,350 --> 00:01:07,930
+Categorical data is nominal if the groups have no order, like eye colour.
+
+24
+00:01:09,440 --> 00:01:14,864
+It's ordinal if the groups have a natural order, like small, medium and large, or a
+
+25
+00:01:14,864 --> 00:01:18,000
+rating from strongly disagree to strongly agree.
+
+26
+00:01:19,480 --> 00:01:22,498
+Numerical data is discrete if you count it.
+
+27
+00:01:22,498 --> 00:01:27,060
+It can only take separate values, like zero, one or two siblings.
+
+28
+00:01:28,540 --> 00:01:30,689
+And it's continuous if you measure it.
+
+29
+00:01:30,689 --> 00:01:35,439
+It can take any value in a range, like a height of one hundred and sixty eight point
+
+30
+00:01:35,439 --> 00:01:36,400
+four centimetres.
+
+31
+00:01:37,820 --> 00:01:39,314
+Let's classify some.
+
+32
+00:01:39,314 --> 00:01:42,600
+First, the number of goals scored in a game.
+
+33
+00:01:44,150 --> 00:01:47,625
+You count goals, and you can't score two and a half.
+
+34
+00:01:47,625 --> 00:01:49,430
+So it's discrete numerical.
+
+35
+00:01:51,050 --> 00:01:53,825
+Next, the time to run a hundred metres.
+
+36
+00:01:53,825 --> 00:01:59,517
+That's measured, and it can be any value, like twelve point eight three seconds.
+
+37
+00:01:59,517 --> 00:02:01,580
+So it's continuous numerical.
+
+38
+00:02:03,000 --> 00:02:04,026
+Hair colour.
+
+39
+00:02:04,026 --> 00:02:05,821
+Groups with no order.
+
+40
+00:02:05,821 --> 00:02:07,530
+Nominal categorical.
+
+41
+00:02:08,990 --> 00:02:11,265
+Finishing place in a race.
+
+42
+00:02:11,265 --> 00:02:13,103
+First, second, third.
+
+43
+00:02:13,103 --> 00:02:14,940
+Groups with an order.
+
+44
+00:02:14,940 --> 00:02:16,690
+Ordinal categorical.
+
+45
+00:02:18,110 --> 00:02:20,148
+Now the second half of this topic.
+
+46
+00:02:20,148 --> 00:02:22,425
+The statistical investigation process.
+
+47
+00:02:22,425 --> 00:02:26,500
+It's four steps, and you'll often be asked to name them or use them.
+
+48
+00:02:28,060 --> 00:02:28,331
+One.
+
+49
+00:02:28,331 --> 00:02:30,839
+Pose a question that data can answer.
+
+50
+00:02:30,839 --> 00:02:31,991
+Make it specific.
+
+51
+00:02:31,991 --> 00:02:33,279
+Not, is sleep good?
+
+52
+00:02:33,279 --> 00:02:37,820
+But, how much sleep do students in our class get on a school night?
+
+53
+00:02:39,270 --> 00:02:39,545
+Two.
+
+54
+00:02:39,545 --> 00:02:40,715
+Collect the data.
+
+55
+00:02:40,715 --> 00:02:45,530
+Decide who you'll ask, how many, and how you'll measure each variable.
+
+56
+00:02:47,020 --> 00:02:47,441
+Three.
+
+57
+00:02:47,441 --> 00:02:48,635
+Analyse the data.
+
+58
+00:02:48,635 --> 00:02:53,620
+Organise it, graph it, and calculate summary statistics, like the mean.
+
+59
+00:02:55,090 --> 00:02:55,420
+Four.
+
+60
+00:02:55,420 --> 00:02:57,133
+Interpret and communicate.
+
+61
+00:02:57,133 --> 00:03:01,680
+Answer the original question in context, and mention any limitations.
+
+62
+00:03:01,680 --> 00:03:07,150
+Your course might word these steps slightly differently, but the four steps are the
+
+63
+00:03:07,150 --> 00:03:07,480
+same.
+
+64
+00:03:08,893 --> 00:03:09,736
+Let's run one.
+
+65
+00:03:09,736 --> 00:03:14,313
+The question: how much sleep do students in our class get on a school night?
+
+66
+00:03:15,623 --> 00:03:16,127
+Collect.
+
+67
+00:03:16,127 --> 00:03:21,037
+We ask eight students how many hours they slept last night, which was a school
+
+68
+00:03:21,037 --> 00:03:22,736
+night, to the nearest hour.
+
+69
+00:03:22,736 --> 00:03:28,024
+Sleep time is measured, so it's continuous numerical data, even though we've rounded
+
+70
+00:03:28,024 --> 00:03:28,213
+it.
+
+71
+00:03:29,683 --> 00:03:31,172
+Here's the data.
+
+72
+00:03:31,172 --> 00:03:36,013
+Seven, eight, six, nine, seven, eight, eight, seven.
+
+73
+00:03:37,423 --> 00:03:38,000
+Analyse.
+
+74
+00:03:38,000 --> 00:03:38,865
+Add them up.
+
+75
+00:03:38,865 --> 00:03:40,236
+That's sixty hours.
+
+76
+00:03:40,236 --> 00:03:44,923
+Divide by eight students, and the mean is seven point five hours.
+
+77
+00:03:46,293 --> 00:03:46,910
+Interpret.
+
+78
+00:03:46,910 --> 00:03:51,106
+On average, these eight students slept about seven and a half hours.
+
+79
+00:03:51,106 --> 00:03:56,288
+But eight students is a small sample, so we should be careful about saying it's true
+
+80
+00:03:56,288 --> 00:03:57,522
+for the whole class.
+
+81
+00:03:57,522 --> 00:03:59,003
+And it's only one night.
+
+82
+00:04:00,423 --> 00:04:02,003
+Now back to postcodes.
+
+83
+00:04:02,003 --> 00:04:05,163
+Four thousand, three thousand, two thousand.
+
+84
+00:04:06,613 --> 00:04:07,485
+Use the test.
+
+85
+00:04:07,485 --> 00:04:10,033
+What's the average of those postcodes?
+
+86
+00:04:10,033 --> 00:04:11,039
+Three thousand.
+
+87
+00:04:11,039 --> 00:04:12,917
+Does that tell you anything?
+
+88
+00:04:12,917 --> 00:04:13,118
+No.
+
+89
+00:04:13,118 --> 00:04:15,733
+The numbers are just labels for places.
+
+90
+00:04:17,183 --> 00:04:19,179
+So postcodes are categorical data.
+
+91
+00:04:19,179 --> 00:04:22,643
+And because they have no meaningful order, they're nominal.
+
+92
+00:04:24,253 --> 00:04:28,859
+The same goes for phone numbers, jersey numbers and student ID numbers.
+
+93
+00:04:28,859 --> 00:04:31,973
+If a number is a label, the data is categorical.
+
+94
+00:04:33,393 --> 00:04:35,793
+Now, the mistakes that cost marks.
+
+95
+00:04:37,163 --> 00:04:37,981
+Mistake one.
+
+96
+00:04:37,981 --> 00:04:41,116
+Calling anything with numbers in it numerical.
+
+97
+00:04:41,116 --> 00:04:44,933
+A jersey number like twenty three is not numerical data.
+
+98
+00:04:46,413 --> 00:04:48,613
+It's a label, so it's categorical.
+
+99
+00:04:48,613 --> 00:04:51,783
+Use the test, not whether it looks like a number.
+
+100
+00:04:53,153 --> 00:04:53,991
+Mistake two.
+
+101
+00:04:53,991 --> 00:04:56,365
+Mixing up discrete and continuous.
+
+102
+00:04:56,365 --> 00:05:01,253
+Saying mass is discrete because the scales show seventy two kilograms.
+
+103
+00:05:02,623 --> 00:05:04,998
+Mass is measured, so it's continuous.
+
+104
+00:05:04,998 --> 00:05:08,401
+Rounding the reading doesn't change the type of data.
+
+105
+00:05:08,401 --> 00:05:11,033
+Ask yourself: is it counted, or measured?
+
+106
+00:05:12,453 --> 00:05:15,500
+Here's an exam style question to finish.
+
+107
+00:05:15,500 --> 00:05:19,080
+A café records four things about each customer.
+
+108
+00:05:19,080 --> 00:05:20,679
+The drink they order.
+
+109
+00:05:20,679 --> 00:05:23,650
+Their cup size: small, medium or large.
+
+110
+00:05:23,650 --> 00:05:25,249
+The number of sugars.
+
+111
+00:05:25,249 --> 00:05:27,001
+And how long they wait.
+
+112
+00:05:27,001 --> 00:05:28,753
+Classify each variable.
+
+113
+00:05:30,213 --> 00:05:32,443
+Pause the video and have a go first.
+
+114
+00:05:33,973 --> 00:05:35,084
+Welcome back.
+
+115
+00:05:35,084 --> 00:05:36,281
+Drink ordered.
+
+116
+00:05:36,281 --> 00:05:38,589
+Coffee, tea, hot chocolate.
+
+117
+00:05:38,589 --> 00:05:40,384
+Groups with no order.
+
+118
+00:05:40,384 --> 00:05:42,093
+Nominal categorical.
+
+119
+00:05:43,543 --> 00:05:44,368
+Cup size.
+
+120
+00:05:44,368 --> 00:05:46,293
+Small, medium, large.
+
+121
+00:05:46,293 --> 00:05:48,860
+Groups with a natural order.
+
+122
+00:05:48,860 --> 00:05:50,693
+Ordinal categorical.
+
+123
+00:05:52,203 --> 00:05:53,791
+Number of sugars.
+
+124
+00:05:53,791 --> 00:05:56,688
+You count them: zero, one, two.
+
+125
+00:05:56,688 --> 00:05:58,463
+Discrete numerical.
+
+126
+00:05:59,883 --> 00:06:00,741
+Waiting time.
+
+127
+00:06:00,741 --> 00:06:05,688
+That's measured, and it could be three minutes and forty point two seconds.
+
+128
+00:06:05,688 --> 00:06:07,073
+Continuous numerical.
+
+129
+00:06:08,583 --> 00:06:11,416
+If you got all four, you've got this topic.
+
+130
+00:06:11,416 --> 00:06:13,656
+If you missed one, check cup size.
+
+131
+00:06:13,656 --> 00:06:16,423
+Groups with an order are still categories.
+
+132
+00:06:17,776 --> 00:06:19,835
+So, types of data in one go.
+
+133
+00:06:19,835 --> 00:06:25,202
+Categorical data is groups: nominal with no order, ordinal with an order.
+
+134
+00:06:25,202 --> 00:06:31,231
+Numerical data is counts or measurements: discrete if you count, continuous if you
+
+135
+00:06:31,231 --> 00:06:31,819
+measure.
+
+136
+00:06:31,819 --> 00:06:37,334
+And the investigation process is pose, collect, analyse, then interpret and
+
+137
+00:06:37,334 --> 00:06:38,216
+communicate.
+
+138
+00:06:39,676 --> 00:06:43,862
+Next in the playlist is sampling methods, surveys and bias.
+
+139
+00:06:43,862 --> 00:06:47,906
+That's all about step two: collecting data you can trust.
+
+140
+00:06:49,376 --> 00:06:53,629
+And if you want more practice questions like these, the Show Your Working study
+
+141
+00:06:53,629 --> 00:06:55,674
+guide for your course is linked below.
+
+142
+00:06:55,674 --> 00:06:56,966
+See you in the next one.
