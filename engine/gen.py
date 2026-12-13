@@ -152,6 +152,7 @@ CSS = open(os.path.join(HERE, "style.css")).read()
 if VERT:
     CSS += open(os.path.join(HERE, "style_v.css")).read()
 top = html.escape(spec.TITLE)
+TOPSTYLE = (' style="font-size:%dpx;white-space:nowrap"' % max(16, int(26*47/len(spec.TITLE)))) if (VERT and len(spec.TITLE) > 47) else ""
 foot = html.escape(spec.FOOTER)
 HTML = f'''<!doctype html>
 <html lang="en" data-resolution="{"portrait" if VERT else "landscape"}">
@@ -164,7 +165,7 @@ HTML = f'''<!doctype html>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL:.3f}" data-width="{W}" data-height="{H}">
   <audio id="vo" src="assets/narration.wav" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="0"></audio>
-  <div id="topbar"><span><span class="sq"></span>{top}</span></div>
+  <div id="topbar"{TOPSTYLE}><span><span class="sq"></span>{top}</span></div>
   <div id="footer"><span>Show your working.</span><span>{foot}</span></div>
   {"".join(body)}
 </div>

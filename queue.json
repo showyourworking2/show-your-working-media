@@ -481,11 +481,12 @@
     }
    ],
    "order": 70,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Claimed by production run 2026-12-13T22:33+10:00"
+   "notes": "",
+   "upload_sha": "6364b22a459d4102d4a42e4f9f3713b610a5a6db"
   },
   {
    "id": "SPR01",
