@@ -166,6 +166,6 @@ YT = dict(
 )
 THUMB = dict(title_a="PROOF", title_b="TECHNIQUES", pen="n² even ⇒ n even",
              head="FLIP<br><span class=\"hlwrap\">IT.<b></b></span>",
-             stamp_big="∎", stamp_small="¬Q ⇒ ¬P")
+             stamp_big="QED", stamp_small="¬Q ⇒ ¬P")
 SHORTS = [dict(title="Prove n² even means n even, the easy way", scenes=[0, 4],
                caption_hook="Stuck on this proof? Flip it.")]

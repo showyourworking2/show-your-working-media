@@ -1,0 +1,266 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene00.wav",
+  "duration": 24.49,
+  "beats": [
+   [
+    0.2,
+    5.16
+   ],
+   [
+    6.67,
+    15.04
+   ],
+   [
+    16.45,
+    23.09
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene01.wav",
+  "duration": 51.61,
+  "beats": [
+   [
+    1.4,
+    8.11
+   ],
+   [
+    9.59,
+    15.77
+   ],
+   [
+    17.25,
+    27.58
+   ],
+   [
+    28.96,
+    36.27
+   ],
+   [
+    37.75,
+    44.74
+   ],
+   [
+    46.14,
+    50.22
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene02.wav",
+  "duration": 41.95,
+  "beats": [
+   [
+    1.39,
+    9.45
+   ],
+   [
+    10.89,
+    20.93
+   ],
+   [
+    22.41,
+    30.53
+   ],
+   [
+    32.01,
+    40.56
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene03.wav",
+  "duration": 49.91,
+  "beats": [
+   [
+    1.4,
+    9.06
+   ],
+   [
+    10.47,
+    17.92
+   ],
+   [
+    19.4,
+    28.82
+   ],
+   [
+    30.3,
+    40.03
+   ],
+   [
+    41.51,
+    48.54
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene04.wav",
+  "duration": 51.14445833333333,
+  "beats": [
+   [
+    1.38,
+    10.46
+   ],
+   [
+    11.95,
+    16.29
+   ],
+   [
+    17.75,
+    23.47
+   ],
+   [
+    24.88,
+    31.38
+   ],
+   [
+    32.83,
+    42.45
+   ],
+   [
+    43.91,
+    51.04
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene05.wav",
+  "duration": 60.93,
+  "beats": [
+   [
+    0.21,
+    6.24
+   ],
+   [
+    7.65,
+    20.21
+   ],
+   [
+    21.61,
+    34.3
+   ],
+   [
+    35.75,
+    47.26
+   ],
+   [
+    48.88,
+    59.56
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene06.wav",
+  "duration": 64.33,
+  "beats": [
+   [
+    1.37,
+    7.41
+   ],
+   [
+    8.89,
+    16.75
+   ],
+   [
+    18.27,
+    24.22
+   ],
+   [
+    25.57,
+    33.18
+   ],
+   [
+    34.68,
+    44.61
+   ],
+   [
+    45.97,
+    57.78
+   ],
+   [
+    59.26,
+    62.94
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene07.wav",
+  "duration": 49.89,
+  "beats": [
+   [
+    1.39,
+    3.53
+   ],
+   [
+    4.98,
+    19.07
+   ],
+   [
+    20.58,
+    31.01
+   ],
+   [
+    32.42,
+    40.39
+   ],
+   [
+    41.89,
+    48.53
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene08.wav",
+  "duration": 53.214166666666664,
+  "beats": [
+   [
+    1.36,
+    11.73
+   ],
+   [
+    13.29,
+    15.52
+   ],
+   [
+    16.97,
+    23.37
+   ],
+   [
+    24.81,
+    30.12
+   ],
+   [
+    31.59,
+    36.51
+   ],
+   [
+    38.0,
+    43.45
+   ],
+   [
+    45.01,
+    53.11
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR01/vs/scene09.wav",
+  "duration": 34.87916666666667,
+  "beats": [
+   [
+    0.17,
+    17.81
+   ],
+   [
+    19.35,
+    25.32
+   ],
+   [
+    26.85,
+    34.8
+   ]
+  ]
+ }
+]

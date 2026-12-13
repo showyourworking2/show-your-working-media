@@ -1,0 +1,42 @@
+{
+ "title": "Proof Techniques: √2 Irrational and Infinitely Many Primes",
+ "description": "How to write a proof: direct proof, proof by contrapositive, proof by contradiction and disproof by counterexample. Includes the converse vs the contrapositive, and the classic proofs that √2 is irrational and that there are infinitely many primes.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:24 Direct proof\n1:15 Converse and contrapositive\n1:55 Disproof by counterexample\n2:44 Proof by contrapositive: n² even ⇒ n even\n3:35 Proof by contradiction: √2 is irrational\n4:35 Infinitely many primes\n5:38 Common mistakes that cost marks\n6:27 Exam-style proof\n7:20 Summary\n\nWhat's covered\n• How to set out a direct proof using definitions (odd = 2k + 1)\n• The converse and the contrapositive, and why the contrapositive is equivalent\n• Disproof by counterexample (n² + n + 41)\n• Proof by contradiction: √2 is irrational, and there are infinitely many primes\n• The proof-by-example and converse mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Maths, VCE Specialist Maths, WACE Maths Specialist. It assumes you know odd and even numbers, and basic algebra.\n\nShow your working.\n\n#maths #proof #specialistmaths",
+ "tags": [
+  "proof techniques",
+  "proof by contradiction",
+  "proof by contrapositive",
+  "contrapositive",
+  "converse and contrapositive",
+  "root 2 is irrational proof",
+  "infinitely many primes proof",
+  "counterexample",
+  "specialist maths proof",
+  "extension 2 proof",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:25 Prove that the sum of two odd numbers is even.",
+  "1:55 Disprove: n² + n + 41 is prime for every positive integer n.",
+  "2:44 Prove that if n² is even, then n is even.",
+  "3:35 Prove that √2 is irrational.",
+  "4:36 Prove that there are infinitely many primes.",
+  "6:27 Prove that if 3n + 2 is odd, then n is odd."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+  "VCE Specialist Maths Unit 1",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "ACT BSSS Specialist Mathematics Unit 1"
+ ]
+}

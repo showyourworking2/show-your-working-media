@@ -574,12 +574,13 @@
     }
    ],
    "order": 71,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "Spec written 2026-12-06; sympy check + fresh review passed",
-   "claimed_at": "2026-12-13T14:16:42Z"
+   "claimed_at": null,
+   "upload_sha": "641edbc395aa5cfd555d89587ce448bdea27048b"
   },
   {
    "id": "SCX01",

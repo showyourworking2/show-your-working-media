@@ -1,0 +1,519 @@
+1
+00:00:00,750 --> 00:00:01,564
+Prove this.
+
+2
+00:00:01,564 --> 00:00:05,710
+For any integer n, if n squared is even, then n is even.
+
+3
+00:00:07,220 --> 00:00:13,695
+A common first attempt: n squared equals two k, so n equals the square root of two
+
+4
+00:00:13,695 --> 00:00:13,853
+k.
+
+5
+00:00:13,853 --> 00:00:15,590
+And then you're stuck.
+
+6
+00:00:17,000 --> 00:00:20,351
+There's a trick that turns this into a few easy lines.
+
+7
+00:00:20,351 --> 00:00:23,640
+And it unlocks the proof that root two is irrational.
+
+8
+00:00:25,060 --> 00:00:28,260
+Most statements look like this.
+
+9
+00:00:28,260 --> 00:00:29,602
+If P, then Q.
+
+10
+00:00:29,602 --> 00:00:31,770
+We write P implies Q.
+
+11
+00:00:33,250 --> 00:00:39,430
+In a direct proof, you assume P, then use algebra and definitions until you reach Q.
+
+12
+00:00:40,910 --> 00:00:43,734
+Prove the sum of two odd numbers is even.
+
+13
+00:00:43,734 --> 00:00:45,593
+Start with the definitions.
+
+14
+00:00:45,593 --> 00:00:51,240
+The odd numbers are two a plus one and two b plus one, where a and b are integers.
+
+15
+00:00:52,620 --> 00:00:53,497
+Add them.
+
+16
+00:00:53,497 --> 00:00:59,930
+Two a plus one, plus two b plus one, is two a plus two b plus two.
+
+17
+00:01:01,410 --> 00:01:02,635
+Take out the two.
+
+18
+00:01:02,635 --> 00:01:07,463
+That's two, times a plus b plus one, which is two times an integer.
+
+19
+00:01:07,463 --> 00:01:08,400
+So it's even.
+
+20
+00:01:09,800 --> 00:01:12,697
+Finish with a sentence that says what you proved.
+
+21
+00:01:12,697 --> 00:01:13,880
+Markers look for it.
+
+22
+00:01:15,300 --> 00:01:18,269
+Every if-then statement has two relatives.
+
+23
+00:01:18,269 --> 00:01:20,320
+Take this one, which is true.
+
+24
+00:01:20,320 --> 00:01:23,360
+If n is a multiple of four, then n is even.
+
+25
+00:01:24,800 --> 00:01:27,273
+The converse swaps the two parts.
+
+26
+00:01:27,273 --> 00:01:30,494
+If n is even, then n is a multiple of four.
+
+27
+00:01:30,494 --> 00:01:31,468
+That's false.
+
+28
+00:01:31,468 --> 00:01:34,840
+Six is even, but it's not a multiple of four.
+
+29
+00:01:36,320 --> 00:01:39,789
+The contrapositive swaps them and negates both.
+
+30
+00:01:39,789 --> 00:01:43,554
+If n is not even, then n is not a multiple of four.
+
+31
+00:01:43,554 --> 00:01:44,440
+That's true.
+
+32
+00:01:45,920 --> 00:01:52,111
+The key fact: a statement and its contrapositive are always both true or both false.
+
+33
+00:01:52,111 --> 00:01:54,470
+So proving one proves the other.
+
+34
+00:01:55,890 --> 00:02:00,314
+To prove a statement for every number, you need a general argument.
+
+35
+00:02:00,314 --> 00:02:03,550
+To disprove it, you only need one counterexample.
+
+36
+00:02:04,960 --> 00:02:06,435
+Here's a famous one.
+
+37
+00:02:06,435 --> 00:02:12,410
+The claim: n squared plus n plus forty one is prime for every positive integer n.
+
+38
+00:02:13,890 --> 00:02:18,974
+n equals one, two, three give forty three, forty seven, fifty three.
+
+39
+00:02:18,974 --> 00:02:19,721
+All prime.
+
+40
+00:02:19,721 --> 00:02:23,310
+In fact, it works all the way up to thirty nine.
+
+41
+00:02:24,790 --> 00:02:26,448
+But try n equals forty.
+
+42
+00:02:26,448 --> 00:02:32,358
+Forty squared plus forty plus forty one is sixteen hundred, plus forty, plus forty
+
+43
+00:02:32,358 --> 00:02:32,646
+one.
+
+44
+00:02:32,646 --> 00:02:34,520
+That's sixteen eighty one.
+
+45
+00:02:36,000 --> 00:02:39,033
+And sixteen eighty one is forty one squared.
+
+46
+00:02:39,033 --> 00:02:40,066
+It's not prime.
+
+47
+00:02:40,066 --> 00:02:43,030
+One counterexample, and the claim is false.
+
+48
+00:02:44,450 --> 00:02:46,773
+Now back to the opening question.
+
+49
+00:02:46,773 --> 00:02:49,377
+If n squared is even, then n is even.
+
+50
+00:02:49,377 --> 00:02:50,996
+Directly, it's awkward.
+
+51
+00:02:50,996 --> 00:02:53,530
+So prove the contrapositive instead.
+
+52
+00:02:55,020 --> 00:02:59,360
+The contrapositive: if n is odd, then n squared is odd.
+
+53
+00:03:00,820 --> 00:03:02,273
+Assume n is odd.
+
+54
+00:03:02,273 --> 00:03:06,540
+So n equals two k plus one, for some integer k.
+
+55
+00:03:07,950 --> 00:03:08,783
+Square it.
+
+56
+00:03:08,783 --> 00:03:14,450
+Two k plus one, all squared, is four k squared plus four k plus one.
+
+57
+00:03:15,900 --> 00:03:17,103
+Take out a two.
+
+58
+00:03:17,103 --> 00:03:21,351
+That's two, times two k squared plus two k, plus one.
+
+59
+00:03:21,351 --> 00:03:25,520
+Two times an integer, plus one, so n squared is odd.
+
+60
+00:03:26,980 --> 00:03:31,573
+We've proved the contrapositive, so the original statement is true.
+
+61
+00:03:31,573 --> 00:03:34,110
+If n squared is even, then n is even.
+
+62
+00:03:35,515 --> 00:03:37,416
+Next, proof by contradiction.
+
+63
+00:03:37,416 --> 00:03:41,545
+Assume the opposite, and show it leads to something impossible.
+
+64
+00:03:42,955 --> 00:03:45,528
+Prove that root two is irrational.
+
+65
+00:03:45,528 --> 00:03:47,041
+Assume the opposite.
+
+66
+00:03:47,041 --> 00:03:53,018
+Then root two equals a over b, where a and b are integers with no common factor
+
+67
+00:03:53,018 --> 00:03:55,515
+other than one, and b isn't zero.
+
+68
+00:03:56,915 --> 00:03:58,370
+Square both sides.
+
+69
+00:03:58,370 --> 00:04:04,109
+Two equals a squared over b squared, so a squared equals two b squared.
+
+70
+00:04:04,109 --> 00:04:09,605
+That means a squared is even, and by what we just proved, a is even.
+
+71
+00:04:11,055 --> 00:04:12,699
+So write a as two c.
+
+72
+00:04:12,699 --> 00:04:18,948
+Then four c squared equals two b squared, so b squared equals two c squared.
+
+73
+00:04:18,948 --> 00:04:22,565
+That makes b squared even, so b is even too.
+
+74
+00:04:24,185 --> 00:04:27,078
+But then a and b share a factor of two.
+
+75
+00:04:27,078 --> 00:04:30,712
+That contradicts a over b being in simplest form.
+
+76
+00:04:30,712 --> 00:04:34,865
+So the assumption was false, and root two is irrational.
+
+77
+00:04:36,285 --> 00:04:39,586
+One more, and it's over two thousand years old.
+
+78
+00:04:39,586 --> 00:04:42,325
+Prove there are infinitely many primes.
+
+79
+00:04:43,805 --> 00:04:48,521
+Assume the opposite: there are only finitely many primes.
+
+80
+00:04:48,521 --> 00:04:49,679
+List them all.
+
+81
+00:04:49,679 --> 00:04:51,665
+p one, p two, up to p n.
+
+82
+00:04:53,185 --> 00:04:54,986
+Now build a new number.
+
+83
+00:04:54,986 --> 00:04:58,352
+Multiply all of them together, and add one.
+
+84
+00:04:58,352 --> 00:04:59,135
+Call it N.
+
+85
+00:05:00,485 --> 00:05:04,918
+Divide N by any prime on the list, and the remainder is one.
+
+86
+00:05:04,918 --> 00:05:08,095
+So none of the primes on our list divide N.
+
+87
+00:05:09,595 --> 00:05:14,436
+But every whole number bigger than one is either prime, or has a prime factor.
+
+88
+00:05:14,436 --> 00:05:17,787
+Either way, N gives us a prime that isn't on the list.
+
+89
+00:05:17,787 --> 00:05:19,525
+So the list wasn't complete.
+
+90
+00:05:20,885 --> 00:05:21,479
+Careful.
+
+91
+00:05:21,479 --> 00:05:24,005
+N doesn't have to be prime itself.
+
+92
+00:05:24,005 --> 00:05:30,244
+Using the primes up to thirteen, N is thirty thousand and thirty one, which is fifty
+
+93
+00:05:30,244 --> 00:05:32,695
+nine times five hundred and nine.
+
+94
+00:05:34,175 --> 00:05:37,855
+That's a contradiction, so there are infinitely many primes.
+
+95
+00:05:39,275 --> 00:05:41,415
+Now, the mistakes that cost marks.
+
+96
+00:05:42,865 --> 00:05:43,769
+Mistake one.
+
+97
+00:05:43,769 --> 00:05:45,427
+Proving with examples.
+
+98
+00:05:45,427 --> 00:05:50,927
+Showing a statement works for n equals one, two and three is not a proof.
+
+99
+00:05:50,927 --> 00:05:56,955
+Remember, n squared plus n plus forty one worked thirty nine times, then failed.
+
+100
+00:05:58,465 --> 00:06:02,316
+To prove something for every n, use a general n.
+
+101
+00:06:02,316 --> 00:06:05,926
+For any odd n, write n equals two k plus one.
+
+102
+00:06:05,926 --> 00:06:08,895
+That covers every odd number at once.
+
+103
+00:06:10,305 --> 00:06:11,199
+Mistake two.
+
+104
+00:06:11,199 --> 00:06:12,763
+Proving the converse.
+
+105
+00:06:12,763 --> 00:06:18,275
+For if P then Q, proving if Q then P tells you nothing about the original.
+
+106
+00:06:19,775 --> 00:06:22,680
+The contrapositive is not Q implies not P.
+
+107
+00:06:22,680 --> 00:06:23,787
+Swap and negate.
+
+108
+00:06:23,787 --> 00:06:26,415
+That's the only one that's equivalent.
+
+109
+00:06:27,835 --> 00:06:30,777
+Here's an exam style question to finish.
+
+110
+00:06:30,777 --> 00:06:36,072
+Prove that for any integer n, if three n plus two is odd, then n is odd.
+
+111
+00:06:36,072 --> 00:06:38,205
+Choose your method carefully.
+
+112
+00:06:39,765 --> 00:06:41,995
+Pause the video and have a go first.
+
+113
+00:06:43,445 --> 00:06:44,349
+Welcome back.
+
+114
+00:06:44,349 --> 00:06:49,845
+Starting from three n plus two being odd is awkward, so use the contrapositive.
+
+115
+00:06:51,285 --> 00:06:56,595
+The contrapositive: if n is even, then three n plus two is even.
+
+116
+00:06:58,065 --> 00:06:59,586
+Assume n is even.
+
+117
+00:06:59,586 --> 00:07:02,985
+So n equals two k, for some integer k.
+
+118
+00:07:04,475 --> 00:07:09,925
+Then three n plus two is six k plus two, or two, times three k plus one.
+
+119
+00:07:11,485 --> 00:07:15,342
+Three k plus one is an integer, so three n plus two is even.
+
+120
+00:07:15,342 --> 00:07:19,585
+That proves the contrapositive, so the original statement is true.
+
+121
+00:07:20,989 --> 00:07:24,406
+So, four techniques for proof and disproof.
+
+122
+00:07:24,406 --> 00:07:26,948
+Direct proof: assume P, reach Q.
+
+123
+00:07:26,948 --> 00:07:30,286
+Contrapositive: prove not Q implies not P.
+
+124
+00:07:30,286 --> 00:07:34,735
+Contradiction: assume the opposite, find the impossible.
+
+125
+00:07:34,735 --> 00:07:38,629
+And counterexample: one case that breaks a claim.
+
+126
+00:07:40,169 --> 00:07:44,793
+Next in the playlist is proof by induction, for proving a statement is true for
+
+127
+00:07:44,793 --> 00:07:46,139
+every positive integer.
+
+128
+00:07:47,669 --> 00:07:52,123
+And if you want more practice questions like these, the Show Your Working study
+
+129
+00:07:52,123 --> 00:07:54,266
+guide for your course is linked below.
+
+130
+00:07:54,266 --> 00:07:55,619
+See you in the next one.
