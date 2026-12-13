@@ -16,17 +16,24 @@
   "ig_start": "2026-12-07",
   "short_slots": [],
   "run_times": [
-   "09:17",
-   "14:17"
+   "08:17",
+   "10:17",
+   "12:17",
+   "14:17",
+   "16:17"
   ],
   "videos_per_run": 2,
   "scripts_per_run": 4,
   "scripted_buffer": 6,
   "script_run_times": [
-   "06:43",
-   "12:43"
+   "05:43",
+   "07:43",
+   "09:43",
+   "11:43",
+   "13:43",
+   "15:43"
   ],
-  "upload_time": "16:43"
+  "upload_time": "16:43 and 18:43 (retry)"
  },
  "attention": [
   {
