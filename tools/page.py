@@ -45,7 +45,7 @@ def slot_after(t0):
         d += dt.timedelta(days=1)
 # production runs make videos_per_run videos each (~60 min each); the daily upload run (upload_time) schedules
 # every finished video into the next free publish slot after it
-up_t = dt.time.fromisoformat(CFG.get("upload_time", "16:43"))
+up_t = dt.time.fromisoformat(__import__("re").search(r"\d{1,2}:\d{2}", str(CFG.get("upload_time", "16:43"))).group(0).zfill(5))
 def upload_after(t0):
     u = dt.datetime.combine(t0.date(), up_t, BNE)
     return u if u >= t0 else u + dt.timedelta(days=1)
