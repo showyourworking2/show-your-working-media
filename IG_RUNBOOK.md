@@ -10,12 +10,11 @@ One run posts ONE Reel. Runs twice a day (`ig_slots` in runs.json). Work quietly
    `video_url` = the Short's `ig_url` (raw.githubusercontent.com URL on its `upload/<ID>` branch),
    `caption` = `ig_caption` from the Short's json file, exactly, `share_to_feed: true`.
    If Windsor says the trial or plan has ended, add an attention item "Windsor.ai trial ended: Reels have
-   stopped posting until it's renewed", republish the page, stop.
+   stopped posting until it's renewed", stop.
 4. Confirm it posted: Windsor `get_data` (instagram, fields media_id, media_permalink, timestamp, media_caption,
    last_3dT). Then set `ig_status: "posted"`, `ig_posted_at`, `ig_permalink`.
 5. If the Short's YouTube copy is also live, the `upload/<ID>` branch is no longer needed: delete it
    (`git push origin --delete upload/<ID>`).
-6. runs.json log line "Reel posted: <title>", `python3 tools/page.py`, publish `status/page.html` to the project
-   page artifact (slug `8a718395-ad9f-492a-862f-9dba7071ee5f`, publish_files mode patch, base_version from get_artifact),
-   push the `pipeline` branch.
+6. runs.json log line "Reel posted: <title>", push the `pipeline` branch. Do NOT update the project page artifact
+   (Yushan, 13 Dec 2026: only the Command Centre is updated).
 7. Final message: one line.

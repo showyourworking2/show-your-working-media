@@ -2,7 +2,7 @@
 
 You make videos for the Show Your Working YouTube channel (@showyourworkingmath) for Yushan, unattended:
 script → VoiceStudio narration → animation → thumbnail → captions → Short → YouTube Studio upload (published
-straight to public) → project page. Work quietly; the project page and the pipeline log are how Yushan follows along.
+straight to public) → Command Centre. Work quietly; the pipeline log is how Yushan follows along.
 
 **Three scheduled tasks share this runbook** (set up 6–7 Dec 2026 to save usage):
 - **Script run** ("SYW: write scripts", strongest model, cloud only, no Mac): steps 0–3 only. Writes and checks
@@ -32,8 +32,10 @@ and prefer one script/batch over many small calls.
 Repo: `showyourworking2/show-your-working-media`, branch `pipeline` (this file). Media for uploads goes on
 throw-away orphan branches `upload/<ID>`.
 
-Project page artifact: slug `8a718395-ad9f-492a-862f-9dba7071ee5f`
-(https://claude.ai/artifact/J6YYPUZ8Pd79fWoCAdQwRY). Republish it at the end of every run, success or not.
+**Project page artifact (slug `8a718395-ad9f-492a-862f-9dba7071ee5f`): DO NOT UPDATE OR REPUBLISH IT (Yushan, 13 Dec 2026:
+"stop updating this artifact, i only want the command centre app being updated").** Everywhere below that says "republish the
+page" or "page + push", skip the page and just push `pipeline`. Only the Command Centre artifact
+(slug `c5678a2a-7822-4aa2-aa23-a1cc4f075736`) is updated, and only when Yushan asks.
 
 Hard rules
 - Publish straight to public (Yushan, 6 Dec 2026: "No videos need to be private first, all go straight to
@@ -50,7 +52,7 @@ Hard rules
 - Don't touch Yushan's other tabs, apps or drafts. In VoiceStudio, if the script box already holds text that
   isn't yours, copy it first and put it back exactly when you finish.
 - If the Mac, VoiceStudio or the built-in browser can't be reached, stop cleanly: set the video back to
-  `scripted`, add a pipeline log line, republish the page, push, end.
+  `scripted`, add a pipeline log line, push, end.
 
 ## 0. Setup (fresh session)
 
@@ -65,7 +67,7 @@ with the attribution lines your session gives you.
 
 ## 1. Pick and claim (script run)
 
-- Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
+- Read `runs.json`. If `config.running` is false: log "paused", stop.
 - Update statuses first: any `scheduled` video (or Short) whose `publish_at` is in the past → `live`.
 - Shorts packaging matters as much as the long video: the Short's `caption_hook` and `SHORTS.title` must make a
   student stop scrolling in the first second (a mistake they make, a shortcut, "don't do this"). The Short gives
@@ -79,15 +81,15 @@ with the attribution lines your session gives you.
 
 ## 1b. Pick and claim (production run)
 
-- Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
+- Read `runs.json`. If `config.running` is false: log "paused", stop.
 - Take the `scripted` video with the lowest `order`; set it `narrating`, commit and push (the lock). Do steps
   4–8 and 10a for it, then the next, up to `videos_per_run`. If none are `scripted`, log "no scripts ready", stop.
 
 ## 1c. Pick and claim (upload run)
 
-- Read `runs.json`. If `config.running` is false: log "paused", republish page, stop.
+- Read `runs.json`. If `config.running` is false: log "paused", stop.
 - Take every `rendered` video (lowest `order` first, at most `videos_per_day`). If none, log "nothing to
-  upload", republish page, stop. Set them all `uploading`, commit and push (the lock).
+  upload", stop. Set them all `uploading`, commit and push (the lock).
 - Give each one a publish time: the next `publish_slots` time today that is at least 20 minutes after the
   moment you reach its upload (later slots fill in order; if today's slots are used up or past, use tomorrow's).
   Its Short goes 5 minutes after it. Write the time into the video's notes as you go so a retry reuses it.
@@ -246,7 +248,7 @@ Finish: `setViewportSize(null)`, close your tab.
 
 **10a (production run, after step 8):** queue.json: the video → `status: "rendered"`, `upload_sha: "<SHA from
 step 8>"`. Commit `specs/<ID>.py`, `work/<ID>/check.py`, `work/<ID>/{youtube.json,short0.json,captions.srt,timeline.json,beats.json}`.
-runs.json `log`: "Made '<Title>' (+ Short): ready for today's upload". Then the page and push below.
+runs.json `log`: "Made '<Title>' (+ Short): ready for today's upload". Then push below (no page).
 
 **10b (upload run, after step 9 for each video):**
 - queue.json: the video → `status: "scheduled"`, `yt_id`, `yt_title`, `publish_at` (ISO with +10:00, the scheduled time);
@@ -254,14 +256,12 @@ runs.json `log`: "Made '<Title>' (+ Short): ready for today's upload". Then the 
   (`scheduled` becomes `live` by itself: step 1 of every run moves past `publish_at` to `live`.) Commit and push
   after each video so a failure later in the run doesn't lose it.
 - runs.json `log`: append `{at, text}` like "Scheduled 'Title' for 5:30pm (+ Short 5:35pm)". Keep the last 60.
-- `python3 tools/page.py`, then publish `status/page.html` as `index.html` to the project page artifact
-  (`publish_files`, slug above, mode patch; get base_version with `get_artifact` first).
 - Push the `pipeline` branch. Delete nothing on `upload/<ID>` yet (Instagram still needs short0.mp4).
 
 ## Failure handling
 
 Any step fails twice → set the video `failed` with a one-line `notes`, add an attention item in runs.json
-saying what Yushan needs to do (if anything), log it, republish the page, push. Never leave a video stuck in
+saying what Yushan needs to do (if anything), log it, push. Never leave a video stuck in
 `scripting` for > 3 hours (check the git log) goes back to `queued`; `narrating`/`rendering` for > 3 hours goes
 back to `scripted`; `uploading` for > 3 hours goes back to `rendered` (check YouTube Studio first: if it was
 already scheduled there, record it instead of uploading it twice).
