@@ -653,13 +653,26 @@
     }
    ],
    "order": 72,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "TZVzIYNNK2s",
+   "publish_at": "2026-12-14T01:15:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "No real roots? Solve it anyway with i #shorts",
+     "status": "live",
+     "yt_id": "z6wUWCuZLJk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/260322a34b56d3aca926e820159fb37909f8b37c/short0.mp4",
+     "ig_caption_file": "work/SCX01/short0.json"
+    }
+   ],
    "notes": "Spec written 2026-12-06; sympy check + fresh review passed",
    "claimed_at": null,
-   "upload_sha": "260322a34b56d3aca926e820159fb37909f8b37c"
+   "upload_sha": "260322a34b56d3aca926e820159fb37909f8b37c",
+   "yt_title": "Complex Numbers: How to Divide and Solve (4 Examples)"
   },
   {
    "id": "FUN02",
