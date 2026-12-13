@@ -265,9 +265,9 @@
     }
    ],
    "order": 67,
-   "status": "scheduled",
+   "status": "live",
    "yt_id": "pfVnBaZckuE",
-   "publish_at": "2026-12-14T17:30:00+10:00",
+   "publish_at": "2026-12-13T22:40:00+10:00",
    "shorts": [
     {
      "n": 0,
@@ -282,7 +282,7 @@
      "ig_caption_file": "work/FIN01/short0.json"
     }
    ],
-   "notes": "Scheduled 2026-12-13 by upload run (24h time field in Studio)",
+   "notes": "Published immediately 2026-12-13 at Yushan's request (was scheduled 14 Dec). Short still scheduled; related-video link pending.",
    "upload_sha": "b66f450fe171bb61d48729c37bd6acd638059904",
    "yt_title": "Wages & Overtime: Don't Lose $124 Adding the Hours"
   },
@@ -323,9 +323,9 @@
     }
    ],
    "order": 68,
-   "status": "scheduled",
+   "status": "live",
    "yt_id": "FLlM2Ow3_Rs",
-   "publish_at": "2026-12-14T18:30:00+10:00",
+   "publish_at": "2026-12-13T22:40:00+10:00",
    "shorts": [
     {
      "n": 0,
@@ -340,7 +340,7 @@
      "ig_caption_file": "work/ALG01/short0.json"
     }
    ],
-   "notes": "Scheduled 2026-12-13 by upload run (24h time field in Studio)",
+   "notes": "Published immediately 2026-12-13 at Yushan's request (was scheduled 14 Dec). Short still scheduled; related-video link pending.",
    "upload_sha": "75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e",
    "yt_title": "Rearranging Formulas: The 1 Rule for Changing the Subject"
   },
