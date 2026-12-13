@@ -574,13 +574,26 @@
     }
    ],
    "order": 71,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "YVzBYppswOY",
+   "publish_at": "2026-12-14T01:00:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Prove n\u00b2 even means n even, the easy way #shorts",
+     "status": "live",
+     "yt_id": "ImyKGfsTg2Y",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/641edbc395aa5cfd555d89587ce448bdea27048b/short0.mp4",
+     "ig_caption_file": "work/SPR01/short0.json"
+    }
+   ],
    "notes": "Spec written 2026-12-06; sympy check + fresh review passed",
    "claimed_at": null,
-   "upload_sha": "641edbc395aa5cfd555d89587ce448bdea27048b"
+   "upload_sha": "641edbc395aa5cfd555d89587ce448bdea27048b",
+   "yt_title": "Proof Techniques: \u221a2 Irrational and Infinitely Many Primes"
   },
   {
    "id": "SCX01",
