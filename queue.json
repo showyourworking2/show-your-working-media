@@ -265,11 +265,11 @@
     }
    ],
    "order": 67,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Rendered 2026-12-13; Short 92.6s",
+   "notes": "Upload run 2026-12-13 ~22:05; WHEN 2026-12-14T17:30+10:00 (Short 17:35)",
    "upload_sha": "b66f450fe171bb61d48729c37bd6acd638059904"
   },
   {
@@ -309,11 +309,11 @@
     }
    ],
    "order": 68,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "Rendered 2026-12-13; Short 81s",
+   "notes": "Upload run 2026-12-13 ~22:05; WHEN 2026-12-14T18:30+10:00 (Short 18:35)",
    "upload_sha": "75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e"
   },
   {
