@@ -149,9 +149,9 @@
   },
   {
    "at": "2026-12-13T23:30:00+10:00",
-   "text": "Published now at Yushan's request: 'Index Laws: Negative & Fractional Indices' (https://youtu.be/CUqxG7STXE0) and 'Types of Data: Categorical vs Numerical in 1 Quick Test' (https://youtu.be/ooITdwkfKn8), each with a Short. A stray duplicate empty playlist 'QCE Maths Methods Unit 2 — Calculus & further functions' was created by studio.js longA."
+   "text": "Published now at Yushan's request: 'Index Laws: Negative & Fractional Indices' (https://youtu.be/CUqxG7STXE0) and 'Types of Data: Categorical vs Numerical in 1 Quick Test' (https://youtu.be/ooITdwkfKn8), each with a Short. A stray duplicate empty playlist 'QCE Maths Methods Unit 2 \u2014 Calculus & further functions' was created by studio.js longA."
   },
-  "Published 'Proof Techniques: √2 Irrational and Infinitely Many Primes' (+ Short) now",
+  "Published 'Proof Techniques: \u221a2 Irrational and Infinitely Many Primes' (+ Short) now",
   "Published 'Complex Numbers: How to Divide and Solve (4 Examples)' (+ Short) now",
   "Scripted 4 (sympy + fresh review passed): Surds, Quadratic equations, Graphing parabolas, Binomial theorem",
   "Scripted 2 (sympy + fresh review passed): Cubic and quartic graphs, Solving cubic and quartic equations",
@@ -162,6 +162,7 @@
   {
    "at": "2026-12-14T12:25+10:00",
    "text": "Reel posted: Find k without solving the quadratic"
-  }
+  },
+  "2026-12-14 12:40 Brisbane: FUN02, FUN03, FUN05, FUN11 narrated, rendered and published public (+ Shorts). studio.js playlist picker now searches before ticking."
  ]
 }
