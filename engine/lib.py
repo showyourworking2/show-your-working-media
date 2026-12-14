@@ -54,3 +54,79 @@ def table(rows, head=True):
         out.append("<tr>" + "".join(f"<{tag}>{c}</{tag}>" for c in r) + "</tr>")
     out.append("</table>")
     return "".join(out)
+
+def sector(gid, w, h, theta, r_lab="r", th_lab="θ", arc_lab="", arc="blue", chord=False, cx=None, cy=None, R=None):
+    """Circle sector figure (angle theta in radians, measured anticlockwise from the right-hand radius).
+    Faint full circle, two radii, the arc in colour `arc`, optional chord (for a segment), labels."""
+    import math
+    R = R or min(w, h) * 0.36
+    cx = cx if cx is not None else w / 2
+    cy = cy if cy is not None else h / 2 + (R * 0.35 if theta <= math.pi else 0)
+    P = lambda t, r=R: (cx + r * math.cos(t), cy - r * math.sin(t))
+    x2, y2 = P(theta)
+    big = 1 if theta > math.pi else 0
+    out = [f'<svg id="{gid}" class="graph" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="18" class="gbox"/>',
+           f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" class="axis" fill="none" stroke-dasharray="10 10"/>',
+           f'<path d="M{cx:.1f},{cy:.1f} L{cx+R:.1f},{cy:.1f}" class="curve ink draw" pathLength="1"/>',
+           f'<path d="M{cx:.1f},{cy:.1f} L{x2:.1f},{y2:.1f}" class="curve ink draw" pathLength="1"/>',
+           f'<path d="M{cx+R:.1f},{cy:.1f} A{R:.1f},{R:.1f} 0 {big} 0 {x2:.1f},{y2:.1f}" class="curve {arc} draw" pathLength="1"/>']
+    if chord:
+        out.append(f'<path d="M{cx+R:.1f},{cy:.1f} L{x2:.1f},{y2:.1f}" class="curve maroon draw" pathLength="1"/>')
+    rr = R * 0.24
+    out.append(f'<path d="M{cx+rr:.1f},{cy:.1f} A{rr:.1f},{rr:.1f} 0 {big} 0 {P(theta, rr)[0]:.1f},{P(theta, rr)[1]:.1f}" class="curve ink draw" pathLength="1" style="stroke-width:4"/>')
+    lx, ly = P(theta / 2, rr + 34)
+    out.append(f'<text x="{lx:.1f}" y="{ly+9:.1f}" class="glab pop" text-anchor="middle">{th_lab}</text>')
+    out.append(f'<text x="{cx+R/2:.1f}" y="{cy+38:.1f}" class="glab pop" text-anchor="middle">{r_lab}</text>')
+    if arc_lab:
+        ax, ay = P(theta / 2, R + 40)
+        out.append(f'<text x="{ax:.1f}" y="{ay+9:.1f}" class="glab pop" text-anchor="middle">{arc_lab}</text>')
+    out.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="8" class="pt pop"/>')
+    out.append("</svg>")
+    return "".join(out)
+
+def unit_circle(gid, w, h, theta=None, pt_lab="", th_lab="θ", proj=True, quads=False, ref=False):
+    """Unit circle on axes. theta (radians): radius to the point (cos θ, sin θ), angle arc, optional
+    projections to the axes, optional ASTC letters in the quadrants, optional reference-angle arc (maroon)."""
+    import math
+    R = min(w, h) * 0.36
+    cx, cy = w / 2, h / 2
+    P = lambda t, r=R: (cx + r * math.cos(t), cy - r * math.sin(t))
+    out = [f'<svg id="{gid}" class="graph" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="18" class="gbox"/>',
+           f'<line x1="{cx-R-40:.1f}" y1="{cy:.1f}" x2="{cx+R+40:.1f}" y2="{cy:.1f}" class="axis"/>',
+           f'<line x1="{cx:.1f}" y1="{cy+R+40:.1f}" x2="{cx:.1f}" y2="{cy-R-40:.1f}" class="axis"/>',
+           f'<text x="{cx+R+36:.1f}" y="{cy-12:.1f}" class="glab" text-anchor="end">x</text>',
+           f'<text x="{cx+12:.1f}" y="{cy-R-18:.1f}" class="glab">y</text>',
+           f'<text x="{cx+R+6:.1f}" y="{cy+30:.1f}" class="glab">1</text>',
+           f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" class="curve ink draw" pathLength="1"/>']
+    if quads:
+        d = R * 0.55
+        for (sx, sy, s) in ((1, -1, "A"), (-1, -1, "S"), (-1, 1, "T"), (1, 1, "C")):
+            out.append(f'<text x="{cx+sx*d:.1f}" y="{cy+sy*d+14:.1f}" class="glab pop" text-anchor="middle" style="font-size:44px;font-weight:700">{s}</text>')
+    if theta is not None:
+        x2, y2 = P(theta)
+        rr = R * 0.2
+        big = 1 if (theta % (2 * math.pi)) > math.pi else 0
+        ax, ay = P(theta, rr)
+        out.append(f'<path d="M{cx+rr:.1f},{cy:.1f} A{rr:.1f},{rr:.1f} 0 {big} 0 {ax:.1f},{ay:.1f}" class="curve ink draw" pathLength="1" style="stroke-width:4"/>')
+        out.append(f'<path d="M{cx:.1f},{cy:.1f} L{x2:.1f},{y2:.1f}" class="curve blue draw" pathLength="1"/>')
+        if proj:
+            out.append(f'<path d="M{x2:.1f},{y2:.1f} L{x2:.1f},{cy:.1f}" class="curve maroon draw" pathLength="1" style="stroke-width:4"/>')
+        if ref:
+            # reference angle: between the radius and the nearest part of the x axis
+            tm = theta % (2 * math.pi)
+            base = min((0, math.pi, 2 * math.pi), key=lambda b: abs(tm - b))
+            r3 = R * 0.34
+            a0, a1 = sorted((base, tm))
+            p0, p1 = P(a0, r3), P(a1, r3)
+            out.append(f'<path d="M{p0[0]:.1f},{p0[1]:.1f} A{r3:.1f},{r3:.1f} 0 0 0 {p1[0]:.1f},{p1[1]:.1f}" class="curve maroon draw" pathLength="1" style="stroke-width:5"/>')
+        lx, ly = P(theta / 2 if theta <= math.pi else theta / 2, rr + 30)
+        out.append(f'<text x="{lx:.1f}" y="{ly+9:.1f}" class="glab pop" text-anchor="middle">{th_lab}</text>')
+        out.append(f'<circle cx="{x2:.1f}" cy="{y2:.1f}" r="11" class="pt pop"/>')
+        if pt_lab:
+            tx = x2 + (16 if math.cos(theta) >= 0 else -16)
+            ty = y2 + (-16 if math.sin(theta) >= 0 else 40)
+            out.append(f'<text x="{tx:.1f}" y="{ty:.1f}" class="glab pop" text-anchor="{"start" if math.cos(theta) >= 0 else "end"}">{pt_lab}</text>')
+    out.append("</svg>")
+    return "".join(out)

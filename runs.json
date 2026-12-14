@@ -167,6 +167,10 @@
   {
    "at": "2026-12-14T13:33+10:00",
    "text": "Production run stopped: VoiceStudio is being controlled by another session (FUN06/07/14/13 run); FUN08, FUN10 left scripted for the next run"
+  },
+  {
+   "at": "2026-12-14T14:20:00+10:00",
+   "text": "Scripted 4 (maths checked + fresh review): 'Radians, arc length and sector area', 'The unit circle and exact values', 'Graphing sin, cos and tan', 'Trig identities and symmetry properties'"
   }
  ]
 }
