@@ -1,0 +1,451 @@
+1
+00:00:00,750 --> 00:00:02,428
+Here's an exam question.
+
+2
+00:00:02,428 --> 00:00:08,301
+Find the coefficient of x cubed in the expansion of two x plus one, all to the power
+
+3
+00:00:08,301 --> 00:00:08,860
+of five.
+
+4
+00:00:10,300 --> 00:00:13,008
+You could multiply out five brackets.
+
+5
+00:00:13,008 --> 00:00:15,570
+That's slow, and one slip ruins it.
+
+6
+00:00:17,090 --> 00:00:20,780
+There's a formula that picks out any single term in one line.
+
+7
+00:00:20,780 --> 00:00:25,560
+It's called the binomial theorem, and by the end of this video you'll use it in
+
+8
+00:00:25,560 --> 00:00:26,830
+about thirty seconds.
+
+9
+00:00:28,250 --> 00:00:30,219
+Start with combinations.
+
+10
+00:00:30,219 --> 00:00:37,109
+n C r, said n choose r, is the number of ways to choose r things from n things, when
+
+11
+00:00:37,109 --> 00:00:39,160
+the order doesn't matter.
+
+12
+00:00:40,600 --> 00:00:46,041
+Say you're picking two people from four: A, B, C and D.
+
+13
+00:00:46,041 --> 00:00:50,592
+The pairs are A B, A C, A D, B C, B D and C D.
+
+14
+00:00:50,592 --> 00:00:51,680
+That's six.
+
+15
+00:00:53,150 --> 00:00:58,433
+The formula is n factorial, over r factorial times n minus r factorial.
+
+16
+00:00:58,433 --> 00:01:04,461
+Factorial means multiply down to one, so four factorial is four times three times
+
+17
+00:01:04,461 --> 00:01:07,140
+two times one, which is twenty four.
+
+18
+00:01:08,530 --> 00:01:14,879
+So four choose two is four factorial, over two factorial times two factorial.
+
+19
+00:01:14,879 --> 00:01:19,250
+That's twenty four, over two times two, which is six.
+
+20
+00:01:19,250 --> 00:01:20,157
+It matches.
+
+21
+00:01:20,157 --> 00:01:23,290
+On a calculator, use the n C r button.
+
+22
+00:01:24,710 --> 00:01:26,359
+Now Pascal's triangle.
+
+23
+00:01:26,359 --> 00:01:28,457
+Start with a one at the top.
+
+24
+00:01:28,457 --> 00:01:29,882
+Call that row zero.
+
+25
+00:01:29,882 --> 00:01:32,130
+Then put ones down both sides.
+
+26
+00:01:33,580 --> 00:01:37,836
+Every other number is the sum of the two numbers above it.
+
+27
+00:01:37,836 --> 00:01:39,304
+One plus one is two.
+
+28
+00:01:39,304 --> 00:01:40,919
+One plus two is three.
+
+29
+00:01:40,919 --> 00:01:42,680
+Three plus three is six.
+
+30
+00:01:44,130 --> 00:01:45,295
+Here's the link.
+
+31
+00:01:45,295 --> 00:01:51,340
+Row four, which is one, four, six, four, one, is four choose zero, four choose one,
+
+32
+00:01:51,340 --> 00:01:53,890
+all the way up to four choose four.
+
+33
+00:01:53,890 --> 00:01:56,730
+There's the six again: four choose two.
+
+34
+00:01:58,230 --> 00:02:01,847
+So Pascal's triangle is a table of n C r values.
+
+35
+00:02:01,847 --> 00:02:05,388
+The next row is one, five, ten, ten, five, one.
+
+36
+00:02:05,388 --> 00:02:11,190
+Row n gives you the coefficients when you expand something to the power of n.
+
+37
+00:02:12,610 --> 00:02:14,712
+Now the binomial theorem.
+
+38
+00:02:14,712 --> 00:02:17,150
+Expand x plus two, all cubed.
+
+39
+00:02:18,650 --> 00:02:19,454
+Three rules.
+
+40
+00:02:19,454 --> 00:02:24,951
+The coefficients come from row three of Pascal's triangle: one, three, three, one.
+
+41
+00:02:24,951 --> 00:02:30,448
+The powers of the first term go down from three, and the powers of the second term
+
+42
+00:02:30,448 --> 00:02:31,520
+go up from zero.
+
+43
+00:02:32,990 --> 00:02:40,139
+So it's x cubed, plus three x squared times two, plus three x times two squared,
+
+44
+00:02:40,139 --> 00:02:41,480
+plus two cubed.
+
+45
+00:02:42,920 --> 00:02:43,668
+Tidy up.
+
+46
+00:02:43,668 --> 00:02:48,810
+x cubed, plus six x squared, plus twelve x, plus eight.
+
+47
+00:02:50,290 --> 00:02:56,783
+In general, the term with b to the power k is n choose k, times a to the power n
+
+48
+00:02:56,783 --> 00:02:59,380
+minus k, times b to the power k.
+
+49
+00:03:00,800 --> 00:03:01,748
+Example two.
+
+50
+00:03:01,748 --> 00:03:05,620
+Expand two x minus one, all to the power of four.
+
+51
+00:03:07,110 --> 00:03:13,690
+Treat the first term as two x, in brackets, and the second term as negative one,
+
+52
+00:03:13,690 --> 00:03:14,842
+sign included.
+
+53
+00:03:14,842 --> 00:03:19,530
+The coefficients are row four: one, four, six, four, one.
+
+54
+00:03:20,970 --> 00:03:24,765
+Two x, to the fourth, is sixteen x to the fourth.
+
+55
+00:03:24,765 --> 00:03:30,805
+Then four, times two x all cubed, times negative one, is negative thirty two x
+
+56
+00:03:30,805 --> 00:03:31,270
+cubed.
+
+57
+00:03:32,710 --> 00:03:38,224
+Then six, times two x all squared, times negative one squared, is twenty four x
+
+58
+00:03:38,224 --> 00:03:38,782
+squared.
+
+59
+00:03:38,782 --> 00:03:43,668
+Then four, times two x, times negative one cubed, is negative eight x.
+
+60
+00:03:43,668 --> 00:03:46,320
+And negative one to the fourth is one.
+
+61
+00:03:47,810 --> 00:03:53,360
+So the answer is sixteen x to the fourth, minus thirty two x cubed, plus twenty four
+
+62
+00:03:53,360 --> 00:03:55,672
+x squared, minus eight x, plus one.
+
+63
+00:03:55,672 --> 00:03:58,910
+The signs alternate, because of the negative one.
+
+64
+00:04:00,285 --> 00:04:01,837
+Now back to the hook.
+
+65
+00:04:01,837 --> 00:04:07,085
+The coefficient of x cubed in two x plus one, all to the power of five.
+
+66
+00:04:08,485 --> 00:04:11,883
+Here a is two x, b is one, and n is five.
+
+67
+00:04:11,883 --> 00:04:18,762
+The general term is five choose k, times two x to the power five minus k, times one
+
+68
+00:04:18,762 --> 00:04:20,005
+to the power k.
+
+69
+00:04:21,545 --> 00:04:27,095
+We want x cubed, so five minus k equals three, which means k equals two.
+
+70
+00:04:28,545 --> 00:04:34,957
+So the term is five choose two, times two x, all cubed, times one squared.
+
+71
+00:04:34,957 --> 00:04:40,415
+Five choose two is ten, and two x, all cubed, is eight x cubed.
+
+72
+00:04:41,865 --> 00:04:44,066
+Ten times eight is eighty.
+
+73
+00:04:44,066 --> 00:04:46,268
+The coefficient is eighty.
+
+74
+00:04:46,268 --> 00:04:48,215
+One line, no expanding.
+
+75
+00:04:49,635 --> 00:04:51,845
+Now, the mistakes that cost marks.
+
+76
+00:04:53,295 --> 00:04:54,475
+Mistake one.
+
+77
+00:04:54,475 --> 00:04:58,505
+Writing two x, all cubed, as two x cubed.
+
+78
+00:05:00,075 --> 00:05:04,321
+The power applies to the whole bracket, including the two.
+
+79
+00:05:04,321 --> 00:05:09,372
+Two x, all cubed, is two cubed times x cubed, which is eight x cubed.
+
+80
+00:05:09,372 --> 00:05:11,715
+Keep the brackets on every term.
+
+81
+00:05:13,115 --> 00:05:13,968
+Mistake two.
+
+82
+00:05:13,968 --> 00:05:19,015
+Expanding two x minus one, to the fourth, and making every sign a plus.
+
+83
+00:05:20,475 --> 00:05:23,791
+The second term is negative one, not one.
+
+84
+00:05:23,791 --> 00:05:28,968
+Odd powers of negative one are negative, so the signs alternate.
+
+85
+00:05:28,968 --> 00:05:31,475
+Plus, minus, plus, minus, plus.
+
+86
+00:05:32,895 --> 00:05:35,785
+Here's an exam style question to finish.
+
+87
+00:05:35,785 --> 00:05:41,710
+Find the term independent of x in the expansion of x squared, plus two over x, all
+
+88
+00:05:41,710 --> 00:05:43,155
+to the power of six.
+
+89
+00:05:44,605 --> 00:05:46,995
+Pause the video and have a go first.
+
+90
+00:05:48,425 --> 00:05:49,421
+Welcome back.
+
+91
+00:05:49,421 --> 00:05:52,563
+Independent of x means the constant term.
+
+92
+00:05:52,563 --> 00:05:54,325
+The power of x is zero.
+
+93
+00:05:55,825 --> 00:06:01,915
+The general term is six choose k, times x squared to the power six minus k, times
+
+94
+00:06:01,915 --> 00:06:03,945
+two over x, to the power k.
+
+95
+00:06:05,245 --> 00:06:07,172
+Collect the powers of x.
+
+96
+00:06:07,172 --> 00:06:12,633
+x squared, to the power six minus k, is x to the twelve minus two k.
+
+97
+00:06:12,633 --> 00:06:18,655
+And two over x, to the power k, is two to the k, times x to the negative k.
+
+98
+00:06:20,145 --> 00:06:23,392
+So the power of x is twelve minus three k.
+
+99
+00:06:23,392 --> 00:06:26,175
+Set that to zero, and k equals four.
+
+100
+00:06:27,695 --> 00:06:31,633
+The term is six choose four, times two to the fourth.
+
+101
+00:06:31,633 --> 00:06:36,165
+Six choose four is fifteen, and two to the fourth is sixteen.
+
+102
+00:06:37,635 --> 00:06:40,843
+Fifteen times sixteen is two hundred and forty.
+
+103
+00:06:40,843 --> 00:06:44,325
+The term independent of x is two hundred and forty.
+
+104
+00:06:45,745 --> 00:06:48,702
+So, the binomial theorem in one line.
+
+105
+00:06:48,702 --> 00:06:55,254
+The term with b to the power k is n choose k, times a to the n minus k, times b to
+
+106
+00:06:55,254 --> 00:06:55,733
+the k.
+
+107
+00:06:55,733 --> 00:07:02,285
+Get the coefficients from Pascal's triangle or the n C r button, and keep the sign
+
+108
+00:07:02,285 --> 00:07:02,685
+of b.
+
+109
+00:07:04,155 --> 00:07:09,139
+Next up is polynomials and their graphs, where you'll use expansions like these on
+
+110
+00:07:09,139 --> 00:07:10,355
+cubics and quartics.
+
+111
+00:07:11,835 --> 00:07:16,211
+And if you want more practice questions like these, the Show Your Working study
+
+112
+00:07:16,211 --> 00:07:18,316
+guide for your course is linked below.
+
+113
+00:07:18,316 --> 00:07:19,645
+See you in the next one.

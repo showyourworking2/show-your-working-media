@@ -78,9 +78,9 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. A 
 SCENES.append(dict(padtop=150, beats=["So, parabolas in one line each. Turning point form gives the turning point. Factored form gives the x intercepts. General form gives the y intercept, and the axis is x equals negative b over two a.", "Next up is the binomial theorem, where you'll expand brackets like these to any power, fast.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('Three forms') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">a(x − h)² + k</span><span class="sm">turning point (h, k)</span></div>', "Turning point form", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">a(x − p)(x − q)</span><span class="sm">x intercepts p and q</span></div>', "Factored form", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">ax² + bx + c</span><span class="sm">y intercept c · axis x = −b ÷ (2a)</span></div>', "General form", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">a(x − h)² + k</span><span class="sm">turning point (h, k)</span></div>', "Turning point form", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">a(x − p)(x − q)</span><span class="sm">x intercepts p and q</span></div>', "Factored form", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr" style="width:420px;white-space:nowrap">ax² + bx + c</span><span class="sm">y intercept c · axis x = −b ÷ (2a)</span></div>', "General form", ""),
   (1, "stamp", '<div class="tag gap">Next up: The binomial theorem →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

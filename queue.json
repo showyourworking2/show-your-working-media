@@ -856,12 +856,26 @@
     }
    ],
    "order": 75,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "NztC38eSuu4",
+   "publish_at": "2026-12-14T12:28:59+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Find this parabola's equation #shorts",
+     "status": "live",
+     "yt_id": "nl0H-MTWBWo",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/0ed11b9fb2943779a0075b3b4d7490e7249a5256/short0.mp4",
+     "ig_caption_file": "work/FUN05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-14T01:31:09Z"
+   "claimed_at": "2026-12-14T01:31:09Z",
+   "yt_title": "Graphing Parabolas: 3 Forms, Then Find the Equation",
+   "upload_sha": "0ed11b9fb2943779a0075b3b4d7490e7249a5256"
   },
   {
    "id": "FUN11",
@@ -914,12 +928,26 @@
     }
    ],
    "order": 76,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "DSOHAdbY06k",
+   "publish_at": "2026-12-14T12:28:59+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Find one term without expanding #shorts",
+     "status": "uploading",
+     "yt_id": null,
+     "related": null,
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/2bc92074efa001316c840a9385cefcb9be019b48/short0.mp4",
+     "ig_caption_file": "work/FUN11/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-14T01:31:09Z"
+   "claimed_at": "2026-12-14T01:31:09Z",
+   "yt_title": "Binomial Theorem: Find Any Term in 30 Seconds",
+   "upload_sha": "2bc92074efa001316c840a9385cefcb9be019b48"
   },
   {
    "id": "FUN08",

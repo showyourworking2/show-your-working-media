@@ -1,0 +1,40 @@
+{
+ "title": "Graphing Parabolas: 3 Forms, Then Find the Equation",
+ "description": "How to graph a parabola from turning point form, factored form and general form: intercepts, axis of symmetry and turning point. Then how to find the equation of a parabola from its graph.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:28 Three forms of a parabola\n1:22 Example 1: turning point form\n2:16 Example 2: factored form\n3:13 Example 3: general form\n4:01 Back to the hook: equation from a graph\n4:58 Common mistakes that cost marks\n5:50 Exam-style question\n7:10 Summary\n\nWhat's covered\n• Turning point form, factored form and general form, and what each one tells you\n• Finding intercepts, the axis of symmetry and the turning point\n• Sketching a parabola from each form\n• Finding the equation of a parabola from its graph\n• The sign and missing-a mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know factorising quadratics and solving quadratic equations.\n\nShow your working.\n\n#maths #parabolas #quadratics",
+ "tags": [
+  "graphing parabolas",
+  "sketching parabolas",
+  "turning point form",
+  "parabola equation from graph",
+  "axis of symmetry",
+  "x intercepts",
+  "quadratic graphs",
+  "how to graph a parabola",
+  "factored form",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:23 Sketch y = (x − 2)² − 9.",
+  "2:16 Sketch y = −(x − 1)(x − 5).",
+  "3:13 Sketch y = 2x² − 8x + 6.",
+  "4:01 Find the equation of the parabola with x intercepts −1 and 3 and y intercept −6.",
+  "5:50 A parabola has turning point (2, 5) and passes through (0, 1). Find its equation and exact x intercepts."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}
