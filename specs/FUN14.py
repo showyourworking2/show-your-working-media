@@ -51,9 +51,9 @@ SCENES.append(dict(padtop=70, beats=["Now, a full circle isn't a function. A ver
   label="Semicircles", layout="cards", els=[
   (0, "up",  '<div class="mid">Semicircles are functions</div>', None, ""),
   (0, "card", '<div class="card"><div class="eq mr">x² + y² = 9</div>' + graph("g3", 470, 330, (-5, 5), (-3.29, 3.29), circ(0, 0, 3, "maroon")) + '<div class="pen sm2 mr">not a function</div></div>', None, ""),
-  (1, "up",  '<div class="sm">y = ± √(9 − x²)</div>', "plus or minus", ""),
   (2, "card", '<div class="card"><div class="eq">y = √(9 − x²)</div>' + graph("g4", 470, 330, (-5, 5), (-3.29, 3.29), [circ(0, 0, 3, "ink")[0]]) + '<div class="pen sm2">domain [−3, 3] · range [0, 3]</div></div>', None, ""),
-  (3, "card", '<div class="card"><div class="eq pn">y = −√(9 − x²)</div>' + graph("g5", 470, 330, (-5, 5), (-3.29, 3.29), [circ(0, 0, 3, "blue")[1]]) + '<div class="pen sm2">domain [−3, 3] · range [−3, 0]</div></div>', None, ""),]))
+  (3, "card", '<div class="card"><div class="eq pn">y = −√(9 − x²)</div>' + graph("g5", 470, 330, (-5, 5), (-3.29, 3.29), [circ(0, 0, 3, "blue")[1]]) + '<div class="pen sm2">domain [−3, 3] · range [−3, 0]</div></div>', None, ""),
+  (1, "up",  '<div class="sm">y = ± √(9 − x²)</div>', "plus or minus", ""),]))
 SCENES.append(dict(padtop=60, beats=["Let's try a shifted one. y equals the square root of nine minus x minus one, all squared, plus two.", "The square root part is the top half of a circle with radius three, centred at x equals one. Then the plus two lifts it up two. So the centre is one, two.", "For the domain, the circle runs three either side of the centre. One minus three is negative two, and one plus three is four. So x goes from negative two to four.", "For the range, it's the top half, so it starts at the centre's height, two, and goes up by the radius, three. So y goes from two to five."],
   label="Example 3: a shifted semicircle", right=graph("g6", 560, 520, (-4, 6), (-1.1, 8.1), [circ(1, 2, 3, "blue")[0]], points=[(1, 2), (-2, 2), (4, 2), (1, 5)]), right_beat=1, right_at="So the centre", els=[
   (0, "up",  '<div class="mono">Example 3 · a shifted semicircle</div>', None, ""),
