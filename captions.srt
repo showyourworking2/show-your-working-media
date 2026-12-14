@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:02,861
+Here's a classic exam question.
+
+2
+00:00:02,861 --> 00:00:07,490
+Write four, over three minus root five, with a rational denominator.
+
+3
+00:00:08,960 --> 00:00:13,075
+A lot of students try multiplying top and bottom by root five.
+
+4
+00:00:13,075 --> 00:00:14,800
+It doesn't clear the surd.
+
+5
+00:00:16,280 --> 00:00:18,989
+There's one trick that clears it every time.
+
+6
+00:00:18,989 --> 00:00:24,100
+It's called the conjugate, and by the end of this video it'll take you three lines.
+
+7
+00:00:25,520 --> 00:00:27,069
+First, what is a surd?
+
+8
+00:00:27,069 --> 00:00:31,999
+It's a root that isn't a rational number, like root two or root seven.
+
+9
+00:00:31,999 --> 00:00:35,380
+Root nine isn't a surd, because it's just three.
+
+10
+00:00:36,860 --> 00:00:39,475
+Two rules do almost all the work.
+
+11
+00:00:39,475 --> 00:00:42,328
+Root a times root b equals root a b.
+
+12
+00:00:42,328 --> 00:00:46,370
+And root a over root b equals the root of a over b.
+
+13
+00:00:47,890 --> 00:00:53,496
+To simplify a surd, look for the biggest perfect square that divides into the
+
+14
+00:00:53,496 --> 00:00:54,006
+number.
+
+15
+00:00:54,006 --> 00:00:59,830
+The perfect squares are four, nine, sixteen, twenty five, thirty six, and so on.
+
+16
+00:01:01,260 --> 00:01:02,768
+Take root seventy two.
+
+17
+00:01:02,768 --> 00:01:08,389
+Thirty six goes into seventy two, so it's root thirty six times root two, which is
+
+18
+00:01:08,389 --> 00:01:09,280
+six root two.
+
+19
+00:01:10,700 --> 00:01:11,641
+Example one.
+
+20
+00:01:11,641 --> 00:01:16,190
+Simplify root fifty, plus root eighteen, minus root eight.
+
+21
+00:01:17,650 --> 00:01:23,594
+You can only add or subtract like surds, the same way you can only add like terms in
+
+22
+00:01:23,594 --> 00:01:24,160
+algebra.
+
+23
+00:01:24,160 --> 00:01:26,070
+So simplify each one first.
+
+24
+00:01:27,530 --> 00:01:32,523
+Root fifty is root twenty five times root two, which is five root two.
+
+25
+00:01:32,523 --> 00:01:37,302
+Root eighteen is root nine times root two, which is three root two.
+
+26
+00:01:37,302 --> 00:01:42,010
+And root eight is root four times root two, which is two root two.
+
+27
+00:01:43,520 --> 00:01:46,915
+Now they're all root twos, so collect them.
+
+28
+00:01:46,915 --> 00:01:49,758
+Five, plus three, minus two, is six.
+
+29
+00:01:49,758 --> 00:01:51,890
+The answer is six root two.
+
+30
+00:01:53,310 --> 00:01:54,326
+Example two.
+
+31
+00:01:54,326 --> 00:02:00,510
+Expand and simplify two root three plus one, times root three minus four.
+
+32
+00:02:01,970 --> 00:02:04,290
+Expand it just like two binomials.
+
+33
+00:02:04,290 --> 00:02:08,589
+Every term in the first bracket times every term in the second.
+
+34
+00:02:08,589 --> 00:02:12,410
+And remember, root three times root three is just three.
+
+35
+00:02:13,800 --> 00:02:18,139
+Two root three times root three is two times three, which is six.
+
+36
+00:02:18,139 --> 00:02:22,410
+Two root three times negative four is negative eight root three.
+
+37
+00:02:22,410 --> 00:02:24,746
+One times root three is root three.
+
+38
+00:02:24,746 --> 00:02:27,750
+And one times negative four is negative four.
+
+39
+00:02:29,110 --> 00:02:30,013
+Now collect.
+
+40
+00:02:30,013 --> 00:02:36,034
+Six minus four is two, and negative eight root three plus root three is negative
+
+41
+00:02:36,034 --> 00:02:37,313
+seven root three.
+
+42
+00:02:37,313 --> 00:02:40,700
+So the answer is two, minus seven root three.
+
+43
+00:02:42,120 --> 00:02:43,220
+Now rationalising.
+
+44
+00:02:43,220 --> 00:02:47,132
+The convention is that we don't leave a surd in the denominator.
+
+45
+00:02:47,132 --> 00:02:51,350
+Rationalising means rewriting the fraction so the bottom is rational.
+
+46
+00:02:52,820 --> 00:02:58,486
+If the bottom is a single surd, like six over root three, multiply top and bottom by
+
+47
+00:02:58,486 --> 00:02:59,160
+that surd.
+
+48
+00:03:00,660 --> 00:03:04,334
+That gives six root three, over root three times root three.
+
+49
+00:03:04,334 --> 00:03:06,110
+And the bottom becomes three.
+
+50
+00:03:07,610 --> 00:03:08,724
+Then simplify.
+
+51
+00:03:08,724 --> 00:03:13,100
+Six over three is two, so the answer is two root three.
+
+52
+00:03:14,570 --> 00:03:15,958
+Here's the key idea.
+
+53
+00:03:15,958 --> 00:03:21,650
+Multiplying by root three over root three is just multiplying by one, so the value
+
+54
+00:03:21,650 --> 00:03:22,691
+doesn't change.
+
+55
+00:03:22,691 --> 00:03:24,010
+Only the look does.
+
+56
+00:03:25,361 --> 00:03:30,391
+But what if the bottom has two terms, like five over root seven plus root two?
+
+57
+00:03:31,831 --> 00:03:34,938
+Multiplying by root seven won't clear it.
+
+58
+00:03:34,938 --> 00:03:36,984
+Instead, use the conjugate.
+
+59
+00:03:36,984 --> 00:03:40,318
+Same two terms, opposite sign in the middle.
+
+60
+00:03:40,318 --> 00:03:45,698
+The conjugate of root seven plus root two is root seven minus root two.
+
+61
+00:03:45,698 --> 00:03:47,971
+Multiply top and bottom by it.
+
+62
+00:03:49,491 --> 00:03:50,771
+Why does that work?
+
+63
+00:03:50,771 --> 00:03:53,534
+Because of the difference of two squares.
+
+64
+00:03:53,534 --> 00:03:59,126
+a plus b, times a minus b, is a squared minus b squared, and squaring a square root
+
+65
+00:03:59,126 --> 00:04:00,271
+removes the root.
+
+66
+00:04:01,691 --> 00:04:06,102
+So the bottom becomes root seven squared, minus root two squared.
+
+67
+00:04:06,102 --> 00:04:08,681
+That's seven minus two, which is five.
+
+68
+00:04:10,141 --> 00:04:13,715
+The top is five times root seven minus root two.
+
+69
+00:04:13,715 --> 00:04:19,151
+Five over five cancels, and the answer is just root seven minus root two.
+
+70
+00:04:20,571 --> 00:04:23,563
+Now back to the question from the start.
+
+71
+00:04:23,563 --> 00:04:26,031
+Four, over three minus root five.
+
+72
+00:04:27,511 --> 00:04:32,158
+The conjugate of three minus root five is three plus root five.
+
+73
+00:04:32,158 --> 00:04:34,371
+Multiply top and bottom by it.
+
+74
+00:04:35,841 --> 00:04:39,627
+The bottom is three squared, minus root five squared.
+
+75
+00:04:39,627 --> 00:04:41,841
+Nine minus five, which is four.
+
+76
+00:04:43,341 --> 00:04:46,789
+The top is four times three plus root five.
+
+77
+00:04:46,789 --> 00:04:51,521
+So we have four, times three plus root five, all over four.
+
+78
+00:04:53,031 --> 00:04:57,163
+The fours cancel, and the answer is three plus root five.
+
+79
+00:04:57,163 --> 00:04:59,700
+Three lines, no surd on the bottom.
+
+80
+00:04:59,700 --> 00:05:05,281
+Quick check on a calculator: both come out to about five point two three six.
+
+81
+00:05:06,701 --> 00:05:08,931
+Now, the mistakes that cost marks.
+
+82
+00:05:10,331 --> 00:05:11,247
+Mistake one.
+
+83
+00:05:11,247 --> 00:05:13,612
+Splitting a root over addition.
+
+84
+00:05:13,612 --> 00:05:18,571
+The root of nine plus sixteen is not root nine plus root sixteen.
+
+85
+00:05:19,921 --> 00:05:20,545
+Check it.
+
+86
+00:05:20,545 --> 00:05:25,053
+The root of nine plus sixteen is root twenty five, which is five.
+
+87
+00:05:25,053 --> 00:05:29,700
+But root nine plus root sixteen is three plus four, which is seven.
+
+88
+00:05:29,700 --> 00:05:31,364
+The multiply rule works.
+
+89
+00:05:31,364 --> 00:05:32,751
+There's no add rule.
+
+90
+00:05:34,231 --> 00:05:35,115
+Mistake two.
+
+91
+00:05:35,115 --> 00:05:40,421
+Squaring a bracket like root three plus one, and writing three plus one.
+
+92
+00:05:41,911 --> 00:05:43,972
+That drops the middle term.
+
+93
+00:05:43,972 --> 00:05:49,619
+Root three plus one, all squared, is three, plus two root three, plus one.
+
+94
+00:05:49,619 --> 00:05:52,061
+That's four plus two root three.
+
+95
+00:05:53,481 --> 00:05:56,521
+Here's an exam style question to finish.
+
+96
+00:05:56,521 --> 00:06:02,677
+Express root three plus one, over root three minus one, in the form a plus b root
+
+97
+00:06:02,677 --> 00:06:05,261
+three, where a and b are integers.
+
+98
+00:06:06,651 --> 00:06:08,911
+Pause the video and have a go first.
+
+99
+00:06:10,381 --> 00:06:11,276
+Welcome back.
+
+100
+00:06:11,276 --> 00:06:16,784
+The bottom is root three minus one, so multiply top and bottom by its conjugate,
+
+101
+00:06:16,784 --> 00:06:18,161
+root three plus one.
+
+102
+00:06:19,651 --> 00:06:23,545
+The bottom is root three squared, minus one squared.
+
+103
+00:06:23,545 --> 00:06:25,791
+Three minus one, which is two.
+
+104
+00:06:27,281 --> 00:06:30,671
+The top is root three plus one, all squared.
+
+105
+00:06:30,671 --> 00:06:33,059
+That's mistake two from before.
+
+106
+00:06:33,059 --> 00:06:38,991
+It's three, plus two root three, plus one, which is four plus two root three.
+
+107
+00:06:40,441 --> 00:06:44,468
+So we have four plus two root three, all over two.
+
+108
+00:06:44,468 --> 00:06:46,481
+Divide both terms by two.
+
+109
+00:06:47,961 --> 00:06:50,254
+That's two plus root three.
+
+110
+00:06:50,254 --> 00:06:53,141
+So a equals two, and b equals one.
+
+111
+00:06:54,621 --> 00:06:56,615
+Quick check on a calculator.
+
+112
+00:06:56,615 --> 00:07:02,311
+The original fraction and two plus root three both come out to about three point
+
+113
+00:07:02,311 --> 00:07:03,450
+seven three two.
+
+114
+00:07:03,450 --> 00:07:04,091
+It works.
+
+115
+00:07:05,447 --> 00:07:07,467
+So, surds in one line each.
+
+116
+00:07:07,467 --> 00:07:11,282
+Simplify by pulling out the biggest perfect square.
+
+117
+00:07:11,282 --> 00:07:12,779
+Add only like surds.
+
+118
+00:07:12,779 --> 00:07:18,988
+And to rationalise, multiply by the surd, or by the conjugate if the bottom has two
+
+119
+00:07:18,988 --> 00:07:19,437
+terms.
+
+120
+00:07:20,867 --> 00:07:25,836
+Next in the playlist is quadratic equations, where surds turn up in the answers from
+
+121
+00:07:25,836 --> 00:07:27,907
+the quadratic formula all the time.
+
+122
+00:07:29,437 --> 00:07:33,426
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:07:33,426 --> 00:07:35,345
+guide for your course is linked below.
+
+124
+00:07:35,345 --> 00:07:36,557
+See you in the next one.
