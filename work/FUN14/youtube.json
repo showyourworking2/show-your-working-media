@@ -1,0 +1,38 @@
+{
+ "title": "Equation of a Circle: Centre and Radius in 1 Minute",
+ "description": "How to find the centre and radius of a circle from its equation, (x − h)² + (y − k)² = r², including completing the square when the equation is expanded. Plus semicircles as functions, with their domain and range.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The circle question\n0:27 Where the circle equation comes from\n1:11 Example 1: reading the centre and radius\n2:01 Example 2: completing the square\n3:00 Semicircles\n3:41 Example 3: a shifted semicircle\n4:24 Common mistakes that cost marks\n5:08 Exam-style circle question\n6:27 Summary\n\nWhat's covered\n• The centre radius form (x − h)² + (y − k)² = r² from Pythagoras\n• Reading the centre and radius, and writing the equation from them\n• Completing the square to find the centre and radius\n• Semicircles y = ±√(r² − x²) as functions, with domain and range\n• Checking whether a point lies on a circle\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, WACE Maths Methods. It assumes you know completing the square.\n\nShow your working.\n\n#maths #circles #completingthesquare",
+ "tags": [
+  "equation of a circle",
+  "centre and radius of a circle",
+  "circle completing the square",
+  "semicircles",
+  "circles and semicircles",
+  "(x-h)^2+(y-k)^2=r^2",
+  "semicircle domain and range",
+  "circle equation",
+  "find centre and radius",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:11 Find the centre and radius of (x + 1)² + (y − 4)² = 9.",
+  "2:02 Find the centre and radius of x² + y² − 6x + 4y − 12 = 0.",
+  "3:41 Find the domain and range of y = √(9 − (x − 1)²) + 2.",
+  "5:08 Find the centre and radius of x² + y² + 8x − 2y = 8, and show (0, 4) lies on it."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}

@@ -1260,12 +1260,13 @@
     }
    ],
    "order": 81,
-   "status": "narrating",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-14T03:21:45Z"
+   "claimed_at": "2026-12-14T03:21:45Z",
+   "upload_sha": "a0da0c7566a477d5045bb7fc1005b8c7fa41d136"
   },
   {
    "id": "FUN13",
@@ -1332,12 +1333,13 @@
     }
    ],
    "order": 82,
-   "status": "narrating",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-14T03:21:45Z"
+   "claimed_at": "2026-12-14T03:21:45Z",
+   "upload_sha": "c8f227a67fb56a565ad6a4656add1ac277c1d29d"
   },
   {
    "id": "TRG01",
