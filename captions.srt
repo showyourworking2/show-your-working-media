@@ -1,0 +1,431 @@
+1
+00:00:00,750 --> 00:00:01,988
+Here's a parabola.
+
+2
+00:00:01,988 --> 00:00:07,490
+It crosses the x axis at negative one and three, and the y axis at negative six.
+
+3
+00:00:08,910 --> 00:00:10,300
+What's its equation?
+
+4
+00:00:10,300 --> 00:00:14,818
+It's tempting to write x plus one, times x minus three, and stop.
+
+5
+00:00:14,818 --> 00:00:15,722
+That's wrong.
+
+6
+00:00:15,722 --> 00:00:17,390
+It's missing one number.
+
+7
+00:00:18,860 --> 00:00:23,235
+Every parabola has three forms, and each one hands you something for free.
+
+8
+00:00:23,235 --> 00:00:27,550
+By the end of this video you'll read the equation straight off the graph.
+
+9
+00:00:28,970 --> 00:00:31,810
+Every parabola can be written three ways.
+
+10
+00:00:31,810 --> 00:00:35,065
+The number a in front is the same in all three.
+
+11
+00:00:35,065 --> 00:00:40,260
+If a is positive the parabola opens up, and if a is negative it opens down.
+
+12
+00:00:41,690 --> 00:00:48,740
+Turning point form: y equals a, times x minus h, all squared, plus k.
+
+13
+00:00:48,740 --> 00:00:51,396
+The turning point is h, k.
+
+14
+00:00:51,396 --> 00:00:54,870
+Watch the sign: x minus h means h.
+
+15
+00:00:56,230 --> 00:01:01,254
+Factored form: y equals a, times x minus p, times x minus q.
+
+16
+00:01:01,254 --> 00:01:07,870
+The x intercepts are p and q, and the axis of symmetry is halfway between them.
+
+17
+00:01:09,290 --> 00:01:14,159
+General form: y equals a x squared, plus b x, plus c.
+
+18
+00:01:14,159 --> 00:01:21,600
+The y intercept is c, and the axis of symmetry is x equals negative b over two a.
+
+19
+00:01:23,020 --> 00:01:24,122
+Example one.
+
+20
+00:01:24,122 --> 00:01:28,990
+Sketch y equals x minus two, all squared, minus nine.
+
+21
+00:01:30,500 --> 00:01:35,194
+It's in turning point form, so read the turning point straight off.
+
+22
+00:01:35,194 --> 00:01:40,518
+h is two and k is negative nine, so the turning point is two, negative nine.
+
+23
+00:01:40,518 --> 00:01:43,600
+a is one, which is positive, so it opens up.
+
+24
+00:01:45,010 --> 00:01:48,119
+For the y intercept, put x equals zero.
+
+25
+00:01:48,119 --> 00:01:53,780
+Zero minus two, squared, is four, and four minus nine is negative five.
+
+26
+00:01:55,250 --> 00:01:58,519
+For the x intercepts, put y equals zero.
+
+27
+00:01:58,519 --> 00:02:04,812
+x minus two, all squared, equals nine, so x minus two is plus or minus three.
+
+28
+00:02:04,812 --> 00:02:08,980
+That gives x equals five, or x equals negative one.
+
+29
+00:02:10,430 --> 00:02:15,510
+Plot those four points, draw a smooth curve through them, and label the key points.
+
+30
+00:02:16,930 --> 00:02:18,063
+Example two.
+
+31
+00:02:18,063 --> 00:02:23,540
+Sketch y equals negative, x minus one, times x minus five.
+
+32
+00:02:24,940 --> 00:02:29,305
+It's in factored form, so the x intercepts are one and five.
+
+33
+00:02:29,305 --> 00:02:33,960
+Careful with the signs: x minus one gives one, not negative one.
+
+34
+00:02:35,450 --> 00:02:38,530
+a is negative one, so this one opens down.
+
+35
+00:02:40,090 --> 00:02:44,490
+The axis of symmetry is halfway between the intercepts.
+
+36
+00:02:44,490 --> 00:02:47,210
+One plus five, over two, is three.
+
+37
+00:02:47,210 --> 00:02:49,610
+So the axis is x equals three.
+
+38
+00:02:51,020 --> 00:02:55,044
+Substitute x equals three to get the turning point.
+
+39
+00:02:55,044 --> 00:02:58,910
+Negative, times two, times negative two, is four.
+
+40
+00:02:58,910 --> 00:03:01,750
+So the turning point is three, four.
+
+41
+00:03:03,250 --> 00:03:06,530
+And the y intercept: put x equals zero.
+
+42
+00:03:06,530 --> 00:03:12,250
+Negative, times negative one, times negative five, is negative five.
+
+43
+00:03:13,670 --> 00:03:14,910
+Example three.
+
+44
+00:03:14,910 --> 00:03:19,780
+Sketch y equals two x squared, minus eight x, plus six.
+
+45
+00:03:21,250 --> 00:03:24,749
+General form gives you the y intercept for free.
+
+46
+00:03:24,749 --> 00:03:26,280
+It's c, which is six.
+
+47
+00:03:27,760 --> 00:03:32,031
+The axis of symmetry is x equals negative b over two a.
+
+48
+00:03:32,031 --> 00:03:36,380
+That's negative negative eight, over four, which is two.
+
+49
+00:03:37,830 --> 00:03:41,136
+Substitute x equals two for the turning point.
+
+50
+00:03:41,136 --> 00:03:45,232
+Two times four, minus sixteen, plus six, is negative two.
+
+51
+00:03:45,232 --> 00:03:48,250
+So the turning point is two, negative two.
+
+52
+00:03:49,750 --> 00:03:53,805
+For the x intercepts, take out the two and factorise.
+
+53
+00:03:53,805 --> 00:03:57,172
+Two, times x minus one, times x minus three.
+
+54
+00:03:57,172 --> 00:04:00,080
+So the x intercepts are one and three.
+
+55
+00:04:01,490 --> 00:04:04,086
+Now back to the parabola from the start.
+
+56
+00:04:04,086 --> 00:04:08,890
+x intercepts at negative one and three, and a y intercept at negative six.
+
+57
+00:04:10,360 --> 00:04:12,622
+Intercepts mean factored form.
+
+58
+00:04:12,622 --> 00:04:18,954
+x equals negative one gives a factor of x plus one, and x equals three gives x minus
+
+59
+00:04:18,954 --> 00:04:19,406
+three.
+
+60
+00:04:19,406 --> 00:04:21,140
+And don't forget the a.
+
+61
+00:04:22,470 --> 00:04:27,160
+So y equals a, times x plus one, times x minus three.
+
+62
+00:04:28,640 --> 00:04:31,348
+To find a, use the y intercept.
+
+63
+00:04:31,348 --> 00:04:35,191
+Put x equals zero and y equals negative six.
+
+64
+00:04:35,191 --> 00:04:39,994
+Negative six equals a, times one, times negative three.
+
+65
+00:04:39,994 --> 00:04:45,060
+So negative six equals negative three a, and a equals two.
+
+66
+00:04:46,550 --> 00:04:52,451
+The equation is y equals two, times x plus one, times x minus three.
+
+67
+00:04:52,451 --> 00:04:57,310
+Expanded, that's two x squared, minus four x, minus six.
+
+68
+00:04:58,730 --> 00:05:01,060
+Now, the mistakes that cost marks.
+
+69
+00:05:02,470 --> 00:05:03,366
+Mistake one.
+
+70
+00:05:03,366 --> 00:05:09,187
+Reading the turning point of y equals x plus three, all squared, minus one, as
+
+71
+00:05:09,187 --> 00:05:10,680
+three, negative one.
+
+72
+00:05:12,200 --> 00:05:14,009
+The form is x minus h.
+
+73
+00:05:14,009 --> 00:05:19,189
+x plus three is x minus negative three, so h is negative three.
+
+74
+00:05:19,189 --> 00:05:23,300
+The turning point is negative three, negative one.
+
+75
+00:05:24,720 --> 00:05:25,741
+Mistake two.
+
+76
+00:05:25,741 --> 00:05:30,673
+Writing the equation from the intercepts and forgetting a.
+
+77
+00:05:30,673 --> 00:05:34,670
+Here, y equals x plus one, times x minus three.
+
+78
+00:05:36,050 --> 00:05:38,737
+Check it against the y intercept.
+
+79
+00:05:38,737 --> 00:05:43,785
+At x equals zero, that gives negative three, not negative six.
+
+80
+00:05:43,785 --> 00:05:45,006
+You need the a.
+
+81
+00:05:45,006 --> 00:05:49,240
+y equals two, times x plus one, times x minus three.
+
+82
+00:05:50,660 --> 00:05:53,542
+Here's an exam style question to finish.
+
+83
+00:05:53,542 --> 00:05:59,235
+A parabola has turning point two, five, and passes through the point zero, one.
+
+84
+00:05:59,235 --> 00:06:02,550
+Find its equation, and its exact x intercepts.
+
+85
+00:06:04,030 --> 00:06:06,240
+Pause the video and have a go first.
+
+86
+00:06:07,750 --> 00:06:08,795
+Welcome back.
+
+87
+00:06:08,795 --> 00:06:13,378
+We're given the turning point, so use turning point form.
+
+88
+00:06:13,378 --> 00:06:17,720
+y equals a, times x minus two, all squared, plus five.
+
+89
+00:06:19,130 --> 00:06:22,038
+Substitute the point zero, one.
+
+90
+00:06:22,038 --> 00:06:27,573
+One equals a, times zero minus two, all squared, plus five.
+
+91
+00:06:27,573 --> 00:06:30,950
+That's one equals four a, plus five.
+
+92
+00:06:32,330 --> 00:06:37,186
+So four a equals negative four, and a equals negative one.
+
+93
+00:06:37,186 --> 00:06:43,130
+The equation is y equals negative, x minus two, all squared, plus five.
+
+94
+00:06:44,610 --> 00:06:47,762
+For the x intercepts, set y to zero.
+
+95
+00:06:47,762 --> 00:06:51,090
+x minus two, all squared, equals five.
+
+96
+00:06:52,570 --> 00:06:59,460
+So x minus two is plus or minus root five, and x equals two plus or minus root five.
+
+97
+00:07:00,820 --> 00:07:01,663
+Quick check.
+
+98
+00:07:01,663 --> 00:07:06,579
+a is negative, so it opens down from a turning point above the x axis.
+
+99
+00:07:06,579 --> 00:07:09,810
+It has to cross the x axis twice, and it does.
+
+100
+00:07:11,230 --> 00:07:13,558
+So, parabolas in one line each.
+
+101
+00:07:13,558 --> 00:07:16,788
+Turning point form gives the turning point.
+
+102
+00:07:16,788 --> 00:07:19,566
+Factored form gives the x intercepts.
+
+103
+00:07:19,566 --> 00:07:25,800
+General form gives the y intercept, and the axis is x equals negative b over two a.
+
+104
+00:07:27,350 --> 00:07:32,594
+Next up is the binomial theorem, where you'll expand brackets like these to any
+
+105
+00:07:32,594 --> 00:07:33,390
+power, fast.
+
+106
+00:07:34,810 --> 00:07:39,051
+And if you want more practice questions like these, the Show Your Working study
+
+107
+00:07:39,051 --> 00:07:41,091
+guide for your course is linked below.
+
+108
+00:07:41,091 --> 00:07:42,380
+See you in the next one.
