@@ -1,0 +1,483 @@
+1
+00:00:00,750 --> 00:00:04,185
+Here's a sketch that trips up loads of students.
+
+2
+00:00:04,185 --> 00:00:07,190
+y equals two over x minus one, plus three.
+
+3
+00:00:08,720 --> 00:00:12,433
+Most people put the asymptote at x equals negative one.
+
+4
+00:00:12,433 --> 00:00:15,470
+That's wrong, and it wrecks the whole sketch.
+
+5
+00:00:16,970 --> 00:00:21,888
+By the end of this video, you'll read the asymptotes straight off, and sketch it in
+
+6
+00:00:21,888 --> 00:00:22,540
+four steps.
+
+7
+00:00:23,960 --> 00:00:25,625
+First, power functions.
+
+8
+00:00:25,625 --> 00:00:28,520
+These are graphs of x to the power of n.
+
+9
+00:00:29,920 --> 00:00:34,313
+Even powers, like x squared or x to the four, make a U shape.
+
+10
+00:00:34,313 --> 00:00:39,930
+They pass through negative one, one, and one, one, and they're never negative.
+
+11
+00:00:41,300 --> 00:00:47,220
+Odd powers, like x cubed, go from bottom left to top right, through negative one,
+
+12
+00:00:47,220 --> 00:00:48,170
+negative one.
+
+13
+00:00:49,680 --> 00:00:53,107
+And the square root of x is x to the power of a half.
+
+14
+00:00:53,107 --> 00:00:58,020
+It starts at the origin and only exists for x greater than or equal to zero.
+
+15
+00:00:59,440 --> 00:01:00,979
+Now negative powers.
+
+16
+00:01:00,979 --> 00:01:03,826
+y equals one over x is the hyperbola.
+
+17
+00:01:03,826 --> 00:01:09,828
+You can't divide by zero, so x can't be zero, and y never reaches zero either.
+
+18
+00:01:09,828 --> 00:01:14,830
+Those lines, x equals zero and y equals zero, are the asymptotes.
+
+19
+00:01:16,360 --> 00:01:20,577
+y equals one over x squared is sometimes called a truncus.
+
+20
+00:01:20,577 --> 00:01:25,520
+x squared is always positive, so both branches sit above the x axis.
+
+21
+00:01:26,900 --> 00:01:28,554
+Here's the big idea.
+
+22
+00:01:28,554 --> 00:01:35,416
+In y equals a over x minus h, plus k, the vertical asymptote is x equals h, and the
+
+23
+00:01:35,416 --> 00:01:38,310
+horizontal asymptote is y equals k.
+
+24
+00:01:39,770 --> 00:01:46,454
+So y equals one over x minus two, plus one, has asymptotes x equals two and y equals
+
+25
+00:01:46,454 --> 00:01:46,773
+one.
+
+26
+00:01:46,773 --> 00:01:49,160
+The whole picture just shifts.
+
+27
+00:01:50,580 --> 00:01:52,462
+Let's sketch a truncus.
+
+28
+00:01:52,462 --> 00:01:56,800
+y equals one over x plus two, all squared, minus one.
+
+29
+00:01:58,330 --> 00:01:59,609
+Asymptotes first.
+
+30
+00:01:59,609 --> 00:02:03,444
+x plus two can't be zero, so x equals negative two.
+
+31
+00:02:03,444 --> 00:02:09,010
+And the minus one moves the horizontal asymptote to y equals negative one.
+
+32
+00:02:10,520 --> 00:02:11,870
+The y intercept.
+
+33
+00:02:11,870 --> 00:02:13,389
+Put x equals zero.
+
+34
+00:02:13,389 --> 00:02:17,860
+One over four, minus one, is negative three quarters.
+
+35
+00:02:19,300 --> 00:02:20,804
+The x intercepts.
+
+36
+00:02:20,804 --> 00:02:22,574
+Set y equal to zero.
+
+37
+00:02:22,574 --> 00:02:26,555
+One over x plus two, all squared, equals one.
+
+38
+00:02:26,555 --> 00:02:33,810
+So x plus two, all squared, is one, which means x plus two is one or negative one.
+
+39
+00:02:35,210 --> 00:02:38,920
+So x equals negative one, or x equals negative three.
+
+40
+00:02:38,920 --> 00:02:44,730
+Both branches sit above the asymptote, so the range is y greater than negative one.
+
+41
+00:02:46,150 --> 00:02:48,028
+Now a square root graph.
+
+42
+00:02:48,028 --> 00:02:52,880
+y equals two times the square root of x minus one, minus four.
+
+43
+00:02:54,400 --> 00:02:59,106
+The inside can't be negative, so x minus one is at least zero.
+
+44
+00:02:59,106 --> 00:03:01,610
+The graph starts at x equals one.
+
+45
+00:03:01,610 --> 00:03:07,151
+Put that in, and y is two times zero, minus four, which is negative four.
+
+46
+00:03:07,151 --> 00:03:10,490
+So the starting point is one, negative four.
+
+47
+00:03:11,980 --> 00:03:13,411
+The x intercept.
+
+48
+00:03:13,411 --> 00:03:17,524
+Two root x minus one, minus four, equals zero.
+
+49
+00:03:17,524 --> 00:03:20,295
+So root x minus one equals two.
+
+50
+00:03:20,295 --> 00:03:21,905
+Square both sides.
+
+51
+00:03:21,905 --> 00:03:25,660
+x minus one equals four, so x equals five.
+
+52
+00:03:27,090 --> 00:03:32,600
+It starts at one, negative four and rises forever, so the domain is x greater than
+
+53
+00:03:32,600 --> 00:03:37,640
+or equal to one, and the range is y greater than or equal to negative four.
+
+54
+00:03:38,986 --> 00:03:40,285
+Back to the hook.
+
+55
+00:03:40,285 --> 00:03:43,493
+y equals two over x minus one, plus three.
+
+56
+00:03:43,493 --> 00:03:45,326
+Here are the four steps.
+
+57
+00:03:46,736 --> 00:03:48,354
+Step one, asymptotes.
+
+58
+00:03:48,354 --> 00:03:53,670
+x minus one can't be zero, so the vertical asymptote is x equals one.
+
+59
+00:03:53,670 --> 00:03:54,979
+Not negative one.
+
+60
+00:03:54,979 --> 00:03:59,756
+The plus three gives the horizontal asymptote, y equals three.
+
+61
+00:04:01,146 --> 00:04:03,466
+Step two, the y intercept.
+
+62
+00:04:03,466 --> 00:04:05,071
+Put x equals zero.
+
+63
+00:04:05,071 --> 00:04:10,246
+Two over negative one is negative two, plus three, is one.
+
+64
+00:04:11,616 --> 00:04:14,047
+Step three, the x intercept.
+
+65
+00:04:14,047 --> 00:04:15,262
+Set y to zero.
+
+66
+00:04:15,262 --> 00:04:18,996
+Two over x minus one equals negative three.
+
+67
+00:04:18,996 --> 00:04:24,726
+So x minus one equals negative two thirds, and x equals one third.
+
+68
+00:04:26,146 --> 00:04:27,672
+Step four, the shape.
+
+69
+00:04:27,672 --> 00:04:33,702
+a is two, which is positive, so the branches sit top right and bottom left of where
+
+70
+00:04:33,702 --> 00:04:36,826
+the asymptotes cross, just like one over x.
+
+71
+00:04:38,246 --> 00:04:41,267
+Where do hyperbolas turn up in real life?
+
+72
+00:04:41,267 --> 00:04:42,667
+Inverse proportion.
+
+73
+00:04:42,667 --> 00:04:48,636
+If y is inversely proportional to x, then y equals k over x, for some constant k.
+
+74
+00:04:49,986 --> 00:04:52,990
+Say you drive a hundred and twenty kilometres.
+
+75
+00:04:52,990 --> 00:04:56,583
+The time is a hundred and twenty divided by your speed.
+
+76
+00:04:56,583 --> 00:04:59,326
+So t equals one hundred and twenty over v.
+
+77
+00:05:00,796 --> 00:05:04,110
+At sixty kilometres an hour, that's two hours.
+
+78
+00:05:04,110 --> 00:05:06,776
+At eighty, it's one and a half hours.
+
+79
+00:05:08,226 --> 00:05:10,768
+Double the speed and you halve the time.
+
+80
+00:05:10,768 --> 00:05:15,534
+And the graph is one branch of a hyperbola, because speed and time can't be
+
+81
+00:05:15,534 --> 00:05:16,106
+negative.
+
+82
+00:05:17,526 --> 00:05:19,726
+Now, the mistakes that cost marks.
+
+83
+00:05:21,256 --> 00:05:22,149
+Mistake one.
+
+84
+00:05:22,149 --> 00:05:27,731
+Reading y equals two over x minus one, plus three, and putting the vertical
+
+85
+00:05:27,731 --> 00:05:30,336
+asymptote at x equals negative one.
+
+86
+00:05:31,826 --> 00:05:35,364
+The asymptote is where the denominator is zero.
+
+87
+00:05:35,364 --> 00:05:38,525
+x minus one equals zero when x equals one.
+
+88
+00:05:38,525 --> 00:05:40,106
+So it's x equals one.
+
+89
+00:05:41,586 --> 00:05:42,446
+Mistake two.
+
+90
+00:05:42,446 --> 00:05:48,248
+Drawing one over x squared like one over x, with a branch below the x axis on the
+
+91
+00:05:48,248 --> 00:05:48,606
+left.
+
+92
+00:05:49,966 --> 00:05:56,021
+x squared is positive for every x except zero, so one over x squared is always
+
+93
+00:05:56,021 --> 00:05:56,719
+positive.
+
+94
+00:05:56,719 --> 00:05:59,436
+Both branches sit above the x axis.
+
+95
+00:06:00,856 --> 00:06:04,003
+Here's an exam style question to finish.
+
+96
+00:06:04,003 --> 00:06:10,534
+The graph of y equals a over x plus b, plus c, has asymptotes x equals negative two
+
+97
+00:06:10,534 --> 00:06:14,625
+and y equals one, and it passes through zero, three.
+
+98
+00:06:14,625 --> 00:06:17,536
+Find a, b and c, and the x intercept.
+
+99
+00:06:18,926 --> 00:06:21,216
+Pause the video and have a go first.
+
+100
+00:06:22,716 --> 00:06:23,726
+Welcome back.
+
+101
+00:06:23,726 --> 00:06:27,531
+The vertical asymptote is where x plus b is zero.
+
+102
+00:06:27,531 --> 00:06:29,628
+That's x equals negative b.
+
+103
+00:06:29,628 --> 00:06:33,666
+So negative b equals negative two, and b equals two.
+
+104
+00:06:35,196 --> 00:06:39,876
+The horizontal asymptote is y equals c, so c equals one.
+
+105
+00:06:41,356 --> 00:06:43,898
+Now use the point zero, three.
+
+106
+00:06:43,898 --> 00:06:47,627
+Three equals a over zero plus two, plus one.
+
+107
+00:06:47,627 --> 00:06:51,356
+So a over two equals two, and a equals four.
+
+108
+00:06:52,826 --> 00:06:57,318
+So the graph is y equals four over x plus two, plus one.
+
+109
+00:06:57,318 --> 00:07:00,125
+For the x intercept, set y to zero.
+
+110
+00:07:00,125 --> 00:07:06,782
+Four over x plus two equals negative one, so x plus two equals negative four, and x
+
+111
+00:07:06,782 --> 00:07:08,386
+equals negative six.
+
+112
+00:07:09,687 --> 00:07:10,913
+So, in one line.
+
+113
+00:07:10,913 --> 00:07:17,350
+For y equals a over x minus h, plus k, the asymptotes are x equals h and y equals k.
+
+114
+00:07:17,350 --> 00:07:21,104
+Then find the intercepts and check the sign of a.
+
+115
+00:07:21,104 --> 00:07:27,387
+One over x squared stays above its asymptote, and a square root graph starts at an
+
+116
+00:07:27,387 --> 00:07:28,077
+endpoint.
+
+117
+00:07:29,547 --> 00:07:33,983
+Next in the playlist is transformations of graphs, where you'll see every one of
+
+118
+00:07:33,983 --> 00:07:36,257
+these shifts and stretches in one system.
+
+119
+00:07:37,727 --> 00:07:42,030
+And if you want more practice questions like these, the Show Your Working study
+
+120
+00:07:42,030 --> 00:07:44,100
+guide for your course is linked below.
+
+121
+00:07:44,100 --> 00:07:45,407
+See you in the next one.
