@@ -85,9 +85,9 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. Ex
 SCENES.append(dict(padtop=150, beats=["So, surds in one line each. Simplify by pulling out the biggest perfect square. Add only like surds. And to rationalise, multiply by the surd, or by the conjugate if the bottom has two terms.", "Next in the playlist is quadratic equations, where surds turn up in the answers from the quadratic formula all the time.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('Surds') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">√72 = 6√2</span><span class="sm">pull out the biggest perfect square</span></div>', "Simplify by", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">5√2 + 3√2</span><span class="sm">add only like surds</span></div>', "Add only like surds", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">× conjugate</span><span class="sm">rationalise a two-term bottom</span></div>', "to rationalise", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">√72 = 6√2</span><span class="sm">pull out the biggest perfect square</span></div>', "Simplify by", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">5√2 + 3√2</span><span class="sm">add only like surds</span></div>', "Add only like surds", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr" style="width:420px;white-space:nowrap">× conjugate</span><span class="sm">rationalise a two-term bottom</span></div>', "to rationalise", ""),
   (1, "stamp", '<div class="tag gap">Next up: Quadratic equations →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

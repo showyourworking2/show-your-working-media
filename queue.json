@@ -697,12 +697,13 @@
     }
    ],
    "order": 73,
-   "status": "narrating",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-14T01:31:09Z"
+   "claimed_at": "2026-12-14T01:31:09Z",
+   "upload_sha": "4bb9398a4eaed305f8dc4cc95a2aa12fba2ad886"
   },
   {
    "id": "FUN03",
