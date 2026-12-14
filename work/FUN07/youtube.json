@@ -1,0 +1,39 @@
+{
+ "title": "Absolute Value Equations: The 2nd Answer You Miss",
+ "description": "How to solve absolute value equations with two cases, and why you must check each answer. Also: sketching piecewise (hybrid) functions, the graph of y = |x| and how to sketch y = |f(x)| by reflecting the part below the x axis.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The absolute value equation\n0:23 What absolute value means\n1:04 Absolute value graphs\n1:37 Example 1: a hybrid function\n2:40 Example 2: sketching |f(x)|\n3:36 Back to the hook: two cases\n4:33 Common mistakes that cost marks\n5:28 Exam-style absolute value equation\n6:56 Summary\n\nWhat's covered\n• Absolute value as distance from zero, and its piecewise definition\n• Sketching piecewise (hybrid) functions and checking where the pieces join\n• Graphs of y = |x|, y = |x − h| + k and y = |f(x)|\n• Solving absolute value equations with two cases\n• Checking for answers that don't work\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Advanced, QCE Maths Methods, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, WACE Maths Specialist. It assumes you know factorising quadratics and solving linear equations.\n\nShow your working.\n\n#maths #absolutevalue #functions",
+ "tags": [
+  "absolute value equations",
+  "absolute value",
+  "solving absolute value equations",
+  "piecewise functions",
+  "hybrid functions",
+  "modulus function",
+  "graph of y = |f(x)|",
+  "absolute value graphs",
+  "modulus equations",
+  "ACT Specialist Maths maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "QCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:37 Evaluate a hybrid function and check where its pieces join.",
+  "2:41 Sketch y = |x² − 2x − 3|.",
+  "3:36 Solve |2x − 3| = 5.",
+  "5:28 Solve |x − 1| = 2x + 1."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "NSW Maths Advanced Year 11",
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 3"
+ ]
+}
