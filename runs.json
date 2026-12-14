@@ -176,6 +176,10 @@
   {
    "at": "2026-12-14T19:25:00+10:00",
    "text": "Reel posted: 18 sport, 12 music, 5 both. How many do neither?"
+  },
+  {
+   "at": "2026-12-15T05:45+10:00",
+   "text": "Script run: reset stale FUN08 'narrating' claim (>3 h) to scripted; buffer full (6 scripted), no new scripts needed"
   }
  ]
 }
