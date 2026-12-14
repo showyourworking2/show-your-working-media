@@ -697,11 +697,12 @@
     }
    ],
    "order": 73,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T01:31:09Z"
   },
   {
    "id": "FUN03",
@@ -761,11 +762,12 @@
     }
    ],
    "order": 74,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T01:31:09Z"
   },
   {
    "id": "FUN05",
@@ -825,11 +827,12 @@
     }
    ],
    "order": 75,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T01:31:09Z"
   },
   {
    "id": "FUN11",
@@ -882,11 +885,12 @@
     }
    ],
    "order": 76,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T01:31:09Z"
   },
   {
    "id": "FUN08",
