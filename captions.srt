@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:01,528
+Quick one.
+
+2
+00:00:01,528 --> 00:00:06,120
+Solve the absolute value of two x minus three, equals five.
+
+3
+00:00:07,670 --> 00:00:13,662
+Most students write two x minus three equals five, get x equals four, and stop.
+
+4
+00:00:13,662 --> 00:00:15,710
+That's only half the marks.
+
+5
+00:00:17,170 --> 00:00:19,355
+There's a second answer hiding in there.
+
+6
+00:00:19,355 --> 00:00:22,250
+By the end of this video, you'll never miss it again.
+
+7
+00:00:23,670 --> 00:00:26,150
+Start with what absolute value means.
+
+8
+00:00:26,150 --> 00:00:31,110
+The absolute value of x is the distance from x to zero on the number line.
+
+9
+00:00:32,570 --> 00:00:34,433
+Distance is never negative.
+
+10
+00:00:34,433 --> 00:00:40,020
+So the absolute value of four is four, and the absolute value of negative four is
+
+11
+00:00:40,020 --> 00:00:40,710
+also four.
+
+12
+00:00:42,190 --> 00:00:44,349
+That gives a piecewise rule.
+
+13
+00:00:44,349 --> 00:00:48,666
+If x is zero or more, the absolute value of x is just x.
+
+14
+00:00:48,666 --> 00:00:54,680
+If x is negative, it's negative x, which flips the sign and makes it positive.
+
+15
+00:00:56,100 --> 00:01:00,926
+A function like this, with different rules on different parts of the domain, is
+
+16
+00:01:00,926 --> 00:01:03,370
+called a piecewise, or hybrid, function.
+
+17
+00:01:04,790 --> 00:01:06,580
+Here's what that looks like on a graph.
+
+18
+00:01:07,980 --> 00:01:13,855
+y equals the absolute value of x is a V shape, with its corner at the origin.
+
+19
+00:01:13,855 --> 00:01:17,060
+Each arm has gradient one or negative one.
+
+20
+00:01:18,400 --> 00:01:20,582
+Shift it like any other graph.
+
+21
+00:01:20,582 --> 00:01:26,620
+y equals the absolute value of x minus two, plus one, moves the corner to two, one.
+
+22
+00:01:28,100 --> 00:01:33,149
+And for the absolute value of a whole function, take every part that's below the x
+
+23
+00:01:33,149 --> 00:01:34,565
+axis and reflect it up.
+
+24
+00:01:34,565 --> 00:01:36,350
+Nothing stays below the axis.
+
+25
+00:01:37,770 --> 00:01:40,241
+Let's sketch a hybrid function.
+
+26
+00:01:40,241 --> 00:01:45,023
+f of x equals x plus three when x is less than negative one.
+
+27
+00:01:45,023 --> 00:01:48,530
+x squared plus one from negative one to two.
+
+28
+00:01:48,530 --> 00:01:51,160
+And five when x is more than two.
+
+29
+00:01:52,680 --> 00:01:56,046
+To find a value, first pick the right rule.
+
+30
+00:01:56,046 --> 00:01:59,178
+f of negative three uses the first rule.
+
+31
+00:01:59,178 --> 00:02:01,840
+Negative three plus three is zero.
+
+32
+00:02:03,320 --> 00:02:05,750
+f of one uses the middle rule.
+
+33
+00:02:05,750 --> 00:02:08,180
+One squared, plus one, is two.
+
+34
+00:02:09,650 --> 00:02:11,894
+Now check where the pieces meet.
+
+35
+00:02:11,894 --> 00:02:17,575
+At x equals negative one, the first rule gives two, and the middle rule gives one
+
+36
+00:02:17,575 --> 00:02:19,539
+plus one, which is also two.
+
+37
+00:02:19,539 --> 00:02:20,240
+They join.
+
+38
+00:02:21,730 --> 00:02:27,705
+At x equals two, the middle rule gives four plus one, which is five, and the last
+
+39
+00:02:27,705 --> 00:02:28,664
+rule is five.
+
+40
+00:02:28,664 --> 00:02:31,320
+They join too, so there are no gaps.
+
+41
+00:02:32,770 --> 00:02:37,598
+If the pieces didn't meet, you'd draw a closed dot on the end that's included, and
+
+42
+00:02:37,598 --> 00:02:39,600
+an open dot on the end that isn't.
+
+43
+00:02:41,020 --> 00:02:47,030
+Now sketch y equals the absolute value of x squared, minus two x, minus three.
+
+44
+00:02:48,460 --> 00:02:50,630
+Start with the graph inside.
+
+45
+00:02:50,630 --> 00:02:56,828
+x squared minus two x minus three factorises to x minus three, times x plus one.
+
+46
+00:02:56,828 --> 00:03:00,780
+So it crosses the x axis at negative one and three.
+
+47
+00:03:02,330 --> 00:03:07,688
+Its turning point is halfway between the intercepts, at x equals one.
+
+48
+00:03:07,688 --> 00:03:11,261
+One, minus two, minus three, is negative four.
+
+49
+00:03:11,261 --> 00:03:14,600
+So the turning point is one, negative four.
+
+50
+00:03:16,060 --> 00:03:20,687
+Between negative one and three, the graph is below the axis.
+
+51
+00:03:20,687 --> 00:03:22,307
+Reflect that part up.
+
+52
+00:03:22,307 --> 00:03:25,160
+The turning point flips to one, four.
+
+53
+00:03:26,640 --> 00:03:31,168
+And the y intercept was negative three, so it becomes positive three.
+
+54
+00:03:31,168 --> 00:03:35,630
+Everything outside negative one to three stays exactly where it was.
+
+55
+00:03:36,975 --> 00:03:38,320
+Back to the hook.
+
+56
+00:03:38,320 --> 00:03:42,515
+The absolute value of two x minus three, equals five.
+
+57
+00:03:43,975 --> 00:03:46,708
+The inside is five away from zero.
+
+58
+00:03:46,708 --> 00:03:51,371
+So the inside could be five, or it could be negative five.
+
+59
+00:03:51,371 --> 00:03:52,175
+Two cases.
+
+60
+00:03:53,555 --> 00:03:54,399
+Case one.
+
+61
+00:03:54,399 --> 00:03:57,214
+Two x minus three equals five.
+
+62
+00:03:57,214 --> 00:04:00,685
+Two x equals eight, so x equals four.
+
+63
+00:04:02,105 --> 00:04:02,914
+Case two.
+
+64
+00:04:02,914 --> 00:04:06,420
+Two x minus three equals negative five.
+
+65
+00:04:06,420 --> 00:04:11,095
+Two x equals negative two, so x equals negative one.
+
+66
+00:04:12,495 --> 00:04:13,467
+Check them.
+
+67
+00:04:13,467 --> 00:04:16,734
+Two times four, minus three, is five.
+
+68
+00:04:16,734 --> 00:04:23,800
+Two times negative one, minus three, is negative five, and its absolute value is
+
+69
+00:04:23,800 --> 00:04:24,242
+five.
+
+70
+00:04:24,242 --> 00:04:25,125
+Both work.
+
+71
+00:04:26,575 --> 00:04:31,672
+On the graph, the V shape meets the line y equals five twice.
+
+72
+00:04:31,672 --> 00:04:32,675
+Two answers.
+
+73
+00:04:34,095 --> 00:04:36,265
+Now, the mistakes that cost marks.
+
+74
+00:04:37,655 --> 00:04:38,583
+Mistake one.
+
+75
+00:04:38,583 --> 00:04:43,221
+Thinking absolute value means just make every sign positive.
+
+76
+00:04:43,221 --> 00:04:47,705
+So the absolute value of x minus five becomes x plus five.
+
+77
+00:04:49,155 --> 00:04:50,433
+Try x equals two.
+
+78
+00:04:50,433 --> 00:04:56,672
+The absolute value of two minus five is the absolute value of negative three, which
+
+79
+00:04:56,672 --> 00:04:57,348
+is three.
+
+80
+00:04:57,348 --> 00:04:59,378
+But two plus five is seven.
+
+81
+00:04:59,378 --> 00:05:04,865
+The absolute value works on the whole inside, after you've worked it out.
+
+82
+00:05:06,305 --> 00:05:07,173
+Mistake two.
+
+83
+00:05:07,173 --> 00:05:12,884
+Sketching y equals the absolute value of x squared minus two x minus three, and
+
+84
+00:05:12,884 --> 00:05:16,355
+leaving the turning point at one, negative four.
+
+85
+00:05:17,835 --> 00:05:21,426
+An absolute value graph never goes below the x axis.
+
+86
+00:05:21,426 --> 00:05:27,020
+The part between negative one and three flips up, so the turning point is at one,
+
+87
+00:05:27,020 --> 00:05:27,365
+four.
+
+88
+00:05:28,785 --> 00:05:31,581
+Here's an exam style question to finish.
+
+89
+00:05:31,581 --> 00:05:35,985
+Solve the absolute value of x minus one, equals two x plus one.
+
+90
+00:05:37,475 --> 00:05:39,845
+Pause the video and have a go first.
+
+91
+00:05:41,305 --> 00:05:42,488
+Welcome back.
+
+92
+00:05:42,488 --> 00:05:43,853
+Same two cases.
+
+93
+00:05:43,853 --> 00:05:44,672
+Case one.
+
+94
+00:05:44,672 --> 00:05:47,766
+x minus one equals two x plus one.
+
+95
+00:05:47,766 --> 00:05:49,858
+Take x from both sides.
+
+96
+00:05:49,858 --> 00:05:55,045
+Negative one equals x plus one, so x equals negative two.
+
+97
+00:05:56,465 --> 00:05:57,226
+Case two.
+
+98
+00:05:57,226 --> 00:06:03,061
+x minus one equals the negative of the whole bracket, two x plus one.
+
+99
+00:06:03,061 --> 00:06:07,373
+That's x minus one equals negative two x minus one.
+
+100
+00:06:07,373 --> 00:06:10,925
+So three x equals zero, and x equals zero.
+
+101
+00:06:12,415 --> 00:06:14,670
+Now the step that gets the marks.
+
+102
+00:06:14,670 --> 00:06:17,403
+Check each one in the original equation.
+
+103
+00:06:17,403 --> 00:06:18,907
+x equals negative two.
+
+104
+00:06:18,907 --> 00:06:23,690
+The left side is the absolute value of negative three, which is three.
+
+105
+00:06:23,690 --> 00:06:28,200
+The right side is negative four plus one, which is negative three.
+
+106
+00:06:28,200 --> 00:06:29,362
+They don't match.
+
+107
+00:06:29,362 --> 00:06:30,045
+Reject it.
+
+108
+00:06:31,465 --> 00:06:32,565
+x equals zero.
+
+109
+00:06:32,565 --> 00:06:37,748
+The left side is the absolute value of negative one, which is one.
+
+110
+00:06:37,748 --> 00:06:41,361
+The right side is zero plus one, which is one.
+
+111
+00:06:41,361 --> 00:06:42,225
+That works.
+
+112
+00:06:43,655 --> 00:06:46,083
+So the only solution is x equals zero.
+
+113
+00:06:46,083 --> 00:06:51,259
+The right side has an x in it, so it could be negative, and an absolute value can
+
+114
+00:06:51,259 --> 00:06:53,176
+never equal a negative number.
+
+115
+00:06:53,176 --> 00:06:54,965
+That's why you always check.
+
+116
+00:06:56,385 --> 00:06:57,665
+So, in one line.
+
+117
+00:06:57,665 --> 00:07:00,625
+Absolute value is distance from zero.
+
+118
+00:07:00,625 --> 00:07:05,425
+To solve, split into two cases, inside equals plus or minus.
+
+119
+00:07:05,425 --> 00:07:07,345
+Then check every answer.
+
+120
+00:07:07,345 --> 00:07:13,825
+And to sketch the absolute value of f of x, reflect everything below the axis up.
+
+121
+00:07:15,315 --> 00:07:20,368
+Next in the playlist is circles and semicircles, where you'll find the centre and
+
+122
+00:07:20,368 --> 00:07:21,865
+radius from an equation.
+
+123
+00:07:23,355 --> 00:07:27,748
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:27,748 --> 00:07:29,861
+guide for your course is linked below.
+
+125
+00:07:29,861 --> 00:07:31,195
+See you in the next one.
