@@ -697,13 +697,26 @@
     }
    ],
    "order": 73,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "ofae6mlCTHM",
+   "publish_at": "2026-12-14T12:16:54+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Rationalise this in 3 lines #shorts",
+     "status": "live",
+     "yt_id": "Ps_xILLj0gg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/4bb9398a4eaed305f8dc4cc95a2aa12fba2ad886/short0.mp4",
+     "ig_caption_file": "work/FUN02/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-14T01:31:09Z",
-   "upload_sha": "4bb9398a4eaed305f8dc4cc95a2aa12fba2ad886"
+   "upload_sha": "4bb9398a4eaed305f8dc4cc95a2aa12fba2ad886",
+   "yt_title": "Surds: Rationalise Any Denominator in 3 Lines"
   },
   {
    "id": "FUN03",
@@ -763,12 +776,26 @@
     }
    ],
    "order": 74,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "F23JyYuVWAY",
+   "publish_at": "2026-12-14T12:16:54+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Can't factorise it? Do this #shorts",
+     "status": "live",
+     "yt_id": "OoYJsxtct4U",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/79df215ae5d1f95ce0315a287d752c15011086e6/short0.mp4",
+     "ig_caption_file": "work/FUN03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-14T01:31:09Z"
+   "claimed_at": "2026-12-14T01:31:09Z",
+   "yt_title": "Quadratic Equations: Pick the Right Method in 5 Seconds",
+   "upload_sha": "79df215ae5d1f95ce0315a287d752c15011086e6"
   },
   {
    "id": "FUN05",

@@ -1,0 +1,39 @@
+{
+ "title": "Quadratic Equations: Pick the Right Method in 5 Seconds",
+ "description": "How to solve quadratic equations by factorising, completing the square and the quadratic formula, and how to pick the right method in seconds. Includes exact answers with surds and checking with technology.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:24 Step zero and the null factor law\n0:53 Method 1: factorising\n1:33 Method 2: completing the square\n2:31 Method 3: the quadratic formula\n3:29 Which method to use\n4:08 Common mistakes that cost marks\n5:12 Exam-style question\n6:28 Summary\n\nWhat's covered\n• Solving quadratics with the null factor law\n• Factorising, completing the square and the quadratic formula\n• Choosing the quickest method, and checking with a CAS or graph\n• Exact answers with surds in simplest form\n• The dividing-by-x and null-factor mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know factorising simple quadratics and simplifying surds.\n\nShow your working.\n\n#maths #quadratics #quadraticformula",
+ "tags": [
+  "quadratic equations",
+  "solving quadratics",
+  "quadratic formula",
+  "completing the square",
+  "factorising quadratics",
+  "null factor law",
+  "exact answers surds",
+  "how to solve a quadratic",
+  "quadratic equations exam",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:53 Solve x² − x − 12 = 0.",
+  "1:34 Solve x² − 6x + 4 = 0 by completing the square.",
+  "2:31 Solve 2x² + 3x − 4 = 0.",
+  "5:12 Solve 2x² − 4x − 3 = 0, giving exact answers in simplest form."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}

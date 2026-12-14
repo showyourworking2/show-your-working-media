@@ -75,9 +75,9 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. So
 SCENES.append(dict(padtop=150, beats=["So, quadratic equations in one line each. Make it equal zero. Factorise if it's nice. Complete the square when a is one and b is even. And the formula always works.", "Next in the playlist is graphing parabolas, where completing the square hands you the turning point straight away.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('ax² + bx + c = 0') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">Factorise</span><span class="sm">if it\'s nice</span></div>', "Factorise if", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">(x − h)² = k</span><span class="sm">a = 1, b even</span></div>', "Complete the square", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">Formula</span><span class="sm">always works</span></div>', "the formula always works", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:420px;white-space:nowrap">Factorise</span><span class="sm">if it\'s nice</span></div>', "Factorise if", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:420px;white-space:nowrap">(x − h)² = k</span><span class="sm">a = 1, b even</span></div>', "Complete the square", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr" style="width:420px;white-space:nowrap">Formula</span><span class="sm">always works</span></div>', "the formula always works", ""),
   (1, "stamp", '<div class="tag gap">Next up: Graphing parabolas →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------
