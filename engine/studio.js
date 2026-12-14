@@ -74,8 +74,10 @@ var SYW = {
     await p.getByRole("button", { name: "Select", exact: true }).click();
     const pick = p.getByRole("dialog", { name: "Choose playlists" });
     await pick.waitFor(); await p.waitForTimeout(600);
+    const sb = pick.getByPlaceholder("Search for a playlist");
+    const find = async (n) => { await sb.fill(n.slice(0, 40)); await p.waitForTimeout(500); return pick.getByRole("checkbox", { name: n, exact: true }).last(); };
     for (const n of names) {
-      const cb = pick.getByRole("checkbox", { name: n, exact: true });
+      const cb = await find(n);
       if (!(await cb.count())) {
         await pick.getByRole("button", { name: /New playlist|Create playlist/ }).click();
         await p.getByRole("menuitem", { name: "New playlist" }).click();
@@ -90,8 +92,9 @@ var SYW = {
     }
     // creating a playlist can untick earlier ones, so tick everything at the end (the checkbox's container
     // intercepts normal clicks, hence force)
-    for (const n of names) { const cb = pick.getByRole("checkbox", { name: n, exact: true }); if (!(await cb.isChecked())) await cb.click({ force: true }); }
-    const missing = []; for (const n of names) if (!(await pick.getByRole("checkbox", { name: n, exact: true }).isChecked())) missing.push(n);
+    for (const n of names) { const cb = await find(n); if (!(await cb.isChecked())) await cb.click({ force: true }); }
+    const missing = []; for (const n of names) if (!(await (await find(n)).isChecked())) missing.push(n);
+    await sb.fill("");
     console.log("playlists ticked:", names.length - missing.length, "of", names.length, missing.length ? "MISSING " + missing.join(" | ") : "");
     await p.getByRole("button", { name: "Done" }).click();
   },
