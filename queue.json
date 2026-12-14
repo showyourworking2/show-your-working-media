@@ -1137,11 +1137,12 @@
     }
    ],
    "order": 79,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T03:21:45Z"
   },
   {
    "id": "FUN07",
@@ -1201,11 +1202,12 @@
     }
    ],
    "order": 80,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T03:21:45Z"
   },
   {
    "id": "FUN14",
@@ -1258,11 +1260,12 @@
     }
    ],
    "order": 81,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T03:21:45Z"
   },
   {
    "id": "FUN13",
@@ -1329,11 +1332,12 @@
     }
    ],
    "order": 82,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-14T03:21:45Z"
   },
   {
    "id": "TRG01",
