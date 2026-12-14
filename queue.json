@@ -1014,12 +1014,11 @@
     }
    ],
    "order": 77,
-   "status": "narrating",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-14T02:18:29Z"
+   "notes": ""
   },
   {
    "id": "FUN10",
@@ -1072,12 +1071,11 @@
     }
    ],
    "order": 78,
-   "status": "narrating",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-14T02:18:29Z"
+   "notes": ""
   },
   {
    "id": "FUN06",
