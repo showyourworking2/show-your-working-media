@@ -1,0 +1,475 @@
+1
+00:00:00,750 --> 00:00:05,470
+A sector has radius six centimetres and an angle of forty degrees.
+
+2
+00:00:05,470 --> 00:00:06,900
+Find the arc length.
+
+3
+00:00:08,360 --> 00:00:14,606
+Arc length is r theta, so six times forty is two hundred and forty centimetres.
+
+4
+00:00:14,606 --> 00:00:15,080
+Right?
+
+5
+00:00:16,680 --> 00:00:17,038
+Wrong.
+
+6
+00:00:17,038 --> 00:00:20,795
+The whole circle is only about thirty eight centimetres around.
+
+7
+00:00:20,795 --> 00:00:25,625
+The formula only works in radians, and by the end of this video you'll never fall
+
+8
+00:00:25,625 --> 00:00:26,520
+for this again.
+
+9
+00:00:27,940 --> 00:00:29,536
+So what is a radian?
+
+10
+00:00:29,536 --> 00:00:32,330
+Take a circle, and take its radius.
+
+11
+00:00:33,810 --> 00:00:37,047
+Now bend that radius around the edge of the circle.
+
+12
+00:00:37,047 --> 00:00:40,030
+The angle it makes at the centre is one radian.
+
+13
+00:00:41,550 --> 00:00:44,199
+How many radians fit in a whole turn?
+
+14
+00:00:44,199 --> 00:00:50,142
+The distance around the circle is two pi r, so the radius fits around two pi times.
+
+15
+00:00:50,142 --> 00:00:52,290
+A full turn is two pi radians.
+
+16
+00:00:53,720 --> 00:00:57,315
+A full turn is also three hundred and sixty degrees.
+
+17
+00:00:57,315 --> 00:01:02,639
+So two pi radians is three sixty degrees, and halving both, pi radians is one
+
+18
+00:01:02,639 --> 00:01:04,505
+hundred and eighty degrees.
+
+19
+00:01:04,505 --> 00:01:07,340
+That's the one fact you need to remember.
+
+20
+00:01:08,760 --> 00:01:12,780
+To convert, use pi radians equals one eighty degrees.
+
+21
+00:01:14,140 --> 00:01:18,137
+Degrees to radians: multiply by pi over one eighty.
+
+22
+00:01:18,137 --> 00:01:24,250
+So sixty degrees is sixty pi over one eighty, which simplifies to pi on three.
+
+23
+00:01:25,700 --> 00:01:29,637
+Radians to degrees: multiply by one eighty over pi.
+
+24
+00:01:29,637 --> 00:01:35,966
+So three pi on four is three times one eighty, over four, which is one hundred and
+
+25
+00:01:35,966 --> 00:01:37,510
+thirty five degrees.
+
+26
+00:01:38,980 --> 00:01:44,359
+And one radian on its own is one eighty over pi, which is about fifty seven point
+
+27
+00:01:44,359 --> 00:01:45,289
+three degrees.
+
+28
+00:01:45,289 --> 00:01:46,750
+A bit less than sixty.
+
+29
+00:01:48,170 --> 00:01:49,252
+Now the formulas.
+
+30
+00:01:49,252 --> 00:01:51,670
+All of them need the angle in radians.
+
+31
+00:01:53,120 --> 00:01:53,996
+Arc length.
+
+32
+00:01:53,996 --> 00:02:00,683
+The arc is a fraction of the whole circumference: theta over two pi, times two pi r.
+
+33
+00:02:00,683 --> 00:02:05,300
+The two pis cancel, and you're left with l equals r theta.
+
+34
+00:02:06,570 --> 00:02:07,573
+Sector area.
+
+35
+00:02:07,573 --> 00:02:11,754
+Same fraction, times the whole area, pi r squared.
+
+36
+00:02:11,754 --> 00:02:15,350
+That gives A equals a half r squared theta.
+
+37
+00:02:16,830 --> 00:02:20,886
+And a minor segment is the bit between the arc and the chord.
+
+38
+00:02:20,886 --> 00:02:26,471
+It's the sector minus the triangle, and the triangle's area is a half r squared sine
+
+39
+00:02:26,471 --> 00:02:26,870
+theta.
+
+40
+00:02:28,300 --> 00:02:33,300
+So the segment area is a half r squared, times theta minus sine theta.
+
+41
+00:02:34,720 --> 00:02:35,625
+Example one.
+
+42
+00:02:35,625 --> 00:02:41,281
+A sector has radius five centimetres and an angle of one point two radians.
+
+43
+00:02:41,281 --> 00:02:43,770
+Find the arc length and the area.
+
+44
+00:02:45,250 --> 00:02:49,168
+The angle is already in radians, so go straight in.
+
+45
+00:02:49,168 --> 00:02:53,163
+l equals r theta, which is five times one point two.
+
+46
+00:02:53,163 --> 00:02:54,930
+That's six centimetres.
+
+47
+00:02:56,390 --> 00:02:58,715
+Area is a half r squared theta.
+
+48
+00:02:58,715 --> 00:03:02,240
+A half, times twenty five, times one point two.
+
+49
+00:03:02,240 --> 00:03:04,790
+That's fifteen square centimetres.
+
+50
+00:03:06,060 --> 00:03:07,282
+Quick sense check.
+
+51
+00:03:07,282 --> 00:03:12,986
+An arc of six on a radius of five is a bit more than one radius around the edge, and
+
+52
+00:03:12,986 --> 00:03:16,517
+one point two radians is a bit more than one radian.
+
+53
+00:03:16,517 --> 00:03:17,060
+It fits.
+
+54
+00:03:18,414 --> 00:03:20,095
+Example two, a segment.
+
+55
+00:03:20,095 --> 00:03:22,726
+A circle has radius ten centimetres.
+
+56
+00:03:22,726 --> 00:03:26,526
+A chord makes an angle of pi on three at the centre.
+
+57
+00:03:26,526 --> 00:03:30,764
+Find the area of the minor segment, to two decimal places.
+
+58
+00:03:32,144 --> 00:03:36,822
+Segment area is a half r squared, times theta minus sine theta.
+
+59
+00:03:36,822 --> 00:03:42,614
+So that's a half times one hundred, times pi on three, minus sine pi on three.
+
+60
+00:03:44,044 --> 00:03:48,560
+Sine of pi on three is an exact value: root three on two.
+
+61
+00:03:48,560 --> 00:03:53,234
+So we get fifty, times pi on three minus root three on two.
+
+62
+00:03:54,744 --> 00:03:58,507
+That's fifty pi on three, minus twenty five root three.
+
+63
+00:03:58,507 --> 00:04:04,118
+About fifty two point three six, minus forty three point three zero, which is nine
+
+64
+00:04:04,118 --> 00:04:06,444
+point zero six square centimetres.
+
+65
+00:04:07,924 --> 00:04:12,517
+And if you use the calculator for that sine, it must be in radian mode.
+
+66
+00:04:12,517 --> 00:04:14,134
+More on that in a moment.
+
+67
+00:04:15,554 --> 00:04:18,116
+Now back to the opening question.
+
+68
+00:04:18,116 --> 00:04:21,531
+Radius six centimetres, angle forty degrees.
+
+69
+00:04:21,531 --> 00:04:23,084
+Find the arc length.
+
+70
+00:04:24,414 --> 00:04:25,604
+First, convert.
+
+71
+00:04:25,604 --> 00:04:32,266
+Forty degrees times pi over one eighty is forty pi over one eighty, which simplifies
+
+72
+00:04:32,266 --> 00:04:33,694
+to two pi on nine.
+
+73
+00:04:35,144 --> 00:04:36,764
+Now l equals r theta.
+
+74
+00:04:36,764 --> 00:04:42,393
+Six times two pi on nine is twelve pi on nine, which is four pi on three.
+
+75
+00:04:42,393 --> 00:04:45,864
+That's about four point one nine centimetres.
+
+76
+00:04:47,324 --> 00:04:53,009
+Check it against the whole circumference, twelve pi, about thirty seven point seven.
+
+77
+00:04:53,009 --> 00:04:58,695
+Forty degrees is one ninth of a full turn, and four pi on three is exactly one ninth
+
+78
+00:04:58,695 --> 00:04:59,575
+of twelve pi.
+
+79
+00:04:59,575 --> 00:05:00,184
+It works.
+
+80
+00:05:01,604 --> 00:05:03,784
+Now, the mistakes that cost marks.
+
+81
+00:05:05,234 --> 00:05:06,054
+Mistake one.
+
+82
+00:05:06,054 --> 00:05:08,651
+Putting degrees straight into r theta.
+
+83
+00:05:08,651 --> 00:05:14,324
+Six times forty gives two hundred and forty, which is longer than the whole circle.
+
+84
+00:05:15,804 --> 00:05:20,840
+l equals r theta and a half r squared theta only work in radians.
+
+85
+00:05:20,840 --> 00:05:21,925
+Convert first.
+
+86
+00:05:21,925 --> 00:05:27,814
+Forty degrees is two pi on nine, so the arc is four pi on three centimetres.
+
+87
+00:05:29,164 --> 00:05:29,999
+Mistake two.
+
+88
+00:05:29,999 --> 00:05:34,661
+Working out sine of pi on three with the calculator in degree mode.
+
+89
+00:05:34,661 --> 00:05:40,367
+You get about zero point zero one eight, and the segment area comes out completely
+
+90
+00:05:40,367 --> 00:05:40,784
+wrong.
+
+91
+00:05:42,214 --> 00:05:45,867
+Switch to radian mode, or use the exact value.
+
+92
+00:05:45,867 --> 00:05:51,664
+Sine of pi on three is root three on two, about zero point eight six six.
+
+93
+00:05:53,084 --> 00:05:55,596
+Here's an exam style question to finish.
+
+94
+00:05:55,596 --> 00:06:00,430
+A sector has radius four centimetres and area twenty four square centimetres.
+
+95
+00:06:00,430 --> 00:06:05,014
+Find the angle at the centre in radians, and the perimeter of the sector.
+
+96
+00:06:06,484 --> 00:06:08,914
+Pause the video and have a go first.
+
+97
+00:06:10,374 --> 00:06:11,361
+Welcome back.
+
+98
+00:06:11,361 --> 00:06:13,486
+Start with the area formula.
+
+99
+00:06:13,486 --> 00:06:17,964
+Twenty four equals a half, times four squared, times theta.
+
+100
+00:06:19,424 --> 00:06:21,549
+A half times sixteen is eight.
+
+101
+00:06:21,549 --> 00:06:26,224
+So twenty four equals eight theta, and theta equals three radians.
+
+102
+00:06:27,654 --> 00:06:28,629
+Now the arc.
+
+103
+00:06:28,629 --> 00:06:34,074
+l equals r theta, which is four times three, so twelve centimetres.
+
+104
+00:06:35,564 --> 00:06:39,160
+The perimeter is the arc plus the two straight edges.
+
+105
+00:06:39,160 --> 00:06:42,484
+Twelve plus four plus four is twenty centimetres.
+
+106
+00:06:43,934 --> 00:06:44,724
+Quick check.
+
+107
+00:06:44,724 --> 00:06:49,928
+Three radians is a bit less than pi, so this sector is a bit less than half the
+
+108
+00:06:49,928 --> 00:06:50,389
+circle.
+
+109
+00:06:50,389 --> 00:06:55,724
+Half the circle has area eight pi, about twenty five, so twenty four makes sense.
+
+110
+00:06:57,074 --> 00:06:58,387
+So, in one line.
+
+111
+00:06:58,387 --> 00:07:01,096
+Pi radians is one eighty degrees.
+
+112
+00:07:01,096 --> 00:07:07,663
+Arc length is r theta, sector area is a half r squared theta, and a segment is a
+
+113
+00:07:07,663 --> 00:07:11,357
+half r squared, times theta minus sine theta.
+
+114
+00:07:11,357 --> 00:07:12,834
+Always in radians.
+
+115
+00:07:14,314 --> 00:07:19,761
+Next in the playlist is the unit circle and exact values, where radians really start
+
+116
+00:07:19,761 --> 00:07:20,474
+to pay off.
+
+117
+00:07:21,904 --> 00:07:26,218
+And if you want more practice questions like these, the Show Your Working study
+
+118
+00:07:26,218 --> 00:07:28,293
+guide for your course is linked below.
+
+119
+00:07:28,293 --> 00:07:29,604
+See you in the next one.
