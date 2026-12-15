@@ -1017,12 +1017,26 @@
     }
    ],
    "order": 77,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "Ok_DsCAxqdw",
+   "publish_at": "2026-12-15T12:43:45+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Sketch a cubic without expanding it #shorts",
+     "status": "live",
+     "yt_id": "s71IkLs2984",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/6fc3f9a3961f75b9ee5952b4a3480d1739696ca6/short0.mp4",
+     "ig_caption_file": "work/FUN08/short0.json"
+    }
+   ],
    "notes": " Stale narrating claim (14 Dec 16:18) reset to scripted by script run 15 Dec.",
-   "claimed_at": "2026-12-15T02:03:48Z"
+   "claimed_at": "2026-12-15T02:03:48Z",
+   "yt_title": "Cubic and Quartic Graphs: Sketch Them in 4 Steps",
+   "upload_sha": "6fc3f9a3961f75b9ee5952b4a3480d1739696ca6"
   },
   {
    "id": "FUN10",

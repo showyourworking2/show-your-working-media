@@ -17,8 +17,9 @@ SCENES.append(dict(padtop=110, beats=["First, some words. A polynomial is a sum 
   label="The idea", layout="center", els=[
   (0, "up",  '<div class="mono">Polynomial words</div>', None, ""),
   (0, "pen", '<div class="pen huge">P(x) = 2x³ − x² + 6x − 3</div>', "sum of terms", ""),
-  (1, "up",  '<div class="srow"><span class="eq">degree 3</span><span class="sm">cubic (degree 4: quartic)</span></div>', "The highest power", ""),
-  (2, "up",  '<div class="srow"><span class="eq pn">leading coefficient 2</span><span class="sm">constant term −3</span></div>', "leading coefficient", ""),
+  (1, "up",  '<div class="srow"><span class="eq" style="width:620px">degree 3</span><span class="sm">cubic (degree 4: quartic)</span></div>', "The highest power", ""),
+  (2, "up",  '<div class="srow"><span class="eq pn" style="width:620px">leading coefficient</span><span class="sm">the number in front: 2</span></div>', "leading coefficient", ""),
+  (2, "up",  '<div class="srow"><span class="eq" style="width:620px">constant term</span><span class="sm">the number on its own: −3</span></div>', "constant term, negative three", ""),
   (3, "pen", '<div class="pen">(2x − 1)(x² + 3) = 2x³ − x² + 6x − 3</div>', "Expand it", ""),
   (4, "up",  '<div class="sm gap">' + hl('2x · x² = 2x³') + ' &nbsp;·&nbsp; (−1)(3) = −3</div>', "Multiply just the leading", ""),]))
 SCENES.append(dict(padtop=70, beats=["Now the shape. For a sketch, the first thing to decide is what happens at the two ends. That's called end behaviour.", "A cubic with a positive leading coefficient starts low on the left and finishes high on the right.", "Make the leading coefficient negative and it flips. It starts high and finishes low.", "A quartic with a positive leading coefficient points up at both ends. If its leading coefficient is negative, both ends point down.", "So the leading term decides the ends. The factors decide what happens in the middle."],
@@ -33,7 +34,8 @@ SCENES.append(dict(padtop=70, beats=["Next, the x intercepts. They come straight
   (0, "up",  '<div class="mid">Factor (x − a) ⇒ x intercept at x = a</div>', "If x minus a", ""),
   (1, "card", '<div class="card"><div class="eq">(x − 1)</div>' + graph("g4", 470, 330, (-1, 3), (-3, 3), [(lambda x: x - 1, "ink")], points=[(1, 0)]) + '<div class="pen sm2">once: cuts</div></div>', None, ""),
   (2, "card", '<div class="card"><div class="eq pn">(x − 1)²</div>' + graph("g5", 470, 330, (-1, 3), (-3, 3), [(lambda x: (x - 1)**2, "blue")], points=[(1, 0)]) + '<div class="pen sm2">squared: touches</div></div>', None, ""),
-  (3, "card", '<div class="card"><div class="eq mr">(x − 1)³</div>' + graph("g6", 470, 330, (-1, 3), (-3, 3), [(lambda x: (x - 1)**3, "maroon")], points=[(1, 0)]) + '<div class="pen sm2">cubed: flat, then crosses</div></div>', None, ""),]))
+  (3, "card", '<div class="card"><div class="eq mr">(x − 1)³</div>' + graph("g6", 470, 330, (-1, 3), (-3, 3), [(lambda x: (x - 1)**3, "maroon")], points=[(1, 0)]) + '<div class="pen sm2">cubed: flat, then crosses</div></div>', None, ""),
+  (3, "up",  '<div class="sm">Cubed ⇒ ' + hl('a flat step called a stationary point of inflection') + '</div>', "stationary point of inflection", ""),]))
 SCENES.append(dict(padtop=110, beats=["Let's sketch one. y equals, x plus two, times x minus one, times x minus three.", "Ends first. Multiply the x's: x times x times x is x cubed. A positive cubic, so it starts low and finishes high.", "x intercepts. Set each bracket to zero: x equals negative two, one and three. Each factor appears once, so the graph cuts through at all three.", "y intercept. Put x equals zero: two, times negative one, times negative three, which is six.", "Now join the dots. Come up from the bottom left, cut at negative two, over a hump, down through six and through one, dip below the axis, then back up through three."],
   label="Example 1", right=graph("g7", 620, 540, (-3, 4), (-7, 11), [(lambda x: (x + 2)*(x - 1)*(x - 3), "ink")], points=[(-2, 0), (1, 0), (3, 0), (0, 6)]), right_beat=4, right_at="join the dots", els=[
   (0, "up",  '<div class="mono">Example 1 · sketch</div>', None, ""),
@@ -44,7 +46,7 @@ SCENES.append(dict(padtop=110, beats=["Let's sketch one. y equals, x plus two, t
 SCENES.append(dict(padtop=100, beats=["A harder one. y equals negative, the bracket x minus one, squared, times x plus two, times x minus three.", "Ends first. The x's multiply to x squared, times x, times x, which is x to the four. With the negative in front, it's negative x to the four. A negative quartic, so both ends point down.", "x intercepts. x equals one comes from a squared factor, so the graph touches there. x equals negative two and three appear once, so the graph cuts through.", "y intercept. Put x equals zero. Zero minus one, squared, is one. So we get negative, times one, times two, times negative three, which is positive six.", "Join it up. Up from the bottom left, cut at negative two, rise to a hump, come down through six, touch the axis at one and bounce back up, then come down and cut through three."],
   label="Example 2", right=graph("g8", 620, 540, (-2.6, 3.5), (-8, 18), [(lambda x: -(x - 1)**2*(x + 2)*(x - 3), "blue")], points=[(-2, 0), (1, 0), (3, 0), (0, 6)]), right_beat=4, right_at="Join it up", els=[
   (0, "up",  '<div class="mono">Example 2 · a quartic</div>', None, ""),
-  (0, "pen", '<div class="pen huge">y = −(x − 1)²(x + 2)(x − 3)</div>', "y equals negative", ""),
+  (0, "pen", '<div class="pen big2">y = −(x − 1)²(x + 2)(x − 3)</div>', "y equals negative", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">−x² · x · x = −x⁴ → both ends down</span></div>', "Ends first", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">x = 1 (squared): touches</span></div>', "x equals one", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">x = −2, x = 3: cuts</span></div>', "x equals negative two and three", ""),
@@ -78,7 +80,7 @@ SCENES.append(dict(padtop=150, beats=["So, sketching a polynomial in four steps.
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="srow"><span class="eq">ends</span><span class="sm">from the leading term</span></div>', "The leading term gives", ""),
   (0, "up",  '<div class="srow"><span class="eq pn">x intercepts</span><span class="sm">from the factors</span></div>', "The factors give", ""),
-  (0, "up",  '<div class="srow"><span class="eq">(x − a)</span><span class="sm">cuts · squared touches · cubed flattens</span></div>', "Once means cut", ""),
+  (0, "up",  '<div class="srow"><span class="eq">(x − a)</span><span class="sm">cut · touch · flatten</span></div>', "Once means cut", ""),
   (0, "up",  '<div class="srow"><span class="eq mr">y intercept</span><span class="sm">put x = 0</span></div>', "x equals zero gives", ""),
   (1, "stamp", '<div class="tag gap">Next up: Solving cubic and quartic equations →</div>', None, ""),]))
 

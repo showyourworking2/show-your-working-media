@@ -1,0 +1,515 @@
+1
+00:00:00,750 --> 00:00:05,437
+Here's a sketch question that turns up in every polynomials test.
+
+2
+00:00:05,437 --> 00:00:10,340
+Sketch y equals, x plus one, times the bracket x minus two, squared.
+
+3
+00:00:11,810 --> 00:00:13,869
+Most students expand it first.
+
+4
+00:00:13,869 --> 00:00:14,280
+Don't.
+
+5
+00:00:14,280 --> 00:00:18,260
+That's the slow way, and it's where the mistakes creep in.
+
+6
+00:00:19,750 --> 00:00:23,125
+Everything you need is already sitting in those brackets.
+
+7
+00:00:23,125 --> 00:00:27,330
+By the end of this video you'll read the whole shape straight off them.
+
+8
+00:00:28,750 --> 00:00:30,166
+First, some words.
+
+9
+00:00:30,166 --> 00:00:36,694
+A polynomial is a sum of terms like this, where every power of x is a whole number:
+
+10
+00:00:36,694 --> 00:00:38,660
+zero, one, two and so on.
+
+11
+00:00:40,150 --> 00:00:42,352
+The highest power is the degree.
+
+12
+00:00:42,352 --> 00:00:44,828
+Here it's three, so this is a cubic.
+
+13
+00:00:44,828 --> 00:00:47,030
+Degree four is called a quartic.
+
+14
+00:00:48,560 --> 00:00:52,692
+The number in front of the highest power is the leading coefficient.
+
+15
+00:00:52,692 --> 00:00:53,543
+Here it's two.
+
+16
+00:00:53,543 --> 00:00:58,040
+And the number on its own at the end is the constant term, negative three.
+
+17
+00:00:59,480 --> 00:01:05,838
+Often a polynomial comes in factors instead, like two x minus one, times x squared
+
+18
+00:01:05,838 --> 00:01:06,691
+plus three.
+
+19
+00:01:06,691 --> 00:01:09,870
+Expand it and you get exactly this cubic.
+
+20
+00:01:11,280 --> 00:01:12,909
+But here's the shortcut.
+
+21
+00:01:12,909 --> 00:01:18,272
+Multiply just the leading terms, two x times x squared, and you get two x cubed
+
+22
+00:01:18,272 --> 00:01:19,222
+straight away.
+
+23
+00:01:19,222 --> 00:01:24,585
+Multiply just the constants, negative one times three, and you get the constant
+
+24
+00:01:24,585 --> 00:01:26,010
+term, negative three.
+
+25
+00:01:27,430 --> 00:01:28,328
+Now the shape.
+
+26
+00:01:28,328 --> 00:01:32,945
+For a sketch, the first thing to decide is what happens at the two ends.
+
+27
+00:01:32,945 --> 00:01:34,740
+That's called end behaviour.
+
+28
+00:01:36,230 --> 00:01:41,071
+A cubic with a positive leading coefficient starts low on the left and finishes high
+
+29
+00:01:41,071 --> 00:01:41,820
+on the right.
+
+30
+00:01:43,280 --> 00:01:46,678
+Make the leading coefficient negative and it flips.
+
+31
+00:01:46,678 --> 00:01:48,810
+It starts high and finishes low.
+
+32
+00:01:50,210 --> 00:01:54,292
+A quartic with a positive leading coefficient points up at both ends.
+
+33
+00:01:54,292 --> 00:01:57,900
+If its leading coefficient is negative, both ends point down.
+
+34
+00:01:59,370 --> 00:02:01,791
+So the leading term decides the ends.
+
+35
+00:02:01,791 --> 00:02:04,800
+The factors decide what happens in the middle.
+
+36
+00:02:06,220 --> 00:02:08,097
+Next, the x intercepts.
+
+37
+00:02:08,097 --> 00:02:11,034
+They come straight from the factors.
+
+38
+00:02:11,034 --> 00:02:15,930
+If x minus a is a factor, then x equals a is an x intercept.
+
+39
+00:02:17,420 --> 00:02:21,650
+If the factor appears once, the graph cuts straight through the x axis there.
+
+40
+00:02:23,180 --> 00:02:26,129
+If the factor is squared, that's a repeated root.
+
+41
+00:02:26,129 --> 00:02:29,980
+The graph touches the axis and turns back, just like a parabola.
+
+42
+00:02:31,560 --> 00:02:35,422
+And if the factor is cubed, the graph flattens out as it goes through.
+
+43
+00:02:35,422 --> 00:02:39,780
+It still crosses, but with a flat step called a stationary point of inflection.
+
+44
+00:02:41,200 --> 00:02:42,946
+Let's sketch one.
+
+45
+00:02:42,946 --> 00:02:49,210
+y equals, x plus two, times x minus one, times x minus three.
+
+46
+00:02:50,680 --> 00:02:51,615
+Ends first.
+
+47
+00:02:51,615 --> 00:02:55,613
+Multiply the x's: x times x times x is x cubed.
+
+48
+00:02:55,613 --> 00:03:00,120
+A positive cubic, so it starts low and finishes high.
+
+49
+00:03:01,470 --> 00:03:02,503
+x intercepts.
+
+50
+00:03:02,503 --> 00:03:07,507
+Set each bracket to zero: x equals negative two, one and three.
+
+51
+00:03:07,507 --> 00:03:12,670
+Each factor appears once, so the graph cuts through at all three.
+
+52
+00:03:14,130 --> 00:03:15,186
+y intercept.
+
+53
+00:03:15,186 --> 00:03:22,140
+Put x equals zero: two, times negative one, times negative three, which is six.
+
+54
+00:03:23,720 --> 00:03:24,902
+Now join the dots.
+
+55
+00:03:24,902 --> 00:03:30,419
+Come up from the bottom left, cut at negative two, over a hump, down through six and
+
+56
+00:03:30,419 --> 00:03:34,360
+through one, dip below the axis, then back up through three.
+
+57
+00:03:35,728 --> 00:03:36,781
+A harder one.
+
+58
+00:03:36,781 --> 00:03:43,582
+y equals negative, the bracket x minus one, squared, times x plus two, times x minus
+
+59
+00:03:43,582 --> 00:03:44,068
+three.
+
+60
+00:03:45,568 --> 00:03:46,458
+Ends first.
+
+61
+00:03:46,458 --> 00:03:52,285
+The x's multiply to x squared, times x, times x, which is x to the four.
+
+62
+00:03:52,285 --> 00:03:56,817
+With the negative in front, it's negative x to the four.
+
+63
+00:03:56,817 --> 00:04:00,378
+A negative quartic, so both ends point down.
+
+64
+00:04:01,798 --> 00:04:02,704
+x intercepts.
+
+65
+00:04:02,704 --> 00:04:07,511
+x equals one comes from a squared factor, so the graph touches there.
+
+66
+00:04:07,511 --> 00:04:12,458
+x equals negative two and three appear once, so the graph cuts through.
+
+67
+00:04:14,018 --> 00:04:15,046
+y intercept.
+
+68
+00:04:15,046 --> 00:04:16,587
+Put x equals zero.
+
+69
+00:04:16,587 --> 00:04:19,328
+Zero minus one, squared, is one.
+
+70
+00:04:19,328 --> 00:04:26,265
+So we get negative, times one, times two, times negative three, which is positive
+
+71
+00:04:26,265 --> 00:04:26,608
+six.
+
+72
+00:04:27,958 --> 00:04:28,684
+Join it up.
+
+73
+00:04:28,684 --> 00:04:34,226
+Up from the bottom left, cut at negative two, rise to a hump, come down through six,
+
+74
+00:04:34,226 --> 00:04:39,438
+touch the axis at one and bounce back up, then come down and cut through three.
+
+75
+00:04:40,858 --> 00:04:43,754
+Now back to the question from the start.
+
+76
+00:04:43,754 --> 00:04:48,678
+Sketch y equals, x plus one, times the bracket x minus two, squared.
+
+77
+00:04:50,148 --> 00:04:54,063
+Ends: x times x squared is x cubed, positive.
+
+78
+00:04:54,063 --> 00:04:57,108
+So it starts low and finishes high.
+
+79
+00:04:58,588 --> 00:05:02,714
+x intercepts: x equals negative one, where it cuts.
+
+80
+00:05:02,714 --> 00:05:07,568
+And x equals two, which is squared, so it touches and turns.
+
+81
+00:05:09,018 --> 00:05:12,932
+y intercept: one, times negative two, all squared.
+
+82
+00:05:12,932 --> 00:05:15,828
+That's one times four, which is four.
+
+83
+00:05:17,348 --> 00:05:22,787
+Up from the bottom left, cut at negative one, over a hump through four on the y
+
+84
+00:05:22,787 --> 00:05:26,161
+axis, down to touch the axis at two, and back up.
+
+85
+00:05:26,161 --> 00:05:27,538
+No expanding needed.
+
+86
+00:05:29,018 --> 00:05:35,046
+And if you did expand it, you'd get x cubed, minus three x squared, plus four.
+
+87
+00:05:35,046 --> 00:05:37,596
+Same x cubed, same constant four.
+
+88
+00:05:37,596 --> 00:05:38,678
+It all agrees.
+
+89
+00:05:40,098 --> 00:05:42,308
+Now, the mistakes that cost marks.
+
+90
+00:05:43,748 --> 00:05:44,667
+Mistake one.
+
+91
+00:05:44,667 --> 00:05:49,568
+Seeing x plus two as a factor and writing an x intercept at two.
+
+92
+00:05:50,958 --> 00:05:53,014
+Set the bracket to zero.
+
+93
+00:05:53,014 --> 00:05:57,383
+x plus two equals zero gives x equals negative two.
+
+94
+00:05:57,383 --> 00:05:59,268
+The sign always flips.
+
+95
+00:06:00,748 --> 00:06:01,627
+Mistake two.
+
+96
+00:06:01,627 --> 00:06:07,781
+For y equals three, plus x squared, minus x cubed, saying the leading coefficient is
+
+97
+00:06:07,781 --> 00:06:10,198
+three because it's written first.
+
+98
+00:06:11,668 --> 00:06:16,090
+The leading coefficient belongs to the highest power, not the first term.
+
+99
+00:06:16,090 --> 00:06:20,998
+Here that's negative x cubed, so the leading coefficient is negative one, and the
+
+100
+00:06:20,998 --> 00:06:23,118
+graph starts high and finishes low.
+
+101
+00:06:24,432 --> 00:06:27,466
+Here's an exam style question to finish.
+
+102
+00:06:27,466 --> 00:06:33,761
+A cubic touches the x axis at x equals three, cuts it at x equals negative one, and
+
+103
+00:06:33,761 --> 00:06:36,037
+has a y intercept of eighteen.
+
+104
+00:06:36,037 --> 00:06:37,402
+Find its equation.
+
+105
+00:06:38,872 --> 00:06:41,152
+Pause the video and have a go first.
+
+106
+00:06:42,612 --> 00:06:43,540
+Welcome back.
+
+107
+00:06:43,540 --> 00:06:48,892
+Touches at three means x minus three is a repeated factor, so it's squared.
+
+108
+00:06:48,892 --> 00:06:52,532
+Cuts at negative one means x plus one appears once.
+
+109
+00:06:54,012 --> 00:06:58,597
+But there could also be a number in front that stretches the graph.
+
+110
+00:06:58,597 --> 00:07:04,072
+So write y equals a, times x plus one, times the bracket x minus three, squared.
+
+111
+00:07:05,512 --> 00:07:07,540
+Now use the y intercept.
+
+112
+00:07:07,540 --> 00:07:10,752
+When x equals zero, y equals eighteen.
+
+113
+00:07:10,752 --> 00:07:17,852
+So eighteen equals a, times one, times negative three, all squared, which is nine a.
+
+114
+00:07:19,312 --> 00:07:25,858
+So a equals two, and the cubic is y equals two, times x plus one, times the bracket
+
+115
+00:07:25,858 --> 00:07:27,672
+x minus three, squared.
+
+116
+00:07:29,122 --> 00:07:29,998
+Quick check.
+
+117
+00:07:29,998 --> 00:07:34,012
+At x equals zero, two times one times nine is eighteen.
+
+118
+00:07:34,012 --> 00:07:39,850
+And the leading coefficient is two, so it's a positive cubic that starts low and
+
+119
+00:07:39,850 --> 00:07:40,872
+finishes high.
+
+120
+00:07:42,292 --> 00:07:45,400
+So, sketching a polynomial in four steps.
+
+121
+00:07:45,400 --> 00:07:47,825
+The leading term gives the ends.
+
+122
+00:07:47,825 --> 00:07:50,402
+The factors give the x intercepts.
+
+123
+00:07:50,402 --> 00:07:55,480
+Once means cut, squared means touch, cubed means flatten and cross.
+
+124
+00:07:55,480 --> 00:07:58,512
+And x equals zero gives the y intercept.
+
+125
+00:07:59,992 --> 00:08:04,913
+Next up is solving cubic and quartic equations, where you'll learn how to get a
+
+126
+00:08:04,913 --> 00:08:07,592
+polynomial into factors in the first place.
+
+127
+00:08:09,062 --> 00:08:13,387
+And if you want more practice questions like these, the Show Your Working study
+
+128
+00:08:13,387 --> 00:08:15,468
+guide for your course is linked below.
+
+129
+00:08:15,468 --> 00:08:16,782
+See you in the next one.

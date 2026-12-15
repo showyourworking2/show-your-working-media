@@ -1,0 +1,41 @@
+{
+ "title": "Cubic and Quartic Graphs: Sketch Them in 4 Steps",
+ "description": "How to sketch cubic and quartic graphs (polynomials) straight from factored form: end behaviour from the leading coefficient, x intercepts and repeated roots from the factors, and the y intercept. Then find a cubic's equation from its graph.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The sketch question\n0:28 Degree, coefficients and expanding\n1:27 End behaviour of cubics and quartics\n2:05 Repeated roots: cut, touch or flatten\n2:40 Example 1: sketching a cubic\n3:35 Example 2: sketching a quartic\n4:40 Back to the opening question\n5:39 Common mistakes that cost marks\n6:24 Exam-style: find the cubic\n7:41 Summary\n\nWhat's covered\n• Degree, leading coefficient and constant term of a polynomial\n• Reading the leading term and constant term without expanding\n• End behaviour of cubics and quartics from the leading coefficient\n• x intercepts from factors: single roots cut, repeated (squared) roots touch, cubed factors flatten\n• Sketching cubics and quartics from factored form\n• Finding a cubic's equation from its intercepts\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, NSW Maths Extension 1, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know expanding brackets and sketching parabolas.\n\nShow your working.\n\n#maths #polynomials #cubicgraphs",
+ "tags": [
+  "cubic graphs",
+  "sketching cubics",
+  "quartic graphs",
+  "polynomial graphs",
+  "end behaviour",
+  "repeated roots",
+  "sketching polynomials",
+  "leading coefficient",
+  "cubic functions",
+  "polynomials",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:41 Sketch y = (x + 2)(x − 1)(x − 3).",
+  "3:35 Sketch y = −(x − 1)²(x + 2)(x − 3).",
+  "4:40 Sketch y = (x + 1)(x − 2)².",
+  "6:24 A cubic touches the x axis at x = 3, cuts it at x = −1 and has y intercept 18. Find its equation."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1",
+  "NSW Maths Extension 1 Year 11"
+ ]
+}
