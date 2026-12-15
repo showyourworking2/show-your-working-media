@@ -1,0 +1,34 @@
+{
+ "title": "Trig Identities: sin²θ + cos²θ = 1 and Symmetry Rules",
+ "description": "How to use the trig identity sin²θ + cos²θ = 1 and the symmetry properties sin(π − θ), sin(π + θ), sin(−θ) and sin(π/2 − θ) = cos θ to simplify expressions, find exact values and prove trig identities.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The simplify question\n0:27 The Pythagorean identity\n1:18 Symmetry properties\n2:20 Complementary angles\n2:53 Example 1: symmetry\n3:37 Example 2: find sin θ and tan θ\n4:25 Back to the opening question\n4:58 Common mistakes that cost marks\n5:48 Exam-style proof\n6:59 Summary\n\nWhat's covered\n• The Pythagorean identity sin²θ + cos²θ = 1, and tan²θ + 1 = sec²θ\n• Symmetry properties for π − θ, π + θ, −θ and 2π − θ\n• Complementary angles: sin(π/2 − θ) = cos θ\n• Finding sin θ and tan θ from cos θ and the quadrant\n• Simplifying expressions and proving identities (LHS = RHS)\n\nWho it's for\nSenior maths students in Australia: NSW Maths Advanced, QCE Maths Methods, VCE Maths Methods. It assumes you know the unit circle and exact values.\n\nShow your working.\n\n#maths #trigonometry #identities",
+ "tags": [
+  "trig identities",
+  "pythagorean identity",
+  "sin^2 + cos^2 = 1",
+  "symmetry properties",
+  "complementary angles",
+  "proving trig identities",
+  "simplifying trig expressions",
+  "trigonometric identities",
+  "sin(pi - x)",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "VCE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:53 If sin a = 0.3, find sin(π − a), sin(π + a), sin(−a) and cos(π/2 − a).",
+  "3:37 cos θ = −5/13 and θ is between π/2 and π. Find sin θ and tan θ.",
+  "4:25 Simplify (1 − cos²θ)/(sin θ cos θ).",
+  "5:48 Prove that sin θ/(1 − cos θ) = (1 + cos θ)/sin θ."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11"
+ ]
+}

@@ -1700,12 +1700,26 @@
     }
    ],
    "order": 86,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "-_KqW0RkOi0",
+   "publish_at": "2026-12-15T14:55:03+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Simplify this trig fraction in 2 lines #shorts",
+     "status": "live",
+     "yt_id": "5-tg72iaGEQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/e767cd0b7d22f7c48cdb6bd5034101769511299e/short0.mp4",
+     "ig_caption_file": "work/TRG05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-15T04:01:22Z"
+   "claimed_at": "2026-12-15T04:01:22Z",
+   "yt_title": "Trig Identities: sin²θ + cos²θ = 1 and Symmetry Rules",
+   "upload_sha": "e767cd0b7d22f7c48cdb6bd5034101769511299e"
   },
   {
    "id": "TRG04",
