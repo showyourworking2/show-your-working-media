@@ -60,16 +60,20 @@ def cmd_meta(vid):
     starts = [0.0] + [s[0][0] - 0.3 for s in TL["scenes"][1:]]
     chapters = [f"{mmss(t)} {name}" for t, name in zip(starts, yt["chapters"])]
     assert len(yt["chapters"]) == len(spec.SCENES), "one chapter name per scene"
-    courses = sorted({p["course_short"] for p in e["playlists"]})
+    INTL = {"GCSE Maths", "A-level Maths", "IB Maths AA SL", "IB Maths AA HL"}   # international playlists (15 Dec 2026), see catalog/intl_playlists.json
+    courses = sorted({p["course_short"] for p in e["playlists"] if p["course_short"] not in INTL})
+    intl = [c for c in ("GCSE Maths", "A-level Maths", "IB Maths AA SL", "IB Maths AA HL") if any(p["course_short"] == c for p in e["playlists"])]
+    who = f"Senior maths students in Australia: {', '.join(courses)}." if courses else ""
+    if intl: who = (who + " " if who else "") + f"Also fits {', '.join(intl)} (UK and international syllabuses; check your own exam board's wording)."
     desc = [yt["hook"], "", "New lessons every week. Subscribe so you don't miss the next one.", "", "Chapters", *chapters, "",
             "What's covered", *["• " + c for c in yt["covered"]], "",
             "Who it's for",
-            f"Senior maths students in Australia: {', '.join(courses)}." + (f" It assumes you know {yt['assumes']}." if yt.get("assumes") else ""),
+            who + (f" It assumes you know {yt['assumes']}." if yt.get("assumes") else ""),
             "", "Show your working.", "", " ".join("#" + h for h in yt["hashtags"])]
     text = "\n".join(desc)
     bad = [ch for ch in "<>" if ch in text]
     if bad: raise SystemExit(f"YouTube rejects {bad} in descriptions: reword (e.g. 'Δ positive')")
-    tags = yt["tags"] + [c + " maths" for c in courses][:4] + ["show your working"]
+    tags = yt["tags"] + [c + " maths" for c in courses][:4] + [c.lower() for c in intl][:3] + ["show your working"]
     tags = list(dict.fromkeys(tags))
     while len(",".join(tags)) > 480: tags.pop(-2)
     problems = [f"{mmss(TL['scenes'][si][0][0])} {q}" for si, q in yt.get("problems", [])]

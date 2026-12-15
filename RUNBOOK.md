@@ -250,6 +250,17 @@ top of `engine/studio.js`:
    (stop at the first "pending").
 Finish: `setViewportSize(null)`, close your tab.
 
+**9a. International playlists (15 Dec 2026, Yushan: "make it so the new uploads know these playlists").** Four extra public playlists exist on the channel
+(GCSE Maths; A-level Maths; IB Maths AA SL; IB Maths AA HL, full names in `catalog/intl_playlists.json`). They are ordinary queue.json playlists
+(codes `INT-GCSE`, `INT-AL`, `INT-AASL`, `INT-AAHL`): every video that fits one has an entry in its `playlists` list, so `package.py meta` puts the
+playlist in `youtube.json`, `SYW.longA` ticks it, and 9b sorts it. Nothing extra to do per upload. Rules:
+- A video is in an international playlist only if listed in `catalog/intl_playlists.json` (sections in syllabus order). If a new video is ever added to
+  the queue, or fits a course that it isn't listed under, add its id to the right section there, then run `python3 tools/add_intl_playlists.py` (idempotent,
+  rewrites queue.json playlists for those 4 codes only) and commit both files.
+- Videos with Australian-only content (money, wages/tax, Australian statistics or measurement examples) are flagged "check Australian examples" in the project doc
+  `syw-international-playlists`; leave them where they are unless Yushan says otherwise.
+- Not built yet: A-level Further Maths, IB AI SL/HL (need the Specialist and General videos first).
+
 **9b. Playlist order (15 Dec 2026, Yushan: "videos in each playlist in syllabus order").** After the Studio step, put every playlist in syllabus
 order: `python3 tools/playlist_order.py` prints the target (queue.json `pos`, then `order`); in the built-in browser run
 `SYW.sortPlaylists(p, TARGET, 30000)` (defined at the bottom of `engine/studio.js`, uses the playlist "Move to top" menu) until it prints "all sorted".

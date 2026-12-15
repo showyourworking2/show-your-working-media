@@ -1,0 +1,565 @@
+{
+ "INT-GCSE": {
+  "code": "INT-GCSE",
+  "name": "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "course_short": "GCSE Maths",
+  "sections": [
+   {
+    "topic": "Number",
+    "ids": [
+     "MEA01",
+     "FUN01",
+     "FUN02",
+     "FIN04",
+     "FIN08",
+     "FIN09",
+     "FIN10"
+    ]
+   },
+   {
+    "topic": "Algebra",
+    "ids": [
+     "ALG01",
+     "ALG02",
+     "ALG03",
+     "ALG05",
+     "ALG06",
+     "FUN03",
+     "FUN05",
+     "FUN08",
+     "FUN13",
+     "FUN14",
+     "FUN15",
+     "FUN06",
+     "FUN17",
+     "FUN16",
+     "SEQ01",
+     "SEQ03"
+    ]
+   },
+   {
+    "topic": "Ratio, proportion and rates of change",
+    "ids": [
+     "ALG13",
+     "ALG10",
+     "FIN03",
+     "FIN06",
+     "CAL01"
+    ]
+   },
+   {
+    "topic": "Geometry and measures",
+    "ids": [
+     "MEA03",
+     "MEA04",
+     "MEA05",
+     "MEA06",
+     "MEA07",
+     "MEA02",
+     "TRI01",
+     "TRI02",
+     "TRG02",
+     "TRI04",
+     "TRI06",
+     "TRI03",
+     "TRG03",
+     "TRG04",
+     "SVE01"
+    ]
+   },
+   {
+    "topic": "Probability",
+    "ids": [
+     "STA18",
+     "PRB01",
+     "PRB02",
+     "PRB04",
+     "PRB05",
+     "PRB03",
+     "FUN12"
+    ]
+   },
+   {
+    "topic": "Statistics",
+    "ids": [
+     "STA01",
+     "STA02",
+     "STA08",
+     "STA03",
+     "STA04",
+     "STA05",
+     "STA06",
+     "STA09"
+    ]
+   }
+  ]
+ },
+ "INT-AL": {
+  "code": "INT-AL",
+  "name": "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "course_short": "A-level Maths",
+  "sections": [
+   {
+    "topic": "1 Proof",
+    "ids": [
+     "SPR01"
+    ]
+   },
+   {
+    "topic": "2 Algebra and functions",
+    "ids": [
+     "FUN01",
+     "FUN02",
+     "FUN03",
+     "FUN05",
+     "FUN04",
+     "FUN06",
+     "FUN07",
+     "FUN08",
+     "FUN09",
+     "FUN10",
+     "FUN15",
+     "FUN16",
+     "FUN17",
+     "FUN13",
+     "SFG01"
+    ]
+   },
+   {
+    "topic": "3 Coordinate geometry",
+    "ids": [
+     "ALG03",
+     "ALG05",
+     "ALG06",
+     "FUN14",
+     "SFG04"
+    ]
+   },
+   {
+    "topic": "4 Sequences and series",
+    "ids": [
+     "SEQ01",
+     "SEQ02",
+     "SEQ03",
+     "SEQ04",
+     "FUN11"
+    ]
+   },
+   {
+    "topic": "5 Trigonometry",
+    "ids": [
+     "TRG01",
+     "TRG02",
+     "TRG03",
+     "TRI03",
+     "TRI04",
+     "TRI05",
+     "TRI06",
+     "TRG04",
+     "TRG05",
+     "TRG06",
+     "STR01",
+     "STR02",
+     "STR03",
+     "STR04",
+     "STR05"
+    ]
+   },
+   {
+    "topic": "6 Exponentials and logarithms",
+    "ids": [
+     "EXP01",
+     "EXP02",
+     "EXP03",
+     "EXP04",
+     "EXP05",
+     "EXP06",
+     "EXP07"
+    ]
+   },
+   {
+    "topic": "7 Differentiation",
+    "ids": [
+     "CAL01",
+     "CAL02",
+     "CAL03",
+     "CAL04",
+     "CAL05",
+     "CAL14",
+     "CAL15",
+     "CAL08",
+     "CAL09",
+     "CAL10",
+     "CAL11",
+     "CAL12",
+     "CAL13",
+     "SCA01",
+     "SCA18",
+     "SCA10",
+     "CAL06"
+    ]
+   },
+   {
+    "topic": "8 Integration",
+    "ids": [
+     "CAL17",
+     "INT01",
+     "INT02",
+     "SCA04",
+     "SCA03",
+     "SCA06",
+     "SCA05",
+     "INT04",
+     "INT05",
+     "INT06",
+     "INT07",
+     "SCA11",
+     "INT08"
+    ]
+   },
+   {
+    "topic": "9 Numerical methods",
+    "ids": [
+     "CAL18"
+    ]
+   },
+   {
+    "topic": "10 Vectors",
+    "ids": [
+     "SVE01",
+     "SVE02",
+     "SVE07"
+    ]
+   },
+   {
+    "topic": "Statistics",
+    "ids": [
+     "STA01",
+     "STA02",
+     "STA03",
+     "STA04",
+     "STA05",
+     "STA06",
+     "STA09",
+     "STA10",
+     "STA11",
+     "PRB01",
+     "PRB02",
+     "PRB03",
+     "PRB04",
+     "PRB05",
+     "PRB06",
+     "PRB07",
+     "PRB09",
+     "PRB10",
+     "STA07",
+     "PRB13",
+     "PRB14",
+     "SST04"
+    ]
+   },
+   {
+    "topic": "Mechanics",
+    "ids": [
+     "CAL07",
+     "SVE12",
+     "SVE13"
+    ]
+   }
+  ]
+ },
+ "INT-AASL": {
+  "code": "INT-AASL",
+  "name": "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "course_short": "IB Maths AA SL",
+  "sections": [
+   {
+    "topic": "1 Number and algebra",
+    "ids": [
+     "SEQ01",
+     "SEQ02",
+     "SEQ03",
+     "SEQ04",
+     "FIN08",
+     "FIN09",
+     "FUN01",
+     "FUN02",
+     "FUN11",
+     "EXP02",
+     "EXP03",
+     "EXP04",
+     "EXP06"
+    ]
+   },
+   {
+    "topic": "2 Functions",
+    "ids": [
+     "ALG03",
+     "ALG05",
+     "ALG06",
+     "FUN06",
+     "FUN17",
+     "FUN16",
+     "FUN03",
+     "FUN05",
+     "FUN04",
+     "FUN08",
+     "FUN09",
+     "FUN13",
+     "FUN15",
+     "FUN14",
+     "EXP01",
+     "EXP05",
+     "EXP07"
+    ]
+   },
+   {
+    "topic": "3 Geometry and trigonometry",
+    "ids": [
+     "MEA02",
+     "MEA04",
+     "MEA05",
+     "TRI01",
+     "TRI02",
+     "TRI04",
+     "TRI05",
+     "TRI06",
+     "TRI03",
+     "TRG01",
+     "TRG02",
+     "TRG03",
+     "TRG05",
+     "TRG06",
+     "STR01",
+     "TRG04",
+     "TRG07"
+    ]
+   },
+   {
+    "topic": "4 Statistics and probability",
+    "ids": [
+     "STA01",
+     "STA02",
+     "STA03",
+     "STA04",
+     "STA05",
+     "STA09",
+     "STA10",
+     "STA11",
+     "PRB01",
+     "PRB02",
+     "PRB03",
+     "PRB04",
+     "PRB05",
+     "PRB06",
+     "PRB07",
+     "PRB09",
+     "PRB10",
+     "STA07",
+     "PRB13",
+     "PRB14"
+    ]
+   },
+   {
+    "topic": "5 Calculus",
+    "ids": [
+     "CAL01",
+     "CAL02",
+     "CAL03",
+     "CAL04",
+     "CAL05",
+     "CAL14",
+     "CAL15",
+     "CAL08",
+     "CAL09",
+     "CAL10",
+     "CAL11",
+     "CAL12",
+     "CAL13",
+     "CAL06",
+     "CAL07",
+     "CAL17",
+     "INT01",
+     "INT02",
+     "INT04",
+     "INT05",
+     "INT06",
+     "INT08"
+    ]
+   }
+  ]
+ },
+ "INT-AAHL": {
+  "code": "INT-AAHL",
+  "name": "IB Maths AA HL: Topic by Topic (Analysis and Approaches)",
+  "course_short": "IB Maths AA HL",
+  "sections": [
+   {
+    "topic": "1 Number and algebra",
+    "ids": [
+     "SEQ01",
+     "SEQ02",
+     "SEQ03",
+     "SEQ04",
+     "FIN08",
+     "FIN09",
+     "FUN01",
+     "FUN02",
+     "FUN11",
+     "EXP02",
+     "EXP03",
+     "EXP04",
+     "EXP06",
+     "SPR01",
+     "SPR02",
+     "SPR03",
+     "SPR04",
+     "FUN12",
+     "SCX01",
+     "SCX02",
+     "SCX03",
+     "SCX04",
+     "SCX05",
+     "SCX06",
+     "SCX07",
+     "SCX08"
+    ]
+   },
+   {
+    "topic": "2 Functions",
+    "ids": [
+     "ALG03",
+     "ALG05",
+     "ALG06",
+     "FUN06",
+     "FUN17",
+     "FUN16",
+     "FUN03",
+     "FUN05",
+     "FUN04",
+     "FUN08",
+     "FUN09",
+     "FUN13",
+     "FUN15",
+     "FUN14",
+     "EXP01",
+     "EXP05",
+     "EXP07",
+     "FUN07",
+     "FUN10",
+     "SFG01",
+     "SFG03",
+     "SFG04",
+     "SFG05",
+     "SFG06",
+     "SVE11"
+    ]
+   },
+   {
+    "topic": "3 Geometry and trigonometry",
+    "ids": [
+     "MEA02",
+     "MEA04",
+     "MEA05",
+     "TRI01",
+     "TRI02",
+     "TRI04",
+     "TRI05",
+     "TRI06",
+     "TRI03",
+     "TRG01",
+     "TRG02",
+     "TRG03",
+     "TRG05",
+     "TRG06",
+     "STR01",
+     "TRG04",
+     "TRG07",
+     "STR02",
+     "STR03",
+     "STR04",
+     "STR05",
+     "SVE01",
+     "SVE02",
+     "SVE03",
+     "SVE04",
+     "SVE05",
+     "SVE07",
+     "SVE08",
+     "SVE09",
+     "SVE10"
+    ]
+   },
+   {
+    "topic": "4 Statistics and probability",
+    "ids": [
+     "STA01",
+     "STA02",
+     "STA03",
+     "STA04",
+     "STA05",
+     "STA09",
+     "STA10",
+     "STA11",
+     "PRB01",
+     "PRB02",
+     "PRB03",
+     "PRB04",
+     "PRB05",
+     "PRB06",
+     "PRB07",
+     "PRB09",
+     "PRB10",
+     "STA07",
+     "PRB13",
+     "PRB14",
+     "PRB08",
+     "SST04"
+    ]
+   },
+   {
+    "topic": "5 Calculus",
+    "ids": [
+     "CAL01",
+     "CAL02",
+     "CAL03",
+     "CAL04",
+     "CAL05",
+     "CAL14",
+     "CAL15",
+     "CAL08",
+     "CAL09",
+     "CAL10",
+     "CAL11",
+     "CAL12",
+     "CAL13",
+     "CAL06",
+     "CAL07",
+     "CAL17",
+     "INT01",
+     "INT02",
+     "INT04",
+     "INT05",
+     "INT06",
+     "INT08",
+     "CAL18",
+     "INT07",
+     "SCA01",
+     "SCA02",
+     "SCA03",
+     "SCA04",
+     "SCA05",
+     "SCA06",
+     "SCA07",
+     "SCA08",
+     "SCA10",
+     "SCA11",
+     "SCA12",
+     "SCA13",
+     "SCA18",
+     "SVE12"
+    ]
+   }
+  ]
+ }
+}
