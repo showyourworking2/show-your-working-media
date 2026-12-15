@@ -1,0 +1,39 @@
+{
+ "title": "Trig Modelling: The Ferris Wheel Question in 1 Line",
+ "description": "How to model tides, Ferris wheels, temperature and daylight hours with a sine or cosine function: find the centre line, amplitude, period and starting point to write y = a cos(nt) + c, then use it to solve problems.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The Ferris wheel question\n0:24 The four numbers\n1:10 Where does it start?\n1:29 Example 1: tides\n2:24 Example 2: when is it deep enough?\n3:19 Example 3: temperature with a shift\n4:34 Back to the Ferris wheel\n5:29 Common mistakes that cost marks\n6:13 Exam-style question\n7:28 Summary\n\nWhat's covered\n• Building y = a cos(nt) + c from a maximum, minimum and period\n• n = 2π ÷ period\n• Choosing cos, −cos or sin from the starting point\n• Horizontal shifts in a model\n• Solving with a model: when is it above a value?\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know graphing sin and cos and solving trig equations.\n\nShow your working.\n\n#maths #trigonometry #modelling",
+ "tags": [
+  "trig modelling",
+  "modelling with trig functions",
+  "sinusoidal model",
+  "ferris wheel problem",
+  "tides trig",
+  "daylight hours model",
+  "amplitude period centre line",
+  "trig applications",
+  "maths methods trig",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:29 High tide is 5 m at midnight and low tide is 1 m at 6 am. Model the depth and find it at 2 am.",
+  "2:25 Using d = 2cos(πt/6) + 3, when is the depth at least 4 m between midnight and noon?",
+  "3:19 The temperature is 14°C at 4 am (lowest) and 26°C at 4 pm (highest). Model the temperature.",
+  "4:35 A Ferris wheel 40 m across, centre 22 m up, turns once every 10 minutes from the bottom. How high are you after 4 minutes?",
+  "6:13 D = 12 + 2cos(2πt/365). Find the longest and shortest days and the fraction of the year with more than 13 hours of daylight."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}
