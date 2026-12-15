@@ -1988,13 +1988,26 @@
     }
    ],
    "order": 90,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": "publish slot: 2026-12-15 18:30 (Short 18:35)",
+   "status": "scheduled",
+   "yt_id": "vO8bD_6po4M",
+   "publish_at": "2026-12-15T18:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "'Given that' changes the answer. Here's how #shorts",
+     "status": "scheduled",
+     "yt_id": "t6JYspaGGm4",
+     "publish_at": "2026-12-15T18:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/16dd349f6b8e45f880996e0142f494d928aed8b6/short0.mp4",
+     "ig_caption_file": "work/PRB03/short0.json"
+    }
+   ],
+   "notes": "",
    "upload_sha": "16dd349f6b8e45f880996e0142f494d928aed8b6",
-   "claimed_at": "2026-12-15T05:05:49Z"
+   "yt_title": "Conditional probability"
   },
   {
    "id": "PRB04",

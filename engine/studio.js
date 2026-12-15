@@ -75,7 +75,7 @@ var SYW = {
     const pick = p.getByRole("dialog", { name: "Choose playlists" });
     await pick.waitFor(); await p.waitForTimeout(600);
     const sb = pick.getByPlaceholder("Search for a playlist");
-    const find = async (n) => { await sb.fill(n.slice(0, 40)); await p.waitForTimeout(500); return pick.getByRole("checkbox", { name: n, exact: true }).last(); };
+    const find = async (n) => { await sb.fill(n.slice(0, 40)); const c = pick.getByRole("checkbox", { name: n, exact: true }).last(); await c.waitFor({ timeout: 6000 }).catch(() => {}); return c; };  // the list filters slowly: wait for the row, not 500 ms
     for (const n of names) {
       const cb = await find(n);
       if (!(await cb.count())) {
