@@ -1,0 +1,463 @@
+1
+00:00:00,750 --> 00:00:06,213
+In a group of fifty students, thirty study chemistry, twenty study physics, and
+
+2
+00:00:06,213 --> 00:00:07,458
+twelve study both.
+
+3
+00:00:07,458 --> 00:00:10,501
+A student is chosen, and they study physics.
+
+4
+00:00:10,501 --> 00:00:13,890
+What's the probability they also study chemistry?
+
+5
+00:00:15,310 --> 00:00:17,610
+Most students say twelve out of fifty.
+
+6
+00:00:17,610 --> 00:00:21,120
+But that ignores the most important words in the question.
+
+7
+00:00:22,570 --> 00:00:23,697
+They study physics.
+
+8
+00:00:23,697 --> 00:00:25,596
+That changes what you divide by.
+
+9
+00:00:25,596 --> 00:00:30,401
+By the end of this video you'll spot the condition in any question, and get these
+
+10
+00:00:30,401 --> 00:00:31,410
+right every time.
+
+11
+00:00:32,830 --> 00:00:33,924
+Here's the idea.
+
+12
+00:00:33,924 --> 00:00:38,162
+When you're told B has happened, everything outside B is gone.
+
+13
+00:00:38,162 --> 00:00:40,350
+B becomes your new sample space.
+
+14
+00:00:41,820 --> 00:00:48,070
+Inside B, the outcomes where A also happens are the overlap, A intersection B.
+
+15
+00:00:49,460 --> 00:00:55,150
+So the probability of A given B is the overlap divided by all of B.
+
+16
+00:00:55,150 --> 00:00:59,990
+P of A given B equals P of A intersection B, over P of B.
+
+17
+00:01:01,480 --> 00:01:03,859
+The vertical line is read as given.
+
+18
+00:01:03,859 --> 00:01:09,568
+And when every outcome is equally likely, like choosing a student at random, you can
+
+19
+00:01:09,568 --> 00:01:13,170
+use counts: the number in both, over the number in B.
+
+20
+00:01:14,590 --> 00:01:16,931
+The hard part in exams is the wording.
+
+21
+00:01:16,931 --> 00:01:20,380
+The condition can hide behind lots of different phrases.
+
+22
+00:01:21,820 --> 00:01:22,704
+Given that.
+
+23
+00:01:22,704 --> 00:01:22,946
+If.
+
+24
+00:01:22,946 --> 00:01:23,991
+Of those who.
+
+25
+00:01:23,991 --> 00:01:24,875
+Out of the.
+
+26
+00:01:24,875 --> 00:01:25,357
+Among.
+
+27
+00:01:25,357 --> 00:01:29,940
+Each of these tells you which group you're restricted to.
+
+28
+00:01:31,410 --> 00:01:34,117
+Whatever comes after those words is the condition.
+
+29
+00:01:34,117 --> 00:01:37,690
+It goes after the line, and it goes on the bottom of the fraction.
+
+30
+00:01:39,160 --> 00:01:44,344
+So the probability that a physics student studies chemistry is P of chemistry given
+
+31
+00:01:44,344 --> 00:01:44,843
+physics.
+
+32
+00:01:44,843 --> 00:01:49,965
+But the probability that a chemistry student studies physics is P of physics given
+
+33
+00:01:49,965 --> 00:01:50,589
+chemistry.
+
+34
+00:01:50,589 --> 00:01:52,900
+Different question, different answer.
+
+35
+00:01:54,320 --> 00:01:55,357
+Example one.
+
+36
+00:01:55,357 --> 00:02:02,439
+P of A is zero point five, P of B is zero point four, and P of A intersection B is
+
+37
+00:02:02,439 --> 00:02:03,735
+zero point one.
+
+38
+00:02:03,735 --> 00:02:07,190
+Find P of A given B, and P of B given A.
+
+39
+00:02:08,650 --> 00:02:13,288
+A given B: the condition is B, so P of B goes on the bottom.
+
+40
+00:02:13,288 --> 00:02:18,390
+Zero point one over zero point four, which is zero point two five.
+
+41
+00:02:19,810 --> 00:02:22,562
+B given A: now the condition is A.
+
+42
+00:02:22,562 --> 00:02:27,500
+Zero point one over zero point five, which is zero point two.
+
+43
+00:02:28,860 --> 00:02:32,495
+Same overlap, different bottom, different answer.
+
+44
+00:02:32,495 --> 00:02:33,830
+The order matters.
+
+45
+00:02:35,250 --> 00:02:36,045
+Example two.
+
+46
+00:02:36,045 --> 00:02:41,544
+A survey of eighty students asks how they get to school and whether they were late.
+
+47
+00:02:41,544 --> 00:02:43,200
+Here's the two way table.
+
+48
+00:02:44,590 --> 00:02:47,781
+Thirty catch the bus, and twelve of those were late.
+
+49
+00:02:47,781 --> 00:02:51,218
+Fifty don't catch the bus, and eight of those were late.
+
+50
+00:02:51,218 --> 00:02:53,120
+So twenty were late altogether.
+
+51
+00:02:54,590 --> 00:02:58,908
+If a student catches the bus, what's the probability they were late?
+
+52
+00:02:58,908 --> 00:03:02,083
+The condition is bus, so only look at the bus row.
+
+53
+00:03:02,083 --> 00:03:04,750
+Twelve out of thirty, which is two fifths.
+
+54
+00:03:06,360 --> 00:03:10,520
+Of the students who were late, what's the probability they caught the bus?
+
+55
+00:03:10,520 --> 00:03:13,837
+Now the condition is late, so only look at the late column.
+
+56
+00:03:13,837 --> 00:03:16,310
+Twelve out of twenty, which is three fifths.
+
+57
+00:03:17,660 --> 00:03:22,090
+Rearrange the formula and you get the multiplication rule.
+
+58
+00:03:22,090 --> 00:03:26,520
+P of A intersection B equals P of A given B, times P of B.
+
+59
+00:03:27,970 --> 00:03:28,986
+Example three.
+
+60
+00:03:28,986 --> 00:03:32,035
+A bag has five red and three blue marbles.
+
+61
+00:03:32,035 --> 00:03:34,502
+Two are drawn without replacement.
+
+62
+00:03:34,502 --> 00:03:36,970
+Find the probability both are red.
+
+63
+00:03:38,360 --> 00:03:41,320
+First marble red: five out of eight.
+
+64
+00:03:42,800 --> 00:03:45,691
+Now the second, given the first was red.
+
+65
+00:03:45,691 --> 00:03:48,004
+The first draw is the condition.
+
+66
+00:03:48,004 --> 00:03:50,751
+There are four red left, out of seven.
+
+67
+00:03:50,751 --> 00:03:54,510
+So P of second red given first red is four sevenths.
+
+68
+00:03:55,980 --> 00:03:56,614
+Multiply.
+
+69
+00:03:56,614 --> 00:04:02,536
+Five eighths times four sevenths is twenty on fifty six, which simplifies to five on
+
+70
+00:04:02,536 --> 00:04:03,170
+fourteen.
+
+71
+00:04:04,590 --> 00:04:06,627
+Now back to the opening question.
+
+72
+00:04:06,627 --> 00:04:09,590
+Fifty students, and the student studies physics.
+
+73
+00:04:11,000 --> 00:04:12,082
+Given physics.
+
+74
+00:04:12,082 --> 00:04:16,100
+So physics is the new sample space: twenty students.
+
+75
+00:04:17,550 --> 00:04:22,370
+Of those twenty, the ones who also study chemistry are the twelve in both.
+
+76
+00:04:23,780 --> 00:04:28,202
+So the probability is twelve out of twenty, which is three fifths.
+
+77
+00:04:28,202 --> 00:04:29,810
+Not twelve out of fifty.
+
+78
+00:04:31,230 --> 00:04:33,460
+Now, the mistakes that cost marks.
+
+79
+00:04:34,910 --> 00:04:35,876
+Mistake one.
+
+80
+00:04:35,876 --> 00:04:38,131
+Dividing by the wrong event.
+
+81
+00:04:38,131 --> 00:04:43,043
+P of A given B, written as P of A intersection B over P of A.
+
+82
+00:04:43,043 --> 00:04:48,760
+With example one's numbers, that's zero point one over zero point five.
+
+83
+00:04:50,240 --> 00:04:52,832
+Given B means B goes on the bottom.
+
+84
+00:04:52,832 --> 00:04:57,720
+Zero point one over zero point four, which is zero point two five.
+
+85
+00:04:59,120 --> 00:04:59,906
+Mistake two.
+
+86
+00:04:59,906 --> 00:05:02,658
+Forgetting the first draw changed the bag.
+
+87
+00:05:02,658 --> 00:05:07,440
+Both red without replacement, written as five eighths times five eighths.
+
+88
+00:05:08,960 --> 00:05:12,945
+After one red is taken out, there are four red out of seven.
+
+89
+00:05:12,945 --> 00:05:16,930
+Five eighths times four sevenths, which is five on fourteen.
+
+90
+00:05:18,350 --> 00:05:21,819
+Here's an exam style question to finish.
+
+91
+00:05:21,819 --> 00:05:28,670
+P of A is zero point six, P of B is zero point five, and P of A union B is zero
+
+92
+00:05:28,670 --> 00:05:29,711
+point eight.
+
+93
+00:05:29,711 --> 00:05:33,700
+Find P of A given B, and P of B prime given A.
+
+94
+00:05:35,140 --> 00:05:37,500
+Pause the video and have a go first.
+
+95
+00:05:38,940 --> 00:05:39,888
+Welcome back.
+
+96
+00:05:39,888 --> 00:05:43,751
+You need the overlap first, so use the addition rule.
+
+97
+00:05:43,751 --> 00:05:49,875
+P of A intersection B is zero point six plus zero point five minus zero point eight,
+
+98
+00:05:49,875 --> 00:05:51,770
+which is zero point three.
+
+99
+00:05:53,230 --> 00:05:59,430
+P of A given B is zero point three over zero point five, which is zero point six.
+
+100
+00:06:00,900 --> 00:06:05,476
+For B prime given A, you need P of A intersection B prime.
+
+101
+00:06:05,476 --> 00:06:12,103
+That's the part of A outside B: zero point six minus zero point three, which is zero
+
+102
+00:06:12,103 --> 00:06:13,050
+point three.
+
+103
+00:06:14,540 --> 00:06:20,665
+So P of B prime given A is zero point three over zero point six, which is zero point
+
+104
+00:06:20,665 --> 00:06:21,030
+five.
+
+105
+00:06:22,440 --> 00:06:28,265
+And notice: P of A given B is zero point six, exactly the same as P of A.
+
+106
+00:06:28,265 --> 00:06:31,616
+Knowing B happened didn't change anything.
+
+107
+00:06:31,616 --> 00:06:33,770
+That's called independence.
+
+108
+00:06:35,190 --> 00:06:36,426
+So, in one line.
+
+109
+00:06:36,426 --> 00:06:42,376
+The condition goes after the line and on the bottom: P of A given B is P of A
+
+110
+00:06:42,376 --> 00:06:44,540
+intersection B, over P of B.
+
+111
+00:06:44,540 --> 00:06:47,940
+And the multiplication rule turns it around.
+
+112
+00:06:49,500 --> 00:06:54,498
+Next in the playlist is independent events, where knowing one thing happened changes
+
+113
+00:06:54,498 --> 00:06:55,390
+nothing at all.
+
+114
+00:06:56,890 --> 00:07:01,462
+And if you want more practice questions like these, the Show Your Working study
+
+115
+00:07:01,462 --> 00:07:03,661
+guide for your course is linked below.
+
+116
+00:07:03,661 --> 00:07:05,050
+See you in the next one.
