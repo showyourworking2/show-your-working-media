@@ -279,10 +279,11 @@
      "yt_id": "WE7TpMPkYCw",
      "publish_at": "2026-12-14T17:35:00+10:00",
      "related": "pending",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2026-12-15T12:25:07+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b66f450fe171bb61d48729c37bd6acd638059904/short0.mp4",
-     "ig_caption_file": "work/FIN01/short0.json"
+     "ig_caption_file": "work/FIN01/short0.json",
+     "ig_permalink": "https://www.instagram.com/reel/Dg88uDoKpIF/"
     }
    ],
    "notes": "Published immediately 2026-12-13 at Yushan's request (was scheduled 14 Dec). Short still scheduled; related-video link pending.",
