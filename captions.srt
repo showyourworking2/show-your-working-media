@@ -1,0 +1,487 @@
+1
+00:00:00,750 --> 00:00:06,710
+Sketch y equals three sin two x, plus one, for x from zero to two pi.
+
+2
+00:00:08,170 --> 00:00:12,429
+A lot of students see the two and stretch the graph out.
+
+3
+00:00:12,429 --> 00:00:13,570
+Period four pi.
+
+4
+00:00:13,570 --> 00:00:14,330
+Wrong way.
+
+5
+00:00:15,790 --> 00:00:16,983
+The two squashes it.
+
+6
+00:00:16,983 --> 00:00:21,935
+By the end of this video you'll read the amplitude, period and centre line straight
+
+7
+00:00:21,935 --> 00:00:24,680
+off the rule, and sketch it in under a minute.
+
+8
+00:00:26,100 --> 00:00:28,235
+Start with the basic graphs.
+
+9
+00:00:28,235 --> 00:00:34,487
+Y equals sin x starts at zero, rises to one at pi on two, back to zero at pi, down
+
+10
+00:00:34,487 --> 00:00:39,290
+to negative one at three pi on two, and back to zero at two pi.
+
+11
+00:00:40,750 --> 00:00:46,991
+Y equals cos x, the black curve, is the same wave, but it starts at the top: one at
+
+12
+00:00:46,991 --> 00:00:50,750
+zero, negative one at pi, and one again at two pi.
+
+13
+00:00:52,290 --> 00:00:54,089
+Both repeat every two pi.
+
+14
+00:00:54,089 --> 00:00:55,384
+That's the period.
+
+15
+00:00:55,384 --> 00:00:58,839
+And both go one unit above and below the x axis.
+
+16
+00:00:58,839 --> 00:01:00,350
+That's the amplitude.
+
+17
+00:01:01,740 --> 00:01:03,087
+Tan is different.
+
+18
+00:01:03,087 --> 00:01:07,920
+Tan x is sin over cos, so it blows up wherever cos x is zero.
+
+19
+00:01:07,920 --> 00:01:14,497
+It has vertical asymptotes at pi on two, three pi on two, and so on, and it repeats
+
+20
+00:01:14,497 --> 00:01:15,210
+every pi.
+
+21
+00:01:16,630 --> 00:01:22,268
+Now the general rule: y equals a sin, b, x minus h, plus k.
+
+22
+00:01:22,268 --> 00:01:25,230
+Cos works exactly the same way.
+
+23
+00:01:26,740 --> 00:01:31,077
+The size of a is the amplitude, the height above the centre line.
+
+24
+00:01:31,077 --> 00:01:34,480
+If a is negative, the graph is flipped upside down.
+
+25
+00:01:35,980 --> 00:01:37,653
+b changes the period.
+
+26
+00:01:37,653 --> 00:01:40,361
+The period is two pi divided by b.
+
+27
+00:01:40,361 --> 00:01:42,750
+For tan, it's pi divided by b.
+
+28
+00:01:42,750 --> 00:01:47,370
+A bigger b means a shorter period: more waves squashed in.
+
+29
+00:01:48,820 --> 00:01:50,313
+h is the phase shift.
+
+30
+00:01:50,313 --> 00:01:55,290
+The graph moves h units to the right, or to the left if h is negative.
+
+31
+00:01:56,770 --> 00:01:58,804
+And k is the vertical shift.
+
+32
+00:01:58,804 --> 00:02:01,637
+It moves the centre line to y equals k.
+
+33
+00:02:01,637 --> 00:02:06,940
+So the graph runs from k minus the amplitude, up to k plus the amplitude.
+
+34
+00:02:08,360 --> 00:02:09,410
+Example one.
+
+35
+00:02:09,410 --> 00:02:15,010
+Sketch y equals two cos x, minus one, for x from zero to two pi.
+
+36
+00:02:16,350 --> 00:02:17,459
+Amplitude two.
+
+37
+00:02:17,459 --> 00:02:20,626
+Period two pi over one, which is two pi.
+
+38
+00:02:20,626 --> 00:02:23,319
+Centre line y equals negative one.
+
+39
+00:02:23,319 --> 00:02:27,120
+So the graph runs from negative three up to one.
+
+40
+00:02:28,540 --> 00:02:30,053
+Cos starts at the top.
+
+41
+00:02:30,053 --> 00:02:35,693
+So the graph starts at the maximum, zero comma one, drops to the minimum, pi comma
+
+42
+00:02:35,693 --> 00:02:39,270
+negative three, and climbs back to two pi comma one.
+
+43
+00:02:40,800 --> 00:02:43,247
+Where does it cross the x axis?
+
+44
+00:02:43,247 --> 00:02:46,246
+Set two cos x minus one equal to zero.
+
+45
+00:02:46,246 --> 00:02:51,060
+Cos x equals a half, so x is pi on three or five pi on three.
+
+46
+00:02:52,480 --> 00:02:54,801
+Example two, a tan graph.
+
+47
+00:02:54,801 --> 00:02:59,350
+Sketch y equals tan two x, for x from zero to pi.
+
+48
+00:03:00,800 --> 00:03:03,714
+For tan, the period is pi over b.
+
+49
+00:03:03,714 --> 00:03:05,480
+So that's pi on two.
+
+50
+00:03:06,910 --> 00:03:10,408
+Tan x has an asymptote at x equals pi on two.
+
+51
+00:03:10,408 --> 00:03:14,683
+Here, two x equals pi on two gives x equals pi on four.
+
+52
+00:03:14,683 --> 00:03:18,880
+Add a period to get the next one, at three pi on four.
+
+53
+00:03:20,320 --> 00:03:23,646
+Tan is zero at zero, at pi on two, and at pi.
+
+54
+00:03:23,646 --> 00:03:29,853
+Between the two asymptotes, the graph climbs from negative infinity, through zero at
+
+55
+00:03:29,853 --> 00:03:32,440
+pi on two, up to positive infinity.
+
+56
+00:03:32,440 --> 00:03:35,470
+The pieces at each end are half branches.
+
+57
+00:03:36,780 --> 00:03:39,295
+Example three, a phase shift.
+
+58
+00:03:39,295 --> 00:03:45,540
+Sketch y equals two sin, x minus pi on three, for x from zero to two pi.
+
+59
+00:03:47,010 --> 00:03:52,646
+Amplitude two, period two pi, and the whole sin curve moves pi on three to the
+
+60
+00:03:52,646 --> 00:03:53,080
+right.
+
+61
+00:03:54,550 --> 00:03:58,313
+So the cycle starts at pi on three instead of zero.
+
+62
+00:03:58,313 --> 00:04:04,363
+Add a quarter period, pi on two, each time: the maximum is at five pi on six, back
+
+63
+00:04:04,363 --> 00:04:09,380
+to zero at four pi on three, and the minimum is at eleven pi on six.
+
+64
+00:04:10,870 --> 00:04:13,345
+Don't forget the ends of the domain.
+
+65
+00:04:13,345 --> 00:04:18,709
+At x equals zero, y is two sin of negative pi on three, which is negative root
+
+66
+00:04:18,709 --> 00:04:19,121
+three.
+
+67
+00:04:19,121 --> 00:04:22,147
+That's about negative one point seven three.
+
+68
+00:04:22,147 --> 00:04:25,310
+And at two pi, it's negative root three again.
+
+69
+00:04:26,730 --> 00:04:29,389
+Now back to the opening question.
+
+70
+00:04:29,389 --> 00:04:33,900
+Y equals three sin two x, plus one, from zero to two pi.
+
+71
+00:04:35,300 --> 00:04:36,483
+Amplitude three.
+
+72
+00:04:36,483 --> 00:04:40,104
+Period two pi over two, which is pi, not four pi.
+
+73
+00:04:40,104 --> 00:04:45,500
+Centre line y equals one, so the graph runs from negative two up to four.
+
+74
+00:04:46,920 --> 00:04:50,024
+Sin starts on the centre line, going up.
+
+75
+00:04:50,024 --> 00:04:56,387
+Quarter periods are pi on four, so: zero comma one, then the maximum at pi on four
+
+76
+00:04:56,387 --> 00:05:02,905
+comma four, back to one at pi on two, the minimum at three pi on four comma negative
+
+77
+00:05:02,905 --> 00:05:05,000
+two, and back to one at pi.
+
+78
+00:05:06,510 --> 00:05:11,626
+The period is pi and the domain is two pi long, so draw that cycle twice.
+
+79
+00:05:11,626 --> 00:05:14,640
+Two full waves, ending at two pi comma one.
+
+80
+00:05:16,060 --> 00:05:18,510
+Now, the mistakes that cost marks.
+
+81
+00:05:19,940 --> 00:05:20,962
+Mistake one.
+
+82
+00:05:20,962 --> 00:05:24,112
+Multiplying by b instead of dividing.
+
+83
+00:05:24,112 --> 00:05:28,710
+For y equals sin two x, writing the period as four pi.
+
+84
+00:05:30,200 --> 00:05:33,281
+The period is two pi divided by b.
+
+85
+00:05:33,281 --> 00:05:35,275
+Two pi over two is pi.
+
+86
+00:05:35,275 --> 00:05:37,540
+Bigger b, shorter period.
+
+87
+00:05:38,990 --> 00:05:39,889
+Mistake two.
+
+88
+00:05:39,889 --> 00:05:43,558
+Reading the phase shift straight off the bracket.
+
+89
+00:05:43,558 --> 00:05:48,800
+For y equals sin, two x minus pi on two, writing a shift of pi on two.
+
+90
+00:05:50,290 --> 00:05:52,415
+Factorise the b out first.
+
+91
+00:05:52,415 --> 00:05:56,911
+Two x minus pi on two is two, times x minus pi on four.
+
+92
+00:05:56,911 --> 00:06:00,180
+So the shift is pi on four to the right.
+
+93
+00:06:01,600 --> 00:06:04,800
+Here's an exam style question to finish.
+
+94
+00:06:04,800 --> 00:06:11,200
+The graph of y equals a cos b x, plus k, with a and b positive, has a maximum at
+
+95
+00:06:11,200 --> 00:06:16,960
+zero comma five, and the next minimum at pi on three comma negative one.
+
+96
+00:06:16,960 --> 00:06:18,240
+Find a, b and k.
+
+97
+00:06:19,690 --> 00:06:21,870
+Pause the video and have a go first.
+
+98
+00:06:23,330 --> 00:06:24,259
+Welcome back.
+
+99
+00:06:24,259 --> 00:06:29,048
+The amplitude is half the distance from the maximum to the minimum.
+
+100
+00:06:29,048 --> 00:06:33,193
+Five minus negative one is six, and half of that is three.
+
+101
+00:06:33,193 --> 00:06:34,480
+So a equals three.
+
+102
+00:06:35,940 --> 00:06:38,865
+The centre line is halfway between them.
+
+103
+00:06:38,865 --> 00:06:42,960
+Five plus negative one is four, and half of that is two.
+
+104
+00:06:42,960 --> 00:06:44,130
+So k equals two.
+
+105
+00:06:45,520 --> 00:06:48,386
+Max to the next min is half a period.
+
+106
+00:06:48,386 --> 00:06:53,730
+So half the period is pi on three, and the period is two pi on three.
+
+107
+00:06:55,140 --> 00:06:57,514
+Period equals two pi over b.
+
+108
+00:06:57,514 --> 00:07:02,600
+So two pi over b equals two pi on three, and b equals three.
+
+109
+00:07:04,120 --> 00:07:07,383
+So y equals three cos three x, plus two.
+
+110
+00:07:07,383 --> 00:07:14,235
+Check it: at pi on three, three cos pi plus two is negative three plus two, which is
+
+111
+00:07:14,235 --> 00:07:15,296
+negative one.
+
+112
+00:07:15,296 --> 00:07:16,030
+It works.
+
+113
+00:07:17,377 --> 00:07:18,824
+So, in one line.
+
+114
+00:07:18,824 --> 00:07:26,423
+For y equals a sin, b, x minus h, plus k: the amplitude is the size of a, the period
+
+115
+00:07:26,423 --> 00:07:33,841
+is two pi over b, the graph shifts h to the right, and the centre line is y equals
+
+116
+00:07:33,841 --> 00:07:34,022
+k.
+
+117
+00:07:34,022 --> 00:07:37,007
+For tan, the period is pi over b.
+
+118
+00:07:38,467 --> 00:07:43,665
+Next in the playlist is trig identities and symmetry properties, where these graphs
+
+119
+00:07:43,665 --> 00:07:45,857
+explain every identity you'll need.
+
+120
+00:07:47,257 --> 00:07:51,767
+And if you want more practice questions like these, the Show Your Working study
+
+121
+00:07:51,767 --> 00:07:53,937
+guide for your course is linked below.
+
+122
+00:07:53,937 --> 00:07:55,307
+See you in the next one.
