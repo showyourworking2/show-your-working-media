@@ -84,8 +84,8 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. P 
 SCENES.append(dict(padtop=150, beats=["So, in one line. P of A or B is P of A, plus P of B, minus the overlap. If the events are mutually exclusive, the overlap is zero and you just add. And a Karnaugh map lets you fill the gaps, because everything adds to one.", "Next in the playlist is conditional probability, where the words given that change the whole question.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('P(A ∪ B) = P(A) + P(B) − P(A ∩ B)') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">mutually exclusive</span><span class="sm">P(A ∩ B) = 0, just add</span></div>', "If the events are mutually exclusive", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">Karnaugh map</span><span class="sm">fill the gaps, total 1</span></div>', "a Karnaugh map lets you", ""),
+  (0, "up",  '<div class="srow"><span class="eq">exclusive</span><span class="sm">P(A ∩ B) = 0, just add</span></div>', "If the events are mutually exclusive", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn">Karnaugh</span><span class="sm">map fills gaps, total 1</span></div>', "a Karnaugh map lets you", ""),
   (1, "stamp", '<div class="tag gap">Next up: Conditional probability →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

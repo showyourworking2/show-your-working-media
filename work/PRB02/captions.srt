@@ -1,0 +1,431 @@
+1
+00:00:00,750 --> 00:00:04,337
+One card is drawn from a standard deck of fifty two.
+
+2
+00:00:04,337 --> 00:00:07,510
+What's the probability it's a heart or a king?
+
+3
+00:00:08,960 --> 00:00:14,270
+Most students say thirteen hearts plus four kings, so seventeen over fifty two.
+
+4
+00:00:14,270 --> 00:00:16,690
+That's wrong, and it costs the mark.
+
+5
+00:00:18,170 --> 00:00:19,786
+One card got counted twice.
+
+6
+00:00:19,786 --> 00:00:24,812
+By the end of this video you'll know the rule that fixes it, and when you're allowed
+
+7
+00:00:24,812 --> 00:00:25,530
+to just add.
+
+8
+00:00:26,950 --> 00:00:27,742
+Here's why.
+
+9
+00:00:27,742 --> 00:00:31,270
+Picture A and B as two circles in a Venn diagram.
+
+10
+00:00:32,810 --> 00:00:37,266
+P of A counts everything in the A circle, including the overlap.
+
+11
+00:00:37,266 --> 00:00:42,000
+P of B counts everything in the B circle, including the overlap too.
+
+12
+00:00:43,520 --> 00:00:48,842
+So if you add them, the overlap, A intersection B, gets counted twice.
+
+13
+00:00:48,842 --> 00:00:50,210
+Take it away once.
+
+14
+00:00:51,680 --> 00:00:54,012
+That's the addition rule.
+
+15
+00:00:54,012 --> 00:01:00,635
+P of A union B equals P of A, plus P of B, minus P of A intersection B.
+
+16
+00:01:00,635 --> 00:01:02,034
+Union means or.
+
+17
+00:01:02,034 --> 00:01:04,180
+Intersection means and.
+
+18
+00:01:05,600 --> 00:01:07,861
+Sometimes there's no overlap at all.
+
+19
+00:01:07,861 --> 00:01:11,880
+Events that can't happen together are called mutually exclusive.
+
+20
+00:01:13,310 --> 00:01:17,526
+Rolling a one and rolling a six on the same roll of a die.
+
+21
+00:01:17,526 --> 00:01:23,560
+You can't do both, so A intersection B is empty, and P of A intersection B is zero.
+
+22
+00:01:25,050 --> 00:01:27,020
+Then the rule simplifies.
+
+23
+00:01:27,020 --> 00:01:30,330
+P of A union B is just P of A plus P of B.
+
+24
+00:01:30,330 --> 00:01:34,900
+For the die, one sixth plus one sixth, which is one third.
+
+25
+00:01:36,360 --> 00:01:41,206
+So you can only add straight away when the events are mutually exclusive.
+
+26
+00:01:41,206 --> 00:01:43,330
+Otherwise, subtract the overlap.
+
+27
+00:01:44,750 --> 00:01:45,937
+Example one.
+
+28
+00:01:45,937 --> 00:01:53,848
+P of A is zero point five, P of B is zero point four, and P of A union B is zero
+
+29
+00:01:53,848 --> 00:01:55,034
+point seven.
+
+30
+00:01:55,034 --> 00:01:57,704
+Find P of A intersection B.
+
+31
+00:01:57,704 --> 00:02:00,770
+Are A and B mutually exclusive?
+
+32
+00:02:02,240 --> 00:02:06,075
+Write the addition rule and put in what you know.
+
+33
+00:02:06,075 --> 00:02:11,946
+Zero point seven equals zero point five, plus zero point four, minus P of A
+
+34
+00:02:11,946 --> 00:02:13,120
+intersection B.
+
+35
+00:02:14,560 --> 00:02:18,709
+Zero point five plus zero point four is zero point nine.
+
+36
+00:02:18,709 --> 00:02:24,709
+So P of A intersection B is zero point nine minus zero point seven, which is zero
+
+37
+00:02:24,709 --> 00:02:25,450
+point two.
+
+38
+00:02:26,970 --> 00:02:32,338
+P of A intersection B isn't zero, so A and B can happen together.
+
+39
+00:02:32,338 --> 00:02:34,980
+They are not mutually exclusive.
+
+40
+00:02:36,400 --> 00:02:37,379
+Example two.
+
+41
+00:02:37,379 --> 00:02:44,072
+P of A is zero point six, P of B is zero point three, and P of A intersection B is
+
+42
+00:02:44,072 --> 00:02:45,296
+zero point one.
+
+43
+00:02:45,296 --> 00:02:50,520
+This time, use a Karnaugh map, a two way table of probabilities.
+
+44
+00:02:51,940 --> 00:02:57,084
+A and A prime down the side, B and B prime across the top, with totals.
+
+45
+00:02:57,084 --> 00:02:59,113
+The whole table adds to one.
+
+46
+00:02:59,113 --> 00:03:05,200
+Start with what you're given: zero point one in the A and B box, and the totals zero
+
+47
+00:03:05,200 --> 00:03:07,446
+point six and zero point three.
+
+48
+00:03:07,446 --> 00:03:12,880
+The other totals are one minus those: zero point four and zero point seven.
+
+49
+00:03:14,340 --> 00:03:17,016
+Now fill the gaps by subtracting.
+
+50
+00:03:17,016 --> 00:03:22,529
+A and not B is zero point six minus zero point one, zero point five.
+
+51
+00:03:22,529 --> 00:03:28,124
+Not A and B is zero point three minus zero point one, zero point two.
+
+52
+00:03:28,124 --> 00:03:33,070
+And the last box makes everything add to one: zero point two.
+
+53
+00:03:34,570 --> 00:03:37,015
+Now read answers off the table.
+
+54
+00:03:37,015 --> 00:03:41,038
+P of A union B is every box except not A and not B.
+
+55
+00:03:41,038 --> 00:03:45,140
+One minus zero point two, which is zero point eight.
+
+56
+00:03:46,590 --> 00:03:51,988
+And the probability of exactly one of them is zero point five plus zero point two,
+
+57
+00:03:51,988 --> 00:03:53,700
+which is zero point seven.
+
+58
+00:03:55,045 --> 00:03:57,390
+Now back to the opening question.
+
+59
+00:03:57,390 --> 00:03:58,385
+Heart or king.
+
+60
+00:03:59,915 --> 00:04:02,277
+There are thirteen hearts and four kings.
+
+61
+00:04:02,277 --> 00:04:05,445
+But the king of hearts is both, so it's in the overlap.
+
+62
+00:04:06,805 --> 00:04:13,434
+P of heart or king equals thirteen on fifty two, plus four on fifty two, minus one
+
+63
+00:04:13,434 --> 00:04:14,485
+on fifty two.
+
+64
+00:04:15,975 --> 00:04:20,406
+That's sixteen on fifty two, which simplifies to four on thirteen.
+
+65
+00:04:20,406 --> 00:04:22,218
+Not seventeen on fifty two.
+
+66
+00:04:22,218 --> 00:04:24,635
+The king of hearts only counts once.
+
+67
+00:04:26,055 --> 00:04:28,325
+Now, the mistakes that cost marks.
+
+68
+00:04:29,785 --> 00:04:30,712
+Mistake one.
+
+69
+00:04:30,712 --> 00:04:32,798
+Adding events that overlap.
+
+70
+00:04:32,798 --> 00:04:38,902
+On a die, P of an even number or a number greater than three: three sixths plus
+
+71
+00:04:38,902 --> 00:04:40,525
+three sixths, so one.
+
+72
+00:04:41,985 --> 00:04:46,951
+Four and six are even and greater than three, so they're counted twice.
+
+73
+00:04:46,951 --> 00:04:52,546
+Subtract them: three sixths plus three sixths, minus two sixths, is four sixths,
+
+74
+00:04:52,546 --> 00:04:53,945
+which is two thirds.
+
+75
+00:04:55,385 --> 00:04:56,278
+Mistake two.
+
+76
+00:04:56,278 --> 00:05:00,968
+Thinking mutually exclusive means the probabilities add to one.
+
+77
+00:05:00,968 --> 00:05:07,222
+Rolling a one and rolling a six are mutually exclusive, so writing P of a six equals
+
+78
+00:05:07,222 --> 00:05:08,785
+one minus P of a one.
+
+79
+00:05:10,275 --> 00:05:16,328
+That's the complement rule, and it only works when the two events cover everything.
+
+80
+00:05:16,328 --> 00:05:20,995
+One minus one sixth is five sixths, but P of a six is one sixth.
+
+81
+00:05:22,415 --> 00:05:25,615
+Here's an exam style question to finish.
+
+82
+00:05:25,615 --> 00:05:32,175
+P of A is zero point four five, P of B prime is zero point six, and P of A union B
+
+83
+00:05:32,175 --> 00:05:34,015
+is zero point six five.
+
+84
+00:05:34,015 --> 00:05:40,655
+Find P of A intersection B, find P of A intersection B prime, and decide if A and B
+
+85
+00:05:40,655 --> 00:05:42,495
+are mutually exclusive.
+
+86
+00:05:43,935 --> 00:05:46,305
+Pause the video and have a go first.
+
+87
+00:05:47,765 --> 00:05:48,861
+Welcome back.
+
+88
+00:05:48,861 --> 00:05:52,991
+Watch out: you're given P of B prime, not P of B.
+
+89
+00:05:52,991 --> 00:05:58,385
+So P of B is one minus zero point six, which is zero point four.
+
+90
+00:05:59,845 --> 00:06:00,970
+Addition rule.
+
+91
+00:06:00,970 --> 00:06:07,642
+Zero point six five equals zero point four five, plus zero point four, minus P of A
+
+92
+00:06:07,642 --> 00:06:08,847
+intersection B.
+
+93
+00:06:08,847 --> 00:06:15,438
+So P of A intersection B is zero point eight five minus zero point six five, which
+
+94
+00:06:15,438 --> 00:06:16,885
+is zero point two.
+
+95
+00:06:18,315 --> 00:06:22,648
+A intersection B prime is the part of A that's not in B.
+
+96
+00:06:22,648 --> 00:06:29,148
+That's P of A minus the overlap: zero point four five minus zero point two, which is
+
+97
+00:06:29,148 --> 00:06:30,695
+zero point two five.
+
+98
+00:06:32,115 --> 00:06:39,201
+And P of A intersection B is zero point two, not zero, so A and B are not mutually
+
+99
+00:06:39,201 --> 00:06:40,065
+exclusive.
+
+100
+00:06:41,485 --> 00:06:42,699
+So, in one line.
+
+101
+00:06:42,699 --> 00:06:46,797
+P of A or B is P of A, plus P of B, minus the overlap.
+
+102
+00:06:46,797 --> 00:06:52,489
+If the events are mutually exclusive, the overlap is zero and you just add.
+
+103
+00:06:52,489 --> 00:06:58,105
+And a Karnaugh map lets you fill the gaps, because everything adds to one.
+
+104
+00:06:59,565 --> 00:07:04,152
+Next in the playlist is conditional probability, where the words given that change
+
+105
+00:07:04,152 --> 00:07:05,215
+the whole question.
+
+106
+00:07:06,705 --> 00:07:10,930
+And if you want more practice questions like these, the Show Your Working study
+
+107
+00:07:10,930 --> 00:07:12,962
+guide for your course is linked below.
+
+108
+00:07:12,962 --> 00:07:14,245
+See you in the next one.

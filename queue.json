@@ -1888,12 +1888,12 @@
     }
    ],
    "order": 89,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-15T04:28:37Z"
+   "upload_sha": "6f0e4dacbe6ea20e480504735548ab3647db1554"
   },
   {
    "id": "PRB03",
