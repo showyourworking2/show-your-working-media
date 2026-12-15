@@ -184,6 +184,10 @@
     {
       "at": "2026-12-15T09:45+10:00",
       "text": "Script run: FIN01 and ALG01 Shorts now live; buffer full (6 scripted), no new scripts needed"
+    },
+    {
+      "at": "2026-12-15T11:45+10:00",
+      "text": "Script run: buffer full (6 scripted), no new scripts needed"
     }
   ]
 }
