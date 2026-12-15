@@ -1491,12 +1491,26 @@
     }
    ],
    "order": 83,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "kHpenzB4ICo",
+   "publish_at": "2026-12-15T13:35:48+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Arc length: why 6 × 40 = 240 cm is wrong #shorts",
+     "status": "live",
+     "yt_id": "g8SXM4p0_xw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/ca1dfccea45dd7c9cd01a148b192a8a09b750897/short0.mp4",
+     "ig_caption_file": "work/TRG01/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-15T02:03:48Z"
+   "claimed_at": "2026-12-15T02:03:48Z",
+   "yt_title": "Radians, Arc Length and Sector Area (Why 240 cm Is Wrong)",
+   "upload_sha": "ca1dfccea45dd7c9cd01a148b192a8a09b750897"
   },
   {
    "id": "TRG02",
