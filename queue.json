@@ -1902,12 +1902,13 @@
     }
    ],
    "order": 89,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "upload_sha": "6f0e4dacbe6ea20e480504735548ab3647db1554"
+   "notes": "publish slot: 2026-12-15 17:30 (Short 17:35)",
+   "upload_sha": "6f0e4dacbe6ea20e480504735548ab3647db1554",
+   "claimed_at": "2026-12-15T05:05:49Z"
   },
   {
    "id": "PRB03",
@@ -1960,12 +1961,13 @@
     }
    ],
    "order": 90,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "upload_sha": "16dd349f6b8e45f880996e0142f494d928aed8b6"
+   "notes": "publish slot: 2026-12-15 18:30 (Short 18:35)",
+   "upload_sha": "16dd349f6b8e45f880996e0142f494d928aed8b6",
+   "claimed_at": "2026-12-15T05:05:49Z"
   },
   {
    "id": "PRB04",
