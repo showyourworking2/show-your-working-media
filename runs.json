@@ -208,6 +208,10 @@
     {
       "at": "2026-12-15T13:49",
       "text": "Interactive run: TRG02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T14:10",
+      "text": "Script run: scripted 'Solving trig equations', 'Modelling with trig functions', 'The addition rule and mutually exclusive events', 'Conditional probability' (sympy + fresh review passed)"
     }
   ]
 }
