@@ -1089,12 +1089,26 @@
     }
    ],
    "order": 78,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "kEuXIfD4juo",
+   "publish_at": "2026-12-15T13:07:06+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Solve a cubic with no formula #shorts",
+     "status": "live",
+     "yt_id": "w-1E0IoeXN0",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/33fb68115936a1eb1ce282d4c42ea38f00a9c5b3/short0.mp4",
+     "ig_caption_file": "work/FUN10/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-15T02:03:48Z"
+   "claimed_at": "2026-12-15T02:03:48Z",
+   "yt_title": "Solving Cubic and Quartic Equations: 5 Worked Examples",
+   "upload_sha": "33fb68115936a1eb1ce282d4c42ea38f00a9c5b3"
   },
   {
    "id": "FUN06",

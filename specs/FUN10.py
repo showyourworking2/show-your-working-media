@@ -82,7 +82,7 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. So
 SCENES.append(dict(padtop=150, beats=["So, solving a cubic or quartic. First take out any common factor, or try grouping. If that fails, test the numbers that divide the constant term until one gives zero.", "That gives you one factor. The rest is a quadratic, and the null factor law finishes it. For a quartic with only even powers, let u equal x squared. And if nothing works, use technology.", "Next up is functions and relations, where we pin down exactly what makes something a function.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="srow"><span class="eq">1</span><span class="sm">common factor or grouping</span></div>', "First take out", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">2</span><span class="sm">test factors of the constant → one factor</span></div>', "test the numbers", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn">2</span><span class="sm">test factors of the constant</span></div>', "test the numbers", ""),
   (1, "up",  '<div class="srow"><span class="eq">3</span><span class="sm">quadratic + null factor law</span></div>', "The rest is a quadratic", ""),
   (1, "up",  '<div class="srow"><span class="eq pn">x⁴</span><span class="sm">only even powers? let u = x²</span></div>', "let u equal", ""),
   (1, "up",  '<div class="srow"><span class="eq mr">4</span><span class="sm">no luck? technology</span></div>', "use technology", ""),

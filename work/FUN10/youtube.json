@@ -1,0 +1,39 @@
+{
+ "title": "Solving Cubic and Quartic Equations: 5 Worked Examples",
+ "description": "How to solve cubic and quartic equations: take out a common factor, group, or test values with the factor theorem to find one factor, then use the null factor law. Includes quartics as a quadratic in x² and when to use technology.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The cubic equation\n0:23 The null factor law\n1:06 Example 1: common factor\n1:51 Example 2: grouping\n2:40 Example 3: a quartic\n3:37 Solving the opening cubic\n4:56 Sketching and using technology\n6:00 Common mistakes that cost marks\n6:49 Exam-style question\n8:19 Summary\n\nWhat's covered\n• The null factor law for cubics and quartics\n• Factorising cubics by common factor and by grouping\n• Finding a first factor by testing values (the factor theorem)\n• Finding the quadratic factor by comparing coefficients\n• Solving quartics like x⁴ − 5x² + 4 = 0 as a quadratic in x²\n• Sketching from the solutions, and using technology when it won't factor\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know factorising quadratics.\n\nShow your working.\n\n#maths #cubicequations #polynomials",
+ "tags": [
+  "solving cubic equations",
+  "how to solve a cubic",
+  "cubic equations",
+  "quartic equations",
+  "factorising cubics",
+  "null factor law",
+  "factor theorem",
+  "polynomial equations",
+  "solve x^3",
+  "ACT Maths Methods maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:06 Solve x³ − 5x² + 6x = 0.",
+  "1:52 Solve x³ + 2x² − 9x − 18 = 0.",
+  "2:41 Solve x⁴ − 5x² + 4 = 0.",
+  "3:37 Solve x³ − 4x² + x + 6 = 0.",
+  "6:49 Solve 2x³ − 3x² − 3x + 2 = 0."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 1",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}
