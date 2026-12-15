@@ -1,0 +1,40 @@
+{
+ "title": "Graphing Sin, Cos and Tan: Why sin 2x Has Period π",
+ "description": "How to graph sin, cos and tan: read the amplitude, period (2π/b), phase shift and centre line straight off y = a sin b(x − h) + k, sketch over a domain, and find the rule from a graph.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The sketch question\n0:25 The basic sin, cos and tan graphs\n1:16 Amplitude, period and shifts\n2:08 Example 1: y = 2cos x − 1\n2:52 Example 2: y = tan 2x\n3:36 Example 3: phase shift\n4:26 Back to the opening question\n5:15 Common mistakes that cost marks\n6:01 Exam-style: find the rule from a graph\n7:17 Summary\n\nWhat's covered\n• The graphs of y = sin x, y = cos x and y = tan x\n• Amplitude, period (2π/b, or π/b for tan), phase shift and vertical shift\n• Sketching over a given domain, including the endpoints and x-intercepts\n• Asymptotes of tan graphs\n• Finding a, b and k from a graph's maximum and minimum\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know the unit circle and exact values.\n\nShow your working.\n\n#maths #trigonometry #graphs",
+ "tags": [
+  "graphing trig functions",
+  "sin graph",
+  "cos graph",
+  "tan graph",
+  "amplitude and period",
+  "phase shift",
+  "trig graph transformations",
+  "sketching trig graphs",
+  "period of a trig function",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:08 Sketch y = 2cos x − 1 for 0 ≤ x ≤ 2π.",
+  "2:52 Sketch y = tan 2x for 0 ≤ x ≤ π.",
+  "3:36 Sketch y = 2sin(x − π/3) for 0 ≤ x ≤ 2π.",
+  "4:26 Sketch y = 3sin 2x + 1 for 0 ≤ x ≤ 2π.",
+  "6:01 y = a cos bx + k has a maximum at (0, 5) and the next minimum at (π/3, −1). Find a, b and k."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}

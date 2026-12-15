@@ -1649,12 +1649,26 @@
     }
    ],
    "order": 85,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "7W4lqocjx-M",
+   "publish_at": "2026-12-15T14:36:19+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Period of sin 2x: it's NOT 4π #shorts",
+     "status": "live",
+     "yt_id": "ejJ772Il5Lc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/72727b92eff974066148db387761f50a3bc4e72f/short0.mp4",
+     "ig_caption_file": "work/TRG03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-15T04:01:22Z"
+   "claimed_at": "2026-12-15T04:01:22Z",
+   "yt_title": "Graphing Sin, Cos and Tan: Why sin 2x Has Period π",
+   "upload_sha": "72727b92eff974066148db387761f50a3bc4e72f"
   },
   {
    "id": "TRG05",
