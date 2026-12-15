@@ -1570,12 +1570,26 @@
     }
    ],
    "order": 84,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "rTggYtHd8pw",
+   "publish_at": "2026-12-15T13:49:08+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "cos 5π/4 without a calculator #shorts",
+     "status": "live",
+     "yt_id": "CKphnpURwp8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b21e12789519810f4c62fc840c238f8f5fb0a40d/short0.mp4",
+     "ig_caption_file": "work/TRG02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-15T02:03:48Z"
+   "claimed_at": "2026-12-15T02:03:48Z",
+   "yt_title": "The Unit Circle and Exact Values: ASTC in 3 Steps",
+   "upload_sha": "b21e12789519810f4c62fc840c238f8f5fb0a40d"
   },
   {
    "id": "TRG03",

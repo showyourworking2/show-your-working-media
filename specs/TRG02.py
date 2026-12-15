@@ -41,30 +41,30 @@ SCENES.append(dict(padtop=60, beats=["Now the four letters. The axes split the c
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen"><b>T</b>an positive · Q3</span></div>', "Only Tan", ""),
   (4, "pen", '<div class="wl">' + num(4) + '<span class="pen"><b>C</b>os positive · Q4</span></div>', "only Cos", ""),
   (5, "up",  '<div class="sm gap">' + hl('reference angle') + ' → the value. ASTC → the sign.</div>', "reference angle", ""),]))
-SCENES.append(dict(padtop=110, beats=["Example one. Find the exact value of sin of five pi on six.", "Step one: where is it? Five pi on six is pi minus pi on six. That's just short of a half turn, so it's in the second quadrant.", "Step two: the reference angle is pi on six.", "Step three: the sign. Second quadrant, Sine is positive.", "So sin of five pi on six equals plus sin of pi on six, which is a half."],
+SCENES.append(dict(padtop=60, beats=["Example one. Find the exact value of sin of five pi on six.", "Step one: where is it? Five pi on six is pi minus pi on six. That's just short of a half turn, so it's in the second quadrant.", "Step two: the reference angle is pi on six.", "Step three: the sign. Second quadrant, Sine is positive.", "So sin of five pi on six equals plus sin of pi on six, which is a half."],
   label="Example 1", right=unit_circle("g3", 600, 540, 5 * PI / 6, th_lab="5π/6", proj=True, ref=True), right_beat=1, right_at="second quadrant", els=[
   (0, "up",  '<div class="mono">Example 1 · three steps</div>', None, ""),
   (0, "pen", '<div class="pen huge">sin ' + frac('5π', '6') + '</div>', "sin of five pi on six", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + frac('5π', '6') + ' = π − ' + frac('π', '6') + ' → Q2</span></div>', "pi minus pi on six", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">reference angle ' + frac('π', '6') + '</span></div>', "reference angle", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">5π/6 = π − π/6 → Q2</span></div>', "pi minus pi on six", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">reference angle π/6</span></div>', "reference angle", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">Q2: sin positive</span></div>', "Sine is positive", ""),
-  (4, "stamp", '<div class="answer">' + hl('sin ' + frac('5π', '6') + ' = ' + frac('1', '2')) + '</div>', "which is a half", ""),]))
-SCENES.append(dict(padtop=110, beats=["Example two. Find the exact value of tan of five pi on three.", "Where is it? Five pi on three is two pi minus pi on three. Just short of a full turn, so it's in the fourth quadrant.", "The reference angle is pi on three, and tan of pi on three is root three.", "Fourth quadrant: only Cos is positive, so tan is negative.", "So tan of five pi on three is negative root three."],
+  (4, "stamp", '<div class="answer">' + hl('sin 5π/6 = 1/2') + '</div>', "which is a half", ""),]))
+SCENES.append(dict(padtop=60, beats=["Example two. Find the exact value of tan of five pi on three.", "Where is it? Five pi on three is two pi minus pi on three. Just short of a full turn, so it's in the fourth quadrant.", "The reference angle is pi on three, and tan of pi on three is root three.", "Fourth quadrant: only Cos is positive, so tan is negative.", "So tan of five pi on three is negative root three."],
   label="Example 2", right=unit_circle("g4", 600, 540, 5 * PI / 3, th_lab="5π/3", proj=True, ref=True), right_beat=1, right_at="fourth quadrant", els=[
   (0, "up",  '<div class="mono">Example 2</div>', None, ""),
   (0, "pen", '<div class="pen huge">tan ' + frac('5π', '3') + '</div>', "tan of five pi on three", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + frac('5π', '3') + ' = 2π − ' + frac('π', '3') + ' → Q4</span></div>', "two pi minus", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ref. angle ' + frac('π', '3') + ' → tan ' + frac('π', '3') + ' = √3</span></div>', "tan of pi on three", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">5π/3 = 2π − π/3 → Q4</span></div>', "two pi minus", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ref. angle π/3 → tan π/3 = √3</span></div>', "tan of pi on three", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">Q4: tan negative</span></div>', "tan is negative", ""),
-  (4, "stamp", '<div class="answer">' + hl('tan ' + frac('5π', '3') + ' = −√3') + '</div>', "negative root three", ""),]))
-SCENES.append(dict(padtop=110, beats=["Now back to the opening question. Cos of five pi on four.", "Where is it? Five pi on four is pi plus pi on four. Just past a half turn, so it's in the third quadrant.", "The reference angle is pi on four, and cos of pi on four is root two on two.", "Third quadrant: only Tan is positive, so cos is negative.", "So cos of five pi on four is negative root two on two. And negative root two on two is about negative zero point seven zero seven one, which matches the calculator."],
+  (4, "stamp", '<div class="answer">' + hl('tan 5π/3 = −√3') + '</div>', "negative root three", ""),]))
+SCENES.append(dict(padtop=60, beats=["Now back to the opening question. Cos of five pi on four.", "Where is it? Five pi on four is pi plus pi on four. Just past a half turn, so it's in the third quadrant.", "The reference angle is pi on four, and cos of pi on four is root two on two.", "Third quadrant: only Tan is positive, so cos is negative.", "So cos of five pi on four is negative root two on two. And negative root two on two is about negative zero point seven zero seven one, which matches the calculator."],
   label="Back to the hook", right=unit_circle("g5", 600, 540, 5 * PI / 4, th_lab="5π/4", proj=True, ref=True), right_beat=1, right_at="third quadrant", els=[
   (0, "up",  '<div class="mono">Back to the opening question</div>', None, ""),
-  (0, "pen", '<div class="pen huge">cos ' + frac('5π', '4') + '</div>', "Cos of five pi on four", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + frac('5π', '4') + ' = π + ' + frac('π', '4') + ' → Q3</span></div>', "pi plus pi on four", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ref. angle ' + frac('π', '4') + ' → cos ' + frac('π', '4') + ' = ' + frac('√2', '2') + '</span></div>', "cos of pi on four", ""),
+  (0, "pen", '<div class="pen big2">cos 5π/4</div>', "Cos of five pi on four", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">5π/4 = π + π/4 → Q3</span></div>', "pi plus pi on four", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ref. angle π/4 → cos π/4 = √2/2</span></div>', "cos of pi on four", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">Q3: cos negative</span></div>', "cos is negative", ""),
-  (4, "stamp", '<div class="answer">' + hl('cos ' + frac('5π', '4') + ' = −' + frac('√2', '2')) + '</div>', "So cos of five pi on four is negative", ""),
+  (4, "stamp", '<div class="answer">' + hl('cos 5π/4 = −√2/2') + '</div>', "So cos of five pi on four is negative", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">−√2/2 ≈ −0.7071 ✓ matches the calculator</span></div>', "which matches", ""),]))
 SCENES.append(dict(padtop=100, beats=["Now, the mistakes that cost marks.", "Mistake one. Getting the right number with the wrong sign. Writing cos of two pi on three equals a half.", "Two pi on three is in the second quadrant, where only sine is positive. So cos of two pi on three is negative a half.", "Mistake two. Mixing up the values. Writing sin of pi on three equals a half.", "Sine gets bigger as the angle goes from zero up to pi on two. Pi on three is the bigger angle, so it gets the bigger value. Sin of pi on three is root three on two. Sin of pi on six is the half."],
   label="Mistakes that cost marks", layout="mistakes", els=[
@@ -78,11 +78,11 @@ SCENES.append(dict(padtop=100, beats=["Now, the mistakes that cost marks.", "Mis
 SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. Find the exact value of sin of seven pi on six, plus cos of eleven pi on six.", "Pause the video and have a go first.", "Welcome back. Take them one at a time. Seven pi on six is pi plus pi on six, so it's in the third quadrant, where sine is negative.", "So sin of seven pi on six is negative sin of pi on six, which is negative a half.", "Eleven pi on six is two pi minus pi on six. That's the fourth quadrant, where cos is positive.", "So cos of eleven pi on six is cos of pi on six, which is root three on two.", "Add them. Negative a half plus root three on two is root three minus one, all over two.", "Quick check. Root three is about one point seven three, so the answer is about zero point three seven. A calculator in radian mode gives the same."],
   label="Exam-style question", right=unit_circle("g6", 480, 440, 7 * PI / 6, th_lab="7π/6", proj=True, ref=True), right_beat=2, right_at="third quadrant", pause=1, els=[
   (0, "up",  '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">Find the exact value of sin(7π/6) + cos(11π/6).</span></div>', None, ""),
-  (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">' + frac('7π', '6') + ' = π + ' + frac('π', '6') + ' → Q3, sin negative</span></div>', "Seven pi on six is", ""),
-  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">sin ' + frac('7π', '6') + ' = −' + frac('1', '2') + '</span></div>', "negative a half", ""),
-  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">' + frac('11π', '6') + ' = 2π − ' + frac('π', '6') + ' → Q4, cos positive</span></div>', "Eleven pi on six", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">cos ' + frac('11π', '6') + ' = ' + frac('√3', '2') + '</span></div>', "root three on two", ""),
-  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">−' + frac('1', '2') + ' + ' + frac('√3', '2') + ' =</span><span class="pen ans">' + hl(frac('√3 − 1', '2')) + '</span></div>', "Add them", ""),
+  (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">7π/6 = π + π/6 → Q3, sin negative</span></div>', "Seven pi on six is", ""),
+  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">sin 7π/6 = −1/2</span></div>', "negative a half", ""),
+  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">11π/6 = 2π − π/6 → Q4, cos positive</span></div>', "Eleven pi on six", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">cos 11π/6 = √3/2</span></div>', "root three on two", ""),
+  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">−1/2 + √3/2 =</span><span class="pen ans">' + hl('(√3 − 1)/2') + '</span></div>', "Add them", ""),
   (7, "up",  '<div class="res s">' + TICK + '<span class="sm">≈ 0.37, same as the calculator (radian mode)</span></div>', "Quick check", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, in one line. On the unit circle, cos is the x coordinate and sin is the y coordinate. Find the quadrant, find the reference angle, then use A S T C for the sign.", "Next in the playlist is graphing sin, cos and tan, where you'll watch these coordinates turn into waves.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
