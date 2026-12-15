@@ -250,6 +250,11 @@ top of `engine/studio.js`:
    (stop at the first "pending").
 Finish: `setViewportSize(null)`, close your tab.
 
+**9b. Playlist order (15 Dec 2026, Yushan: "videos in each playlist in syllabus order").** After the Studio step, put every playlist in syllabus
+order: `python3 tools/playlist_order.py` prints the target (queue.json `pos`, then `order`); in the built-in browser run
+`SYW.sortPlaylists(p, TARGET, 30000)` (defined at the bottom of `engine/studio.js`, uses the playlist "Move to top" menu) until it prints "all sorted".
+Only playlists whose order differs are touched. Scheduled videos only join a playlist's public list once public, so re-run it after they go live.
+
 ## 10. Record, page, push
 
 **10a (production run, after step 8):** queue.json: the video → `status: "rendered"`, `upload_sha: "<SHA from

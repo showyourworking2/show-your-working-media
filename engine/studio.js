@@ -257,3 +257,38 @@ var SYW = {
   },
 };
 console.log("SYW helpers loaded");
+
+// Playlist order (added 15 Dec 2026). Playlists are "Manually sorted", so new videos land wherever YouTube puts them. To put every
+// playlist in syllabus order: python3 tools/playlist_order.py gives TARGET {playlistName: [videoIds in order]}; in the built-in browser
+// (youtube.com tab, signed in as the channel) run SYW.sortPlaylists(p, TARGET, ms) repeatedly until it prints "all sorted".
+// It reads each playlist, then uses the per-video "Move to top" menu on the first k items in reverse (k = fewest moves).
+SYW.playlistIds = async function (p) {
+  await p.goto("https://www.youtube.com/@showyourworkingmath/playlists");
+  await p.waitForFunction(() => document.querySelectorAll('a[href*="list="]').length > 3, null, { timeout: 20000 }).catch(() => {});
+  for (let i = 0; i < 10; i++) { await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await p.waitForTimeout(500); }
+  const ids = await p.evaluate(() => [...new Set([...document.querySelectorAll('a[href*="list="]')].map(a => a.getAttribute('href').match(/list=([\w-]+)/)[1]))].filter(i => i.length > 3));
+  return await p.evaluate(async (ids) => { const o = {}; await Promise.all(ids.map(async id => { const t = await (await fetch("/playlist?list=" + id)).text(); const d = JSON.parse(t.match(/var ytInitialData = (\{.*?\});<\/script>/s)[1]); o[d.metadata.playlistMetadataRenderer.title] = id; })); return o; }, ids);
+};
+SYW.playlistOrder = (p, id) => p.evaluate(async (id) => { const t = await (await fetch("/playlist?list=" + id)).text(); const d = JSON.parse(t.match(/var ytInitialData = (\{.*?\});<\/script>/s)[1]); const v = []; const w = o => { if (!o || typeof o !== 'object') return; if (o.playlistVideoRenderer) { v.push(o.playlistVideoRenderer.videoId); return; } for (const k in o) w(o[k]); }; w(d); return v; }, id);
+SYW.moveTop = async function (p, vid) {
+  const row = p.locator("ytd-playlist-video-renderer").filter({ has: p.locator('a[href*="v=' + vid + '&"]') }).first();
+  await row.scrollIntoViewIfNeeded(); await row.hover();
+  await row.getByRole("button", { name: "Action menu" }).click();
+  await p.locator("tp-yt-paper-item").filter({ hasText: "Move to top" }).first().click();
+  await p.waitForTimeout(800);
+};
+SYW.sortPlaylists = async function (p, target, ms) {
+  const t0 = Date.now(); ms = ms || 30000; SYW._ids = SYW._ids || await SYW.playlistIds(p);
+  for (const [name, want] of Object.entries(target)) {
+    if (Date.now() - t0 > ms) { console.log("more to do: run again"); return; }
+    const id = SYW._ids[name]; if (!id) { console.log("no playlist named", name); continue; }
+    const cur = (await SYW.playlistOrder(p, id)).filter(v => want.includes(v));
+    if (cur.join() === want.join()) continue;
+    const pos = Object.fromEntries(cur.map((v, i) => [v, i])); let k = 0;
+    for (; k <= want.length; k++) { const tail = want.slice(k); if (tail.every((v, i) => i == 0 || pos[tail[i - 1]] < pos[v])) break; }
+    await p.goto("https://www.youtube.com/playlist?list=" + id); await p.locator("ytd-playlist-video-renderer").first().waitFor({ timeout: 10000 });
+    for (const v of want.slice(0, k).reverse()) await SYW.moveTop(p, v);
+    console.log("sorted", name, k, "moves");
+  }
+  console.log("all sorted");
+};
