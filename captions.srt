@@ -1,0 +1,427 @@
+1
+00:00:00,750 --> 00:00:04,710
+Find the exact value of cos of five pi on four.
+
+2
+00:00:04,710 --> 00:00:05,890
+No calculator.
+
+3
+00:00:07,310 --> 00:00:11,641
+The calculator would say negative zero point seven zero seven one.
+
+4
+00:00:11,641 --> 00:00:16,890
+But the exam wants an exact value, and that's where a lot of students get stuck.
+
+5
+00:00:18,430 --> 00:00:20,986
+You don't need to memorise a giant table.
+
+6
+00:00:20,986 --> 00:00:24,228
+You need one circle, two triangles and four letters.
+
+7
+00:00:24,228 --> 00:00:27,720
+By the end of this video, you'll do this in three steps.
+
+8
+00:00:29,140 --> 00:00:30,185
+Here's the idea.
+
+9
+00:00:30,185 --> 00:00:33,648
+Draw a circle with radius one, centred at the origin.
+
+10
+00:00:33,648 --> 00:00:35,150
+That's the unit circle.
+
+11
+00:00:36,640 --> 00:00:41,415
+Measure an angle theta anticlockwise from the positive x axis, and mark where it
+
+12
+00:00:41,415 --> 00:00:42,370
+hits the circle.
+
+13
+00:00:43,850 --> 00:00:47,091
+The x coordinate of that point is cos theta.
+
+14
+00:00:47,091 --> 00:00:49,300
+The y coordinate is sin theta.
+
+15
+00:00:50,800 --> 00:00:54,537
+And tan theta is sin over cos, which is y over x.
+
+16
+00:00:54,537 --> 00:00:57,130
+That's the gradient of the radius.
+
+17
+00:00:58,550 --> 00:01:01,399
+So every trig value is just a coordinate.
+
+18
+00:01:01,399 --> 00:01:06,820
+That's why signs change around the circle: x and y are negative on some sides.
+
+19
+00:01:08,240 --> 00:01:09,870
+Now the exact values.
+
+20
+00:01:09,870 --> 00:01:16,234
+They all come from two triangles: half a square, and half an equilateral triangle.
+
+21
+00:01:16,234 --> 00:01:20,890
+That gives the angles pi on six, pi on four and pi on three.
+
+22
+00:01:22,370 --> 00:01:24,582
+Here's the trick for sine.
+
+23
+00:01:24,582 --> 00:01:31,472
+Go zero, pi on six, pi on four, pi on three, pi on two, and write root zero, root
+
+24
+00:01:31,472 --> 00:01:35,810
+one, root two, root three, root four, all over two.
+
+25
+00:01:37,280 --> 00:01:43,750
+That simplifies to zero, a half, root two on two, root three on two, and one.
+
+26
+00:01:45,270 --> 00:01:48,180
+Cos is the same list, backwards.
+
+27
+00:01:48,180 --> 00:01:53,090
+One, root three on two, root two on two, a half, zero.
+
+28
+00:01:54,550 --> 00:02:01,377
+And tan is sin over cos: zero, one on root three, one, root three, and undefined at
+
+29
+00:02:01,377 --> 00:02:02,200
+pi on two.
+
+30
+00:02:03,620 --> 00:02:05,018
+Now the four letters.
+
+31
+00:02:05,018 --> 00:02:10,610
+The axes split the circle into four quadrants, and the signs follow the coordinates.
+
+32
+00:02:12,090 --> 00:02:18,020
+In the first quadrant, x and y are both positive, so All three ratios are positive.
+
+33
+00:02:19,500 --> 00:02:24,580
+In the second quadrant, only y is positive, so only Sine is positive.
+
+34
+00:02:26,050 --> 00:02:32,242
+In the third, x and y are both negative, so sin over cos is positive.
+
+35
+00:02:32,242 --> 00:02:33,050
+Only Tan.
+
+36
+00:02:34,520 --> 00:02:38,847
+And in the fourth, only x is positive, so only Cos.
+
+37
+00:02:38,847 --> 00:02:40,544
+All, Sine, Tan, Cos.
+
+38
+00:02:40,544 --> 00:02:45,040
+A S T C, going anticlockwise from the first quadrant.
+
+39
+00:02:46,580 --> 00:02:52,273
+The other piece is the reference angle: the acute angle between the radius and the x
+
+40
+00:02:52,273 --> 00:02:52,612
+axis.
+
+41
+00:02:52,612 --> 00:02:55,187
+It tells you which exact value to use.
+
+42
+00:02:55,187 --> 00:02:57,220
+The letters tell you the sign.
+
+43
+00:02:58,640 --> 00:02:59,660
+Example one.
+
+44
+00:02:59,660 --> 00:03:03,570
+Find the exact value of sin of five pi on six.
+
+45
+00:03:04,880 --> 00:03:06,486
+Step one: where is it?
+
+46
+00:03:06,486 --> 00:03:09,186
+Five pi on six is pi minus pi on six.
+
+47
+00:03:09,186 --> 00:03:13,930
+That's just short of a half turn, so it's in the second quadrant.
+
+48
+00:03:15,320 --> 00:03:18,810
+Step two: the reference angle is pi on six.
+
+49
+00:03:20,220 --> 00:03:22,045
+Step three: the sign.
+
+50
+00:03:22,045 --> 00:03:25,000
+Second quadrant, Sine is positive.
+
+51
+00:03:26,410 --> 00:03:31,770
+So sin of five pi on six equals plus sin of pi on six, which is a half.
+
+52
+00:03:33,190 --> 00:03:34,192
+Example two.
+
+53
+00:03:34,192 --> 00:03:38,200
+Find the exact value of tan of five pi on three.
+
+54
+00:03:39,660 --> 00:03:40,492
+Where is it?
+
+55
+00:03:40,492 --> 00:03:43,610
+Five pi on three is two pi minus pi on three.
+
+56
+00:03:43,610 --> 00:03:47,630
+Just short of a full turn, so it's in the fourth quadrant.
+
+57
+00:03:49,100 --> 00:03:54,280
+The reference angle is pi on three, and tan of pi on three is root three.
+
+58
+00:03:55,680 --> 00:04:00,420
+Fourth quadrant: only Cos is positive, so tan is negative.
+
+59
+00:04:01,800 --> 00:04:05,240
+So tan of five pi on three is negative root three.
+
+60
+00:04:06,600 --> 00:04:08,898
+Now back to the opening question.
+
+61
+00:04:08,898 --> 00:04:10,500
+Cos of five pi on four.
+
+62
+00:04:11,990 --> 00:04:12,905
+Where is it?
+
+63
+00:04:12,905 --> 00:04:15,801
+Five pi on four is pi plus pi on four.
+
+64
+00:04:15,801 --> 00:04:19,840
+Just past a half turn, so it's in the third quadrant.
+
+65
+00:04:21,280 --> 00:04:26,990
+The reference angle is pi on four, and cos of pi on four is root two on two.
+
+66
+00:04:28,410 --> 00:04:33,180
+Third quadrant: only Tan is positive, so cos is negative.
+
+67
+00:04:34,550 --> 00:04:38,370
+So cos of five pi on four is negative root two on two.
+
+68
+00:04:38,370 --> 00:04:43,959
+And negative root two on two is about negative zero point seven zero seven one,
+
+69
+00:04:43,959 --> 00:04:46,010
+which matches the calculator.
+
+70
+00:04:47,430 --> 00:04:49,690
+Now, the mistakes that cost marks.
+
+71
+00:04:51,130 --> 00:04:52,045
+Mistake one.
+
+72
+00:04:52,045 --> 00:04:55,478
+Getting the right number with the wrong sign.
+
+73
+00:04:55,478 --> 00:04:58,910
+Writing cos of two pi on three equals a half.
+
+74
+00:05:00,360 --> 00:05:05,220
+Two pi on three is in the second quadrant, where only sine is positive.
+
+75
+00:05:05,220 --> 00:05:08,300
+So cos of two pi on three is negative a half.
+
+76
+00:05:09,700 --> 00:05:10,692
+Mistake two.
+
+77
+00:05:10,692 --> 00:05:12,429
+Mixing up the values.
+
+78
+00:05:12,429 --> 00:05:15,820
+Writing sin of pi on three equals a half.
+
+79
+00:05:17,110 --> 00:05:21,307
+Sine gets bigger as the angle goes from zero up to pi on two.
+
+80
+00:05:21,307 --> 00:05:25,503
+Pi on three is the bigger angle, so it gets the bigger value.
+
+81
+00:05:25,503 --> 00:05:28,255
+Sin of pi on three is root three on two.
+
+82
+00:05:28,255 --> 00:05:30,250
+Sin of pi on six is the half.
+
+83
+00:05:31,670 --> 00:05:34,668
+Here's an exam style question to finish.
+
+84
+00:05:34,668 --> 00:05:40,440
+Find the exact value of sin of seven pi on six, plus cos of eleven pi on six.
+
+85
+00:05:41,860 --> 00:05:44,050
+Pause the video and have a go first.
+
+86
+00:05:45,590 --> 00:05:46,519
+Welcome back.
+
+87
+00:05:46,519 --> 00:05:48,235
+Take them one at a time.
+
+88
+00:05:48,235 --> 00:05:54,097
+Seven pi on six is pi plus pi on six, so it's in the third quadrant, where sine is
+
+89
+00:05:54,097 --> 00:05:54,740
+negative.
+
+90
+00:05:56,120 --> 00:06:01,860
+So sin of seven pi on six is negative sin of pi on six, which is negative a half.
+
+91
+00:06:03,260 --> 00:06:06,682
+Eleven pi on six is two pi minus pi on six.
+
+92
+00:06:06,682 --> 00:06:10,660
+That's the fourth quadrant, where cos is positive.
+
+93
+00:06:12,060 --> 00:06:17,650
+So cos of eleven pi on six is cos of pi on six, which is root three on two.
+
+94
+00:06:19,110 --> 00:06:19,719
+Add them.
+
+95
+00:06:19,719 --> 00:06:24,930
+Negative a half plus root three on two is root three minus one, all over two.
+
+96
+00:06:26,370 --> 00:06:27,177
+Quick check.
+
+97
+00:06:27,177 --> 00:06:32,694
+Root three is about one point seven three, so the answer is about zero point three
+
+98
+00:06:32,694 --> 00:06:33,097
+seven.
+
+99
+00:06:33,097 --> 00:06:35,990
+A calculator in radian mode gives the same.
+
+100
+00:06:37,410 --> 00:06:38,615
+So, in one line.
+
+101
+00:06:38,615 --> 00:06:44,040
+On the unit circle, cos is the x coordinate and sin is the y coordinate.
+
+102
+00:06:44,040 --> 00:06:49,690
+Find the quadrant, find the reference angle, then use A S T C for the sign.
+
+103
+00:06:51,240 --> 00:06:55,747
+Next in the playlist is graphing sin, cos and tan, where you'll watch these
+
+104
+00:06:55,747 --> 00:06:57,430
+coordinates turn into waves.
+
+105
+00:06:58,890 --> 00:07:03,036
+And if you want more practice questions like these, the Show Your Working study
+
+106
+00:07:03,036 --> 00:07:05,030
+guide for your course is linked below.
+
+107
+00:07:05,030 --> 00:07:06,290
+See you in the next one.
