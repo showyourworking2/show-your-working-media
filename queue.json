@@ -1960,12 +1960,12 @@
     }
    ],
    "order": 90,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-15T04:40:38Z"
+   "upload_sha": "16dd349f6b8e45f880996e0142f494d928aed8b6"
   },
   {
    "id": "PRB04",

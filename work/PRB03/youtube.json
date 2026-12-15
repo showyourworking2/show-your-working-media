@@ -1,0 +1,39 @@
+{
+ "title": "Conditional Probability: P(A | B) in 3 Examples",
+ "description": "How to find conditional probability P(A | B) = P(A ∩ B) / P(B): reading 'given that' wording, the reduced sample space, two-way tables and the multiplication rule.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The 'given that' question\n0:32 The idea: a reduced sample space\n1:14 Reading the wording\n1:54 Example 1: use the formula\n2:34 Example 2: two-way table\n3:17 The multiplication rule\n4:04 Back to the opening question\n4:30 Common mistakes that cost marks\n5:18 Exam-style question\n6:34 Summary\n\nWhat's covered\n• Conditional probability P(A | B) = P(A ∩ B) / P(B)\n• The reduced sample space\n• Reading 'given that', 'if' and 'of those who' wording\n• Conditional probability from two-way tables\n• The multiplication rule and drawing without replacement\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know the addition rule and Venn diagrams.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "conditional probability",
+  "P(A given B)",
+  "given that probability",
+  "two way table probability",
+  "multiplication rule probability",
+  "without replacement",
+  "reduced sample space",
+  "probability rules",
+  "maths methods probability",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:54 P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.1. Find P(A | B) and P(B | A).",
+  "2:35 From the two-way table, find P(late | bus) and P(bus | late).",
+  "3:17 A bag has 5 red and 3 blue marbles. Two are drawn without replacement. Find P(both red).",
+  "4:04 50 students: 30 chemistry, 20 physics, 12 both. Find P(chemistry | physics).",
+  "5:18 P(A) = 0.6, P(B) = 0.5, P(A ∪ B) = 0.8. Find P(A | B) and P(B′ | A)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1"
+ ]
+}
