@@ -1874,12 +1874,11 @@
     }
    ],
    "order": 89,
-   "status": "narrating",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-15T04:20:28Z"
+   "notes": "15 Dec: PRB02 take00/take01 recorded in VoiceStudio (take00 saved as PRB02_take00.wav); audio folder not connected to the session, so files could not be fetched. Re-record on next run."
   },
   {
    "id": "PRB03",
@@ -1932,12 +1931,11 @@
     }
    ],
    "order": 90,
-   "status": "narrating",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-15T04:20:28Z"
+   "notes": ""
   },
   {
    "id": "PRB04",
