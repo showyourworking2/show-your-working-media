@@ -1,0 +1,467 @@
+1
+00:00:00,750 --> 00:00:01,819
+Simplify this.
+
+2
+00:00:01,819 --> 00:00:06,250
+One minus cos squared theta, all over sin theta cos theta.
+
+3
+00:00:07,780 --> 00:00:12,411
+It looks messy, and a lot of students start crossing out cos terms that can't be
+
+4
+00:00:12,411 --> 00:00:12,990
+cancelled.
+
+5
+00:00:14,450 --> 00:00:17,835
+One identity turns it into something simple in two lines.
+
+6
+00:00:17,835 --> 00:00:22,587
+By the end of this video you'll know that identity, the symmetry rules that come
+
+7
+00:00:22,587 --> 00:00:26,210
+with it, and how to prove an identity the way examiners want.
+
+8
+00:00:27,630 --> 00:00:29,985
+It comes straight from the unit circle.
+
+9
+00:00:29,985 --> 00:00:34,876
+The point at angle theta is cos theta comma sin theta, and it sits on a circle of
+
+10
+00:00:34,876 --> 00:00:35,540
+radius one.
+
+11
+00:00:36,980 --> 00:00:42,622
+Every point on that circle satisfies x squared plus y squared equals one.
+
+12
+00:00:42,622 --> 00:00:47,027
+So sin squared theta, plus cos squared theta, equals one.
+
+13
+00:00:47,027 --> 00:00:49,500
+That's the Pythagorean identity.
+
+14
+00:00:51,020 --> 00:00:53,740
+You'll use it rearranged just as often.
+
+15
+00:00:53,740 --> 00:00:59,458
+Sin squared theta equals one minus cos squared theta, and cos squared theta equals
+
+16
+00:00:59,458 --> 00:01:01,410
+one minus sin squared theta.
+
+17
+00:01:02,860 --> 00:01:08,686
+And if you divide every term by cos squared theta, you get tan squared theta plus
+
+18
+00:01:08,686 --> 00:01:11,420
+one equals one over cos squared theta.
+
+19
+00:01:11,420 --> 00:01:17,030
+One over cos is called sec, so that's tan squared plus one equals sec squared.
+
+20
+00:01:18,450 --> 00:01:19,524
+Next, symmetry.
+
+21
+00:01:19,524 --> 00:01:25,182
+Reflect or rotate the point on the unit circle, and the coordinates only change
+
+22
+00:01:25,182 --> 00:01:25,540
+sign.
+
+23
+00:01:26,970 --> 00:01:29,992
+Pi minus theta reflects across the y axis.
+
+24
+00:01:29,992 --> 00:01:35,964
+The y coordinate stays the same, so sin of pi minus theta equals sin theta, and cos
+
+25
+00:01:35,964 --> 00:01:39,130
+of pi minus theta equals negative cos theta.
+
+26
+00:01:40,620 --> 00:01:44,420
+Pi plus theta goes to the opposite side of the circle.
+
+27
+00:01:44,420 --> 00:01:48,290
+Both coordinates flip, so sin and cos both change sign.
+
+28
+00:01:49,720 --> 00:01:52,913
+And negative theta reflects across the x axis.
+
+29
+00:01:52,913 --> 00:01:58,605
+Sin of negative theta is negative sin theta, but cos of negative theta is just cos
+
+30
+00:01:58,605 --> 00:01:59,022
+theta.
+
+31
+00:01:59,022 --> 00:02:04,853
+Two pi minus theta lands in the same place as negative theta, so it follows the same
+
+32
+00:02:04,853 --> 00:02:05,200
+rule.
+
+33
+00:02:06,660 --> 00:02:13,066
+For tan, just divide: tan is sin over cos, so tan of pi minus theta and tan of
+
+34
+00:02:13,066 --> 00:02:19,800
+negative theta are both negative tan theta, and tan of pi plus theta is tan theta.
+
+35
+00:02:21,220 --> 00:02:24,406
+One more family: the complementary angles.
+
+36
+00:02:24,406 --> 00:02:26,910
+Two angles that add to pi on two.
+
+37
+00:02:28,410 --> 00:02:34,166
+In a right angled triangle, the side opposite one acute angle is adjacent to the
+
+38
+00:02:34,166 --> 00:02:34,597
+other.
+
+39
+00:02:34,597 --> 00:02:40,497
+So sin of pi on two minus theta equals cos theta, and cos of pi on two minus theta
+
+40
+00:02:40,497 --> 00:02:41,720
+equals sin theta.
+
+41
+00:02:43,230 --> 00:02:49,103
+That's why sin of pi on three and cos of pi on six are both root three on two.
+
+42
+00:02:49,103 --> 00:02:52,340
+Pi on three and pi on six add to pi on two.
+
+43
+00:02:53,760 --> 00:02:54,804
+Example one.
+
+44
+00:02:54,804 --> 00:03:01,935
+If sin a equals zero point three, find sin of pi minus a, sin of pi plus a, sin of
+
+45
+00:03:01,935 --> 00:03:05,500
+negative a, and cos of pi on two minus a.
+
+46
+00:03:06,880 --> 00:03:10,488
+Sin of pi minus a is the same as sin a.
+
+47
+00:03:10,488 --> 00:03:12,060
+Zero point three.
+
+48
+00:03:13,520 --> 00:03:15,981
+Sin of pi plus a flips the sign.
+
+49
+00:03:15,981 --> 00:03:17,980
+Negative zero point three.
+
+50
+00:03:19,450 --> 00:03:22,389
+Sin of negative a also flips the sign.
+
+51
+00:03:22,389 --> 00:03:24,400
+Negative zero point three.
+
+52
+00:03:25,870 --> 00:03:31,335
+And cos of pi on two minus a is the complement, which is sin a.
+
+53
+00:03:31,335 --> 00:03:32,810
+Zero point three.
+
+54
+00:03:32,810 --> 00:03:36,020
+No calculator, and no need to find a.
+
+55
+00:03:37,397 --> 00:03:38,414
+Example two.
+
+56
+00:03:38,414 --> 00:03:45,360
+Cos theta equals negative five on thirteen, and theta is between pi on two and pi.
+
+57
+00:03:45,360 --> 00:03:47,817
+Find sin theta and tan theta.
+
+58
+00:03:49,277 --> 00:03:50,454
+Use the identity.
+
+59
+00:03:50,454 --> 00:03:56,269
+Sin squared theta equals one minus cos squared theta, which is one minus twenty five
+
+60
+00:03:56,269 --> 00:03:58,346
+on one hundred and sixty nine.
+
+61
+00:03:58,346 --> 00:04:02,777
+That's one hundred and forty four on one hundred and sixty nine.
+
+62
+00:04:04,237 --> 00:04:07,776
+So sin theta is plus or minus twelve on thirteen.
+
+63
+00:04:07,776 --> 00:04:13,697
+Theta is in the second quadrant, where sine is positive, so sin theta is twelve on
+
+64
+00:04:13,697 --> 00:04:14,347
+thirteen.
+
+65
+00:04:15,707 --> 00:04:17,320
+Tan is sin over cos.
+
+66
+00:04:17,320 --> 00:04:23,694
+Twelve on thirteen, divided by negative five on thirteen, is negative twelve on
+
+67
+00:04:23,694 --> 00:04:24,097
+five.
+
+68
+00:04:25,517 --> 00:04:27,873
+Now back to the opening question.
+
+69
+00:04:27,873 --> 00:04:31,727
+One minus cos squared theta, over sin theta cos theta.
+
+70
+00:04:33,197 --> 00:04:36,310
+The top is exactly the rearranged identity.
+
+71
+00:04:36,310 --> 00:04:39,857
+One minus cos squared theta is sin squared theta.
+
+72
+00:04:41,367 --> 00:04:45,071
+Now sin squared theta is sin theta times sin theta.
+
+73
+00:04:45,071 --> 00:04:48,847
+One sin theta cancels with the sin theta underneath.
+
+74
+00:04:50,267 --> 00:04:54,407
+That leaves sin theta over cos theta, which is tan theta.
+
+75
+00:04:54,407 --> 00:04:57,167
+Two lines, once you spot the identity.
+
+76
+00:04:58,587 --> 00:05:00,787
+Now, the mistakes that cost marks.
+
+77
+00:05:02,227 --> 00:05:03,238
+Mistake one.
+
+78
+00:05:03,238 --> 00:05:05,008
+Dropping the squares.
+
+79
+00:05:05,008 --> 00:05:08,717
+Writing sin theta plus cos theta equals one.
+
+80
+00:05:10,187 --> 00:05:12,386
+Try theta equals pi on four.
+
+81
+00:05:12,386 --> 00:05:16,942
+Root two on two plus root two on two is root two, not one.
+
+82
+00:05:16,942 --> 00:05:23,383
+The identity only works with the squares: sin squared theta plus cos squared theta
+
+83
+00:05:23,383 --> 00:05:24,247
+equals one.
+
+84
+00:05:25,697 --> 00:05:26,501
+Mistake two.
+
+85
+00:05:26,501 --> 00:05:30,653
+Taking the positive square root without checking the quadrant.
+
+86
+00:05:30,653 --> 00:05:36,278
+If sin theta is three on five and theta is in the second quadrant, writing cos theta
+
+87
+00:05:36,278 --> 00:05:37,617
+equals four on five.
+
+88
+00:05:39,137 --> 00:05:42,035
+Cos is negative in the second quadrant.
+
+89
+00:05:42,035 --> 00:05:44,636
+Cos theta is negative four on five.
+
+90
+00:05:44,636 --> 00:05:47,237
+Always check the sign with A S T C.
+
+91
+00:05:48,657 --> 00:05:51,541
+Here's an exam style question to finish.
+
+92
+00:05:51,541 --> 00:05:57,454
+Prove that sin theta over one minus cos theta, equals one plus cos theta, over sin
+
+93
+00:05:57,454 --> 00:05:57,887
+theta.
+
+94
+00:05:59,347 --> 00:06:01,777
+Pause the video and have a go first.
+
+95
+00:06:03,297 --> 00:06:04,138
+Welcome back.
+
+96
+00:06:04,138 --> 00:06:08,470
+In a proof, start with one side and work until you reach the other.
+
+97
+00:06:08,470 --> 00:06:11,057
+Never move terms across the equals sign.
+
+98
+00:06:11,057 --> 00:06:12,997
+Start with the left hand side.
+
+99
+00:06:14,457 --> 00:06:18,000
+Multiply the top and the bottom by one plus cos theta.
+
+100
+00:06:18,000 --> 00:06:21,937
+That's allowed, because it's the same as multiplying by one.
+
+101
+00:06:23,437 --> 00:06:29,989
+The bottom becomes one minus cos theta, times one plus cos theta, which is one minus
+
+102
+00:06:29,989 --> 00:06:31,393
+cos squared theta.
+
+103
+00:06:31,393 --> 00:06:33,577
+A difference of two squares.
+
+104
+00:06:35,027 --> 00:06:39,515
+And one minus cos squared theta is sin squared theta.
+
+105
+00:06:39,515 --> 00:06:45,527
+So we have sin theta, times one plus cos theta, over sin squared theta.
+
+106
+00:06:46,957 --> 00:06:48,722
+Cancel one sin theta.
+
+107
+00:06:48,722 --> 00:06:55,195
+That leaves one plus cos theta, over sin theta, which is the right hand side.
+
+108
+00:06:55,195 --> 00:06:58,137
+So L H S equals R H S, as required.
+
+109
+00:06:59,557 --> 00:07:00,871
+So, in one line.
+
+110
+00:07:00,871 --> 00:07:05,141
+Sin squared theta plus cos squared theta equals one.
+
+111
+00:07:05,141 --> 00:07:10,890
+Pi minus theta, pi plus theta and negative theta only change the sign.
+
+112
+00:07:10,890 --> 00:07:14,667
+And sin of pi on two minus theta is cos theta.
+
+113
+00:07:16,157 --> 00:07:21,044
+Next in the playlist is solving trig equations, where these identities do most of
+
+114
+00:07:21,044 --> 00:07:21,587
+the work.
+
+115
+00:07:23,027 --> 00:07:27,481
+And if you want more practice questions like these, the Show Your Working study
+
+116
+00:07:27,481 --> 00:07:29,624
+guide for your course is linked below.
+
+117
+00:07:29,624 --> 00:07:30,977
+See you in the next one.
