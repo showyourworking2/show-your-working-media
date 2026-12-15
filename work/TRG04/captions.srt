@@ -1,0 +1,419 @@
+1
+00:00:00,750 --> 00:00:05,710
+Solve two sin two x equals one, for x from zero to two pi.
+
+2
+00:00:07,200 --> 00:00:11,420
+Most students get pi on twelve, maybe five pi on twelve, and stop.
+
+3
+00:00:11,420 --> 00:00:15,320
+That's half the marks gone, because there are four solutions.
+
+4
+00:00:16,800 --> 00:00:21,361
+By the end of this video you'll have a four step method that finds every solution in
+
+5
+00:00:21,361 --> 00:00:22,610
+the domain, every time.
+
+6
+00:00:24,030 --> 00:00:26,424
+Start with the simplest version.
+
+7
+00:00:26,424 --> 00:00:30,090
+Sin x equals one half, for x from zero to two pi.
+
+8
+00:00:31,560 --> 00:00:35,533
+Draw the graph of sin x and the line y equals one half.
+
+9
+00:00:35,533 --> 00:00:38,640
+They cross twice, so there are two answers.
+
+10
+00:00:40,080 --> 00:00:42,666
+Your exact values give the first one.
+
+11
+00:00:42,666 --> 00:00:47,280
+Sin of pi on six is one half, so pi on six is the reference angle.
+
+12
+00:00:48,740 --> 00:00:52,567
+Sine is positive in the first and second quadrants.
+
+13
+00:00:52,567 --> 00:00:55,418
+In the first quadrant, x is pi on six.
+
+14
+00:00:55,418 --> 00:01:00,220
+In the second, it's pi minus pi on six, which is five pi on six.
+
+15
+00:01:01,640 --> 00:01:04,981
+Here's the method that works every time.
+
+16
+00:01:04,981 --> 00:01:05,900
+Four steps.
+
+17
+00:01:07,280 --> 00:01:07,917
+Step one.
+
+18
+00:01:07,917 --> 00:01:12,660
+Get the trig function on its own: sin of something equals a number.
+
+19
+00:01:14,080 --> 00:01:14,749
+Step two.
+
+20
+00:01:14,749 --> 00:01:20,028
+If the angle is two x, or x plus something, change the domain to match.
+
+21
+00:01:20,028 --> 00:01:22,630
+Do this before you find any angles.
+
+22
+00:01:24,030 --> 00:01:24,935
+Step three.
+
+23
+00:01:24,935 --> 00:01:26,993
+Find the reference angle.
+
+24
+00:01:26,993 --> 00:01:30,450
+Ignore the sign and use your exact values.
+
+25
+00:01:31,790 --> 00:01:32,539
+Step four.
+
+26
+00:01:32,539 --> 00:01:37,555
+Use A S T C to pick the quadrants where the function has that sign.
+
+27
+00:01:37,555 --> 00:01:43,170
+Then add or subtract two pi to cover the whole new domain, and solve for x.
+
+28
+00:01:44,590 --> 00:01:45,618
+Example one.
+
+29
+00:01:45,618 --> 00:01:51,700
+Solve two cos x plus root three equals zero, for x from zero to two pi.
+
+30
+00:01:53,180 --> 00:01:59,868
+First, two cos x equals negative root three, so cos x equals negative root three on
+
+31
+00:01:59,868 --> 00:02:00,190
+two.
+
+32
+00:02:01,680 --> 00:02:02,914
+Ignore the sign.
+
+33
+00:02:02,914 --> 00:02:08,700
+Cos of pi on six is root three on two, so the reference angle is pi on six.
+
+34
+00:02:10,180 --> 00:02:13,721
+Cos is negative in the second and third quadrants.
+
+35
+00:02:13,721 --> 00:02:18,040
+Second quadrant: pi minus pi on six, which is five pi on six.
+
+36
+00:02:19,460 --> 00:02:24,933
+Third quadrant: pi plus pi on six, which is seven pi on six.
+
+37
+00:02:24,933 --> 00:02:26,210
+Two solutions.
+
+38
+00:02:27,630 --> 00:02:28,720
+Example two.
+
+39
+00:02:28,720 --> 00:02:34,440
+Solve sin x equals root three cos x, for x from zero to two pi.
+
+40
+00:02:35,930 --> 00:02:37,862
+There's a sin and a cos.
+
+41
+00:02:37,862 --> 00:02:41,647
+Use the identity tan x equals sin x over cos x.
+
+42
+00:02:41,647 --> 00:02:46,800
+Divide both sides by cos x, and you get tan x equals root three.
+
+43
+00:02:48,320 --> 00:02:50,379
+Is dividing by cos x safe?
+
+44
+00:02:50,379 --> 00:02:56,873
+If cos x were zero, sin x would be one or negative one, and the equation would say
+
+45
+00:02:56,873 --> 00:02:58,140
+one equals zero.
+
+46
+00:02:58,140 --> 00:03:00,120
+So no solutions are lost.
+
+47
+00:03:01,570 --> 00:03:07,128
+Tan of pi on three is root three, so the reference angle is pi on three.
+
+48
+00:03:07,128 --> 00:03:10,910
+Tan is positive in the first and third quadrants.
+
+49
+00:03:12,370 --> 00:03:18,360
+So x is pi on three, or pi plus pi on three, which is four pi on three.
+
+50
+00:03:19,703 --> 00:03:22,110
+Now back to the opening question.
+
+51
+00:03:22,110 --> 00:03:25,903
+Two sin two x equals one, for x from zero to two pi.
+
+52
+00:03:27,363 --> 00:03:28,217
+Step one.
+
+53
+00:03:28,217 --> 00:03:30,683
+Sin two x equals one half.
+
+54
+00:03:31,993 --> 00:03:34,098
+Step two, change the domain.
+
+55
+00:03:34,098 --> 00:03:39,211
+If x goes from zero to two pi, then two x goes from zero to four pi.
+
+56
+00:03:39,211 --> 00:03:41,843
+That's two full laps of the circle.
+
+57
+00:03:43,223 --> 00:03:44,859
+Step three and four.
+
+58
+00:03:44,859 --> 00:03:51,567
+First lap: the reference angle is pi on six, and sine is positive in quadrants one
+
+59
+00:03:51,567 --> 00:03:52,221
+and two.
+
+60
+00:03:52,221 --> 00:03:55,493
+So two x is pi on six or five pi on six.
+
+61
+00:03:56,783 --> 00:03:59,505
+Second lap: add two pi to each.
+
+62
+00:03:59,505 --> 00:04:03,983
+Two x is thirteen pi on six or seventeen pi on six.
+
+63
+00:04:05,373 --> 00:04:07,754
+Now divide everything by two.
+
+64
+00:04:07,754 --> 00:04:14,570
+X equals pi on twelve, five pi on twelve, thirteen pi on twelve and seventeen pi on
+
+65
+00:04:14,570 --> 00:04:15,145
+twelve.
+
+66
+00:04:15,145 --> 00:04:18,183
+Four solutions, and the graph agrees.
+
+67
+00:04:19,603 --> 00:04:21,843
+Now, the mistakes that cost marks.
+
+68
+00:04:23,173 --> 00:04:24,160
+Mistake one.
+
+69
+00:04:24,160 --> 00:04:26,957
+Stopping at the calculator answer.
+
+70
+00:04:26,957 --> 00:04:31,563
+Sin x equals one half, so x equals pi on six, full stop.
+
+71
+00:04:33,083 --> 00:04:35,776
+The calculator only gives one angle.
+
+72
+00:04:35,776 --> 00:04:41,911
+Sine is also positive in the second quadrant, so five pi on six is a solution too.
+
+73
+00:04:41,911 --> 00:04:45,203
+Always use A S T C to find the second angle.
+
+74
+00:04:46,693 --> 00:04:47,651
+Mistake two.
+
+75
+00:04:47,651 --> 00:04:51,405
+Dividing by a trig function that could be zero.
+
+76
+00:04:51,405 --> 00:04:57,954
+In sin x cos x equals cos x, dividing by cos x leaves sin x equals one, so only pi
+
+77
+00:04:57,954 --> 00:04:58,513
+on two.
+
+78
+00:05:00,003 --> 00:05:04,254
+Instead, bring everything to one side and factorise.
+
+79
+00:05:04,254 --> 00:05:07,687
+Cos x, times sin x minus one, equals zero.
+
+80
+00:05:07,687 --> 00:05:14,553
+So cos x equals zero or sin x equals one, which gives pi on two and three pi on two.
+
+81
+00:05:15,973 --> 00:05:18,684
+Here's an exam style question to finish.
+
+82
+00:05:18,684 --> 00:05:24,243
+Solve two sin of x plus pi on three, equals root three, for x from zero to two pi.
+
+83
+00:05:25,763 --> 00:05:28,113
+Pause the video and have a go first.
+
+84
+00:05:29,573 --> 00:05:30,688
+Welcome back.
+
+85
+00:05:30,688 --> 00:05:31,460
+Step one.
+
+86
+00:05:31,460 --> 00:05:35,833
+Sin of x plus pi on three equals root three on two.
+
+87
+00:05:37,323 --> 00:05:39,782
+Step two, change the domain.
+
+88
+00:05:39,782 --> 00:05:47,072
+Add pi on three to every part: x plus pi on three goes from pi on three to seven pi
+
+89
+00:05:47,072 --> 00:05:47,863
+on three.
+
+90
+00:05:49,413 --> 00:05:55,260
+The reference angle is pi on three, and sine is positive in quadrants one and two.
+
+91
+00:05:55,260 --> 00:05:58,826
+So the angles are pi on three and two pi on three.
+
+92
+00:05:58,826 --> 00:06:04,673
+Add two pi: seven pi on three is still in the domain, but eight pi on three isn't.
+
+93
+00:06:06,123 --> 00:06:13,343
+So x plus pi on three equals pi on three, two pi on three, or seven pi on three.
+
+94
+00:06:14,793 --> 00:06:17,375
+Subtract pi on three from each.
+
+95
+00:06:17,375 --> 00:06:20,622
+X equals zero, pi on three, and two pi.
+
+96
+00:06:20,622 --> 00:06:24,203
+Three solutions, and both end points count.
+
+97
+00:06:25,623 --> 00:06:26,720
+So, in one line.
+
+98
+00:06:26,720 --> 00:06:32,410
+Isolate the trig function, change the domain, find the reference angle, and use A S
+
+99
+00:06:32,410 --> 00:06:33,918
+T C for the quadrants.
+
+100
+00:06:33,918 --> 00:06:38,443
+And factorise, never divide by a trig function that could be zero.
+
+101
+00:06:39,963 --> 00:06:44,736
+Next in the playlist is modelling with trig functions, where these equations answer
+
+102
+00:06:44,736 --> 00:06:47,553
+real questions like when the tide is high enough.
+
+103
+00:06:49,013 --> 00:06:53,182
+And if you want more practice questions like these, the Show Your Working study
+
+104
+00:06:53,182 --> 00:06:55,187
+guide for your course is linked below.
+
+105
+00:06:55,187 --> 00:06:56,453
+See you in the next one.
