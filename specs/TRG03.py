@@ -18,6 +18,13 @@ def asym(svg, xs, w, h, xr, yr):
     X = lambda x: 30 + (x - a) / (b - a) * (w - 60)
     lines = "".join(f'<line x1="{X(x):.1f}" y1="30" x2="{X(x):.1f}" y2="{h-30}" class="axis" stroke-dasharray="12 10"/>' for x in xs)
     return svg.replace("</svg>", lines + "</svg>")
+import re
+def ifr(a, b):
+    a = a.strip(); b = b.strip()
+    if re.search(r'[ +−\-]', a): a = '(' + a + ')'
+    if re.search(r'[ +−\-]', b): b = '(' + b + ')'
+    return a + '/' + b
+
 SCENES = []
 SCENES.append(dict(padtop=150, beats=["Sketch y equals three sin two x, plus one, for x from zero to two pi.", "A lot of students see the two and stretch the graph out. Period four pi. Wrong way.", "The two squashes it. By the end of this video you'll read the amplitude, period and centre line straight off the rule, and sketch it in under a minute."],
   label="The hook", layout="center", els=[
@@ -48,30 +55,30 @@ SCENES.append(dict(padtop=70, beats=["Example one. Sketch y equals two cos x, mi
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">amp 2 · period 2π · centre y = −1</span></div>', "Amplitude two", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">range: −3 ≤ y ≤ 1</span></div>', "So the graph runs", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">(0, 1) → (π, −3) → (2π, 1)</span></div>', "starts at the maximum", ""),
-  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">cos x = ' + frac('1', '2') + ' ⇒ x = ' + hl(frac('π', '3') + ', ' + frac('5π', '3')) + '</span></div>', "Cos x equals a half", ""),]))
-SCENES.append(dict(padtop=90, beats=["Example two, a tan graph. Sketch y equals tan two x, for x from zero to pi.", "For tan, the period is pi over b. So that's pi on two.", "Tan x has an asymptote at x equals pi on two. Here, two x equals pi on two gives x equals pi on four. Add a period to get the next one, at three pi on four.", "Tan is zero at zero, at pi on two, and at pi. Between the two asymptotes, the graph climbs from negative infinity, through zero at pi on two, up to positive infinity. The pieces at each end are half branches."],
+  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">cos x = ' + ifr('1', '2') + ' ⇒ x = ' + hl(ifr('π', '3') + ', ' + ifr('5π', '3')) + '</span></div>', "Cos x equals a half", ""),]))
+SCENES.append(dict(padtop=60, beats=["Example two, a tan graph. Sketch y equals tan two x, for x from zero to pi.", "For tan, the period is pi over b. So that's pi on two.", "Tan x has an asymptote at x equals pi on two. Here, two x equals pi on two gives x equals pi on four. Add a period to get the next one, at three pi on four.", "Tan is zero at zero, at pi on two, and at pi. Between the two asymptotes, the graph climbs from negative infinity, through zero at pi on two, up to positive infinity. The pieces at each end are half branches."],
   label="Example 2", right=asym(graph("g3", 640, 520, (-0.1, 3.3), (-4, 4), [(dom(lambda x: math.tan(2 * x), 0, PI), "blue")], points=[(0, 0), (PI / 2, 0), (PI, 0)], labels=[(PI / 4, "π/4"), (PI / 2, "π/2"), (3 * PI / 4, "3π/4"), (PI, "π")]), [PI / 4, 3 * PI / 4], 640, 520, (-0.1, 3.3), (-4, 4)), right_beat=3, right_at="Tan is zero", els=[
   (0, "up",  '<div class="mono">Example 2 · tan</div>', None, ""),
   (0, "pen", '<div class="pen big2">y = tan 2x, &nbsp;0 ≤ x ≤ π</div>', "Sketch y equals", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">period = ' + frac('π', '2') + '</span></div>', "the period is pi over b", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">2x = ' + frac('π', '2') + ' ⇒ x = ' + frac('π', '4') + '</span></div>', "two x equals", ""),
-  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">asymptotes: x = ' + hl(frac('π', '4') + ', ' + frac('3π', '4')) + '</span></div>', "Add a period", ""),
-  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">zeros: x = 0, ' + frac('π', '2') + ', π</span></div>', "Tan is zero", ""),]))
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">period = ' + ifr('π', '2') + '</span></div>', "the period is pi over b", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">2x = ' + ifr('π', '2') + ' ⇒ x = ' + ifr('π', '4') + '</span></div>', "two x equals", ""),
+  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">asymptotes: x = ' + hl(ifr('π', '4') + ', ' + ifr('3π', '4')) + '</span></div>', "Add a period", ""),
+  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">zeros: x = 0, ' + ifr('π', '2') + ', π</span></div>', "Tan is zero", ""),]))
 SCENES.append(dict(padtop=60, beats=["Example three, a phase shift. Sketch y equals two sin, x minus pi on three, for x from zero to two pi.", "Amplitude two, period two pi, and the whole sin curve moves pi on three to the right.", "So the cycle starts at pi on three instead of zero. Add a quarter period, pi on two, each time: the maximum is at five pi on six, back to zero at four pi on three, and the minimum is at eleven pi on six.", "Don't forget the ends of the domain. At x equals zero, y is two sin of negative pi on three, which is negative root three. That's about negative one point seven three. And at two pi, it's negative root three again."],
   label="Example 3", right=graph("g4", 640, 520, (-0.3, 6.7), (-2.6, 2.6), [(dom(lambda x: 2 * math.sin(x - PI / 3), 0, 2 * PI), "ink")], points=[(PI / 3, 0), (5 * PI / 6, 2), (4 * PI / 3, 0), (11 * PI / 6, -2), (0, -math.sqrt(3)), (2 * PI, -math.sqrt(3))], labels=[(PI / 3, "π/3"), (5 * PI / 6, "5π/6"), (4 * PI / 3, "4π/3"), (11 * PI / 6, "11π/6")]), right_beat=2, right_at="the maximum is at", els=[
   (0, "up",  '<div class="mono">Example 3 · phase shift</div>', None, ""),
   (0, "pen", '<div class="pen big2">y = 2 sin(x − ' + frac('π', '3') + '), &nbsp;0 ≤ x ≤ 2π</div>', "Sketch y equals", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">amp 2 · period 2π · shift ' + frac('π', '3') + ' right</span></div>', "Amplitude two", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">max (' + frac('5π', '6') + ', 2) · min (' + frac('11π', '6') + ', −2)</span></div>', "the maximum is at", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">amp 2 · period 2π · shift ' + ifr('π', '3') + ' right</span></div>', "Amplitude two", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">max (' + ifr('5π', '6') + ', 2) · min (' + ifr('11π', '6') + ', −2)</span></div>', "the maximum is at", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">ends: (0, −√3), (2π, −√3)</span></div>', "the ends of the domain", ""),
   (3, "up",  '<div class="res">' + TICK + '<span class="sm">−√3 ≈ −1.73</span></div>', "about negative one point", ""),]))
 SCENES.append(dict(padtop=60, beats=["Now back to the opening question. Y equals three sin two x, plus one, from zero to two pi.", "Amplitude three. Period two pi over two, which is pi, not four pi. Centre line y equals one, so the graph runs from negative two up to four.", "Sin starts on the centre line, going up. Quarter periods are pi on four, so: zero comma one, then the maximum at pi on four comma four, back to one at pi on two, the minimum at three pi on four comma negative two, and back to one at pi.", "The period is pi and the domain is two pi long, so draw that cycle twice. Two full waves, ending at two pi comma one."],
   label="Back to the hook", right=graph("g5", 640, 520, (-0.3, 6.7), (-2.6, 4.6), [(dom(lambda x: 3 * math.sin(2 * x) + 1, 0, 2 * PI), "blue")], points=[(0, 1), (PI / 4, 4), (PI / 2, 1), (3 * PI / 4, -2), (PI, 1), (2 * PI, 1)], labels=[(PI / 4, "π/4"), (3 * PI / 4, "3π/4"), (PI, "π"), (2 * PI, "2π")]), right_beat=2, right_at="Sin starts on the centre line", els=[
   (0, "up",  '<div class="mono">Back to the opening question</div>', None, ""),
   (0, "pen", '<div class="pen big2">y = 3 sin 2x + 1, &nbsp;0 ≤ x ≤ 2π</div>', "Y equals three", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">amp 3 · period ' + frac('2π', '2') + ' = ' + hl('π') + ' · centre y = 1</span></div>', "Amplitude three", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">amp 3 · period ' + ifr('2π', '2') + ' = ' + hl('π') + ' · centre y = 1</span></div>', "Amplitude three", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">range: −2 ≤ y ≤ 4</span></div>', "runs from negative two", ""),
-  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">max (' + frac('π', '4') + ', 4) · min (' + frac('3π', '4') + ', −2)</span></div>', "the maximum at", ""),
+  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">max (' + ifr('π', '4') + ', 4) · min (' + ifr('3π', '4') + ', −2)</span></div>', "the maximum at", ""),
   (3, "up",  '<div class="res">' + TICK + '<span class="sm">period π, domain 2π → <b>two full cycles</b></span></div>', "Two full waves", ""),]))
 SCENES.append(dict(padtop=100, beats=["Now, the mistakes that cost marks.", "Mistake one. Multiplying by b instead of dividing. For y equals sin two x, writing the period as four pi.", "The period is two pi divided by b. Two pi over two is pi. Bigger b, shorter period.", "Mistake two. Reading the phase shift straight off the bracket. For y equals sin, two x minus pi on two, writing a shift of pi on two.", "Factorise the b out first. Two x minus pi on two is two, times x minus pi on four. So the shift is pi on four to the right."],
   label="Mistakes that cost marks", layout="mistakes", els=[
@@ -85,10 +92,10 @@ SCENES.append(dict(padtop=100, beats=["Now, the mistakes that cost marks.", "Mis
 SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. The graph of y equals a cos b x, plus k, with a and b positive, has a maximum at zero comma five, and the next minimum at pi on three comma negative one. Find a, b and k.", "Pause the video and have a go first.", "Welcome back. The amplitude is half the distance from the maximum to the minimum. Five minus negative one is six, and half of that is three. So a equals three.", "The centre line is halfway between them. Five plus negative one is four, and half of that is two. So k equals two.", "Max to the next min is half a period. So half the period is pi on three, and the period is two pi on three.", "Period equals two pi over b. So two pi over b equals two pi on three, and b equals three.", "So y equals three cos three x, plus two. Check it: at pi on three, three cos pi plus two is negative three plus two, which is negative one. It works."],
   label="Exam-style question", right=graph("g6", 520, 440, (-0.2, 2.3), (-1.6, 5.8), [(lambda x: 3 * math.cos(3 * x) + 2, "blue")], points=[(0, 5), (PI / 3, -1), (2 * PI / 3, 5)], labels=[(PI / 3, "π/3"), (2 * PI / 3, "2π/3")]), right_beat=0, right_at="has a maximum", pause=1, els=[
   (0, "up",  '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">y = a cos bx + k (a, b positive) has a maximum at (0, 5) and the next minimum at (π/3, −1). Find a, b, k.</span></div>', None, ""),
-  (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">a = ' + frac('5 − (−1)', '2') + ' = 3</span></div>', "So a equals three", ""),
-  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">k = ' + frac('5 + (−1)', '2') + ' = 2</span></div>', "So k equals two", ""),
-  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">½ period = ' + frac('π', '3') + ' ⇒ period = ' + frac('2π', '3') + '</span></div>', "half a period", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">' + frac('2π', 'b') + ' = ' + frac('2π', '3') + ' ⇒ b = 3</span></div>', "and b equals three", ""),
+  (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">a = ' + ifr('5 − (−1)', '2') + ' = 3</span></div>', "So a equals three", ""),
+  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">k = ' + ifr('5 + (−1)', '2') + ' = 2</span></div>', "So k equals two", ""),
+  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">½ period = ' + ifr('π', '3') + ' ⇒ period = ' + ifr('2π', '3') + '</span></div>', "half a period", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">' + ifr('2π', 'b') + ' = ' + ifr('2π', '3') + ' ⇒ b = 3</span></div>', "and b equals three", ""),
   (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('y = 3 cos 3x + 2') + '</span></div>', "So y equals", ""),
   (6, "up",  '<div class="res s">' + TICK + '<span class="sm">x = π/3: 3 cos π + 2 = −1</span></div>', "Check it", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, in one line. For y equals a sin, b, x minus h, plus k: the amplitude is the size of a, the period is two pi over b, the graph shifts h to the right, and the centre line is y equals k. For tan, the period is pi over b.", "Next in the playlist is trig identities and symmetry properties, where these graphs explain every identity you'll need.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
