@@ -2706,11 +2706,12 @@
     }
    ],
    "order": 91,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "3e5e5ce266bf509b6bf7ff1b9b7aee6b09c830af"
   },
   {
    "id": "PRB05",

@@ -1,0 +1,547 @@
+1
+00:00:00,750 --> 00:00:07,762
+P of A is zero point four, P of B is zero point three, and A and B are mutually
+
+2
+00:00:07,762 --> 00:00:08,650
+exclusive.
+
+3
+00:00:08,650 --> 00:00:10,780
+Are A and B independent?
+
+4
+00:00:12,200 --> 00:00:13,792
+Most students say yes.
+
+5
+00:00:13,792 --> 00:00:17,844
+They can't both happen, so they can't affect each other.
+
+6
+00:00:17,844 --> 00:00:18,784
+Sounds right.
+
+7
+00:00:18,784 --> 00:00:19,580
+It's wrong.
+
+8
+00:00:20,980 --> 00:00:24,973
+Independent and mutually exclusive are completely different ideas.
+
+9
+00:00:24,973 --> 00:00:29,813
+By the end of this video you'll test for independence in one line, and never mix
+
+10
+00:00:29,813 --> 00:00:30,660
+them up again.
+
+11
+00:00:32,080 --> 00:00:34,607
+The last video ended with this.
+
+12
+00:00:34,607 --> 00:00:39,090
+Sometimes P of A given B is exactly the same as P of A.
+
+13
+00:00:40,660 --> 00:00:44,487
+That means knowing B happened tells you nothing new about A.
+
+14
+00:00:44,487 --> 00:00:46,656
+B doesn't change the chances of A.
+
+15
+00:00:46,656 --> 00:00:48,570
+That's what independent means.
+
+16
+00:00:50,050 --> 00:00:53,727
+Now put that into the multiplication rule.
+
+17
+00:00:53,727 --> 00:00:58,806
+P of A intersection B equals P of A given B, times P of B.
+
+18
+00:00:58,806 --> 00:01:01,520
+Swap P of A given B for P of A.
+
+19
+00:01:03,000 --> 00:01:06,088
+You get the test for independence.
+
+20
+00:01:06,088 --> 00:01:12,990
+A and B are independent if P of A intersection B equals P of A times P of B.
+
+21
+00:01:14,450 --> 00:01:16,777
+That's the definition you use in exams.
+
+22
+00:01:16,777 --> 00:01:20,119
+If the product matches the overlap, they're independent.
+
+23
+00:01:20,119 --> 00:01:21,730
+If it doesn't, they're not.
+
+24
+00:01:23,150 --> 00:01:24,297
+Now the big one.
+
+25
+00:01:24,297 --> 00:01:27,020
+Independent versus mutually exclusive.
+
+26
+00:01:28,460 --> 00:01:32,455
+Mutually exclusive means A and B can't both happen.
+
+27
+00:01:32,455 --> 00:01:36,920
+There's no overlap, so P of A intersection B equals zero.
+
+28
+00:01:38,370 --> 00:01:42,908
+Independent means one doesn't change the chances of the other.
+
+29
+00:01:42,908 --> 00:01:45,470
+The overlap is P of A times P of B.
+
+30
+00:01:46,910 --> 00:01:48,788
+So can two events be both?
+
+31
+00:01:48,788 --> 00:01:52,255
+Not if both have a probability bigger than zero.
+
+32
+00:01:52,255 --> 00:01:57,312
+Then P of A times P of B is bigger than zero, but the overlap is zero.
+
+33
+00:01:57,312 --> 00:01:58,540
+They can't match.
+
+34
+00:02:00,030 --> 00:02:05,010
+In fact, mutually exclusive events affect each other as much as possible.
+
+35
+00:02:05,010 --> 00:02:07,330
+If A happens, B definitely didn't.
+
+36
+00:02:08,750 --> 00:02:09,802
+Example one.
+
+37
+00:02:09,802 --> 00:02:16,905
+P of A is zero point five, P of B is zero point six, and P of A intersection B is
+
+38
+00:02:16,905 --> 00:02:18,396
+zero point three.
+
+39
+00:02:18,396 --> 00:02:20,500
+Are A and B independent?
+
+40
+00:02:21,930 --> 00:02:22,678
+Multiply.
+
+41
+00:02:22,678 --> 00:02:29,331
+P of A times P of B is zero point five times zero point six, which is zero point
+
+42
+00:02:29,331 --> 00:02:29,830
+three.
+
+43
+00:02:31,290 --> 00:02:34,225
+That matches P of A intersection B.
+
+44
+00:02:34,225 --> 00:02:36,490
+So A and B are independent.
+
+45
+00:02:37,960 --> 00:02:41,710
+You can check it with conditional probability too.
+
+46
+00:02:41,710 --> 00:02:47,785
+P of A given B is zero point three over zero point six, which is zero point five.
+
+47
+00:02:47,785 --> 00:02:48,910
+Exactly P of A.
+
+48
+00:02:50,330 --> 00:02:51,345
+Example two.
+
+49
+00:02:51,345 --> 00:02:53,543
+Roll a fair six sided die.
+
+50
+00:02:53,543 --> 00:02:55,910
+A is rolling an even number.
+
+51
+00:02:55,910 --> 00:02:58,278
+B is rolling less than five.
+
+52
+00:02:58,278 --> 00:03:00,730
+C is rolling more than three.
+
+53
+00:03:02,220 --> 00:03:06,538
+A is two, four or six, so P of A is one half.
+
+54
+00:03:06,538 --> 00:03:11,720
+B is one, two, three or four, so P of B is two thirds.
+
+55
+00:03:13,190 --> 00:03:17,576
+A and B together means even and less than five: two or four.
+
+56
+00:03:17,576 --> 00:03:20,646
+That's two out of six, which is one third.
+
+57
+00:03:20,646 --> 00:03:23,789
+And one half times two thirds is one third.
+
+58
+00:03:23,789 --> 00:03:26,640
+They match, so A and B are independent.
+
+59
+00:03:28,070 --> 00:03:29,241
+Now A and C.
+
+60
+00:03:29,241 --> 00:03:33,729
+C is four, five or six, so P of C is one half.
+
+61
+00:03:33,729 --> 00:03:37,436
+Even and more than three: four or six.
+
+62
+00:03:37,436 --> 00:03:39,680
+That's one third again.
+
+63
+00:03:41,200 --> 00:03:45,719
+But one half times one half is one quarter, not one third.
+
+64
+00:03:45,719 --> 00:03:48,135
+So A and C are not independent.
+
+65
+00:03:48,135 --> 00:03:49,459
+Same die, same A.
+
+66
+00:03:49,459 --> 00:03:54,680
+Independence comes from the numbers, not from how the events sound.
+
+67
+00:03:56,071 --> 00:03:57,370
+Example three.
+
+68
+00:03:57,370 --> 00:03:59,597
+A and B are independent.
+
+69
+00:03:59,597 --> 00:04:05,628
+P of A is zero point four and P of A union B is zero point seven.
+
+70
+00:04:05,628 --> 00:04:06,741
+Find P of B.
+
+71
+00:04:08,211 --> 00:04:09,605
+Call P of B, p.
+
+72
+00:04:09,605 --> 00:04:12,301
+Start with the addition rule.
+
+73
+00:04:12,301 --> 00:04:18,901
+P of A union B equals P of A, plus P of B, minus P of A intersection B.
+
+74
+00:04:20,411 --> 00:04:25,766
+Because they're independent, the overlap is zero point four times p.
+
+75
+00:04:25,766 --> 00:04:31,751
+So zero point seven equals zero point four, plus p, minus zero point four p.
+
+76
+00:04:33,131 --> 00:04:34,017
+Simplify.
+
+77
+00:04:34,017 --> 00:04:38,054
+Zero point three equals zero point six p.
+
+78
+00:04:38,054 --> 00:04:40,811
+So p equals zero point five.
+
+79
+00:04:42,261 --> 00:04:42,716
+Check.
+
+80
+00:04:42,716 --> 00:04:48,630
+The overlap is zero point four times zero point five, which is zero point two.
+
+81
+00:04:48,630 --> 00:04:54,544
+And zero point four, plus zero point five, minus zero point two, is zero point
+
+82
+00:04:54,544 --> 00:04:54,999
+seven.
+
+83
+00:04:54,999 --> 00:04:55,681
+It works.
+
+84
+00:04:57,101 --> 00:04:59,498
+Now back to the opening question.
+
+85
+00:04:59,498 --> 00:05:04,945
+P of A is zero point four, P of B is zero point three, and they're mutually
+
+86
+00:05:04,945 --> 00:05:05,671
+exclusive.
+
+87
+00:05:07,131 --> 00:05:10,173
+Mutually exclusive means no overlap.
+
+88
+00:05:10,173 --> 00:05:12,961
+So P of A intersection B is zero.
+
+89
+00:05:14,431 --> 00:05:19,760
+If they were independent, the overlap would be zero point four times zero point
+
+90
+00:05:19,760 --> 00:05:22,121
+three, which is zero point one two.
+
+91
+00:05:23,531 --> 00:05:25,851
+Zero is not zero point one two.
+
+92
+00:05:25,851 --> 00:05:28,172
+So A and B are not independent.
+
+93
+00:05:28,172 --> 00:05:31,839
+Knowing A happened tells you B definitely didn't.
+
+94
+00:05:31,839 --> 00:05:33,411
+That's a huge effect.
+
+95
+00:05:34,831 --> 00:05:37,201
+Now, the mistakes that cost marks.
+
+96
+00:05:38,571 --> 00:05:39,424
+Mistake one.
+
+97
+00:05:39,424 --> 00:05:43,619
+Multiplying when you don't know the events are independent.
+
+98
+00:05:43,619 --> 00:05:49,378
+With example two's die, writing P of A intersection C as one half times one half,
+
+99
+00:05:49,378 --> 00:05:50,871
+which is one quarter.
+
+100
+00:05:52,351 --> 00:05:55,886
+You can only multiply if the events are independent.
+
+101
+00:05:55,886 --> 00:06:01,461
+Here, count the outcomes instead: four or six, two out of six, which is one third.
+
+102
+00:06:02,881 --> 00:06:03,768
+Mistake two.
+
+103
+00:06:03,768 --> 00:06:06,353
+Forgetting to subtract the overlap.
+
+104
+00:06:06,353 --> 00:06:12,337
+With example three's numbers, writing P of A union B as zero point four plus zero
+
+105
+00:06:12,337 --> 00:06:15,071
+point five, which is zero point nine.
+
+106
+00:06:16,531 --> 00:06:19,799
+Independent events can still happen together.
+
+107
+00:06:19,799 --> 00:06:22,486
+Subtract the overlap, zero point two.
+
+108
+00:06:22,486 --> 00:06:28,151
+Zero point four plus zero point five minus zero point two is zero point seven.
+
+109
+00:06:29,571 --> 00:06:32,937
+Here's an exam style question to finish.
+
+110
+00:06:32,937 --> 00:06:35,546
+A and B are independent events.
+
+111
+00:06:35,546 --> 00:06:42,278
+P of A is zero point six and P of A intersection B prime is zero point four two.
+
+112
+00:06:42,278 --> 00:06:44,971
+Find P of B, and P of A union B.
+
+113
+00:06:46,361 --> 00:06:48,601
+Pause the video and have a go first.
+
+114
+00:06:50,051 --> 00:06:51,071
+Welcome back.
+
+115
+00:06:51,071 --> 00:06:56,330
+A splits into two parts: the part inside B, and the part outside B.
+
+116
+00:06:56,330 --> 00:07:02,845
+So P of A intersection B is zero point six minus zero point four two, which is zero
+
+117
+00:07:02,845 --> 00:07:04,101
+point one eight.
+
+118
+00:07:05,521 --> 00:07:12,210
+They're independent, so zero point one eight equals zero point six times P of B.
+
+119
+00:07:12,210 --> 00:07:15,471
+Divide, and P of B is zero point three.
+
+120
+00:07:16,961 --> 00:07:18,604
+Now the addition rule.
+
+121
+00:07:18,604 --> 00:07:24,730
+P of A union B is zero point six plus zero point three minus zero point one eight,
+
+122
+00:07:24,730 --> 00:07:26,971
+which is zero point seven two.
+
+123
+00:07:28,461 --> 00:07:30,328
+Quick check another way.
+
+124
+00:07:30,328 --> 00:07:34,606
+If A and B are independent, so are A prime and B prime.
+
+125
+00:07:34,606 --> 00:07:39,974
+P of A prime is zero point four and P of B prime is zero point seven.
+
+126
+00:07:39,974 --> 00:07:46,430
+So P of A union B is one minus zero point four times zero point seven, which is one
+
+127
+00:07:46,430 --> 00:07:50,475
+minus zero point two eight, or zero point seven two.
+
+128
+00:07:50,475 --> 00:07:51,331
+It matches.
+
+129
+00:07:52,647 --> 00:07:53,872
+So, in one line.
+
+130
+00:07:53,872 --> 00:07:59,692
+A and B are independent if P of A intersection B equals P of A times P of B.
+
+131
+00:07:59,692 --> 00:08:03,138
+Mutually exclusive means the overlap is zero.
+
+132
+00:08:03,138 --> 00:08:09,187
+And when both probabilities are bigger than zero, two events can never be both.
+
+133
+00:08:10,597 --> 00:08:15,263
+Next in the playlist is tree diagrams and the law of total probability, where
+
+134
+00:08:15,263 --> 00:08:18,717
+conditional probability and independence get put to work.
+
+135
+00:08:20,127 --> 00:08:24,352
+And if you want more practice questions like these, the Show Your Working study
+
+136
+00:08:24,352 --> 00:08:26,384
+guide for your course is linked below.
+
+137
+00:08:26,384 --> 00:08:27,667
+See you in the next one.

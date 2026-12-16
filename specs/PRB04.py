@@ -77,9 +77,9 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. A 
 SCENES.append(dict(padtop=150, beats=["So, in one line. A and B are independent if P of A intersection B equals P of A times P of B. Mutually exclusive means the overlap is zero. And when both probabilities are bigger than zero, two events can never be both.", "Next in the playlist is tree diagrams and the law of total probability, where conditional probability and independence get put to work.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('P(A ∩ B) = P(A) × P(B)') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">independent</span><span class="sm">product = overlap</span></div>', "A and B are independent if", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">mutually exclusive</span><span class="sm">P(A ∩ B) = 0</span></div>', "Mutually exclusive means", ""),
-  (0, "up",  '<div class="srow"><span class="eq">both P &gt; 0</span><span class="sm">never both</span></div>', "can never be both", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:600px">independent</span><span class="sm">product = overlap</span></div>', "A and B are independent if", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn" style="width:600px">mutually exclusive</span><span class="sm" style="width:360px">P(A ∩ B) = 0</span></div>', "Mutually exclusive means", ""),
+  (0, "up",  '<div class="srow"><span class="eq" style="width:600px">both P &gt; 0</span><span class="sm">never both</span></div>', "can never be both", ""),
   (1, "stamp", '<div class="tag gap">Next up: Tree diagrams and the law of total probability →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

@@ -1,0 +1,46 @@
+{
+ "title": "Independent Events: The One-Line Test (+ 3 Examples)",
+ "description": "How to test if two events are independent using P(A ∩ B) = P(A) × P(B), and why independent is not the same as mutually exclusive. Worked examples with a fair die, finding a missing probability, and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Are mutually exclusive events independent?\n0:31 The idea: P(A | B) = P(A)\n1:22 Independent vs mutually exclusive\n2:08 Example 1: test the product\n2:50 Example 2: a fair die\n3:55 Example 3: find P(B)\n4:56 Back to the opening question\n5:34 Common mistakes that cost marks\n6:29 Exam-style question\n7:52 Summary\n\nWhat's covered\n• Independence: P(A | B) = P(A) and the test P(A ∩ B) = P(A) × P(B)\n• Testing events for independence from given probabilities and from counting outcomes\n• Independent vs mutually exclusive, and why events with positive probabilities can't be both\n• Using independence with the addition rule to find a missing probability\n• Independence of complements\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know conditional probability and the addition rule.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "independent events",
+  "independence probability",
+  "test for independence",
+  "P(A and B) = P(A)P(B)",
+  "independent vs mutually exclusive",
+  "mutually exclusive events",
+  "probability rules",
+  "conditional probability",
+  "maths methods probability",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "2:08 P(A) = 0.5, P(B) = 0.6, P(A ∩ B) = 0.3. Are A and B independent?",
+  "2:50 A fair die is rolled. A: even, B: less than 5, C: more than 3. Are A and B independent? A and C?",
+  "3:56 A and B are independent, P(A) = 0.4, P(A ∪ B) = 0.7. Find P(B).",
+  "4:57 P(A) = 0.4, P(B) = 0.3, A and B mutually exclusive. Are they independent?",
+  "6:29 A and B are independent, P(A) = 0.6, P(A ∩ B′) = 0.42. Find P(B) and P(A ∪ B)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
