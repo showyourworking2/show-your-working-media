@@ -2978,12 +2978,26 @@
     }
    ],
    "order": 94,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "wWUhcv2Nb58",
+   "publish_at": "2026-12-16T18:24:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate e^(3x): why the power rule fails #shorts",
+     "status": "live",
+     "yt_id": "yg9P3BxKJt0",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1551984e29ff925e238e3c446cc4cee4839847a6/short0.mp4",
+     "ig_caption_file": "work/CAL11/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T06:34:07Z"
+   "claimed_at": "2026-12-16T06:34:07Z",
+   "yt_title": "Differentiating Exponentials: 3 Rules and 5 Examples",
+   "upload_sha": "1551984e29ff925e238e3c446cc4cee4839847a6"
   },
   {
    "id": "CAL12",

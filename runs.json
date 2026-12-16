@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-06T18:10:00+10:00",
-      "text": "Switched to 4 videos a day; Shorts on fixed daily slots (7:15am, 12:30pm, 4:30pm); end screen added to The Discriminant."
-    },
-    {
       "at": "2026-12-06T18:08:00+10:00",
       "text": "Review window set to 6 h so 4 videos go out every day from Mon 7 Dec; 2 extra runs started tonight."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-16T18:16",
       "text": "Interactive run: EXP06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-16T18:24",
+      "text": "Interactive run: CAL11 and its Short published (public)"
     }
   ]
 }

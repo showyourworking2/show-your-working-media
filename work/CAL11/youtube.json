@@ -1,0 +1,47 @@
+{
+ "title": "Differentiating Exponentials: 3 Rules and 5 Examples",
+ "description": "How to differentiate exponentials: the derivative of e^x is e^x, the derivative of e^(kx) is ke^(kx), and the derivative of e^(f(x)) is f'(x)e^(f(x)). Then use it on growth models like P = P0 e^(kt) to find rates of growth and show dP/dt = kP.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:27 Why e^x is its own derivative\n0:59 The three rules for exponentials\n1:53 Example 1: e to the kx\n2:38 Example 2: e to a function\n3:24 Example 3: rate of growth of a population\n4:26 Back to the hook: e^(3x)\n5:07 Common mistakes that cost marks\n6:02 Exam-style growth question\n7:39 Summary\n\nWhat's covered\n• Why the derivative of e^x is e^x: the gradient equals the height\n• Differentiating e^(kx) and A e^(kx)\n• Differentiating e^(f(x)): multiply by the derivative of the power\n• Finding where the gradient of an exponential curve is zero\n• Growth models P = P0 e^(kt): rate of growth at a time, dP/dt = kP, and when the rate reaches a value\n• The power-rule and sign mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule, the number e and natural logarithms.\n\nShow your working.\n\n#maths #calculus #exponentials",
+ "tags": [
+  "differentiating exponentials",
+  "derivative of e^x",
+  "derivative of e^kx",
+  "differentiate e^x",
+  "exponential derivative",
+  "derivative of e to the power of x",
+  "exponential growth calculus",
+  "dP/dt = kP",
+  "rate of growth",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Differentiate y = e^(3x).",
+  "1:53 Differentiate y = 4e^(5x) − e^(−2x) and find the gradient at x = 0.",
+  "2:39 Differentiate y = e^(x² − 4x) and find where the gradient is zero.",
+  "3:24 P = 200e^(0.3t) bacteria, t in hours. How fast is the population growing after 5 hours?",
+  "6:02 P = 1500e^(0.04t), t in years. Show dP/dt = 0.04P and find when the population is growing at 120 per year."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
