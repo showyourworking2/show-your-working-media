@@ -3400,12 +3400,26 @@
     }
    ],
    "order": 98,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "RFRaRmAjtlc",
+   "publish_at": "2026-12-17T03:41:51+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate x² sin x: don't multiply derivatives #shorts",
+     "status": "live",
+     "yt_id": "Xri_HhcOTBM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/8a9e7f50a418d5b5f14e7a61e6802a40c91f0a62/short0.mp4",
+     "ig_caption_file": "work/CAL09/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T16:34:11Z"
+   "claimed_at": "2026-12-16T16:34:11Z",
+   "yt_title": "The Product Rule Explained: 3 Examples and Exam Tips",
+   "upload_sha": "8a9e7f50a418d5b5f14e7a61e6802a40c91f0a62"
   },
   {
    "id": "CAL10",

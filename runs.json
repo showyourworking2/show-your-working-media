@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-06T22:55:00+10:00",
-      "text": "Channel verification submitted; YouTube is reviewing it (about 24 h). Related-video links for both Shorts will be added after that."
-    },
-    {
       "at": "2026-12-06T23:15:00+10:00",
       "text": "To save usage: scripts are now written by a separate task (6:43am, 12:43pm); videos are made 2 per run at 9:17am and 2:17pm; narration is recorded in 2 takes instead of 9; uploads use fewer steps. Still 4 videos a day."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-17T03:11",
       "text": "Interactive run: CAL08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T03:41",
+      "text": "Interactive run: CAL09 and its Short published (public)"
     }
   ]
 }
