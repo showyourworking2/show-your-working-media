@@ -1,0 +1,535 @@
+1
+00:00:00,750 --> 00:00:01,575
+Quick one.
+
+2
+00:00:01,575 --> 00:00:06,360
+Differentiate y equals two x plus three, over x minus one.
+
+3
+00:00:07,900 --> 00:00:13,916
+Lots of students differentiate the top, differentiate the bottom, and divide.
+
+4
+00:00:13,916 --> 00:00:15,557
+Two over one, so two.
+
+5
+00:00:15,557 --> 00:00:16,651
+It looks tidy.
+
+6
+00:00:16,651 --> 00:00:17,510
+It's wrong.
+
+7
+00:00:19,010 --> 00:00:23,420
+When one function is divided by another, you need the quotient rule.
+
+8
+00:00:23,420 --> 00:00:26,598
+Get it right and the answer is one tidy fraction.
+
+9
+00:00:26,598 --> 00:00:30,490
+Then we'll use it on exponentials, trig and a classic proof.
+
+10
+00:00:31,910 --> 00:00:34,366
+Why can't you just divide the derivatives?
+
+11
+00:00:34,366 --> 00:00:36,120
+Test it on something you know.
+
+12
+00:00:37,610 --> 00:00:42,270
+x squared over x is just x, and the derivative of x is one.
+
+13
+00:00:43,770 --> 00:00:49,506
+But divide the derivatives of the top and bottom, two x over one, and you get two x.
+
+14
+00:00:49,506 --> 00:00:50,530
+That's not one.
+
+15
+00:00:51,990 --> 00:00:56,692
+So the top and bottom both matter, and the order matters too.
+
+16
+00:00:56,692 --> 00:01:02,010
+The rule is v times u dash, minus u times v dash, all over v squared.
+
+17
+00:01:03,440 --> 00:01:05,597
+That's the quotient rule.
+
+18
+00:01:05,597 --> 00:01:11,550
+d by d x of u over v equals v u dash, minus u v dash, over v squared.
+
+19
+00:01:12,970 --> 00:01:14,609
+Here's how to run it.
+
+20
+00:01:14,609 --> 00:01:17,105
+Name the top u and the bottom v.
+
+21
+00:01:17,105 --> 00:01:18,900
+Find u dash and v dash.
+
+22
+00:01:20,310 --> 00:01:24,042
+Plug into v u dash, minus u v dash, over v squared.
+
+23
+00:01:24,042 --> 00:01:28,580
+Put brackets round everything, so the minus sign does its job.
+
+24
+00:01:30,080 --> 00:01:31,675
+Then simplify the top.
+
+25
+00:01:31,675 --> 00:01:33,850
+The bottom stays as v squared.
+
+26
+00:01:33,850 --> 00:01:35,010
+Don't expand it.
+
+27
+00:01:36,480 --> 00:01:37,405
+One warning.
+
+28
+00:01:37,405 --> 00:01:42,722
+If the bottom is just a number or a single power of x, skip the rule.
+
+29
+00:01:42,722 --> 00:01:48,965
+x cubed plus four x, over x squared, simplifies to x plus four over x, and that's
+
+30
+00:01:48,965 --> 00:01:50,660
+easy to differentiate.
+
+31
+00:01:52,080 --> 00:01:53,170
+Example one.
+
+32
+00:01:53,170 --> 00:01:57,709
+Differentiate y equals x squared, over x plus one.
+
+33
+00:01:57,709 --> 00:02:01,250
+Then find the gradient at x equals one.
+
+34
+00:02:02,720 --> 00:02:06,225
+u is x squared, so u dash is two x.
+
+35
+00:02:06,225 --> 00:02:09,630
+v is x plus one, so v dash is one.
+
+36
+00:02:10,900 --> 00:02:11,689
+Plug in.
+
+37
+00:02:11,689 --> 00:02:15,237
+v u dash is x plus one, times two x.
+
+38
+00:02:15,237 --> 00:02:19,771
+Minus u v dash, which is x squared, times one.
+
+39
+00:02:19,771 --> 00:02:22,630
+All over x plus one, squared.
+
+40
+00:02:24,090 --> 00:02:28,783
+The top is two x squared plus two x, minus x squared.
+
+41
+00:02:28,783 --> 00:02:33,830
+That's x squared plus two x, which is x times x plus two.
+
+42
+00:02:35,320 --> 00:02:39,743
+At x equals one, the top is one times three, which is three.
+
+43
+00:02:39,743 --> 00:02:42,765
+The bottom is two squared, which is four.
+
+44
+00:02:42,765 --> 00:02:45,050
+The gradient is three quarters.
+
+45
+00:02:46,470 --> 00:02:47,381
+Example two.
+
+46
+00:02:47,381 --> 00:02:53,609
+Find the stationary point of y equals e to the x, over x, for x greater than zero,
+
+47
+00:02:53,609 --> 00:02:55,280
+and decide its nature.
+
+48
+00:02:56,740 --> 00:03:01,219
+u is e to the x, so u dash is e to the x.
+
+49
+00:03:01,219 --> 00:03:03,950
+v is x, so v dash is one.
+
+50
+00:03:05,380 --> 00:03:06,185
+Plug in.
+
+51
+00:03:06,185 --> 00:03:10,917
+x times e to the x, minus e to the x times one.
+
+52
+00:03:10,917 --> 00:03:12,830
+All over x squared.
+
+53
+00:03:14,260 --> 00:03:16,200
+Take out e to the x.
+
+54
+00:03:16,200 --> 00:03:22,410
+d y by d x equals e to the x, times x minus one, over x squared.
+
+55
+00:03:23,890 --> 00:03:28,566
+e to the x is never zero, and x squared is positive.
+
+56
+00:03:28,566 --> 00:03:30,994
+So x minus one equals zero.
+
+57
+00:03:30,994 --> 00:03:36,030
+x equals one, and y equals e, about two point seven two.
+
+58
+00:03:37,530 --> 00:03:40,609
+For x below one, x minus one is negative.
+
+59
+00:03:40,609 --> 00:03:42,936
+For x above one, it's positive.
+
+60
+00:03:42,936 --> 00:03:45,940
+Negative to positive, so it's a minimum.
+
+61
+00:03:47,322 --> 00:03:48,346
+Example three.
+
+62
+00:03:48,346 --> 00:03:54,420
+Find the stationary points of y equals x, over x squared plus one, and decide their
+
+63
+00:03:54,420 --> 00:03:54,932
+nature.
+
+64
+00:03:56,422 --> 00:03:59,027
+u is x, so u dash is one.
+
+65
+00:03:59,027 --> 00:04:03,612
+v is x squared plus one, so v dash is two x.
+
+66
+00:04:04,962 --> 00:04:05,711
+Plug in.
+
+67
+00:04:05,711 --> 00:04:08,522
+x squared plus one, times one.
+
+68
+00:04:08,522 --> 00:04:10,396
+Minus x times two x.
+
+69
+00:04:10,396 --> 00:04:13,862
+All over x squared plus one, squared.
+
+70
+00:04:15,332 --> 00:04:19,772
+The top is x squared plus one, minus two x squared.
+
+71
+00:04:19,772 --> 00:04:22,122
+That's one minus x squared.
+
+72
+00:04:23,502 --> 00:04:24,834
+Set it to zero.
+
+73
+00:04:24,834 --> 00:04:27,410
+x equals one or negative one.
+
+74
+00:04:27,410 --> 00:04:31,052
+Then y is one half, or negative one half.
+
+75
+00:04:32,352 --> 00:04:33,430
+Check the signs.
+
+76
+00:04:33,430 --> 00:04:37,944
+The bottom is always positive, so only one minus x squared matters.
+
+77
+00:04:37,944 --> 00:04:42,996
+It's negative below negative one, positive between, and negative above one.
+
+78
+00:04:42,996 --> 00:04:46,432
+So negative one is a minimum, and one is a maximum.
+
+79
+00:04:47,852 --> 00:04:50,499
+Now back to the opening question.
+
+80
+00:04:50,499 --> 00:04:55,152
+Differentiate y equals two x plus three, over x minus one.
+
+81
+00:04:56,482 --> 00:04:59,159
+u dash is two, and v dash is one.
+
+82
+00:04:59,159 --> 00:05:02,241
+So v u dash is x minus one, times two.
+
+83
+00:05:02,241 --> 00:05:05,648
+Minus u v dash, which is two x plus three.
+
+84
+00:05:05,648 --> 00:05:08,082
+All over x minus one, squared.
+
+85
+00:05:09,592 --> 00:05:14,089
+The top is two x minus two, minus two x, minus three.
+
+86
+00:05:14,089 --> 00:05:15,871
+That's negative five.
+
+87
+00:05:15,871 --> 00:05:21,132
+So d y by d x equals negative five, over x minus one, squared.
+
+88
+00:05:22,612 --> 00:05:25,286
+Here's proof the wrong answer fails.
+
+89
+00:05:25,286 --> 00:05:31,304
+At x equals two, y is seven, and at two point one it's about six point five five.
+
+90
+00:05:31,304 --> 00:05:35,464
+The curve is falling, by about four and a half per unit.
+
+91
+00:05:35,464 --> 00:05:38,436
+The wrong answer, two, says it's rising.
+
+92
+00:05:38,436 --> 00:05:40,962
+The right answer is negative five.
+
+93
+00:05:42,382 --> 00:05:44,612
+Now, the mistakes that cost marks.
+
+94
+00:05:46,062 --> 00:05:46,969
+Mistake one.
+
+95
+00:05:46,969 --> 00:05:48,859
+Dividing the derivatives.
+
+96
+00:05:48,859 --> 00:05:53,772
+Students differentiate x over x plus one, and write one over one.
+
+97
+00:05:55,272 --> 00:06:00,958
+The quotient rule gives x plus one, minus x, over x plus one, squared.
+
+98
+00:06:00,958 --> 00:06:03,882
+That's one over x plus one, squared.
+
+99
+00:06:05,372 --> 00:06:06,354
+Mistake two.
+
+100
+00:06:06,354 --> 00:06:08,644
+Getting the order backwards.
+
+101
+00:06:08,644 --> 00:06:11,917
+Students write u v dash, minus v u dash.
+
+102
+00:06:11,917 --> 00:06:17,562
+For x squared over x plus one, that has the wrong sign on everything.
+
+103
+00:06:19,062 --> 00:06:20,868
+Remember v u dash first.
+
+104
+00:06:20,868 --> 00:06:22,373
+Then minus u v dash.
+
+105
+00:06:22,373 --> 00:06:26,512
+The bottom times the derivative of the top comes first.
+
+106
+00:06:27,932 --> 00:06:30,232
+To finish, a classic exam question.
+
+107
+00:06:30,232 --> 00:06:35,621
+Use the quotient rule to show that the derivative of tan x is one over cos squared
+
+108
+00:06:35,621 --> 00:06:35,752
+x.
+
+109
+00:06:37,192 --> 00:06:39,402
+Pause the video and have a go first.
+
+110
+00:06:40,882 --> 00:06:42,253
+Welcome back.
+
+111
+00:06:42,253 --> 00:06:45,626
+Write tan x as sin x over cos x.
+
+112
+00:06:45,626 --> 00:06:48,895
+u is sin x, so u dash is cos x.
+
+113
+00:06:48,895 --> 00:06:53,112
+v is cos x, so v dash is negative sin x.
+
+114
+00:06:54,452 --> 00:06:55,255
+Plug in.
+
+115
+00:06:55,255 --> 00:06:57,062
+cos x times cos x.
+
+116
+00:06:57,062 --> 00:07:00,374
+Minus sin x times negative sin x.
+
+117
+00:07:00,374 --> 00:07:02,682
+All over cos squared x.
+
+118
+00:07:04,132 --> 00:07:06,180
+Minus a negative is a plus.
+
+119
+00:07:06,180 --> 00:07:09,592
+The top is cos squared x, plus sin squared x.
+
+120
+00:07:11,172 --> 00:07:12,298
+And that's one.
+
+121
+00:07:12,298 --> 00:07:18,530
+So d y by d x is one over cos squared x, which you may also see written sec squared
+
+122
+00:07:18,530 --> 00:07:18,680
+x.
+
+123
+00:07:18,680 --> 00:07:20,932
+That's what we wanted to show.
+
+124
+00:07:22,293 --> 00:07:24,348
+So, the quotient rule.
+
+125
+00:07:24,348 --> 00:07:30,793
+d by d x of u over v equals v u dash, minus u v dash, over v squared.
+
+126
+00:07:32,093 --> 00:07:33,032
+Name u and v.
+
+127
+00:07:33,032 --> 00:07:34,692
+Find u dash and v dash.
+
+128
+00:07:34,692 --> 00:07:36,281
+Plug in with brackets.
+
+129
+00:07:36,281 --> 00:07:39,675
+Simplify the top, and leave the bottom squared.
+
+130
+00:07:39,675 --> 00:07:43,213
+Don't divide the derivatives, and keep the order.
+
+131
+00:07:44,743 --> 00:07:47,313
+Next in the playlist is the second derivative.
+
+132
+00:07:48,763 --> 00:07:53,027
+And if you want more practice questions like these, the Show Your Working study
+
+133
+00:07:53,027 --> 00:07:55,078
+guide for your course is linked below.
+
+134
+00:07:55,078 --> 00:07:56,373
+See you in the next one.
