@@ -3479,11 +3479,12 @@
     }
    ],
    "order": 99,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T16:39:49Z"
   },
   {
    "id": "CAL14",
