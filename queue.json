@@ -3679,7 +3679,7 @@
     }
    ],
    "order": 101,
-   "status": "queued",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -3799,7 +3799,7 @@
     }
    ],
    "order": 102,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
