@@ -1,0 +1,52 @@
+{
+ "title": "Optimisation Problems: The 5-Step Method for Exams",
+ "description": "How to solve optimisation problems in calculus: maximum area, minimum surface area and maximum profit. The five step method, domain restrictions, justifying a maximum or minimum with the second derivative, and checking endpoints. Worked examples with a fence against a wall, a cylindrical can and an open box V = x(12 - 2x)^2.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The open box trap\n0:39 The five step method\n1:21 How to justify a max or min\n1:57 Example 1: fencing against a wall\n2:54 Example 2: least metal for a can\n3:59 Example 3: a maximum at an endpoint\n4:59 Back to the hook: which x is the box?\n5:38 Common mistakes that cost marks\n6:18 Exam-style open tank\n7:34 Summary\n\nWhat's covered\n• The five step optimisation method\n• Using a constraint to reduce to one variable\n• Stating the domain\n• Justifying a maximum or minimum with f double dash or the sign test\n• Checking endpoints on a closed domain\n• Answering the question that was asked\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the product rule, the second derivative and stationary points.\n\nShow your working.\n\n#maths #calculus #optimisation",
+ "tags": [
+  "optimisation problems",
+  "optimization calculus",
+  "maximum area problem",
+  "minimum surface area",
+  "open box maximum volume",
+  "calculus word problems",
+  "max min problems",
+  "endpoint check",
+  "maths methods calculus",
+  "second derivative test",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the volume of the open box V = x(12 − 2x)² and decide which stationary point is valid.",
+  "1:57 A farmer has 120 m of fencing to enclose a rectangle against a wall. Find the maximum area.",
+  "2:54 A closed can holds 500 cm³. Find the radius that minimises the surface area.",
+  "4:00 Find the maximum of P = 2x³ − 9x² + 12x for 0 ≤ x ≤ 3.",
+  "6:18 An open tank has a square base and volume 32 m³. Find the dimensions that minimise the material."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Unit 2",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

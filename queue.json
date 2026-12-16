@@ -3828,12 +3828,26 @@
     }
    ],
    "order": 102,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "i3ZfA0taRX0",
+   "publish_at": "2026-12-17T04:36:23+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Open box: x = 2 or x = 6? One is impossible #shorts",
+     "status": "live",
+     "yt_id": "gNmh9gq1HQM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/05ec4585f7f83df5ca9d2fd1f4a68fc59ccf892a/short0.mp4",
+     "ig_caption_file": "work/CAL06/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T17:54:10Z"
+   "claimed_at": "2026-12-16T17:54:10Z",
+   "yt_title": "Optimisation Problems: The 5-Step Method for Exams",
+   "upload_sha": "05ec4585f7f83df5ca9d2fd1f4a68fc59ccf892a"
   },
   {
    "id": "CAL17",
