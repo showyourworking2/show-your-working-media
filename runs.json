@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-06T18:05:00+10:00",
-      "text": "Short 'Find k without solving the quadratic' scheduled for 7:30pm tonight."
-    },
-    {
       "at": "2026-12-06T18:10:00+10:00",
       "text": "Switched to 4 videos a day; Shorts on fixed daily slots (7:15am, 12:30pm, 4:30pm); end screen added to The Discriminant."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-16T18:09:29+10:00",
       "text": "PRB05 live: https://youtu.be/28A6-CJ9JTI, Short gjZC4-pZDcQ"
+    },
+    {
+      "at": "2026-12-16T18:16",
+      "text": "Interactive run: EXP06 and its Short published (public)"
     }
   ]
 }

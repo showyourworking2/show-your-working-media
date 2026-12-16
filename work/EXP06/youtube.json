@@ -1,0 +1,46 @@
+{
+ "title": "Euler's Number e: Why $1 Stops at $2.72",
+ "description": "What is Euler's number e, where it comes from (the limit of (1 + 1/n)^n and continuous compounding), and how the natural log ln x undoes e^x. Then how to solve exponential equations like e^x = 5, 3e^(2x) − 1 = 11 and ln(x − 2) = 3, with exact answers and decimals.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The compound interest question\n0:31 Where e comes from: the limit\n1:38 The natural log ln x and its graph\n2:41 Example 1: solve e^x = 5\n3:17 Example 2: isolate the e part first\n4:11 Example 3: solve ln(x − 2) = 3\n4:51 Back to the bank: continuous compounding\n5:22 Common mistakes that cost marks\n6:11 Exam-style question: a hidden quadratic\n7:32 Summary\n\nWhat's covered\n• Euler's number e as the limit of (1 + 1/n)^n and continuous compounding\n• The natural log ln x as the inverse of e^x, and their graphs reflected in y = x\n• ln 1 = 0, ln e = 1, e^(ln x) = x and ln(e^x) = x\n• Solving equations with base e, exact answers then decimals\n• Domain checks for ln and the mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know index laws and inverse functions.\n\nShow your working.\n\n#maths #eulersnumber #logarithms",
+ "tags": [
+  "euler's number",
+  "what is e",
+  "natural log",
+  "ln x",
+  "e and ln",
+  "solving exponential equations",
+  "continuous compounding",
+  "e^x",
+  "natural logarithm",
+  "maths methods exponentials",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:41 Solve e^x = 5.",
+  "3:17 Solve 3e^(2x) − 1 = 11.",
+  "4:12 Solve ln(x − 2) = 3.",
+  "4:52 $1 at 100% interest compounded continuously grows to $e^t after t years. When is it worth $10?",
+  "6:12 Solve e^(2x) − e^x − 6 = 0. Give an exact answer."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
