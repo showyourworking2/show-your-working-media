@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-06T22:33:00+10:00",
-      "text": "Switched to publishing straight to public (no private review window), at Yushan's request."
-    },
-    {
       "at": "2026-12-06T22:55:00+10:00",
       "text": "Channel verification submitted; YouTube is reviewing it (about 24 h). Related-video links for both Shorts will be added after that."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-17T01:29",
       "text": "Interactive run: CAL13 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T03:11",
+      "text": "Interactive run: CAL08 and its Short published (public)"
     }
   ]
 }

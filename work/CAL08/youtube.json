@@ -1,0 +1,49 @@
+{
+ "title": "The Chain Rule Explained: Powers, e^x, ln and Trig",
+ "description": "How to use the chain rule to differentiate a function inside a function: dy/dx = dy/du x du/dx. Differentiate (3x+2)^5, e^(sin 3x) and ln(x^2+3), find tangents and stationary points, and avoid the mistakes that lose marks.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:29 The chain rule idea\n1:16 Shortcuts for powers, exponentials, logs and trig\n1:56 Example 1: (x² + 1)⁴\n2:44 Example 2: tangent to √(4x + 1)\n3:38 Example 3: three layers, e^(sin 3x)\n4:28 Back to the hook: (3x + 2)⁵\n5:20 Common mistakes that cost marks\n6:06 Exam-style stationary point question\n7:12 Summary\n\nWhat's covered\n• Composite functions: the inside and the outside\n• The chain rule dy/dx = dy/du × du/dx\n• The shortcut for powers, exponentials, logs and trig\n• Differentiating a square root as a power\n• Finding the equation of a tangent\n• Differentiating three layers at once\n• Finding and classifying a stationary point\n• The forgotten-inside and log-numerator mistakes\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule and the derivatives of e^x, ln x and sin x.\n\nShow your working.\n\n#maths #calculus #chainrule",
+ "tags": [
+  "chain rule",
+  "chain rule differentiation",
+  "differentiate composite functions",
+  "chain rule examples",
+  "chain rule calculus",
+  "derivative of e to the f(x)",
+  "derivative of ln f(x)",
+  "differentiate sin(3x)",
+  "maths methods calculus",
+  "differentiation rules",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Differentiate y = (3x + 2)^5.",
+  "1:57 Differentiate y = (x² + 1)⁴ and find the gradient at x = 1.",
+  "2:44 Find the equation of the tangent to y = √(4x + 1) at x = 2.",
+  "3:38 Differentiate y = e^(sin 3x).",
+  "6:06 Find the stationary point of y = (x² − 4x + 5)³ and its nature."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 11",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

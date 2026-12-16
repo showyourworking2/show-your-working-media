@@ -3293,12 +3293,26 @@
     }
    ],
    "order": 97,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "rH64BRbOiWA",
+   "publish_at": "2026-12-17T03:11:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate (3x+2)^5: you forgot the 3 #shorts",
+     "status": "live",
+     "yt_id": "iFPX07hJ8_4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/29488f51804fa38a578d271eaad21da9690bbed2/short0.mp4",
+     "ig_caption_file": "work/CAL08/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-17T02:27:51+1000"
+   "claimed_at": "2026-12-17T02:27:51+1000",
+   "yt_title": "The Chain Rule Explained: Powers, e^x, ln and Trig",
+   "upload_sha": "29488f51804fa38a578d271eaad21da9690bbed2"
   },
   {
    "id": "CAL09",

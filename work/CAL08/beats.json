@@ -1,0 +1,262 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene00.wav",
+  "duration": 28.89,
+  "beats": [
+   [
+    0.18,
+    6.96
+   ],
+   [
+    8.34,
+    15.59
+   ],
+   [
+    17.0,
+    27.51
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene01.wav",
+  "duration": 49.03,
+  "beats": [
+   [
+    1.4,
+    8.34
+   ],
+   [
+    9.9,
+    16.92
+   ],
+   [
+    18.35,
+    25.83
+   ],
+   [
+    27.35,
+    36.28
+   ],
+   [
+    37.73,
+    47.62
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene02.wav",
+  "duration": 41.48,
+  "beats": [
+   [
+    1.41,
+    10.12
+   ],
+   [
+    11.64,
+    18.81
+   ],
+   [
+    20.28,
+    26.12
+   ],
+   [
+    27.54,
+    32.51
+   ],
+   [
+    33.95,
+    40.12
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene03.wav",
+  "duration": 48.31,
+  "beats": [
+   [
+    1.37,
+    10.31
+   ],
+   [
+    11.81,
+    18.8
+   ],
+   [
+    20.24,
+    24.98
+   ],
+   [
+    26.51,
+    36.04
+   ],
+   [
+    37.55,
+    46.98
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene04.wav",
+  "duration": 54.514583333333334,
+  "beats": [
+   [
+    1.35,
+    9.6
+   ],
+   [
+    11.11,
+    17.06
+   ],
+   [
+    18.47,
+    27.77
+   ],
+   [
+    29.27,
+    33.37
+   ],
+   [
+    34.9,
+    44.1
+   ],
+   [
+    45.52,
+    54.47
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene05.wav",
+  "duration": 49.92,
+  "beats": [
+   [
+    0.18,
+    7.33
+   ],
+   [
+    8.81,
+    15.67
+   ],
+   [
+    17.14,
+    22.0
+   ],
+   [
+    23.48,
+    31.12
+   ],
+   [
+    32.55,
+    38.74
+   ],
+   [
+    40.21,
+    48.48
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene06.wav",
+  "duration": 53.35,
+  "beats": [
+   [
+    1.44,
+    8.67
+   ],
+   [
+    10.14,
+    23.48
+   ],
+   [
+    24.97,
+    36.33
+   ],
+   [
+    37.84,
+    51.95
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene07.wav",
+  "duration": 47.9,
+  "beats": [
+   [
+    1.42,
+    3.69
+   ],
+   [
+    5.06,
+    15.47
+   ],
+   [
+    16.95,
+    25.58
+   ],
+   [
+    27.04,
+    37.08
+   ],
+   [
+    38.56,
+    46.5
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene08.wav",
+  "duration": 66.33275,
+  "beats": [
+   [
+    1.41,
+    12.24
+   ],
+   [
+    13.7,
+    16.07
+   ],
+   [
+    17.54,
+    27.58
+   ],
+   [
+    28.93,
+    39.74
+   ],
+   [
+    41.2,
+    49.58
+   ],
+   [
+    51.04,
+    62.12
+   ],
+   [
+    63.58,
+    66.24
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/CAL08/vs/scene09.wav",
+  "duration": 33.730958333333334,
+  "beats": [
+   [
+    0.21,
+    7.5
+   ],
+   [
+    8.91,
+    20.88
+   ],
+   [
+    22.33,
+    24.56
+   ],
+   [
+    26.06,
+    33.66
+   ]
+  ]
+ }
+]
