@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:01,743
+Quick one.
+
+2
+00:00:01,743 --> 00:00:06,310
+Differentiate y equals x squared, times sin x.
+
+3
+00:00:07,820 --> 00:00:12,300
+Lots of students differentiate each part and multiply.
+
+4
+00:00:12,300 --> 00:00:13,876
+Two x, times cos x.
+
+5
+00:00:13,876 --> 00:00:15,037
+It looks neat.
+
+6
+00:00:15,037 --> 00:00:15,950
+It's wrong.
+
+7
+00:00:17,420 --> 00:00:21,587
+When two functions are multiplied, you need the product rule.
+
+8
+00:00:21,587 --> 00:00:23,910
+Get it right and this is one line.
+
+9
+00:00:23,910 --> 00:00:27,530
+Then we'll use it on exponentials, logs and brackets.
+
+10
+00:00:28,950 --> 00:00:31,558
+Why can't you just multiply the derivatives?
+
+11
+00:00:31,558 --> 00:00:33,810
+Test it on something you already know.
+
+12
+00:00:35,220 --> 00:00:37,302
+x squared is x times x.
+
+13
+00:00:37,302 --> 00:00:40,650
+The derivative of x squared is two x.
+
+14
+00:00:42,130 --> 00:00:47,481
+But multiply the derivatives of the two x's, and you get one times one, which is
+
+15
+00:00:47,481 --> 00:00:48,083
+just one.
+
+16
+00:00:48,083 --> 00:00:49,220
+That's not two x.
+
+17
+00:00:50,650 --> 00:00:53,662
+Each factor changes, and each change matters.
+
+18
+00:00:53,662 --> 00:00:56,608
+Differentiate the first and keep the second.
+
+19
+00:00:56,608 --> 00:00:59,888
+Then keep the first and differentiate the second.
+
+20
+00:00:59,888 --> 00:01:00,490
+Add them.
+
+21
+00:01:02,000 --> 00:01:08,510
+So the product rule says d by d x of u v equals u dash v, plus u v dash.
+
+22
+00:01:09,930 --> 00:01:11,515
+Here's how to run it.
+
+23
+00:01:11,515 --> 00:01:13,780
+Name the two factors, u and v.
+
+24
+00:01:15,260 --> 00:01:17,560
+Write down u dash and v dash.
+
+25
+00:01:19,040 --> 00:01:23,410
+Then plug into u dash v, plus u v dash.
+
+26
+00:01:24,870 --> 00:01:26,012
+Last, simplify.
+
+27
+00:01:26,012 --> 00:01:28,829
+Look for a common factor to take out.
+
+28
+00:01:28,829 --> 00:01:31,570
+Exam answers are usually factorised.
+
+29
+00:01:33,020 --> 00:01:36,070
+Let's do it with x squared times sin x.
+
+30
+00:01:37,490 --> 00:01:38,494
+Example one.
+
+31
+00:01:38,494 --> 00:01:42,928
+Differentiate y equals x cubed, times e to the two x.
+
+32
+00:01:42,928 --> 00:01:46,190
+Then find the gradient at x equals one.
+
+33
+00:01:47,730 --> 00:01:51,032
+u is x cubed, so u dash is three x squared.
+
+34
+00:01:51,032 --> 00:01:55,102
+v is e to the two x, so v dash is two e to the two x.
+
+35
+00:01:55,102 --> 00:01:57,790
+That two comes from the chain rule.
+
+36
+00:01:59,160 --> 00:01:59,855
+Plug in.
+
+37
+00:01:59,855 --> 00:02:04,200
+u dash v is three x squared, times e to the two x.
+
+38
+00:02:04,200 --> 00:02:09,240
+Plus u v dash, which is x cubed, times two e to the two x.
+
+39
+00:02:10,690 --> 00:02:15,254
+Take out the common factor, x squared, times e to the two x.
+
+40
+00:02:15,254 --> 00:02:17,460
+That leaves three plus two x.
+
+41
+00:02:18,930 --> 00:02:23,490
+At x equals one, that's one, times e squared, times five.
+
+42
+00:02:23,490 --> 00:02:27,410
+Five e squared, about thirty six point nine five.
+
+43
+00:02:28,830 --> 00:02:29,739
+Example two.
+
+44
+00:02:29,739 --> 00:02:36,026
+Find the stationary point of y equals x natural log x, for x greater than zero, and
+
+45
+00:02:36,026 --> 00:02:37,390
+decide its nature.
+
+46
+00:02:38,850 --> 00:02:41,129
+u is x, so u dash is one.
+
+47
+00:02:41,129 --> 00:02:45,140
+v is natural log x, so v dash is one over x.
+
+48
+00:02:46,410 --> 00:02:47,189
+Plug in.
+
+49
+00:02:47,189 --> 00:02:51,964
+One times natural log x, plus x times one over x.
+
+50
+00:02:51,964 --> 00:02:57,810
+The x cancels, so d y by d x equals natural log x, plus one.
+
+51
+00:02:59,210 --> 00:03:00,431
+Set it to zero.
+
+52
+00:03:00,431 --> 00:03:03,199
+Natural log x equals negative one.
+
+53
+00:03:03,199 --> 00:03:08,410
+So x equals e to the negative one, about zero point three seven.
+
+54
+00:03:09,920 --> 00:03:16,413
+Then y is one over e, times natural log of one over e, which is negative one over e.
+
+55
+00:03:16,413 --> 00:03:19,350
+About negative zero point three seven.
+
+56
+00:03:20,810 --> 00:03:25,980
+And natural log x plus one goes from negative to positive here, so it's a minimum.
+
+57
+00:03:27,352 --> 00:03:28,507
+Example three.
+
+58
+00:03:28,507 --> 00:03:33,621
+Differentiate y equals x squared, times two x plus one, cubed.
+
+59
+00:03:33,621 --> 00:03:35,435
+Factorise your answer.
+
+60
+00:03:35,435 --> 00:03:38,652
+Then find the gradient at x equals one.
+
+61
+00:03:40,142 --> 00:03:43,232
+u is x squared, so u dash is two x.
+
+62
+00:03:43,232 --> 00:03:45,615
+v is two x plus one, cubed.
+
+63
+00:03:45,615 --> 00:03:52,854
+The chain rule gives v dash equals three times two x plus one, squared, times two.
+
+64
+00:03:52,854 --> 00:03:56,562
+That's six, times two x plus one, squared.
+
+65
+00:03:57,902 --> 00:03:58,704
+Plug in.
+
+66
+00:03:58,704 --> 00:04:02,211
+Two x, times two x plus one, cubed.
+
+67
+00:04:02,211 --> 00:04:07,922
+Plus x squared, times six, times two x plus one, squared.
+
+68
+00:04:09,372 --> 00:04:13,284
+Take out two x, times two x plus one, squared.
+
+69
+00:04:13,284 --> 00:04:18,132
+Inside the bracket you have two x plus one, plus three x.
+
+70
+00:04:19,562 --> 00:04:21,597
+That's five x plus one.
+
+71
+00:04:21,597 --> 00:04:28,762
+So d y by d x equals two x, times two x plus one, squared, times five x plus one.
+
+72
+00:04:30,242 --> 00:04:34,351
+At x equals one, that's two, times nine, times six.
+
+73
+00:04:34,351 --> 00:04:37,412
+The gradient is one hundred and eight.
+
+74
+00:04:38,832 --> 00:04:41,468
+Now back to the opening question.
+
+75
+00:04:41,468 --> 00:04:45,142
+Differentiate y equals x squared, times sin x.
+
+76
+00:04:46,682 --> 00:04:49,966
+u dash v is two x, times sin x.
+
+77
+00:04:49,966 --> 00:04:54,945
+Plus u v dash, which is x squared, times cos x.
+
+78
+00:04:54,945 --> 00:05:00,772
+So d y by d x equals two x sin x, plus x squared cos x.
+
+79
+00:05:02,252 --> 00:05:05,141
+Here's proof the wrong answer fails.
+
+80
+00:05:05,141 --> 00:05:10,359
+At x equals pi on two, the wrong answer, two x cos x, gives zero.
+
+81
+00:05:10,359 --> 00:05:11,402
+A flat curve.
+
+82
+00:05:12,892 --> 00:05:14,900
+But the curve is climbing there.
+
+83
+00:05:14,900 --> 00:05:20,170
+It's about two point two four at one point five, and two point five six at one point
+
+84
+00:05:20,170 --> 00:05:20,421
+six.
+
+85
+00:05:20,421 --> 00:05:22,304
+That's a slope of about three.
+
+86
+00:05:22,304 --> 00:05:25,692
+The right answer gives pi, about three point one four.
+
+87
+00:05:27,112 --> 00:05:29,342
+Now, the mistakes that cost marks.
+
+88
+00:05:30,642 --> 00:05:31,531
+Mistake one.
+
+89
+00:05:31,531 --> 00:05:33,605
+Multiplying the derivatives.
+
+90
+00:05:33,605 --> 00:05:38,642
+Students differentiate x e to the x, and write one times e to the x.
+
+91
+00:05:40,162 --> 00:05:41,918
+You need both parts.
+
+92
+00:05:41,918 --> 00:05:44,552
+e to the x, plus x e to the x.
+
+93
+00:05:44,552 --> 00:05:47,712
+That's one plus x, times e to the x.
+
+94
+00:05:49,152 --> 00:05:50,212
+Mistake two.
+
+95
+00:05:50,212 --> 00:05:52,155
+Forgetting the inside.
+
+96
+00:05:52,155 --> 00:05:58,692
+Students differentiate x sin two x, and write sin two x, plus x cos two x.
+
+97
+00:06:00,172 --> 00:06:06,464
+The inside is two x, so the derivative of sin two x has a two out the front.
+
+98
+00:06:06,464 --> 00:06:10,272
+The answer is sin two x, plus two x cos two x.
+
+99
+00:06:11,692 --> 00:06:14,095
+To finish, an exam style question.
+
+100
+00:06:14,095 --> 00:06:19,962
+Find the stationary point of y equals x e to the negative x, and decide its nature.
+
+101
+00:06:21,432 --> 00:06:23,732
+Pause the video and have a go first.
+
+102
+00:06:25,282 --> 00:06:26,430
+Welcome back.
+
+103
+00:06:26,430 --> 00:06:28,372
+u is x, u dash is one.
+
+104
+00:06:28,372 --> 00:06:34,112
+v is e to the negative x, v dash is negative e to the negative x.
+
+105
+00:06:35,512 --> 00:06:41,667
+So d y by d x equals e to the negative x, minus x e to the negative x.
+
+106
+00:06:41,667 --> 00:06:45,712
+That's e to the negative x, times one minus x.
+
+107
+00:06:47,132 --> 00:06:50,116
+e to the negative x is never zero.
+
+108
+00:06:50,116 --> 00:06:54,065
+So one minus x equals zero, and x equals one.
+
+109
+00:06:54,065 --> 00:06:58,892
+Then y equals one over e, about zero point three seven.
+
+110
+00:07:00,362 --> 00:07:01,830
+Check the signs.
+
+111
+00:07:01,830 --> 00:07:06,052
+At x equals zero, d y by d x is one, positive.
+
+112
+00:07:06,052 --> 00:07:10,916
+At x equals two, it's negative e to the negative two.
+
+113
+00:07:10,916 --> 00:07:11,742
+Negative.
+
+114
+00:07:13,142 --> 00:07:17,642
+Positive to negative, so it's a local maximum, at one, one over e.
+
+115
+00:07:18,983 --> 00:07:20,918
+So, the product rule.
+
+116
+00:07:20,918 --> 00:07:28,473
+When two functions are multiplied, d by d x of u v equals u dash v, plus u v dash.
+
+117
+00:07:29,963 --> 00:07:31,028
+Name u and v.
+
+118
+00:07:31,028 --> 00:07:32,913
+Find u dash and v dash.
+
+119
+00:07:32,913 --> 00:07:33,568
+Plug in.
+
+120
+00:07:33,568 --> 00:07:34,798
+Then factorise.
+
+121
+00:07:34,798 --> 00:07:41,353
+Don't multiply the derivatives, and don't forget the chain rule inside a factor.
+
+122
+00:07:42,833 --> 00:07:45,103
+Next in the playlist is the quotient rule.
+
+123
+00:07:46,593 --> 00:07:50,818
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:50,818 --> 00:07:52,850
+guide for your course is linked below.
+
+125
+00:07:52,850 --> 00:07:54,133
+See you in the next one.
