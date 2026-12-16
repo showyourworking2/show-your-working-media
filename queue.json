@@ -3179,12 +3179,26 @@
     }
    ],
    "order": 96,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "_uJRGjeqeJQ",
+   "publish_at": "2026-12-17T01:29:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate cos(2x): two mistakes in one line #shorts",
+     "status": "live",
+     "yt_id": "aJnW1xOtzaw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/ea1b0ba8e975e09cfdaa7c75e50b4211a16f0819/short0.mp4",
+     "ig_caption_file": "work/CAL13/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-17T00:47:54+10:00"
+   "claimed_at": "2026-12-17T00:47:54+10:00",
+   "yt_title": "Differentiating Sin, Cos and Tan: 3 Rules, 5 Examples",
+   "upload_sha": "ea1b0ba8e975e09cfdaa7c75e50b4211a16f0819"
   },
   {
    "id": "CAL08",

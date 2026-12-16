@@ -1,0 +1,47 @@
+{
+ "title": "Differentiating Sin, Cos and Tan: 3 Rules, 5 Examples",
+ "description": "How to differentiate sin, cos and tan: the derivative of sin x is cos x, the derivative of cos x is -sin x, and the derivative of tan x is sec^2 x. Then differentiate sin(kx), cos(kx) and tan(kx), find tangents and stationary points, and find rates in a tide model.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:23 Why the derivative of sin x is cos x\n1:15 The three trig derivatives\n2:00 Example 1: sin kx and cos kx\n2:59 Example 2: tangent to tan 2x\n3:48 Example 3: rate of change in a tide model\n4:57 Back to the hook: cos(2x)\n5:40 Common mistakes that cost marks\n6:18 Exam-style stationary points question\n7:33 Summary\n\nWhat's covered\n• Why the derivative of sin x is cos x, and why x must be in radians\n• The derivatives of sin x, cos x and tan x\n• Differentiating sin(kx), cos(kx), tan(kx) and sin(f(x))\n• Finding the equation of a tangent to a trig curve\n• Rates of change in a trig model: how fast the tide is rising\n• Finding and classifying stationary points of a trig function\n• The sign and inside-function mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule, radians and exact trig values.\n\nShow your working.\n\n#maths #calculus #trigonometry",
+ "tags": [
+  "differentiating trig functions",
+  "derivative of sin x",
+  "derivative of cos x",
+  "derivative of tan x",
+  "trig derivatives",
+  "differentiate sin cos tan",
+  "derivative of cos 2x",
+  "rates of change trig",
+  "trig calculus",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Differentiate y = cos(2x).",
+  "2:00 Differentiate y = 3 sin 2x − cos 4x and find the gradient at x = π/6.",
+  "3:00 Find the equation of the tangent to y = tan 2x at x = π/8.",
+  "3:49 The depth of water is h = 5 + 2 sin(πt/6) metres, t hours after midnight. How fast is the tide rising at 2 am?",
+  "6:19 Find the stationary points of y = x + 2 cos x for 0 ≤ x ≤ 2π and their nature."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
