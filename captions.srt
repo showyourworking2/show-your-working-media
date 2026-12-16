@@ -1,0 +1,515 @@
+1
+00:00:00,750 --> 00:00:01,552
+Quick one.
+
+2
+00:00:01,552 --> 00:00:04,440
+Differentiate y equals cos of two x.
+
+3
+00:00:05,900 --> 00:00:08,634
+Lots of students write sin of two x.
+
+4
+00:00:08,634 --> 00:00:11,064
+That's two mistakes in one line.
+
+5
+00:00:11,064 --> 00:00:11,520
+Wrong.
+
+6
+00:00:12,930 --> 00:00:15,987
+There's a sign to watch and a number to bring down.
+
+7
+00:00:15,987 --> 00:00:19,523
+Get the three trig derivatives right, and this is one line.
+
+8
+00:00:19,523 --> 00:00:21,980
+Then we'll use them on a real tide model.
+
+9
+00:00:23,400 --> 00:00:27,950
+Start with the graph of y equals sin x, with x in radians.
+
+10
+00:00:29,400 --> 00:00:33,054
+At x equals zero, the curve climbs at its steepest.
+
+11
+00:00:33,054 --> 00:00:35,490
+The gradient there is exactly one.
+
+12
+00:00:37,000 --> 00:00:40,673
+At pi on two it's at the top, so the gradient is zero.
+
+13
+00:00:40,673 --> 00:00:44,617
+At pi it's falling at its steepest, gradient negative one.
+
+14
+00:00:44,617 --> 00:00:48,630
+At three pi on two, the bottom, the gradient is zero again.
+
+15
+00:00:50,190 --> 00:00:53,536
+The second curve plots those gradients.
+
+16
+00:00:53,536 --> 00:00:56,110
+One, zero, negative one, zero.
+
+17
+00:00:56,110 --> 00:00:57,911
+That's the cos curve.
+
+18
+00:00:57,911 --> 00:01:01,000
+So the derivative of sin x is cos x.
+
+19
+00:01:02,460 --> 00:01:04,599
+This only works in radians.
+
+20
+00:01:04,599 --> 00:01:11,093
+In degrees, the gradient at zero isn't one, and every derivative picks up an extra
+
+21
+00:01:11,093 --> 00:01:11,648
+factor.
+
+22
+00:01:11,648 --> 00:01:14,420
+So in calculus, always use radians.
+
+23
+00:01:15,840 --> 00:01:17,942
+Here are the three derivatives.
+
+24
+00:01:17,942 --> 00:01:20,180
+The derivative of sin x is cos x.
+
+25
+00:01:21,690 --> 00:01:25,016
+The derivative of cos x is negative sin x.
+
+26
+00:01:25,016 --> 00:01:26,600
+Watch that negative.
+
+27
+00:01:26,600 --> 00:01:30,480
+Right after x equals zero, cos is going downhill.
+
+28
+00:01:31,950 --> 00:01:37,580
+And the derivative of tan x is sec squared x, which is one over cos squared x.
+
+29
+00:01:39,110 --> 00:01:43,420
+With a k x inside, bring the k down the front.
+
+30
+00:01:43,420 --> 00:01:45,950
+So sin k x gives k cos k x.
+
+31
+00:01:47,370 --> 00:01:51,280
+And with any function inside, multiply by its derivative.
+
+32
+00:01:51,280 --> 00:01:54,915
+sin of f of x gives f dash of x, times cos of f of x.
+
+33
+00:01:54,915 --> 00:01:59,030
+That's the chain rule again, and it gets its own video next.
+
+34
+00:02:00,450 --> 00:02:01,518
+Example one.
+
+35
+00:02:01,518 --> 00:02:06,593
+Differentiate y equals three sin two x, minus cos four x.
+
+36
+00:02:06,593 --> 00:02:10,600
+Then find the gradient at x equals pi on six.
+
+37
+00:02:11,960 --> 00:02:12,939
+First term.
+
+38
+00:02:12,939 --> 00:02:14,630
+Bring the two down.
+
+39
+00:02:14,630 --> 00:02:18,280
+Three times two is six, so six cos two x.
+
+40
+00:02:19,600 --> 00:02:20,612
+Second term.
+
+41
+00:02:20,612 --> 00:02:24,154
+cos four x gives negative four sin four x.
+
+42
+00:02:24,154 --> 00:02:28,540
+Minus a negative is a plus, so plus four sin four x.
+
+43
+00:02:29,990 --> 00:02:35,630
+So d y by d x equals six cos two x, plus four sin four x.
+
+44
+00:02:37,090 --> 00:02:42,599
+At pi on six, two x is pi on three and four x is two pi on three.
+
+45
+00:02:42,599 --> 00:02:49,210
+cos of pi on three is a half, and sin of two pi on three is root three on two.
+
+46
+00:02:50,610 --> 00:02:54,679
+So it's six times a half, plus four times root three on two.
+
+47
+00:02:54,679 --> 00:02:58,680
+That's three plus two root three, about six point four six.
+
+48
+00:03:00,100 --> 00:03:01,007
+Example two.
+
+49
+00:03:01,007 --> 00:03:06,980
+Find the equation of the tangent to y equals tan two x at x equals pi on eight.
+
+50
+00:03:08,380 --> 00:03:09,715
+First the point.
+
+51
+00:03:09,715 --> 00:03:13,887
+Two x is pi on four, and tan of pi on four is one.
+
+52
+00:03:13,887 --> 00:03:16,640
+So the point is pi on eight, one.
+
+53
+00:03:18,130 --> 00:03:19,627
+Now the gradient.
+
+54
+00:03:19,627 --> 00:03:26,410
+d y by d x equals two sec squared two x, which is two over cos squared two x.
+
+55
+00:03:27,800 --> 00:03:32,809
+cos of pi on four is one over root two, so cos squared is a half.
+
+56
+00:03:32,809 --> 00:03:35,122
+Two divided by a half is four.
+
+57
+00:03:35,122 --> 00:03:36,740
+The gradient is four.
+
+58
+00:03:38,150 --> 00:03:42,890
+So y minus one equals four, times x minus pi on eight.
+
+59
+00:03:42,890 --> 00:03:47,630
+That gives y equals four x, minus pi on two, plus one.
+
+60
+00:03:49,000 --> 00:03:50,064
+Example three.
+
+61
+00:03:50,064 --> 00:03:56,451
+The depth of water in a harbour is h equals five plus two sin of pi t on six metres,
+
+62
+00:03:56,451 --> 00:03:58,885
+where t is hours after midnight.
+
+63
+00:03:58,885 --> 00:04:01,850
+How fast is the tide rising at two a m?
+
+64
+00:04:03,360 --> 00:04:08,374
+Inside the sin is pi on six times t, so bring pi on six down.
+
+65
+00:04:08,374 --> 00:04:11,251
+Two times pi on six is pi on three.
+
+66
+00:04:11,251 --> 00:04:16,100
+So d h by d t equals pi on three, times cos of pi t on six.
+
+67
+00:04:17,530 --> 00:04:23,468
+At t equals two, the angle is pi on three, and cos of pi on three is a half.
+
+68
+00:04:23,468 --> 00:04:29,953
+So the rate is pi on six, about zero point five two metres per hour, to two decimal
+
+69
+00:04:29,953 --> 00:04:30,500
+places.
+
+70
+00:04:31,910 --> 00:04:33,937
+When is it rising fastest?
+
+71
+00:04:33,937 --> 00:04:40,176
+When cos equals one, at t equals zero and again at t equals twelve, midnight and
+
+72
+00:04:40,176 --> 00:04:40,566
+noon.
+
+73
+00:04:40,566 --> 00:04:46,180
+Then the rate is pi on three, about one point zero five metres per hour.
+
+74
+00:04:47,740 --> 00:04:52,739
+At those times the depth is five metres, right in the middle of the tide.
+
+75
+00:04:52,739 --> 00:04:56,710
+The water moves fastest halfway between low and high tide.
+
+76
+00:04:58,130 --> 00:05:00,703
+Now back to the opening question.
+
+77
+00:05:00,703 --> 00:05:03,510
+Differentiate y equals cos of two x.
+
+78
+00:05:04,921 --> 00:05:09,501
+cos gives negative sin, and the two comes down the front.
+
+79
+00:05:09,501 --> 00:05:13,037
+So d y by d x equals negative two sin two x.
+
+80
+00:05:13,037 --> 00:05:13,760
+One line.
+
+81
+00:05:15,211 --> 00:05:17,912
+Here's proof the wrong answer fails.
+
+82
+00:05:17,912 --> 00:05:23,239
+At x equals pi on four, sin of two x is sin of pi on two, which is one.
+
+83
+00:05:23,239 --> 00:05:25,640
+That says the curve is going up.
+
+84
+00:05:27,060 --> 00:05:30,709
+But at pi on four, cos two x is falling through zero.
+
+85
+00:05:30,709 --> 00:05:35,460
+The right answer gives negative two times one, which is negative two.
+
+86
+00:05:35,460 --> 00:05:39,591
+Downhill, not uphill, with a slope of negative two, not one.
+
+87
+00:05:41,011 --> 00:05:43,281
+Now, the mistakes that cost marks.
+
+88
+00:05:44,711 --> 00:05:45,604
+Mistake one.
+
+89
+00:05:45,604 --> 00:05:47,093
+Losing the negative.
+
+90
+00:05:47,093 --> 00:05:51,411
+Students write the derivative of five cos x as five sin x.
+
+91
+00:05:52,901 --> 00:05:55,630
+The derivative of cos is negative sin.
+
+92
+00:05:55,630 --> 00:05:57,641
+So it's negative five sin x.
+
+93
+00:05:59,071 --> 00:05:59,932
+Mistake two.
+
+94
+00:05:59,932 --> 00:06:01,512
+Forgetting the inside.
+
+95
+00:06:01,512 --> 00:06:06,321
+Students differentiate sin of x squared and write cos of x squared.
+
+96
+00:06:07,871 --> 00:06:11,765
+The inside is x squared, with derivative two x.
+
+97
+00:06:11,765 --> 00:06:15,080
+So the answer is two x cos of x squared.
+
+98
+00:06:15,080 --> 00:06:17,731
+The angle inside stays as it is.
+
+99
+00:06:19,151 --> 00:06:21,681
+To finish, an exam style question.
+
+100
+00:06:21,681 --> 00:06:27,855
+Find the stationary points of y equals x plus two cos x, for x from zero to two pi,
+
+101
+00:06:27,855 --> 00:06:29,641
+and decide their nature.
+
+102
+00:06:31,121 --> 00:06:33,351
+Pause the video and have a go first.
+
+103
+00:06:34,821 --> 00:06:36,096
+Welcome back.
+
+104
+00:06:36,096 --> 00:06:39,821
+d y by d x equals one minus two sin x.
+
+105
+00:06:41,251 --> 00:06:42,599
+Set it to zero.
+
+106
+00:06:42,599 --> 00:06:48,261
+sin x equals one half, so x equals pi on six or five pi on six.
+
+107
+00:06:49,631 --> 00:06:51,017
+Check the signs.
+
+108
+00:06:51,017 --> 00:06:53,355
+At zero, d y by d x is one.
+
+109
+00:06:53,355 --> 00:06:56,126
+At pi on two, it's negative one.
+
+110
+00:06:56,126 --> 00:06:58,031
+At pi, it's one again.
+
+111
+00:06:59,501 --> 00:07:03,622
+Positive to negative at pi on six, so that's a local maximum.
+
+112
+00:07:03,622 --> 00:07:08,081
+Negative to positive at five pi on six, so that's a local minimum.
+
+113
+00:07:09,581 --> 00:07:10,631
+The y values.
+
+114
+00:07:10,631 --> 00:07:16,611
+At pi on six, y equals pi on six plus root three, about two point two six.
+
+115
+00:07:16,611 --> 00:07:23,317
+At five pi on six, y equals five pi on six minus root three, about zero point eight
+
+116
+00:07:23,317 --> 00:07:23,721
+nine.
+
+117
+00:07:25,141 --> 00:07:26,040
+Quick check.
+
+118
+00:07:26,040 --> 00:07:31,507
+Two cos of pi on six is two times root three on two, which is root three.
+
+119
+00:07:31,507 --> 00:07:32,331
+It matches.
+
+120
+00:07:33,639 --> 00:07:37,927
+So, differentiating trig functions, with x in radians.
+
+121
+00:07:37,927 --> 00:07:39,198
+sin goes to cos.
+
+122
+00:07:39,198 --> 00:07:41,183
+cos goes to negative sin.
+
+123
+00:07:41,183 --> 00:07:43,089
+tan goes to sec squared.
+
+124
+00:07:44,569 --> 00:07:47,129
+With a k x inside, bring the k down.
+
+125
+00:07:47,129 --> 00:07:50,899
+With any function inside, multiply by its derivative.
+
+126
+00:07:52,329 --> 00:07:54,369
+Next in the playlist is the chain rule.
+
+127
+00:07:55,919 --> 00:08:00,216
+And if you want more practice questions like these, the Show Your Working study
+
+128
+00:08:00,216 --> 00:08:02,283
+guide for your course is linked below.
+
+129
+00:08:02,283 --> 00:08:03,589
+See you in the next one.
