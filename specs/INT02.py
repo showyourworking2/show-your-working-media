@@ -45,7 +45,7 @@ SCENES.append(dict(padtop=60, beats=[
     "Example one. Find the integral of three over x, plus four over two x minus one.",
     "For three over x, that's three natural log of the modulus of x.",
     "For four over two x minus one, divide by two. Four over two is two. So two natural log of the modulus of two x minus one.",
-    "Add the constant. The answer is three ln x, plus two ln of two x minus one, plus c.",
+    "Add the constant. The answer is three natural log of the modulus of x, plus two natural log of the modulus of two x minus one, plus c.",
     "Check by differentiating. Three over x, plus two times two over two x minus one. That's three over x, plus four over two x minus one. It matches."],
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · 1/x and 1/(ax + b)</div>', None, ""),
@@ -123,7 +123,7 @@ SCENES.append(dict(padtop=0, beats=[
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">2x/(x²+1) → ln(x²+1)</span></div>', "exactly the derivative of the bottom", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">f = 3 ln|2x+1| + ln(x²+1) + c</span></div>', "plus c", ""),
   (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">f(0) = 0 + 0 + c = 4 ⇒ c = 4</span></div>', "Use f of zero equals four", ""),
-  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('f = 3 ln|2x+1| + ln(x²+1) + 4') + '</span></div>', "plus four", ""),]))
+  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('f = 3ln|2x+1| + ln(x²+1) + 4') + '</span></div>', "So f of x is three natural log", ""),]))
 
 SCENES.append(dict(padtop=150, beats=[
     "So, integrals that give logs. One over x gives natural log of the modulus of x.",
