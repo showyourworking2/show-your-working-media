@@ -2784,11 +2784,12 @@
     }
    ],
    "order": 92,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T06:34:07Z"
   },
   {
    "id": "EXP06",
@@ -2862,11 +2863,12 @@
     }
    ],
    "order": 93,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T06:34:07Z"
   },
   {
    "id": "CAL11",
@@ -2947,11 +2949,12 @@
     }
    ],
    "order": 94,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T06:34:07Z"
   },
   {
    "id": "CAL12",
@@ -3032,11 +3035,12 @@
     }
    ],
    "order": 95,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T06:34:07Z"
   },
   {
    "id": "CAL13",
