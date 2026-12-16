@@ -1,0 +1,507 @@
+1
+00:00:00,750 --> 00:00:01,806
+Here's a trap.
+
+2
+00:00:01,806 --> 00:00:05,500
+Differentiate y equals the natural log of five x.
+
+3
+00:00:06,980 --> 00:00:09,824
+Lots of students write one over five x.
+
+4
+00:00:09,824 --> 00:00:10,918
+It looks right.
+
+5
+00:00:10,918 --> 00:00:11,720
+It's wrong.
+
+6
+00:00:13,210 --> 00:00:15,393
+The real answer is simpler than that.
+
+7
+00:00:15,393 --> 00:00:20,350
+By the end of this video you'll get it in one line, and see why, two different ways.
+
+8
+00:00:21,770 --> 00:00:23,681
+Start with what you know.
+
+9
+00:00:23,681 --> 00:00:28,877
+y equals the natural log of x is the inverse of y equals e to the x.
+
+10
+00:00:28,877 --> 00:00:33,310
+Its graph is e to the x, reflected in the line y equals x.
+
+11
+00:00:34,830 --> 00:00:38,880
+On e to the x, the point zero, one has gradient one.
+
+12
+00:00:38,880 --> 00:00:44,800
+Reflect it, and on the log curve, the point one, zero also has gradient one.
+
+13
+00:00:46,260 --> 00:00:49,789
+On e to the x, the point one, e has gradient e.
+
+14
+00:00:49,789 --> 00:00:55,345
+Reflect it, and the point e, one on the log curve has gradient one over e.
+
+15
+00:00:55,345 --> 00:00:59,700
+Reflecting in y equals x turns every gradient upside down.
+
+16
+00:01:01,160 --> 00:01:05,956
+In general, the point a, e to the a, has gradient e to the a.
+
+17
+00:01:05,956 --> 00:01:12,009
+So its reflection, the point e to the a, a, has gradient one over e to the a.
+
+18
+00:01:12,009 --> 00:01:18,613
+That x coordinate is e to the a, so the gradient of the log curve is always one over
+
+19
+00:01:18,613 --> 00:01:18,770
+x.
+
+20
+00:01:20,270 --> 00:01:21,959
+Here's the algebra.
+
+21
+00:01:21,959 --> 00:01:27,204
+If y equals the natural log of x, then x equals e to the y.
+
+22
+00:01:27,204 --> 00:01:31,115
+So d x by d y equals e to the y, which is x.
+
+23
+00:01:31,115 --> 00:01:38,582
+Flip it, because the inverse turns every gradient upside down, and d y by d x equals
+
+24
+00:01:38,582 --> 00:01:39,560
+one over x.
+
+25
+00:01:40,980 --> 00:01:42,275
+Here are the rules.
+
+26
+00:01:42,275 --> 00:01:47,659
+First, the derivative of the natural log of x is one over x, for x greater than
+
+27
+00:01:47,659 --> 00:01:48,000
+zero.
+
+28
+00:01:49,450 --> 00:01:54,988
+Second, the derivative of the natural log of f of x is f dash of x, over f of x,
+
+29
+00:01:54,988 --> 00:01:56,718
+where f of x is positive.
+
+30
+00:01:56,718 --> 00:01:59,902
+The derivative of the inside, over the inside.
+
+31
+00:01:59,902 --> 00:02:04,540
+It's another case of the chain rule, which gets its own video soon.
+
+32
+00:02:05,980 --> 00:02:08,354
+Third, and this is the time saver.
+
+33
+00:02:08,354 --> 00:02:09,680
+Use log laws first.
+
+34
+00:02:09,680 --> 00:02:15,335
+A log of a product becomes a sum, a log of a quotient becomes a difference, and a
+
+35
+00:02:15,335 --> 00:02:17,150
+power comes out the front.
+
+36
+00:02:18,490 --> 00:02:22,370
+Simplify first, and the derivative is usually one line.
+
+37
+00:02:23,790 --> 00:02:24,750
+Example one.
+
+38
+00:02:24,750 --> 00:02:31,150
+Differentiate y equals four times the natural log of x, plus the natural log of,
+
+39
+00:02:31,150 --> 00:02:32,590
+three x minus two.
+
+40
+00:02:32,590 --> 00:02:35,710
+Then find the gradient at x equals one.
+
+41
+00:02:37,190 --> 00:02:41,200
+The four stays in front, so the first term gives four over x.
+
+42
+00:02:42,720 --> 00:02:46,684
+In the second term, the inside is three x minus two.
+
+43
+00:02:46,684 --> 00:02:48,514
+Its derivative is three.
+
+44
+00:02:48,514 --> 00:02:51,640
+So it gives three over three x minus two.
+
+45
+00:02:53,130 --> 00:02:59,250
+So d y by d x equals four over x, plus three over three x minus two.
+
+46
+00:03:00,780 --> 00:03:05,238
+At x equals one, that's four over one, plus three over one.
+
+47
+00:03:05,238 --> 00:03:06,900
+The gradient is seven.
+
+48
+00:03:08,320 --> 00:03:09,346
+Example two.
+
+49
+00:03:09,346 --> 00:03:15,931
+Differentiate y equals the natural log of x cubed, over two x plus one, for x
+
+50
+00:03:15,931 --> 00:03:17,470
+greater than zero.
+
+51
+00:03:18,950 --> 00:03:21,011
+Don't differentiate that fraction.
+
+52
+00:03:21,011 --> 00:03:22,163
+Use log laws first.
+
+53
+00:03:22,163 --> 00:03:26,770
+A quotient becomes a difference, and the power of three comes out the front.
+
+54
+00:03:28,160 --> 00:03:34,268
+So y equals three times the natural log of x, minus the natural log of two x plus
+
+55
+00:03:34,268 --> 00:03:34,570
+one.
+
+56
+00:03:36,050 --> 00:03:38,064
+Now each term is easy.
+
+57
+00:03:38,064 --> 00:03:43,740
+d y by d x equals three over x, minus two over two x plus one.
+
+58
+00:03:45,220 --> 00:03:51,611
+Over a common denominator, the top is three lots of two x plus one, minus two x,
+
+59
+00:03:51,611 --> 00:03:53,768
+which is four x plus three.
+
+60
+00:03:53,768 --> 00:03:59,200
+So d y by d x equals four x plus three, over x times two x plus one.
+
+61
+00:04:00,566 --> 00:04:01,570
+Example three.
+
+62
+00:04:01,570 --> 00:04:07,526
+Find the stationary point of y equals x minus two times the natural log of x, for x
+
+63
+00:04:07,526 --> 00:04:10,826
+greater than zero, and decide what type it is.
+
+64
+00:04:12,366 --> 00:04:18,885
+The derivative of x is one, and the derivative of two ln x is two over x.
+
+65
+00:04:18,885 --> 00:04:22,636
+So d y by d x equals one minus two over x.
+
+66
+00:04:24,036 --> 00:04:25,578
+Set that to zero.
+
+67
+00:04:25,578 --> 00:04:29,116
+Two over x equals one, so x equals two.
+
+68
+00:04:30,616 --> 00:04:36,517
+Then y equals two minus two ln two, which is about zero point six one, to two
+
+69
+00:04:36,517 --> 00:04:37,666
+decimal places.
+
+70
+00:04:39,056 --> 00:04:40,340
+Check the sign.
+
+71
+00:04:40,340 --> 00:04:44,105
+At x equals one, d y by d x is negative one.
+
+72
+00:04:44,105 --> 00:04:46,843
+At x equals four, it's one half.
+
+73
+00:04:46,843 --> 00:04:50,266
+Negative to positive, so it's a minimum.
+
+74
+00:04:51,686 --> 00:04:54,052
+Now back to the opening question.
+
+75
+00:04:54,052 --> 00:04:57,566
+Differentiate y equals the natural log of five x.
+
+76
+00:04:58,906 --> 00:05:00,585
+Way one, the rule.
+
+77
+00:05:00,585 --> 00:05:05,154
+The inside is five x, and its derivative is five.
+
+78
+00:05:05,154 --> 00:05:10,656
+So d y by d x equals five over five x, which is one over x.
+
+79
+00:05:12,136 --> 00:05:14,074
+Way two, log laws first.
+
+80
+00:05:14,074 --> 00:05:20,533
+The natural log of five x is the natural log of five, plus the natural log of x.
+
+81
+00:05:20,533 --> 00:05:24,893
+ln five is just a constant, so its derivative is zero.
+
+82
+00:05:24,893 --> 00:05:26,346
+Again, one over x.
+
+83
+00:05:27,946 --> 00:05:29,733
+And the graph agrees.
+
+84
+00:05:29,733 --> 00:05:35,096
+The curve of ln five x is the ln x curve shifted up by ln five.
+
+85
+00:05:35,096 --> 00:05:37,394
+Same shape, same gradients.
+
+86
+00:05:37,394 --> 00:05:40,713
+So at x equals one, it's not one fifth.
+
+87
+00:05:40,713 --> 00:05:42,926
+The gradient there is one.
+
+88
+00:05:44,346 --> 00:05:46,476
+Now, the mistakes that cost marks.
+
+89
+00:05:47,776 --> 00:05:48,635
+Mistake one.
+
+90
+00:05:48,635 --> 00:05:54,150
+Differentiating the natural log of x squared plus one, and writing one over x
+
+91
+00:05:54,150 --> 00:05:55,368
+squared plus one.
+
+92
+00:05:55,368 --> 00:05:58,376
+That forgets the derivative of the inside.
+
+93
+00:05:59,866 --> 00:06:04,416
+The inside is x squared plus one, with derivative two x.
+
+94
+00:06:04,416 --> 00:06:08,316
+So the answer is two x, over x squared plus one.
+
+95
+00:06:09,626 --> 00:06:10,551
+Mistake two.
+
+96
+00:06:10,551 --> 00:06:12,479
+Splitting a log of a sum.
+
+97
+00:06:12,479 --> 00:06:18,956
+Students write the natural log of x plus three as log x plus log three, then get one
+
+98
+00:06:18,956 --> 00:06:19,496
+over x.
+
+99
+00:06:21,076 --> 00:06:23,079
+There's no log law for a sum.
+
+100
+00:06:23,079 --> 00:06:28,606
+The natural log of x plus three stays as it is, and its derivative is one over x
+
+101
+00:06:28,606 --> 00:06:29,366
+plus three.
+
+102
+00:06:30,786 --> 00:06:33,483
+To finish, an exam style question.
+
+103
+00:06:33,483 --> 00:06:38,481
+y equals the natural log of the square root of four x plus one.
+
+104
+00:06:38,481 --> 00:06:43,716
+Find d y by d x, then the equation of the tangent at x equals two.
+
+105
+00:06:45,176 --> 00:06:47,316
+Pause the video and have a go first.
+
+106
+00:06:48,766 --> 00:06:49,687
+Welcome back.
+
+107
+00:06:49,687 --> 00:06:54,224
+A square root is a power of one half, so it comes out the front.
+
+108
+00:06:54,224 --> 00:06:58,406
+y equals one half times the natural log of four x plus one.
+
+109
+00:06:59,886 --> 00:07:06,500
+So d y by d x equals one half, times four over four x plus one, which is two over
+
+110
+00:07:06,500 --> 00:07:07,806
+four x plus one.
+
+111
+00:07:09,336 --> 00:07:13,058
+At x equals two, the gradient is two over nine.
+
+112
+00:07:13,058 --> 00:07:18,206
+And y equals one half ln nine, which is the natural log of three.
+
+113
+00:07:19,716 --> 00:07:25,396
+The tangent is y minus ln three equals two ninths, times x minus two.
+
+114
+00:07:26,836 --> 00:07:32,636
+So y equals two ninths x, minus four ninths, plus the natural log of three.
+
+115
+00:07:33,976 --> 00:07:34,855
+Quick check.
+
+116
+00:07:34,855 --> 00:07:37,346
+Put x equals two into the tangent.
+
+117
+00:07:37,346 --> 00:07:41,815
+Four ninths minus four ninths is zero, which leaves ln three.
+
+118
+00:07:41,815 --> 00:07:43,866
+It passes through the point.
+
+119
+00:07:45,202 --> 00:07:47,790
+So, differentiating logarithms.
+
+120
+00:07:47,790 --> 00:07:50,879
+The derivative of ln x is one over x.
+
+121
+00:07:50,879 --> 00:07:54,802
+For ln of f of x, it's f dash of x over f of x.
+
+122
+00:07:56,302 --> 00:07:57,820
+And use log laws first.
+
+123
+00:07:57,820 --> 00:08:03,232
+Products, quotients and powers become sums, differences and numbers out the front.
+
+124
+00:08:04,712 --> 00:08:08,892
+Next in the playlist is differentiating sin, cos and tan.
+
+125
+00:08:10,412 --> 00:08:14,732
+And if you want more practice questions like these, the Show Your Working study
+
+126
+00:08:14,732 --> 00:08:16,810
+guide for your course is linked below.
+
+127
+00:08:16,810 --> 00:08:18,122
+See you in the next one.
