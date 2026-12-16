@@ -7,9 +7,16 @@ TITLE = "Differentiating logarithms"
 FOOTER = "Differential calculus"
 
 E = lambda p: 'e<sup>' + p + '</sup>'          # e to a power
-D = frac('dy', 'dx')
+D = 'dy/dx'
 ln = math.log
 ex = math.exp
+
+import re
+def ifr(a, b):
+    a = a.strip(); b = b.strip()
+    if re.search(r'[ +−\-]', a): a = '(' + a + ')'
+    if re.search(r'[ +−\-]', b): b = '(' + b + ')'
+    return a + '/' + b
 
 SCENES = []
 SCENES.append(dict(padtop=150, beats=[
@@ -19,12 +26,12 @@ SCENES.append(dict(padtop=150, beats=[
   label="The hook", layout="center", els=[
   (0, "up",  '<div class="mono">Exam favourite · differentiate</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = ln(5x)</div>', "Differentiate", ""),
-  (1, "pen", '<div class="pen mr big2">' + strike(D + ' = ' + frac('1', '5x')) + '</div>', "one over five x", ""),
+  (1, "pen", '<div class="pen mr big2">' + strike(D + ' = ' + ifr('1', '5x')) + '</div>', "one over five x", ""),
   (1, "stamp", '<div class="tag">Wrong.</div>', "It's wrong.", ""),
   (2, "up",  '<div class="big gap">The answer is ' + hl('simpler') + '</div>', "simpler than that", ""),
   (2, "up",  '<div class="mono">One line · two ways to see it</div>', "one line", ""),]))
 
-SCENES.append(dict(padtop=110, beats=[
+SCENES.append(dict(padtop=70, beats=[
     "Start with what you know. y equals the natural log of x is the inverse of y equals e to the x. Its graph is e to the x, reflected in the line y equals x.",
     "On e to the x, the point zero, one has gradient one. Reflect it, and on the log curve, the point one, zero also has gradient one.",
     "On e to the x, the point one, e has gradient e. Reflect it, and the point e, one on the log curve has gradient one over e. Reflecting in y equals x turns every gradient upside down.",
@@ -36,9 +43,9 @@ SCENES.append(dict(padtop=110, beats=[
   (0, "up",  '<div class="mono">The inverse of e to the x</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = ln x</div>', "the natural log of x", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">(0, 1) on ' + E('x') + ', gradient 1 → (1, 0), gradient 1</span></div>', "has gradient one", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">(1, e) on ' + E('x') + ', gradient e → (e, 1), gradient ' + frac('1', 'e') + '</span></div>', "gradient one over e", ""),
-  (3, "up",  '<div class="big gap">' + hl('gradient = ' + frac('1', 'x')) + '</div>', "always one over x", ""),
-  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">x = ' + E('y') + ' ⇒ ' + frac('dx', 'dy') + ' = ' + E('y') + ' = x ⇒ ' + D + ' = ' + frac('1', 'x') + '</span></div>', "x equals e to the y", ""),]))
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">(1, e) on ' + E('x') + ', gradient e → (e, 1), gradient ' + ifr('1', 'e') + '</span></div>', "gradient one over e", ""),
+  (3, "up",  '<div class="big gap">' + hl('gradient = ' + ifr('1', 'x')) + '</div>', "always one over x", ""),
+  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">x = ' + E('y') + ' ⇒ ' + ifr('dx', 'dy') + ' = ' + E('y') + ' = x ⇒ ' + D + ' = ' + ifr('1', 'x') + '</span></div>', "x equals e to the y", ""),]))
 
 SCENES.append(dict(padtop=110, beats=[
     "Here are the rules. First, the derivative of the natural log of x is one over x, for x greater than zero.",
@@ -47,8 +54,8 @@ SCENES.append(dict(padtop=110, beats=[
     "Simplify first, and the derivative is usually one line."],
   label="The rules", els=[
   (0, "up",  '<div class="mono">Three rules</div>', None, ""),
-  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">d/dx (ln x) = ' + frac('1', 'x') + ', &nbsp;x &gt; 0</span></div>', "the derivative of the natural log of x", ""),
-  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">d/dx (ln f(x)) = ' + frac(hl("f′(x)"), 'f(x)') + ', &nbsp;f(x) &gt; 0</span></div>', "Second", ""),
+  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">d/dx (ln x) = ' + ifr('1', 'x') + ', &nbsp;x &gt; 0</span></div>', "the derivative of the natural log of x", ""),
+  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">d/dx (ln f(x)) = ' + ifr(hl("f′(x)"), 'f(x)') + ', &nbsp;f(x) &gt; 0</span></div>', "Second", ""),
   (1, "up",  '<div class="sm">Derivative of the inside, over the inside (chain rule · own video soon).</div>', "over the inside", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">Log laws first: ln(ab) = ln a + ln b</span></div>', "Use log laws first", ""),
   (2, "up",  '<div class="sm">ln(a/b) = ln a − ln b &nbsp;·&nbsp; ln(aⁿ) = n ln a</div>', "a power comes out the front", ""),
@@ -63,9 +70,9 @@ SCENES.append(dict(padtop=130, beats=[
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · ln of a function</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = 4 ln x + ln(3x − 2)</div>', "four times the natural log of x", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">4 ln x → ' + frac('4', 'x') + '</span></div>', "four over x", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ln(3x − 2) → ' + frac('3', '3x − 2') + '</span></div>', "three over three x minus two", ""),
-  (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + D + ' = ' + hl(frac('4', 'x') + ' + ' + frac('3', '3x − 2')) + '</span></div>', "So d y by d x", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">4 ln x → ' + ifr('4', 'x') + '</span></div>', "four over x", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">ln(3x − 2) → ' + ifr('3', '3x − 2') + '</span></div>', "three over three x minus two", ""),
+  (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + D + ' = ' + hl(ifr('4', 'x') + ' + ' + ifr('3', '3x − 2')) + '</span></div>', "So d y by d x", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">At x = 1: 4 + 3 = <b>7</b></span></div>', "The gradient is seven", ""),]))
 
 SCENES.append(dict(padtop=100, beats=[
@@ -79,10 +86,10 @@ SCENES.append(dict(padtop=100, beats=[
   (0, "pen", '<div class="pen huge">y = ln' + frac('x³', '2x + 1') + '</div>', "the natural log of x cubed", ""),
   (1, "up",  '<div class="sm">quotient → difference · power → out the front</div>', "Use log laws first", ""),
   (2, "pen", '<div class="wl">' + num(1) + '<span class="pen">y = 3 ln x − ln(2x + 1)</span></div>', "So y equals three times", ""),
-  (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">' + D + ' = ' + frac('3', 'x') + ' − ' + frac('2', '2x + 1') + '</span></div>', "Now each term is easy", ""),
-  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + D + ' = ' + hl(frac('4x + 3', 'x(2x + 1)')) + '</span></div>', "Over a common denominator", ""),]))
+  (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">' + D + ' = ' + ifr('3', 'x') + ' − ' + ifr('2', '2x + 1') + '</span></div>', "Now each term is easy", ""),
+  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + D + ' = ' + hl(ifr('4x + 3', 'x(2x + 1)')) + '</span></div>', "Over a common denominator", ""),]))
 
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=60, beats=[
     "Example three. Find the stationary point of y equals x minus two times the natural log of x, for x greater than zero, and decide what type it is.",
     "The derivative of x is one, and the derivative of two ln x is two over x. So d y by d x equals one minus two over x.",
     "Set that to zero. Two over x equals one, so x equals two.",
@@ -93,8 +100,8 @@ SCENES.append(dict(padtop=90, beats=[
   right_beat=4, right_at="so it's a minimum", els=[
   (0, "up",  '<div class="mono">Example 3 · stationary point</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = x − 2 ln x, &nbsp;x &gt; 0</div>', "x minus two times the natural log of x", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + D + ' = 1 − ' + frac('2', 'x') + '</span></div>', "So d y by d x equals one", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">1 − ' + frac('2', 'x') + ' = 0 ⇒ x = 2</span></div>', "so x equals two", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + D + ' = 1 − ' + ifr('2', 'x') + '</span></div>', "So d y by d x equals one", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">1 − ' + ifr('2', 'x') + ' = 0 ⇒ x = 2</span></div>', "so x equals two", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">y = 2 − 2 ln 2 ≈ 0.61</span></div>', "two minus two ln two", ""),
   (4, "pen", '<div class="wl">' + num(4) + '<span class="pen">x = 1: −1 &nbsp;·&nbsp; x = 4: ½ ⇒ minimum</span></div>', "Check the sign", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">Minimum at (2, 2 − 2 ln 2)</span></div>', "Negative to positive", ""),]))
@@ -109,8 +116,8 @@ SCENES.append(dict(padtop=100, beats=[
   right_beat=3, right_at="shifted up by ln five", els=[
   (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = ln(5x)</div>', "the natural log of five x", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + D + ' = ' + frac('5', '5x') + ' = ' + hl(frac('1', 'x')) + '</span></div>', "five over five x", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">y = ln 5 + ln x ⇒ ' + D + ' = 0 + ' + frac('1', 'x') + '</span></div>', "the natural log of five, plus", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + D + ' = ' + ifr('5', '5x') + ' = ' + hl(ifr('1', 'x')) + '</span></div>', "five over five x", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">y = ln 5 + ln x ⇒ ' + D + ' = 0 + ' + ifr('1', 'x') + '</span></div>', "the natural log of five, plus", ""),
   (3, "up",  '<div class="res">' + CROSS + '<span class="sm mr">1/(5x) at x = 1 gives 1/5</span></div>', "not one fifth", ""),
   (3, "up",  '<div class="res">' + TICK + '<span class="sm">True gradient at x = 1: <b>1</b></span></div>', "The gradient there is one", ""),]))
 
@@ -123,11 +130,11 @@ SCENES.append(dict(padtop=120, beats=[
   label="Mistakes that cost marks", layout="mistakes", els=[
   (0, "up",  '<div class="mid mr">Mistakes that cost marks</div>', None, ""),
   (1, "up",  '<div class="mono gap">Mistake 1 · forgetting the inside</div>', None, ""),
-  (1, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('d/dx ln(x² + 1) = ' + frac('1', 'x² + 1')) + '</span></div></div>', "writing one over x squared plus one", ""),
-  (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">d/dx ln(x² + 1) = ' + frac('2x', 'x² + 1') + '</span></div></div>', "So the answer is", ""),
+  (1, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('d/dx ln(x² + 1) = ' + ifr('1', 'x² + 1')) + '</span></div></div>', "writing one over x squared plus one", ""),
+  (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">d/dx ln(x² + 1) = ' + ifr('2x', 'x² + 1') + '</span></div></div>', "So the answer is", ""),
   (3, "up",  '<div class="mono gap">Mistake 2 · splitting a log of a sum</div>', None, ""),
-  (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('ln(x + 3) = ln x + ln 3 ⇒ ' + frac('1', 'x')) + '</span></div></div>', "Students write", ""),
-  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">d/dx ln(x + 3) = ' + frac('1', 'x + 3') + '</span></div></div>', "its derivative is", ""),]))
+  (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('ln(x + 3) = ln x + ln 3 ⇒ ' + ifr('1', 'x')) + '</span></div></div>', "Students write", ""),
+  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">d/dx ln(x + 3) = ' + ifr('1', 'x + 3') + '</span></div></div>', "its derivative is", ""),]))
 
 SCENES.append(dict(padtop=0, beats=[
     "To finish, an exam style question. y equals the natural log of the square root of four x plus one. Find d y by d x, then the equation of the tangent at x equals two.",
@@ -141,10 +148,10 @@ SCENES.append(dict(padtop=0, beats=[
   label="Exam-style question", pause=1, els=[
   (0, "up",  '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">y = ln √(4x + 1). Find ' + D + ', then the equation of the tangent at x = 2.</span></div>', None, ""),
   (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">y = ½ ln(4x + 1)</span></div>', "comes out the front", ""),
-  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">' + D + ' = ½ × ' + frac('4', '4x + 1') + ' = ' + hl(frac('2', '4x + 1')) + '</span></div>', "So d y by d x", ""),
-  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">x = 2: m = ' + frac('2', '9') + ', &nbsp;y = ½ ln 9 = ln 3</span></div>', "the gradient is two over nine", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">y − ln 3 = ' + frac('2', '9') + '(x − 2)</span></div>', "The tangent is", ""),
-  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('y = ' + frac('2', '9') + 'x − ' + frac('4', '9') + ' + ln 3') + '</span></div>', "So y equals two ninths x", ""),
+  (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">' + D + ' = ½ × ' + ifr('4', '4x + 1') + ' = ' + hl(ifr('2', '4x + 1')) + '</span></div>', "So d y by d x", ""),
+  (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">x = 2: m = ' + ifr('2', '9') + ', &nbsp;y = ½ ln 9 = ln 3</span></div>', "the gradient is two over nine", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">y − ln 3 = ' + ifr('2', '9') + '(x − 2)</span></div>', "The tangent is", ""),
+  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('y = ' + ifr('2', '9') + 'x − ' + ifr('4', '9') + ' + ln 3') + '</span></div>', "So y equals two ninths x", ""),
   (7, "up",  '<div class="res s">' + TICK + '<span class="sm">x = 2: ' + frac('4', '9') + ' − ' + frac('4', '9') + ' + ln 3 = ln 3</span></div>', "Quick check", ""),]))
 
 SCENES.append(dict(padtop=150, beats=[

@@ -7,11 +7,18 @@ TITLE = "Differentiating exponentials"
 FOOTER = "Differential calculus"
 
 E = lambda p: 'e<sup>' + p + '</sup>'          # e to a power
-D = frac('dy', 'dx')
-DP = frac('dP', 'dt')
-DM = frac('dM', 'dt')
+D = 'dy/dx'
+DP = 'dP/dt'
+DM = 'dM/dt'
 ex = math.exp
 P3 = lambda t: 200 * ex(0.3 * t)               # example 3 population
+
+import re
+def ifr(a, b):
+    a = a.strip(); b = b.strip()
+    if re.search(r'[ +−\-]', a): a = '(' + a + ')'
+    if re.search(r'[ +−\-]', b): b = '(' + b + ')'
+    return a + '/' + b
 
 SCENES = []
 SCENES.append(dict(padtop=150, beats=[
@@ -70,7 +77,7 @@ SCENES.append(dict(padtop=130, beats=[
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + D + ' = ' + hl('20' + E('5x') + ' + 2' + E('−2x')) + '</span></div>', "So d y by d x", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">At x = 0: 20 + 2 = <b>22</b></span></div>', "twenty plus two", ""),]))
 
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=60, beats=[
     "Example two. Differentiate y equals e to the x squared minus four x, and find where the gradient is zero.",
     "The power is x squared minus four x. Its derivative is two x minus four.",
     "So d y by d x equals two x minus four, times e to the x squared minus four x.",
@@ -87,7 +94,7 @@ SCENES.append(dict(padtop=90, beats=[
   (4, "pen", '<div class="wl">' + num(4) + '<span class="pen">' + D + ': − → + ⇒ minimum</span></div>', "changes from negative to positive", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">Minimum at x = 2, &nbsp;y = ' + E('−4') + '</span></div>', "So x equals two", ""),]))
 
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=60, beats=[
     "Example three. A bacteria population is P equals two hundred e to the zero point three t, with t in hours. How fast is it growing after five hours?",
     "The power is zero point three t, so multiply by zero point three. Zero point three times two hundred is sixty. So d P by d t equals sixty e to the zero point three t.",
     "Now substitute t equals five. That's sixty e to the one point five, which is about two hundred and sixty nine bacteria per hour, to the nearest whole number.",
@@ -147,7 +154,7 @@ SCENES.append(dict(padtop=0, beats=[
   (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">' + DP + ' = 0.04 × 1500' + E('0.04t') + ' = 60' + E('0.04t') + '</span></div>', "So d P by d t", ""),
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">1500' + E('0.04t') + ' = P, so ' + hl(DP + ' = 0.04P') + '</span></div>', "is just P", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">60' + E('0.04t') + ' = 120 ⇒ ' + E('0.04t') + ' = 2</span></div>', "Sixty e to the", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">0.04t = ln 2 ⇒ t = ' + frac('ln 2', '0.04') + '</span></div>', "Take the natural log", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">0.04t = ln 2 ⇒ t = ' + ifr('ln 2', '0.04') + '</span></div>', "Take the natural log", ""),
   (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">t = 17.328…</span><span class="pen ans">' + hl('t ≈ 17.3 years') + '</span></div>', "seventeen point three two eight", ""),
   (7, "up",  '<div class="res s">' + TICK + '<span class="sm">P = 3000 → 0.04 × 3000 = 120</span></div>', "Quick check", ""),]))
 
