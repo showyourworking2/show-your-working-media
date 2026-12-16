@@ -96,7 +96,7 @@ SCENES.append(dict(padtop=60, beats=[
       [(lambda x: x ** 2 - 2 * x - 3, "blue")], points=[(-1, 0), (3, 0), (1, -4)]),
   right_beat=4, right_at="Here f of x", els=[
   (0, "up",  '<div class="mono">Example 3 · sketch f′ from f</div>', None, ""),
-  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">f: max x = −1 · min x = 3 · inflection x = 1</span></div>', "a maximum at x equals negative one", ""),
+  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">max x = −1 · min x = 3 · infl. x = 1</span></div>', "a maximum at x equals negative one", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">f′ = 0 at x = −1 and x = 3</span></div>', "crosses the x axis", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">f′: + , − , +</span></div>', "positive", ""),
   (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">' + hl('minimum of f′ at x = 1') + '</span></div>', "lowest point on the gradient graph", ""),
@@ -152,7 +152,7 @@ SCENES.append(dict(padtop=150, beats=[
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('Intercepts · f′ · f″ · ends') + '</div>', None, ""),
   (1, "up",  '<div class="srow"><span class="eq">(x − a)²</span><span class="sm">touches the axis</span></div>', "touches the axis", ""),
-  (1, "up",  '<div class="srow"><span class="eq pn">Stationary point</span><span class="sm">give (x, y)</span></div>', "both coordinates", ""),
+  (1, "up",  '<div class="srow"><span class="eq pn">Max / min</span><span class="sm">give (x, y)</span></div>', "both coordinates", ""),
   (1, "up",  '<div class="srow"><span class="eq mr">f′ = 0</span><span class="sm">at every turning point of f</span></div>', "crosses zero at every stationary point", ""),
   (2, "stamp", '<div class="tag gap">Next up: Optimisation problems →</div>', None, ""),]))
 

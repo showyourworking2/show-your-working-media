@@ -87,8 +87,8 @@ SCENES.append(dict(padtop=60, beats=[
   label="Example 3", right=graph("g3", 600, 540, (-0.3, 3.3), (-1, 10),
       [(lambda x: 2 * x ** 3 - 9 * x ** 2 + 12 * x, "ink")], points=[(1, 5), (2, 4), (0, 0), (3, 9)]),
   right_beat=4, right_at="The biggest value", els=[
-  (0, "up",  '<div class="mono">Example 3 · check the endpoints</div>', None, ""),
-  (0, "pen", '<div class="pen huge">P = 2x³ − 9x² + 12x · 0 ≤ x ≤ 3</div>', "two x cubed, minus nine x squared", ""),
+  (0, "up",  '<div class="mono">Example 3 · check the endpoints · 0 ≤ x ≤ 3</div>', None, ""),
+  (0, "pen", '<div class="pen huge">P = 2x³ − 9x² + 12x</div>', "two x cubed, minus nine x squared", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">P′ = 6(x − 1)(x − 2) ⇒ x = 1, 2</span></div>', "x equals one or two", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">P(1) = 5 · P(2) = 4</span></div>', "P is five", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + hl('endpoints: P(0) = 0 · P(3) = 9') + '</span></div>', "check the endpoints", ""),
@@ -146,7 +146,7 @@ SCENES.append(dict(padtop=150, beats=[
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('Formula · domain · A′ = 0 · justify') + '</div>', None, ""),
   (1, "up",  '<div class="srow"><span class="eq">f″ &lt; 0</span><span class="sm">maximum</span></div>', "second derivative", ""),
-  (1, "up",  '<div class="srow"><span class="eq pn">Closed domain</span><span class="sm">check endpoints</span></div>', "check the endpoints", ""),
+  (1, "up",  '<div class="srow"><span class="eq pn">Endpoints</span><span class="sm">closed domain: check both</span></div>', "check the endpoints", ""),
   (1, "up",  '<div class="srow"><span class="eq mr">Last step</span><span class="sm">answer what was asked</span></div>', "answer the question that was asked", ""),
   (2, "stamp", '<div class="tag gap">Next up: Antidifferentiation →</div>', None, ""),]))
 
