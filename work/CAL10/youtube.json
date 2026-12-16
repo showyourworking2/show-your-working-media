@@ -1,0 +1,48 @@
+{
+ "title": "The Quotient Rule Explained: 3 Examples and a Proof",
+ "description": "How to use the quotient rule: (u/v)' = (v u' - u v') / v^2. Differentiate (2x+3)/(x-1), x^2/(x+1), e^x/x and x/(x^2+1), find stationary points, and prove that the derivative of tan x is sec^2 x.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:31 Why you can't divide the derivatives\n1:12 The quotient rule in four steps\n1:51 Example 1: x² / (x + 1)\n2:46 Example 2: stationary point of eˣ / x\n3:47 Example 3: x / (x² + 1)\n4:47 Back to the hook: (2x + 3) / (x − 1)\n5:42 Common mistakes that cost marks\n6:27 Exam-style proof: d/dx tan x\n7:21 Summary\n\nWhat's covered\n• Why the derivative of a quotient isn't the quotient of the derivatives\n• The quotient rule (u/v)' = (vu' - uv') / v^2\n• Quotients with powers, exponentials and trig\n• When to skip the rule by simplifying first\n• Finding and classifying stationary points\n• Proving the derivative of tan x with the quotient rule\n• The divided-derivatives and wrong-order mistakes\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the product rule and the derivatives of e^x, sin x and cos x.\n\nShow your working.\n\n#maths #calculus #quotientrule",
+ "tags": [
+  "quotient rule",
+  "quotient rule differentiation",
+  "quotient rule calculus",
+  "quotient rule examples",
+  "differentiate a fraction",
+  "derivative of tan x proof",
+  "differentiate e^x over x",
+  "u over v rule",
+  "maths methods calculus",
+  "differentiation rules",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Differentiate y = (2x + 3)/(x − 1).",
+  "1:52 Differentiate y = x²/(x + 1) and find the gradient at x = 1.",
+  "2:46 Find the stationary point of y = e^x/x for x > 0 and its nature.",
+  "3:47 Find the stationary points of y = x/(x² + 1) and their nature.",
+  "6:27 Use the quotient rule to show d/dx(tan x) = sec² x."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

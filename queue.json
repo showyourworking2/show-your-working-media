@@ -3507,12 +3507,26 @@
     }
    ],
    "order": 99,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "5k27VHkpgtc",
+   "publish_at": "2026-12-17T04:22:22+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate (2x+3)/(x−1): don't divide derivatives #shorts",
+     "status": "live",
+     "yt_id": "cXA_0F62_J8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b6373e8cf47ac551e79aa7f90a61524027327c69/short0.mp4",
+     "ig_caption_file": "work/CAL10/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T16:39:49Z"
+   "claimed_at": "2026-12-16T16:39:49Z",
+   "yt_title": "The Quotient Rule Explained: 3 Examples and a Proof",
+   "upload_sha": "b6373e8cf47ac551e79aa7f90a61524027327c69"
   },
   {
    "id": "CAL14",

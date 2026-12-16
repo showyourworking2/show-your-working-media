@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-07T00:45:00+10:00",
-      "text": "Published 'Venn Diagram Probability: Union & Intersection, 3 Examples' (+ Short). First video narrated in 2 takes."
-    },
-    {
       "at": "2026-12-07T01:33:39+10:00",
       "text": "Uploads now happen once a day (4:43pm) in one YouTube Studio session; videos are scheduled for 5:30, 6:30, 7:30 and 8:30pm, each Short 5 minutes after its video. Production runs stop at 'ready to upload'."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-17T04:14",
       "text": "Interactive run: CAL14 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T04:22",
+      "text": "Interactive run: CAL10 and its Short published (public)"
     }
   ]
 }
