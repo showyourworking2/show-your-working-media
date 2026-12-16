@@ -106,7 +106,7 @@ SCENES.append(dict(padtop=60, beats=[
   (4, "pen", '<div class="wl">' + num(4) + '<span class="pen">x = 1: −1 &nbsp;·&nbsp; x = 4: ½ ⇒ minimum</span></div>', "Check the sign", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">Minimum at (2, 2 − 2 ln 2)</span></div>', "Negative to positive", ""),]))
 
-SCENES.append(dict(padtop=100, beats=[
+SCENES.append(dict(padtop=100, padtop_v=0, beats=[
     "Now back to the opening question. Differentiate y equals the natural log of five x.",
     "Way one, the rule. The inside is five x, and its derivative is five. So d y by d x equals five over five x, which is one over x.",
     "Way two, log laws first. The natural log of five x is the natural log of five, plus the natural log of x. ln five is just a constant, so its derivative is zero. Again, one over x.",
@@ -114,7 +114,6 @@ SCENES.append(dict(padtop=100, beats=[
   label="Back to the hook", right=graph("g4", 600, 540, (-0.3, 5), (-2, 3.5),
       [(ln, "blue"), (lambda x: ln(5 * x), "ink")], points=[(1, 0), (1, ln(5))]),
   right_beat=3, right_at="shifted up by ln five", els=[
-  (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
   (0, "pen", '<div class="pen huge">y = ln(5x)</div>', "the natural log of five x", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + D + ' = ' + ifr('5', '5x') + ' = ' + hl(ifr('1', 'x')) + '</span></div>', "five over five x", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">y = ln 5 + ln x ⇒ ' + D + ' = 0 + ' + ifr('1', 'x') + '</span></div>', "the natural log of five, plus", ""),

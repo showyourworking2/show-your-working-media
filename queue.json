@@ -3078,12 +3078,26 @@
     }
    ],
    "order": 95,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "NaKZD2ByxMk",
+   "publish_at": "2026-12-16T18:43:30+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate ln(5x): it's NOT 1/(5x) #shorts",
+     "status": "live",
+     "yt_id": "ku9L1nyigms",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1c681c284665a5ba2fe471137cd3854b4e22bd44/short0.mp4",
+     "ig_caption_file": "work/CAL12/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T06:34:07Z"
+   "claimed_at": "2026-12-16T06:34:07Z",
+   "yt_title": "Differentiating Logarithms: ln x, ln f(x) and 5 Examples",
+   "upload_sha": "1c681c284665a5ba2fe471137cd3854b4e22bd44"
   },
   {
    "id": "CAL13",

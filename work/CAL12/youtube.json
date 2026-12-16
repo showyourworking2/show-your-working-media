@@ -1,0 +1,47 @@
+{
+ "title": "Differentiating Logarithms: ln x, ln f(x) and 5 Examples",
+ "description": "How to differentiate logarithms: the derivative of ln x is 1/x, and the derivative of ln(f(x)) is f'(x)/f(x). Use log laws first to simplify, then find gradients, stationary points and tangents to log curves.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:21 Why the derivative of ln x is 1/x\n1:40 The three rules for logarithms\n2:23 Example 1: ln of a function\n3:08 Example 2: log laws first\n4:00 Example 3: stationary point\n4:51 Back to the hook: ln(5x)\n5:44 Common mistakes that cost marks\n6:30 Exam-style tangent question\n7:44 Summary\n\nWhat's covered\n• Why the derivative of ln x is 1/x: reflecting e^x in y = x\n• Differentiating ln(f(x)): derivative of the inside over the inside\n• Using log laws first to simplify before differentiating\n• Finding and classifying a stationary point of a log function\n• Finding the equation of a tangent to a log curve\n• The forgotten-inside and log-of-a-sum mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule, derivatives of exponentials and the log laws.\n\nShow your working.\n\n#maths #calculus #logarithms",
+ "tags": [
+  "differentiating logarithms",
+  "derivative of ln x",
+  "derivative of ln(f(x))",
+  "differentiate ln",
+  "log derivative",
+  "derivative of natural log",
+  "log laws calculus",
+  "derivative of ln 5x",
+  "tangent to log curve",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Differentiate y = ln(5x).",
+  "2:23 Differentiate y = 4 ln x + ln(3x − 2) and find the gradient at x = 1.",
+  "3:08 Differentiate y = ln(x³/(2x + 1)) for x positive.",
+  "4:00 Find and classify the stationary point of y = x − 2 ln x.",
+  "6:30 y = ln √(4x + 1). Find dy/dx and the equation of the tangent at x = 2."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
