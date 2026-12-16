@@ -7310,11 +7310,12 @@
     }
    ],
    "order": 150,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T18:41:34Z"
   },
   {
    "id": "STA03",
