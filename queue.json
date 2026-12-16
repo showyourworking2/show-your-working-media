@@ -530,10 +530,11 @@
      "yt_id": "_LQxH33yN7s",
      "publish_at": "2026-12-13T23:30:00+10:00",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2026-12-16T12:25:37+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d65aace6cddb050f4986b1c66d80e3f35f49afa0/short0.mp4",
-     "ig_caption_file": "work/FUN01/short0.json"
+     "ig_caption_file": "work/FUN01/short0.json",
+     "ig_permalink": "https://www.instagram.com/reel/Dg_hl75hyNh/"
     }
    ],
    "notes": "",
