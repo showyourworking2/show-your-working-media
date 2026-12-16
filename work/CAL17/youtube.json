@@ -1,0 +1,49 @@
+{
+ "title": "Antidifferentiation: Finding f(x) from f'(x)",
+ "description": "How to antidifferentiate: the reverse power rule, why you must add +c, and how to find f(x) from f'(x) using a point on the curve. Worked examples with polynomials, square roots and fractions (x^(1/2), 1/x^2), and a curve with a minimum value, plus the exam trap with f'(x) = 6x^2 - 2x.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The missing constant trap\n0:34 Differentiation in reverse\n1:15 Four quick rules\n1:51 Example 1: a polynomial\n2:46 Example 2: roots and fractions\n3:45 Example 3: a curve with a minimum\n4:28 Back to the hook: f′(x) = 6x² − 2x\n5:05 Common mistakes that cost marks\n5:44 Exam-style expand then reverse\n6:49 Summary\n\nWhat's covered\n• Antidifferentiation as the reverse of differentiation\n• The reverse power rule\n• Why every antiderivative needs a constant c\n• Families of curves\n• Finding c from a point on the curve\n• Antiderivatives of roots and fractions\n• Using a minimum value to find c\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule for differentiation and stationary points.\n\nShow your working.\n\n#maths #calculus #antiderivative",
+ "tags": [
+  "antidifferentiation",
+  "antiderivative",
+  "finding f(x) from f'(x)",
+  "reverse power rule",
+  "plus c constant of integration",
+  "find the equation of a curve from its gradient",
+  "antiderivative of root x",
+  "maths methods calculus",
+  "family of curves",
+  "indefinite integral basics",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Given f′(x) = 6x² − 2x and f(1) = 5, find f(x).",
+  "1:51 Given f′(x) = 3x² − 4x + 5 and f(2) = 9, find f(x).",
+  "2:46 Given f′(x) = 6√x + 2/x² and f(1) = 5, find f(x).",
+  "3:46 A curve has gradient 2x − 6 and a minimum value of 1. Find its equation.",
+  "5:44 dy/dx = (x + 1)(3x − 1) and the curve passes through (2, 13). Find the equation of the curve."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

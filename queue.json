@@ -3942,12 +3942,26 @@
     }
    ],
    "order": 103,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "I27aJqJO8W4",
+   "publish_at": "2026-12-17T04:52:56+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "f′(x) = 6x² − 2x: why '2x³ − x²' loses marks #shorts",
+     "status": "live",
+     "yt_id": "2H2k8JBQxYg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/fc7928d246dec5da5f5e2230d85b59a799dab483/short0.mp4",
+     "ig_caption_file": "work/CAL17/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T18:16:42Z"
+   "claimed_at": "2026-12-16T18:16:42Z",
+   "yt_title": "Antidifferentiation: Finding f(x) from f'(x)",
+   "upload_sha": "fc7928d246dec5da5f5e2230d85b59a799dab483"
   },
   {
    "id": "INT01",
