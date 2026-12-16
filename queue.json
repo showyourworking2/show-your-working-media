@@ -3293,11 +3293,12 @@
     }
    ],
    "order": 97,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-17T02:21:29+1000"
   },
   {
    "id": "CAL09",
@@ -3385,11 +3386,12 @@
     }
    ],
    "order": 98,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-17T02:21:29+1000"
   },
   {
    "id": "CAL10",
@@ -3477,11 +3479,12 @@
     }
    ],
    "order": 99,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-17T02:21:29+1000"
   },
   {
    "id": "CAL14",
@@ -3562,11 +3565,12 @@
     }
    ],
    "order": 100,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-17T02:21:29+1000"
   },
   {
    "id": "CAL15",
