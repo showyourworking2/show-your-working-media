@@ -4014,11 +4014,12 @@
     }
    ],
    "order": 104,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T18:22:29Z"
   },
   {
    "id": "INT08",
