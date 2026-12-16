@@ -51,7 +51,7 @@ SCENES.append(dict(padtop=60, beats=[
     "Add the starting amount. Twenty plus thirty five is fifty five litres."],
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · total change</div>', None, ""),
-  (0, "pen", '<div class="pen huge">R = 12 − 2t L/min · start 20 L</div>', "twelve minus two t litres per minute", ""),
+  (0, "pen", '<div class="pen huge">R = 12 − 2t · start 20 L</div>', "twelve minus two t litres per minute", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">change = ∫₀⁵ (12 − 2t) dt</span></div>', "integral of the rate", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">[12t − t²]₀⁵ = 60 − 25 = 35</span></div>', "twelve t, minus t squared", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">20 + 35 = <b>55 litres</b></span></div>', "fifty five litres", ""),]))
@@ -79,7 +79,7 @@ SCENES.append(dict(padtop=60, beats=[
     "At t equals two, that's eight, minus eight, plus ten, plus two. The position is twelve."],
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · from acceleration</div>', None, ""),
-  (0, "pen", '<div class="pen huge">a = 6t − 4 · v(0) = 5 · s(0) = 2</div>', "acceleration six t, minus four", ""),
+  (0, "pen", '<div class="pen huge">a = 6t − 4 · v₀ = 5 · s₀ = 2</div>', "acceleration six t, minus four", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">v = 3t² − 4t + 5</span></div>', "three t squared, minus four t, plus c", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">s = t³ − 2t² + 5t + 2</span></div>', "t cubed, minus two t squared, plus five t, plus d", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">s(2) = 8 − 8 + 10 + 2 = <b>12</b></span></div>', "The position is twelve", ""),]))
