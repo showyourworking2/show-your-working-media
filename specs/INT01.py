@@ -79,7 +79,7 @@ SCENES.append(dict(padtop=60, beats=[
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · brackets and e^(ax+b)</div>', None, ""),
   (0, "pen", '<div class="pen huge">f′(x) = 8(2x − 1)³ + 2e^(2x−1)</div>', "eight, times two x minus one, cubed", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">8(2x − 1)³ → 8/(2·4) · (2x − 1)⁴ = (2x − 1)⁴</span></div>', "divide by two times four", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">8(2x−1)³ → (8/8)(2x−1)⁴</span></div>', "divide by two times four", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">2e^(2x−1) → e^(2x−1)</span></div>', "divide by two", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">f(x) = (2x − 1)⁴ + e^(2x−1) + c</span></div>', "So f of x is", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">f(½) = 0 + 1 + c = 4 ⇒ <b>c = 3</b></span></div>', "so c is three", ""),]))
@@ -124,7 +124,7 @@ SCENES.append(dict(padtop=0, beats=[
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">−6e^(−3x) → +2e^(−3x)</span></div>', "divide by negative three", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">f(x) = 2 sin 2x + 2e^(−3x) + c</span></div>', "So f of x is", ""),
   (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">f(0) = 0 + 2 + c = 5 ⇒ c = 3</span></div>', "Use f of zero equals five", ""),
-  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('f(x) = 2 sin 2x + 2e^(−3x) + 3') + '</span></div>', "plus three", ""),]))
+  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('f = 2 sin 2x + 2e^(−3x) + 3') + '</span></div>', "plus three", ""),]))
 
 SCENES.append(dict(padtop=150, beats=[
     "So, antiderivatives with a linear inside. Divide by the number in front of x.",
