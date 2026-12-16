@@ -1,0 +1,455 @@
+1
+00:00:00,750 --> 00:00:01,550
+Quick one.
+
+2
+00:00:01,550 --> 00:00:08,030
+The gradient function is six x squared, minus two x, and the curve passes through
+
+3
+00:00:08,030 --> 00:00:09,630
+the point one, five.
+
+4
+00:00:09,630 --> 00:00:10,590
+Find f of x.
+
+5
+00:00:12,140 --> 00:00:17,398
+Lots of students reverse it to two x cubed, minus x squared, and stop.
+
+6
+00:00:17,398 --> 00:00:18,750
+It looks complete.
+
+7
+00:00:18,750 --> 00:00:19,426
+It isn't.
+
+8
+00:00:19,426 --> 00:00:22,430
+That's one curve out of infinitely many.
+
+9
+00:00:23,920 --> 00:00:27,909
+Add one constant and one fact, and you get the exact curve.
+
+10
+00:00:27,909 --> 00:00:33,250
+Then we'll use it on polynomials, roots, fractions, and a curve with a minimum.
+
+11
+00:00:34,670 --> 00:00:37,534
+Antidifferentiation is differentiation in reverse.
+
+12
+00:00:37,534 --> 00:00:41,830
+You're given the gradient function, and you find the function it came from.
+
+13
+00:00:43,330 --> 00:00:47,599
+Differentiating x to the n gives n x to the n minus one.
+
+14
+00:00:47,599 --> 00:00:52,860
+So to reverse it, add one to the power, then divide by the new power.
+
+15
+00:00:54,340 --> 00:00:56,714
+And always add a constant, c.
+
+16
+00:00:56,714 --> 00:01:03,099
+Differentiate x squared plus two, or x squared minus two, and both give two x.
+
+17
+00:01:03,099 --> 00:01:08,010
+So antidifferentiating two x gives a whole family of curves.
+
+18
+00:01:09,480 --> 00:01:14,310
+To find c, you need one more fact, like a point the curve passes through.
+
+19
+00:01:15,730 --> 00:01:17,380
+A few rules make this quick.
+
+20
+00:01:18,820 --> 00:01:20,665
+It works term by term.
+
+21
+00:01:20,665 --> 00:01:25,950
+Each term is reversed separately, and a constant k becomes k x.
+
+22
+00:01:27,360 --> 00:01:30,346
+Rewrite roots and fractions as powers first.
+
+23
+00:01:30,346 --> 00:01:32,654
+Square root of x is x to the half.
+
+24
+00:01:32,654 --> 00:01:35,640
+One over x squared is x to the negative two.
+
+25
+00:01:37,130 --> 00:01:39,612
+The rule fails for x to the negative one.
+
+26
+00:01:39,612 --> 00:01:42,820
+That one needs a different tool, later in the course.
+
+27
+00:01:44,240 --> 00:01:45,735
+And you can always check.
+
+28
+00:01:45,735 --> 00:01:50,100
+Differentiate your answer, and you should get the gradient function back.
+
+29
+00:01:51,520 --> 00:01:52,492
+Example one.
+
+30
+00:01:52,492 --> 00:01:59,134
+A curve has gradient function three x squared, minus four x, plus five, and passes
+
+31
+00:01:59,134 --> 00:02:01,402
+through the point two, nine.
+
+32
+00:02:01,402 --> 00:02:02,860
+Find its equation.
+
+33
+00:02:04,280 --> 00:02:05,986
+Reverse each term.
+
+34
+00:02:05,986 --> 00:02:09,020
+Three x squared becomes x cubed.
+
+35
+00:02:09,020 --> 00:02:12,906
+Minus four x becomes minus two x squared.
+
+36
+00:02:12,906 --> 00:02:14,802
+Five becomes five x.
+
+37
+00:02:14,802 --> 00:02:15,750
+And add c.
+
+38
+00:02:17,230 --> 00:02:23,230
+So f of x is x cubed, minus two x squared, plus five x, plus c.
+
+39
+00:02:24,700 --> 00:02:26,458
+Now use the point.
+
+40
+00:02:26,458 --> 00:02:28,510
+f of two equals nine.
+
+41
+00:02:28,510 --> 00:02:33,394
+Eight, minus eight, plus ten, plus c, equals nine.
+
+42
+00:02:33,394 --> 00:02:37,790
+So ten plus c is nine, and c is negative one.
+
+43
+00:02:39,250 --> 00:02:45,010
+So f of x is x cubed, minus two x squared, plus five x, minus one.
+
+44
+00:02:46,430 --> 00:02:47,527
+Example two.
+
+45
+00:02:47,527 --> 00:02:55,210
+Given f dash of x is six root x, plus two over x squared, and f of one is five, find
+
+46
+00:02:55,210 --> 00:02:55,850
+f of x.
+
+47
+00:02:57,340 --> 00:02:58,716
+Rewrite as powers.
+
+48
+00:02:58,716 --> 00:03:02,540
+Six x to the half, plus two x to the negative two.
+
+49
+00:03:04,070 --> 00:03:05,754
+Reverse the first term.
+
+50
+00:03:05,754 --> 00:03:10,807
+Add one to the half to get three halves, then divide by three halves.
+
+51
+00:03:10,807 --> 00:03:13,443
+Six divided by three halves is four.
+
+52
+00:03:13,443 --> 00:03:15,640
+So four x to the three halves.
+
+53
+00:03:17,110 --> 00:03:18,573
+Reverse the second.
+
+54
+00:03:18,573 --> 00:03:21,653
+Negative two, plus one, is negative one.
+
+55
+00:03:21,653 --> 00:03:25,658
+Divide by negative one, so two becomes negative two.
+
+56
+00:03:25,658 --> 00:03:30,740
+That's minus two x to the negative one, which is minus two over x.
+
+57
+00:03:32,170 --> 00:03:38,688
+So f of x is four x to the three halves, minus two over x, plus c.
+
+58
+00:03:38,688 --> 00:03:44,810
+f of one is four minus two plus c, equals five, so c is three.
+
+59
+00:03:46,172 --> 00:03:47,265
+Example three.
+
+60
+00:03:47,265 --> 00:03:52,337
+A curve has gradient two x minus six, and a minimum value of one.
+
+61
+00:03:52,337 --> 00:03:53,742
+Find its equation.
+
+62
+00:03:55,162 --> 00:03:57,024
+Reverse the gradient.
+
+63
+00:03:57,024 --> 00:04:00,572
+y equals x squared, minus six x, plus c.
+
+64
+00:04:02,032 --> 00:04:06,552
+A minimum is a stationary point, where the gradient is zero.
+
+65
+00:04:06,552 --> 00:04:09,792
+Two x minus six equals zero, so x is three.
+
+66
+00:04:11,262 --> 00:04:16,253
+The minimum value is one, so y is one when x is three.
+
+67
+00:04:16,253 --> 00:04:20,043
+Nine, minus eighteen, plus c, equals one.
+
+68
+00:04:20,043 --> 00:04:21,152
+So c is ten.
+
+69
+00:04:22,622 --> 00:04:27,262
+The curve is y equals x squared, minus six x, plus ten.
+
+70
+00:04:28,682 --> 00:04:31,274
+Now back to the opening question.
+
+71
+00:04:31,274 --> 00:04:36,302
+f dash of x is six x squared, minus two x, and f of one is five.
+
+72
+00:04:37,692 --> 00:04:39,396
+Reverse each term.
+
+73
+00:04:39,396 --> 00:04:42,615
+Six x squared becomes two x cubed.
+
+74
+00:04:42,615 --> 00:04:46,024
+Minus two x becomes minus x squared.
+
+75
+00:04:46,024 --> 00:04:46,592
+Add c.
+
+76
+00:04:47,952 --> 00:04:52,506
+f of one is two, minus one, plus c, which equals five.
+
+77
+00:04:52,506 --> 00:04:53,602
+So c is four.
+
+78
+00:04:55,082 --> 00:04:58,959
+So f of x is two x cubed, minus x squared, plus four.
+
+79
+00:04:58,959 --> 00:05:04,592
+The constant is what made it the right curve, and the point is what fixed it.
+
+80
+00:05:06,012 --> 00:05:08,232
+Now, the mistakes that cost marks.
+
+81
+00:05:09,632 --> 00:05:10,691
+Mistake one.
+
+82
+00:05:10,691 --> 00:05:12,810
+Forgetting the constant.
+
+83
+00:05:12,810 --> 00:05:18,812
+Students write f of x equals two x cubed, minus x squared, and stop.
+
+84
+00:05:20,292 --> 00:05:23,722
+Always add c, then use the given point to find it.
+
+85
+00:05:25,172 --> 00:05:26,103
+Mistake two.
+
+86
+00:05:26,103 --> 00:05:29,982
+Substituting the point into the gradient function.
+
+87
+00:05:29,982 --> 00:05:34,482
+Students put x equals one into six x squared, minus two x.
+
+88
+00:05:35,902 --> 00:05:39,211
+The point is on the curve, not on the gradient.
+
+89
+00:05:39,211 --> 00:05:43,012
+Substitute into f of x, the antiderivative, to find c.
+
+90
+00:05:44,432 --> 00:05:46,964
+To finish, an exam style question.
+
+91
+00:05:46,964 --> 00:05:51,655
+The gradient of a curve is x plus one, times three x minus one.
+
+92
+00:05:51,655 --> 00:05:55,304
+The curve passes through the point two, thirteen.
+
+93
+00:05:55,304 --> 00:05:57,612
+Find the equation of the curve.
+
+94
+00:05:59,092 --> 00:06:01,392
+Pause the video and have a go first.
+
+95
+00:06:02,862 --> 00:06:03,909
+Welcome back.
+
+96
+00:06:03,909 --> 00:06:08,259
+You can't reverse a product directly, so expand first.
+
+97
+00:06:08,259 --> 00:06:14,622
+x plus one, times three x minus one, is three x squared, plus two x, minus one.
+
+98
+00:06:16,072 --> 00:06:17,912
+Reverse each term.
+
+99
+00:06:17,912 --> 00:06:23,022
+y equals x cubed, plus x squared, minus x, plus c.
+
+100
+00:06:24,422 --> 00:06:25,744
+Use the point.
+
+101
+00:06:25,744 --> 00:06:30,747
+Eight, plus four, minus two, plus c, equals thirteen.
+
+102
+00:06:30,747 --> 00:06:33,862
+That's ten plus c, so c is three.
+
+103
+00:06:35,282 --> 00:06:41,572
+So the curve is y equals x cubed, plus x squared, minus x, plus three.
+
+104
+00:06:41,572 --> 00:06:43,639
+Differentiate to check.
+
+105
+00:06:43,639 --> 00:06:47,144
+Three x squared, plus two x, minus one.
+
+106
+00:06:47,144 --> 00:06:48,132
+It matches.
+
+107
+00:06:49,553 --> 00:06:51,364
+So, antidifferentiation.
+
+108
+00:06:51,364 --> 00:06:56,192
+Add one to the power, divide by the new power, and always add c.
+
+109
+00:06:57,733 --> 00:07:02,743
+Use a point on the curve to find c, substituting into f of x, not f dash.
+
+110
+00:07:02,743 --> 00:07:07,822
+Rewrite roots and fractions as powers first, and check by differentiating.
+
+111
+00:07:09,233 --> 00:07:13,783
+Next in the playlist is antiderivatives of exponentials and trig functions.
+
+112
+00:07:15,252 --> 00:07:19,432
+And if you want more practice questions like these, the Show Your Working study
+
+113
+00:07:19,432 --> 00:07:21,443
+guide for your course is linked below.
+
+114
+00:07:21,443 --> 00:07:22,713
+See you in the next one.
