@@ -4107,11 +4107,12 @@
     }
    ],
    "order": 105,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T18:31:50Z"
   },
   {
    "id": "PRB06",
