@@ -3593,12 +3593,26 @@
     }
    ],
    "order": 100,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "38jQ_Q4MZhM",
+   "publish_at": "2026-12-17T04:14:07+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Is x⁴ an inflection at x = 0? Not so fast #shorts",
+     "status": "live",
+     "yt_id": "T9X6XXOK34Y",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1be24d929ca1458c21c393a4919ef287dadb2f62/short0.mp4",
+     "ig_caption_file": "work/CAL14/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T17:15:57Z"
+   "claimed_at": "2026-12-16T17:15:57Z",
+   "yt_title": "Second Derivative: Concavity and Inflection Points",
+   "upload_sha": "1be24d929ca1458c21c393a4919ef287dadb2f62"
   },
   {
    "id": "CAL15",

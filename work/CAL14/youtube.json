@@ -1,0 +1,47 @@
+{
+ "title": "Second Derivative: Concavity and Inflection Points",
+ "description": "How to use the second derivative: concave up and concave down, points of inflection, the second derivative test for maxima and minima, and acceleration. Worked examples with x^3 - 6x^2 + 9x + 1, x^4 - 4x^3 and e^(-x^2), plus the exam trap with y = x^4.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam trap\n0:30 Concavity and the sign of the second derivative\n1:20 Three jobs for the second derivative\n1:59 Example 1: a cubic with a max, min and inflection\n2:59 Example 2: concavity of a quartic\n4:00 Example 3: position, velocity and acceleration\n5:00 Back to the hook: why x⁴ has no inflection\n5:36 Common mistakes that cost marks\n6:13 Exam-style inflection of e^(−x²)\n7:38 Summary\n\nWhat's covered\n• The second derivative as the gradient of the gradient\n• Concave up and concave down\n• Points of inflection and why the sign must change\n• The second derivative test for maxima and minima\n• When the second derivative test fails\n• Position, velocity and acceleration\n• Showing inflection points of e^(-x^2)\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the product rule, the chain rule and stationary points.\n\nShow your working.\n\n#maths #calculus #inflection",
+ "tags": [
+  "second derivative",
+  "concavity",
+  "points of inflection",
+  "concave up concave down",
+  "second derivative test",
+  "second derivative calculus",
+  "inflection point example",
+  "acceleration second derivative",
+  "maths methods calculus",
+  "stationary points nature",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the point of inflection on y = x⁴.",
+  "1:59 For y = x³ − 6x² + 9x + 1, find the stationary points, their nature and the point of inflection.",
+  "2:59 Find where y = x⁴ − 4x³ is concave up and concave down and any points of inflection.",
+  "4:01 A particle has position x = t³ − 6t² + 9t metres. Find when it is at rest and the acceleration then.",
+  "6:14 Show that y = e^(−x²) has points of inflection at x = ±1/√2 and find their y values."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

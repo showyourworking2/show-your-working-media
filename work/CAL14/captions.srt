@@ -1,0 +1,527 @@
+1
+00:00:00,750 --> 00:00:01,372
+Quick one.
+
+2
+00:00:01,372 --> 00:00:04,920
+Find the point of inflection on y equals x to the fourth.
+
+3
+00:00:06,360 --> 00:00:12,034
+Lots of students differentiate twice, get twelve x squared, set it to zero, and
+
+4
+00:00:12,034 --> 00:00:14,476
+write inflection at x equals zero.
+
+5
+00:00:14,476 --> 00:00:15,554
+It looks right.
+
+6
+00:00:15,554 --> 00:00:16,200
+It isn't.
+
+7
+00:00:17,620 --> 00:00:21,370
+Setting the second derivative to zero is only the first step.
+
+8
+00:00:21,370 --> 00:00:24,812
+Get the full test right and you'll never lose this mark.
+
+9
+00:00:24,812 --> 00:00:29,730
+Then we'll use the second derivative on concavity, stationary points and motion.
+
+10
+00:00:31,150 --> 00:00:33,478
+The first derivative is the gradient.
+
+11
+00:00:33,478 --> 00:00:37,190
+The second derivative is how fast the gradient is changing.
+
+12
+00:00:38,710 --> 00:00:43,324
+If the second derivative is positive, the gradient is increasing.
+
+13
+00:00:43,324 --> 00:00:46,022
+The curve bends upwards, like a smile.
+
+14
+00:00:46,022 --> 00:00:47,300
+That's concave up.
+
+15
+00:00:48,800 --> 00:00:53,152
+If the second derivative is negative, the gradient is decreasing.
+
+16
+00:00:53,152 --> 00:00:55,831
+The curve bends downwards, like a frown.
+
+17
+00:00:55,831 --> 00:00:57,170
+That's concave down.
+
+18
+00:00:58,630 --> 00:01:02,420
+A point of inflection is where the concavity changes.
+
+19
+00:01:02,420 --> 00:01:04,922
+The second derivative changes sign.
+
+20
+00:01:04,922 --> 00:01:10,070
+On y equals x cubed minus three x squared, that happens at x equals one.
+
+21
+00:01:11,410 --> 00:01:11,977
+Careful.
+
+22
+00:01:11,977 --> 00:01:17,784
+At an inflection point the second derivative is zero, but zero alone isn't enough.
+
+23
+00:01:17,784 --> 00:01:19,200
+It must change sign.
+
+24
+00:01:20,620 --> 00:01:24,272
+Here are the three jobs for the second derivative.
+
+25
+00:01:24,272 --> 00:01:25,513
+First, concavity.
+
+26
+00:01:25,513 --> 00:01:29,530
+Positive means concave up, negative means concave down.
+
+27
+00:01:30,880 --> 00:01:33,146
+Second, the stationary point test.
+
+28
+00:01:33,146 --> 00:01:38,344
+Where the first derivative is zero, a positive second derivative is a minimum.
+
+29
+00:01:38,344 --> 00:01:40,210
+A negative one is a maximum.
+
+30
+00:01:41,780 --> 00:01:45,143
+If the second derivative is zero there, the test fails.
+
+31
+00:01:45,143 --> 00:01:48,750
+Check the sign of the first derivative either side instead.
+
+32
+00:01:50,210 --> 00:01:51,190
+Third, motion.
+
+33
+00:01:51,190 --> 00:01:56,930
+If x of t is position, the first derivative is velocity, and the second derivative
+
+34
+00:01:56,930 --> 00:01:58,050
+is acceleration.
+
+35
+00:01:59,470 --> 00:02:00,395
+Example one.
+
+36
+00:02:00,395 --> 00:02:06,098
+For y equals x cubed, minus six x squared, plus nine x, plus one, find the
+
+37
+00:02:06,098 --> 00:02:10,800
+stationary points, their nature, and the point of inflection.
+
+38
+00:02:12,230 --> 00:02:17,186
+d y by d x is three x squared, minus twelve x, plus nine.
+
+39
+00:02:17,186 --> 00:02:22,837
+That factorises as three, times x minus one, times x minus three.
+
+40
+00:02:22,837 --> 00:02:25,010
+So x equals one or three.
+
+41
+00:02:26,510 --> 00:02:30,373
+The second derivative is six x minus twelve.
+
+42
+00:02:30,373 --> 00:02:33,622
+At x equals one, that's negative six.
+
+43
+00:02:33,622 --> 00:02:35,992
+Concave down, so a maximum.
+
+44
+00:02:35,992 --> 00:02:36,870
+y is five.
+
+45
+00:02:38,370 --> 00:02:43,049
+At x equals three, the second derivative is positive six.
+
+46
+00:02:43,049 --> 00:02:45,101
+Concave up, so a minimum.
+
+47
+00:02:45,101 --> 00:02:45,840
+y is one.
+
+48
+00:02:47,390 --> 00:02:51,431
+The inflection is where six x minus twelve equals zero.
+
+49
+00:02:51,431 --> 00:02:52,386
+x equals two.
+
+50
+00:02:52,386 --> 00:02:58,190
+It changes from negative to positive, so it's a true inflection, at two, three.
+
+51
+00:02:59,593 --> 00:03:00,482
+Example two.
+
+52
+00:03:00,482 --> 00:03:06,559
+Find where y equals x to the fourth, minus four x cubed, is concave up and concave
+
+53
+00:03:06,559 --> 00:03:09,523
+down, and find any points of inflection.
+
+54
+00:03:10,833 --> 00:03:15,118
+d y by d x is four x cubed, minus twelve x squared.
+
+55
+00:03:15,118 --> 00:03:20,412
+The second derivative is twelve x squared, minus twenty four x.
+
+56
+00:03:20,412 --> 00:03:23,353
+That's twelve x, times x minus two.
+
+57
+00:03:24,843 --> 00:03:28,471
+It's zero at x equals zero and x equals two.
+
+58
+00:03:28,471 --> 00:03:30,533
+These are the candidates.
+
+59
+00:03:31,913 --> 00:03:37,870
+For x below zero, both factors are negative, so the product is positive.
+
+60
+00:03:37,870 --> 00:03:38,781
+Concave up.
+
+61
+00:03:38,781 --> 00:03:43,083
+Between zero and two, the signs differ, so negative.
+
+62
+00:03:43,083 --> 00:03:44,159
+Concave down.
+
+63
+00:03:44,159 --> 00:03:46,393
+Beyond two, positive again.
+
+64
+00:03:46,393 --> 00:03:47,303
+Concave up.
+
+65
+00:03:48,743 --> 00:03:53,095
+The sign changes at both, so both are inflection points.
+
+66
+00:03:53,095 --> 00:03:54,572
+At zero, y is zero.
+
+67
+00:03:54,572 --> 00:03:59,623
+At two, y is sixteen minus thirty two, which is negative sixteen.
+
+68
+00:04:01,043 --> 00:04:02,141
+Example three.
+
+69
+00:04:02,141 --> 00:04:08,731
+A particle moves so that its position is x equals t cubed, minus six t squared, plus
+
+70
+00:04:08,731 --> 00:04:11,162
+nine t metres, after t seconds.
+
+71
+00:04:11,162 --> 00:04:15,163
+Find when it is at rest, and the acceleration then.
+
+72
+00:04:16,713 --> 00:04:18,922
+Velocity is the derivative.
+
+73
+00:04:18,922 --> 00:04:23,177
+v equals three t squared, minus twelve t, plus nine.
+
+74
+00:04:23,177 --> 00:04:27,513
+That's three, times t minus one, times t minus three.
+
+75
+00:04:29,013 --> 00:04:35,823
+At rest means v equals zero, so t equals one second and t equals three seconds.
+
+76
+00:04:37,183 --> 00:04:40,482
+Acceleration is the second derivative.
+
+77
+00:04:40,482 --> 00:04:42,913
+a equals six t minus twelve.
+
+78
+00:04:42,913 --> 00:04:45,951
+At t equals one, a is negative six.
+
+79
+00:04:45,951 --> 00:04:49,163
+At t equals three, a is positive six.
+
+80
+00:04:50,603 --> 00:04:55,218
+At t equals one the particle is at four metres, about to turn back.
+
+81
+00:04:55,218 --> 00:04:59,833
+At t equals three it's at zero metres, about to move forward again.
+
+82
+00:05:01,253 --> 00:05:03,262
+Now back to the opening question.
+
+83
+00:05:03,262 --> 00:05:06,853
+Is there a point of inflection on y equals x to the fourth?
+
+84
+00:05:08,313 --> 00:05:11,199
+The second derivative is twelve x squared.
+
+85
+00:05:11,199 --> 00:05:14,703
+It's zero at x equals zero, so zero is a candidate.
+
+86
+00:05:16,143 --> 00:05:17,871
+But check either side.
+
+87
+00:05:17,871 --> 00:05:22,034
+At x equals negative one, twelve x squared is twelve.
+
+88
+00:05:22,034 --> 00:05:24,626
+At x equals one, it's twelve too.
+
+89
+00:05:24,626 --> 00:05:26,433
+Positive on both sides.
+
+90
+00:05:27,883 --> 00:05:30,326
+No sign change, so no inflection.
+
+91
+00:05:30,326 --> 00:05:35,803
+The curve is concave up everywhere, and x equals zero is just the minimum.
+
+92
+00:05:37,223 --> 00:05:39,473
+Now, the mistakes that cost marks.
+
+93
+00:05:40,873 --> 00:05:41,697
+Mistake one.
+
+94
+00:05:41,697 --> 00:05:44,927
+Saying second derivative zero means inflection.
+
+95
+00:05:44,927 --> 00:05:48,293
+Students find f double dash equals zero and stop.
+
+96
+00:05:49,843 --> 00:05:52,444
+You must show the sign changes either side.
+
+97
+00:05:52,444 --> 00:05:55,953
+For x to the fourth, it doesn't, so there's no inflection.
+
+98
+00:05:57,393 --> 00:05:58,257
+Mistake two.
+
+99
+00:05:58,257 --> 00:05:59,626
+Mixing up the test.
+
+100
+00:05:59,626 --> 00:06:03,803
+Students say a positive second derivative means a maximum.
+
+101
+00:06:05,403 --> 00:06:10,527
+Positive means concave up, a smile, so the stationary point is a minimum.
+
+102
+00:06:10,527 --> 00:06:12,913
+Negative means a frown, a maximum.
+
+103
+00:06:14,263 --> 00:06:16,838
+To finish, an exam style question.
+
+104
+00:06:16,838 --> 00:06:23,125
+Show that y equals e to the negative x squared has points of inflection at x equals
+
+105
+00:06:23,125 --> 00:06:27,443
+plus or minus one over root two, and find their y values.
+
+106
+00:06:28,913 --> 00:06:31,113
+Pause the video and have a go first.
+
+107
+00:06:32,563 --> 00:06:33,590
+Welcome back.
+
+108
+00:06:33,590 --> 00:06:38,964
+d y by d x equals negative two x, times e to the negative x squared.
+
+109
+00:06:38,964 --> 00:06:40,703
+That's the chain rule.
+
+110
+00:06:42,243 --> 00:06:43,756
+Now the product rule.
+
+111
+00:06:43,756 --> 00:06:49,376
+The second derivative is negative two, times e to the negative x squared, plus
+
+112
+00:06:49,376 --> 00:06:54,563
+negative two x, times negative two x, times e to the negative x squared.
+
+113
+00:06:56,043 --> 00:07:01,770
+That simplifies to four x squared minus two, times e to the negative x squared.
+
+114
+00:07:01,770 --> 00:07:07,063
+Or two, times two x squared minus one, times e to the negative x squared.
+
+115
+00:07:08,523 --> 00:07:11,005
+The exponential is never zero.
+
+116
+00:07:11,005 --> 00:07:17,622
+So two x squared minus one equals zero, and x equals plus or minus one over root
+
+117
+00:07:17,622 --> 00:07:17,953
+two.
+
+118
+00:07:19,473 --> 00:07:24,982
+Two x squared minus one is positive below negative one over root two, negative
+
+119
+00:07:24,982 --> 00:07:28,231
+between, and positive above one over root two.
+
+120
+00:07:28,231 --> 00:07:33,316
+So the sign changes at both points, and they are both inflection points.
+
+121
+00:07:33,316 --> 00:07:37,413
+y is e to the negative one half, about zero point six one.
+
+122
+00:07:38,833 --> 00:07:40,861
+So, the second derivative.
+
+123
+00:07:40,861 --> 00:07:43,512
+It's the gradient of the gradient.
+
+124
+00:07:43,512 --> 00:07:47,333
+Positive is concave up, negative is concave down.
+
+125
+00:07:48,813 --> 00:07:54,156
+A point of inflection is where concavity changes, so the second derivative must
+
+126
+00:07:54,156 --> 00:07:54,968
+change sign.
+
+127
+00:07:54,968 --> 00:07:56,591
+Zero alone isn't enough.
+
+128
+00:07:56,591 --> 00:08:01,393
+At a stationary point, positive is a minimum and negative is a maximum.
+
+129
+00:08:02,803 --> 00:08:05,843
+Next in the playlist is curve sketching with calculus.
+
+130
+00:08:07,303 --> 00:08:11,550
+And if you want more practice questions like these, the Show Your Working study
+
+131
+00:08:11,550 --> 00:08:13,593
+guide for your course is linked below.
+
+132
+00:08:13,593 --> 00:08:14,883
+See you in the next one.
