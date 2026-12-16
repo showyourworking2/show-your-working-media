@@ -9376,11 +9376,12 @@
     }
    ],
    "order": 178,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-16T18:49:25Z"
   },
   {
    "id": "INT04",
