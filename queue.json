@@ -2785,12 +2785,26 @@
     }
    ],
    "order": 92,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "28A6-CJ9JTI",
+   "publish_at": "2026-12-16T18:09:16+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "You tested positive. It's only 1 in 12 #shorts",
+     "status": "live",
+     "yt_id": "gjZC4-pZDcQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c47bb8288ae95ddbe2b72517649d0be2c233d542/short0.mp4",
+     "ig_caption_file": "work/PRB05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T06:34:07Z"
+   "claimed_at": "2026-12-16T06:34:07Z",
+   "yt_title": "Tree Diagrams: Total Probability in 4 Examples",
+   "upload_sha": "c47bb8288ae95ddbe2b72517649d0be2c233d542"
   },
   {
    "id": "EXP06",

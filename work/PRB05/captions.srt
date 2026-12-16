@@ -1,0 +1,539 @@
+1
+00:00:00,750 --> 00:00:03,324
+One percent of people have a rare condition.
+
+2
+00:00:03,324 --> 00:00:06,014
+A test picks it up ninety percent of the time.
+
+3
+00:00:06,014 --> 00:00:10,460
+But it also comes back positive for ten percent of people who don't have it.
+
+4
+00:00:11,940 --> 00:00:13,069
+You test positive.
+
+5
+00:00:13,069 --> 00:00:15,515
+What's the chance you actually have it?
+
+6
+00:00:15,515 --> 00:00:17,460
+Most people say ninety percent.
+
+7
+00:00:18,900 --> 00:00:20,102
+It's not even close.
+
+8
+00:00:20,102 --> 00:00:22,084
+The real answer is one in twelve.
+
+9
+00:00:22,084 --> 00:00:26,230
+By the end of this video, one tree diagram will show you exactly why.
+
+10
+00:00:27,650 --> 00:00:31,024
+A tree diagram breaks an experiment into stages.
+
+11
+00:00:31,024 --> 00:00:34,960
+Each stage gets a set of branches, one for each outcome.
+
+12
+00:00:36,440 --> 00:00:38,781
+Put the probability on each branch.
+
+13
+00:00:38,781 --> 00:00:42,460
+The branches coming out of one point always add to one.
+
+14
+00:00:43,880 --> 00:00:46,906
+Second stage branches are conditional.
+
+15
+00:00:46,906 --> 00:00:50,330
+After A, the branch to B is P of B given A.
+
+16
+00:00:51,800 --> 00:00:56,360
+To get the probability of a whole path, multiply along it.
+
+17
+00:00:56,360 --> 00:01:00,920
+P of A, times P of B given A, gives P of A intersection B.
+
+18
+00:01:02,410 --> 00:01:06,450
+And if more than one path gives what you want, add those paths together.
+
+19
+00:01:07,870 --> 00:01:08,789
+Example one.
+
+20
+00:01:08,789 --> 00:01:12,084
+A bag has three red and two green counters.
+
+21
+00:01:12,084 --> 00:01:15,532
+You take one, put it back, then take another.
+
+22
+00:01:15,532 --> 00:01:19,210
+Find the probability you get one of each colour.
+
+23
+00:01:20,720 --> 00:01:23,240
+With replacement, nothing changes.
+
+24
+00:01:23,240 --> 00:01:27,760
+Red is three fifths and green is two fifths, on every branch.
+
+25
+00:01:29,210 --> 00:01:31,089
+Multiply along each path.
+
+26
+00:01:31,089 --> 00:01:33,569
+Red red is nine over twenty five.
+
+27
+00:01:33,569 --> 00:01:38,453
+Red green is three fifths times two fifths, six over twenty five.
+
+28
+00:01:38,453 --> 00:01:44,540
+Green red is also six over twenty five, and green green is four over twenty five.
+
+29
+00:01:46,160 --> 00:01:50,977
+One of each colour is two paths: red then green, and green then red.
+
+30
+00:01:50,977 --> 00:01:56,220
+Six over twenty five plus six over twenty five is twelve over twenty five.
+
+31
+00:01:57,670 --> 00:02:03,680
+Check: nine plus six plus six plus four is twenty five, so the ends add to one.
+
+32
+00:02:05,100 --> 00:02:05,843
+Example two.
+
+33
+00:02:05,843 --> 00:02:09,620
+Same bag, but this time you don't put the first counter back.
+
+34
+00:02:11,050 --> 00:02:15,530
+The first draw is the same: three fifths red, two fifths green.
+
+35
+00:02:17,020 --> 00:02:19,562
+Now there are only four counters left.
+
+36
+00:02:19,562 --> 00:02:23,709
+After a red, it's two red and two green, so two quarters each.
+
+37
+00:02:23,709 --> 00:02:27,790
+After a green, it's three quarters red and one quarter green.
+
+38
+00:02:29,130 --> 00:02:31,002
+Multiply along the paths.
+
+39
+00:02:31,002 --> 00:02:35,946
+Red red is three fifths times two quarters, which is three tenths.
+
+40
+00:02:35,946 --> 00:02:39,391
+Red green and green red are also three tenths.
+
+41
+00:02:39,391 --> 00:02:43,510
+Green green is two fifths times one quarter, one tenth.
+
+42
+00:02:45,050 --> 00:02:49,461
+One of each colour: three tenths plus three tenths, which is three fifths.
+
+43
+00:02:49,461 --> 00:02:54,230
+Different from before, because taking a counter out changes the second branches.
+
+44
+00:02:55,538 --> 00:02:58,328
+Now the big one: the law of total probability.
+
+45
+00:02:58,328 --> 00:03:02,148
+Sometimes the event you want can happen along different routes.
+
+46
+00:03:03,558 --> 00:03:04,635
+Example three.
+
+47
+00:03:04,635 --> 00:03:06,788
+Let R be rain and L be late.
+
+48
+00:03:06,788 --> 00:03:10,094
+It rains with probability zero point three.
+
+49
+00:03:10,094 --> 00:03:15,016
+When it rains, the bus is late with probability zero point four.
+
+50
+00:03:15,016 --> 00:03:17,323
+When it's dry, zero point one.
+
+51
+00:03:17,323 --> 00:03:20,168
+Find the probability the bus is late.
+
+52
+00:03:21,548 --> 00:03:22,684
+Draw the tree.
+
+53
+00:03:22,684 --> 00:03:26,820
+Rain or not: zero point three and zero point seven.
+
+54
+00:03:26,820 --> 00:03:33,552
+Then late or not: zero point four and zero point six after rain, zero point one and
+
+55
+00:03:33,552 --> 00:03:36,148
+zero point nine after a dry day.
+
+56
+00:03:37,618 --> 00:03:39,721
+There are two routes to late.
+
+57
+00:03:39,721 --> 00:03:45,523
+Rain and late is zero point three times zero point four, which is zero point one
+
+58
+00:03:45,523 --> 00:03:45,813
+two.
+
+59
+00:03:45,813 --> 00:03:51,833
+No rain and late is zero point seven times zero point one, which is zero point zero
+
+60
+00:03:51,833 --> 00:03:52,268
+seven.
+
+61
+00:03:53,688 --> 00:03:54,886
+Add the routes.
+
+62
+00:03:54,886 --> 00:04:00,398
+Zero point one two plus zero point zero seven is zero point one nine.
+
+63
+00:04:01,858 --> 00:04:05,032
+That's the law of total probability.
+
+64
+00:04:05,032 --> 00:04:07,588
+Here A is rain and B is late.
+
+65
+00:04:07,588 --> 00:04:14,729
+P of B equals P of A times P of B given A, plus P of A prime times P of B given A
+
+66
+00:04:14,729 --> 00:04:15,258
+prime.
+
+67
+00:04:16,678 --> 00:04:18,718
+Exams love to turn this around.
+
+68
+00:04:18,718 --> 00:04:22,468
+Given the bus was late, what's the probability it rained?
+
+69
+00:04:24,018 --> 00:04:27,817
+Now late is the condition, so late goes on the bottom.
+
+70
+00:04:27,817 --> 00:04:31,968
+P of rain given late is P of rain and late, over P of late.
+
+71
+00:04:33,428 --> 00:04:35,988
+Both numbers are already on the tree.
+
+72
+00:04:35,988 --> 00:04:41,178
+Zero point one two over zero point one nine, which is twelve over nineteen.
+
+73
+00:04:42,618 --> 00:04:46,278
+That's about zero point six three, up from zero point three.
+
+74
+00:04:47,748 --> 00:04:49,707
+The tree gives late given rain.
+
+75
+00:04:49,707 --> 00:04:51,918
+The question wants rain given late.
+
+76
+00:04:51,918 --> 00:04:54,508
+So divide the path you want by the total.
+
+77
+00:04:55,928 --> 00:04:58,086
+Now back to the medical test.
+
+78
+00:04:58,086 --> 00:04:59,797
+D is has the condition.
+
+79
+00:04:59,797 --> 00:05:01,508
+Plus is tests positive.
+
+80
+00:05:01,508 --> 00:05:07,386
+First branch: has the condition or not, zero point zero one and zero point nine
+
+81
+00:05:07,386 --> 00:05:07,758
+nine.
+
+82
+00:05:09,258 --> 00:05:10,268
+Then the test.
+
+83
+00:05:10,268 --> 00:05:15,970
+With the condition, positive is zero point nine and negative is zero point one.
+
+84
+00:05:15,970 --> 00:05:20,878
+Without it, positive is zero point one and negative zero point nine.
+
+85
+00:05:22,348 --> 00:05:24,262
+Two routes give a positive.
+
+86
+00:05:24,262 --> 00:05:29,295
+Zero point zero one times zero point nine is zero point zero zero nine.
+
+87
+00:05:29,295 --> 00:05:34,328
+Zero point nine nine times zero point one is zero point zero nine nine.
+
+88
+00:05:35,768 --> 00:05:39,828
+Add them for the total: zero point one zero eight.
+
+89
+00:05:41,318 --> 00:05:43,251
+Now reverse the condition.
+
+90
+00:05:43,251 --> 00:05:48,605
+Zero point zero zero nine over zero point one zero eight is one twelfth.
+
+91
+00:05:48,605 --> 00:05:51,208
+One in twelve, about eight percent.
+
+92
+00:05:52,688 --> 00:05:55,771
+Most positives come from the huge healthy group.
+
+93
+00:05:55,771 --> 00:05:58,598
+That's why it's nowhere near ninety percent.
+
+94
+00:06:00,019 --> 00:06:02,358
+Now, the mistakes that cost marks.
+
+95
+00:06:03,748 --> 00:06:04,594
+Mistake one.
+
+96
+00:06:04,594 --> 00:06:06,285
+Mixing up the direction.
+
+97
+00:06:06,285 --> 00:06:12,206
+Asked for P of rain given late, the student writes zero point four, straight off the
+
+98
+00:06:12,206 --> 00:06:12,558
+tree.
+
+99
+00:06:14,079 --> 00:06:18,519
+Zero point four is P of late given rain, the wrong way round.
+
+100
+00:06:18,519 --> 00:06:24,632
+You need the path over the total: zero point one two over zero point one nine, which
+
+101
+00:06:24,632 --> 00:06:26,379
+is twelve over nineteen.
+
+102
+00:06:27,808 --> 00:06:28,789
+Mistake two.
+
+103
+00:06:28,789 --> 00:06:30,096
+Missing a route.
+
+104
+00:06:30,096 --> 00:06:36,635
+P of late, written as just zero point three times zero point four, which is zero
+
+105
+00:06:36,635 --> 00:06:37,779
+point one two.
+
+106
+00:06:39,259 --> 00:06:41,995
+The bus can be late on a dry day too.
+
+107
+00:06:41,995 --> 00:06:48,132
+Add every route: zero point one two plus zero point zero seven, which is zero point
+
+108
+00:06:48,132 --> 00:06:48,798
+one nine.
+
+109
+00:06:50,186 --> 00:06:53,093
+Here's an exam style question to finish.
+
+110
+00:06:53,093 --> 00:06:57,891
+A student catches the bus with probability p, otherwise they walk.
+
+111
+00:06:57,891 --> 00:07:01,743
+By bus, they're late with probability zero point two.
+
+112
+00:07:01,743 --> 00:07:04,287
+Walking, it's zero point zero five.
+
+113
+00:07:04,287 --> 00:07:07,267
+Overall, P of late is zero point one one.
+
+114
+00:07:07,267 --> 00:07:09,666
+Find p, then P of bus given late.
+
+115
+00:07:11,086 --> 00:07:13,246
+Pause the video and have a go first.
+
+116
+00:07:14,696 --> 00:07:15,754
+Welcome back.
+
+117
+00:07:15,754 --> 00:07:19,333
+Put p and one minus p on the first branches.
+
+118
+00:07:19,333 --> 00:07:26,005
+Then use the law of total probability: zero point two p, plus zero point zero five
+
+119
+00:07:26,005 --> 00:07:29,666
+times one minus p, equals zero point one one.
+
+120
+00:07:31,076 --> 00:07:38,410
+Expand: zero point two p, plus zero point zero five, minus zero point zero five p,
+
+121
+00:07:38,410 --> 00:07:40,736
+equals zero point one one.
+
+122
+00:07:42,186 --> 00:07:49,226
+So zero point one five p equals zero point zero six, and p equals zero point four.
+
+123
+00:07:50,726 --> 00:07:52,570
+Now reverse the condition.
+
+124
+00:07:52,570 --> 00:07:58,104
+Bus and late is zero point four times zero point two, which is zero point zero
+
+125
+00:07:58,104 --> 00:07:58,530
+eight.
+
+126
+00:07:58,530 --> 00:08:01,012
+Over the total, zero point one one.
+
+127
+00:08:01,012 --> 00:08:02,786
+That's eight over eleven.
+
+128
+00:08:04,206 --> 00:08:08,002
+Multiply along the branches, and add the paths you want.
+
+129
+00:08:08,002 --> 00:08:11,256
+Without replacement, the second branches change.
+
+130
+00:08:12,706 --> 00:08:14,691
+For a total, add every route.
+
+131
+00:08:14,691 --> 00:08:19,346
+And to reverse the condition, divide the path you want by the total.
+
+132
+00:08:20,816 --> 00:08:25,236
+Next in the playlist is discrete random variables and expected value.
+
+133
+00:08:26,706 --> 00:08:30,897
+And if you want more practice questions like these, the Show Your Working study
+
+134
+00:08:30,897 --> 00:08:32,913
+guide for your course is linked below.
+
+135
+00:08:32,913 --> 00:08:34,186
+See you in the next one.

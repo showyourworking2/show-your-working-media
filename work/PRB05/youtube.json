@@ -1,0 +1,46 @@
+{
+ "title": "Tree Diagrams: Total Probability in 4 Examples",
+ "description": "How to use tree diagrams in probability: with and without replacement, multiplying along branches, the law of total probability P(B) = P(A)P(B | A) + P(A′)P(B | A′), and reversing the condition to find P(A | B).\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The positive test question\n0:27 The idea: tree diagrams\n1:07 Example 1: with replacement\n2:04 Example 2: without replacement\n2:55 The law of total probability\n4:16 Working backwards: reversing the condition\n4:55 Back to the opening question\n5:59 Common mistakes that cost marks\n6:49 Exam-style question\n8:03 Summary\n\nWhat's covered\n• Drawing tree diagrams for multi-stage experiments\n• Multiplying along branches and adding paths\n• With and without replacement\n• The law of total probability P(B) = P(A)P(B | A) + P(A′)P(B | A′)\n• Reversing the condition (Bayes-style) and finding an unknown branch probability\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know conditional probability and the multiplication rule.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "tree diagrams",
+  "tree diagram probability",
+  "law of total probability",
+  "with and without replacement",
+  "bayes theorem",
+  "reversing conditional probability",
+  "multi-stage experiments",
+  "conditional probability tree",
+  "maths methods probability",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "VCE Maths Methods maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "1:07 A bag has 3 red and 2 green counters. Two are drawn with replacement. Find P(one of each colour).",
+  "2:05 Same bag, two drawn without replacement. Find P(one of each colour).",
+  "2:55 P(rain) = 0.3, P(late | rain) = 0.4, P(late | dry) = 0.1. Find P(late).",
+  "4:16 From the same tree, find P(rain | late).",
+  "4:55 1% have a condition, the test detects 90%, and 10% of healthy people test positive. Find P(condition | positive).",
+  "6:50 P(bus) = p, P(late | bus) = 0.2, P(late | walk) = 0.05, P(late) = 0.11. Find p, then P(bus | late)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "ACT BSSS Mathematical Methods Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
