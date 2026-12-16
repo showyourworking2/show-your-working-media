@@ -1,0 +1,503 @@
+1
+00:00:00,750 --> 00:00:01,642
+Quick one.
+
+2
+00:00:01,642 --> 00:00:07,530
+Differentiate y equals three x plus two, all to the power of five.
+
+3
+00:00:08,910 --> 00:00:14,366
+Lots of students write five times three x plus two, to the power of four.
+
+4
+00:00:14,366 --> 00:00:15,487
+It looks right.
+
+5
+00:00:15,487 --> 00:00:16,160
+It isn't.
+
+6
+00:00:17,570 --> 00:00:21,096
+There's a missing factor, and it costs you the mark.
+
+7
+00:00:21,096 --> 00:00:24,215
+Get the chain rule right and this is one line.
+
+8
+00:00:24,215 --> 00:00:28,080
+Then we'll use it on powers, exponentials, logs and trig.
+
+9
+00:00:29,500 --> 00:00:32,970
+The chain rule is for a function inside a function.
+
+10
+00:00:32,970 --> 00:00:36,440
+Here, three x plus two goes inside the fifth power.
+
+11
+00:00:38,000 --> 00:00:39,504
+Call the inside u.
+
+12
+00:00:39,504 --> 00:00:45,020
+So u equals three x plus two, and y equals u to the power of five.
+
+13
+00:00:46,450 --> 00:00:48,788
+Differentiate each piece.
+
+14
+00:00:48,788 --> 00:00:52,060
+d y by d u is five u to the fourth.
+
+15
+00:00:52,060 --> 00:00:53,930
+d u by d x is three.
+
+16
+00:00:55,450 --> 00:00:57,298
+Now multiply them.
+
+17
+00:00:57,298 --> 00:01:02,122
+d y by d x equals d y by d u, times d u by d x.
+
+18
+00:01:02,122 --> 00:01:04,380
+That's the chain rule.
+
+19
+00:01:05,830 --> 00:01:09,898
+So the answer is five u to the fourth, times three.
+
+20
+00:01:09,898 --> 00:01:11,493
+Put the inside back.
+
+21
+00:01:11,493 --> 00:01:15,720
+Fifteen times three x plus two, to the power of four.
+
+22
+00:01:17,140 --> 00:01:20,233
+Here is the shortcut for the four function types.
+
+23
+00:01:20,233 --> 00:01:25,408
+Differentiate the outside, keep the inside, then multiply by the derivative of the
+
+24
+00:01:25,408 --> 00:01:25,850
+inside.
+
+25
+00:01:27,370 --> 00:01:28,045
+A power.
+
+26
+00:01:28,045 --> 00:01:34,540
+f of x, to the n, gives n times f of x to the n minus one, times f dash of x.
+
+27
+00:01:36,010 --> 00:01:37,227
+An exponential.
+
+28
+00:01:37,227 --> 00:01:41,850
+e to the f of x gives f dash of x, times e to the f of x.
+
+29
+00:01:43,270 --> 00:01:43,775
+A log.
+
+30
+00:01:43,775 --> 00:01:48,240
+Natural log of f of x gives f dash of x, over f of x.
+
+31
+00:01:49,680 --> 00:01:50,576
+And trig.
+
+32
+00:01:50,576 --> 00:01:55,850
+sin of f of x gives f dash of x, times cos of f of x.
+
+33
+00:01:57,270 --> 00:01:58,172
+Example one.
+
+34
+00:01:58,172 --> 00:02:03,280
+Differentiate y equals x squared plus one, all to the power of four.
+
+35
+00:02:03,280 --> 00:02:06,210
+Then find the gradient at x equals one.
+
+36
+00:02:07,710 --> 00:02:10,090
+The outside is the fourth power.
+
+37
+00:02:10,090 --> 00:02:14,700
+The inside is x squared plus one, and its derivative is two x.
+
+38
+00:02:16,140 --> 00:02:20,880
+So four times x squared plus one, cubed, times two x.
+
+39
+00:02:22,410 --> 00:02:23,188
+Tidy up.
+
+40
+00:02:23,188 --> 00:02:25,911
+Four times two x is eight x.
+
+41
+00:02:25,911 --> 00:02:31,940
+So d y by d x equals eight x, times x squared plus one, cubed.
+
+42
+00:02:33,450 --> 00:02:38,504
+At x equals one, x squared plus one is two, and two cubed is eight.
+
+43
+00:02:38,504 --> 00:02:40,843
+So eight times one times eight.
+
+44
+00:02:40,843 --> 00:02:42,880
+The gradient is sixty four.
+
+45
+00:02:44,300 --> 00:02:45,217
+Example two.
+
+46
+00:02:45,217 --> 00:02:51,557
+Find the equation of the tangent to y equals the square root of four x plus one, at
+
+47
+00:02:51,557 --> 00:02:52,550
+x equals two.
+
+48
+00:02:54,060 --> 00:02:56,069
+Write the root as a power.
+
+49
+00:02:56,069 --> 00:03:00,010
+y equals four x plus one, to the power of one half.
+
+50
+00:03:01,420 --> 00:03:02,453
+Outside first.
+
+51
+00:03:02,453 --> 00:03:07,030
+A half times four x plus one, to the power of negative a half.
+
+52
+00:03:07,030 --> 00:03:10,720
+Then times the inside's derivative, which is four.
+
+53
+00:03:12,220 --> 00:03:16,320
+That simplifies to two over the square root of four x plus one.
+
+54
+00:03:17,850 --> 00:03:23,252
+At x equals two, four x plus one is nine, and the root is three.
+
+55
+00:03:23,252 --> 00:03:27,050
+So y is three and the gradient is two thirds.
+
+56
+00:03:28,470 --> 00:03:33,029
+So y minus three equals two thirds, times x minus two.
+
+57
+00:03:33,029 --> 00:03:37,420
+In the end, y equals two thirds x, plus five thirds.
+
+58
+00:03:38,765 --> 00:03:39,902
+Example three.
+
+59
+00:03:39,902 --> 00:03:41,609
+Three layers at once.
+
+60
+00:03:41,609 --> 00:03:45,915
+Differentiate y equals e to the power of sin three x.
+
+61
+00:03:47,395 --> 00:03:50,335
+The outermost layer is e to the something.
+
+62
+00:03:50,335 --> 00:03:52,365
+The something is sin three x.
+
+63
+00:03:52,365 --> 00:03:54,255
+And inside that is three x.
+
+64
+00:03:55,725 --> 00:03:57,717
+Work from the outside in.
+
+65
+00:03:57,717 --> 00:04:00,585
+e to the sin three x stays as it is.
+
+66
+00:04:02,065 --> 00:04:05,187
+Then multiply by the derivative of sin three x.
+
+67
+00:04:05,187 --> 00:04:09,705
+That's cos three x, times the derivative of three x, which is three.
+
+68
+00:04:11,135 --> 00:04:17,325
+So d y by d x equals three cos three x, times e to the sin three x.
+
+69
+00:04:18,795 --> 00:04:24,924
+At x equals zero, cos zero is one, and e to the sin zero is e to the zero, which is
+
+70
+00:04:24,924 --> 00:04:25,219
+one.
+
+71
+00:04:25,219 --> 00:04:27,065
+So the gradient is three.
+
+72
+00:04:28,485 --> 00:04:30,996
+Now back to the opening question.
+
+73
+00:04:30,996 --> 00:04:35,715
+Differentiate y equals three x plus two, to the power of five.
+
+74
+00:04:37,185 --> 00:04:41,209
+The inside is three x plus two, with derivative three.
+
+75
+00:04:41,209 --> 00:04:46,575
+So d y by d x is five times three x plus two to the fourth, times three.
+
+76
+00:04:46,575 --> 00:04:50,525
+That's fifteen times three x plus two, to the fourth.
+
+77
+00:04:52,014 --> 00:04:54,636
+Here's proof the first answer fails.
+
+78
+00:04:54,636 --> 00:04:57,913
+At x equals zero, the function is thirty two.
+
+79
+00:04:57,913 --> 00:05:03,375
+At x equals zero point zero zero one, it's about thirty two point two four.
+
+80
+00:05:04,885 --> 00:05:10,388
+That's a rise of about zero point two four over zero point zero zero one, so a
+
+81
+00:05:10,388 --> 00:05:13,210
+gradient of about two hundred and forty.
+
+82
+00:05:13,210 --> 00:05:16,526
+Fifteen times sixteen is two hundred and forty.
+
+83
+00:05:16,526 --> 00:05:18,995
+The wrong answer gives only eighty.
+
+84
+00:05:20,415 --> 00:05:22,685
+Now, the mistakes that cost marks.
+
+85
+00:05:24,055 --> 00:05:24,960
+Mistake one.
+
+86
+00:05:24,960 --> 00:05:27,600
+Forgetting the inside's derivative.
+
+87
+00:05:27,600 --> 00:05:33,862
+Students differentiate two x plus one, cubed, and write three times two x plus one,
+
+88
+00:05:33,862 --> 00:05:34,465
+squared.
+
+89
+00:05:35,945 --> 00:05:40,217
+The inside is two x plus one, with derivative two.
+
+90
+00:05:40,217 --> 00:05:44,575
+So the answer is six times two x plus one, squared.
+
+91
+00:05:46,035 --> 00:05:46,896
+Mistake two.
+
+92
+00:05:46,896 --> 00:05:48,975
+Leaving out the top of a log.
+
+93
+00:05:48,975 --> 00:05:54,712
+Students differentiate natural log of x squared plus three, and write one over x
+
+94
+00:05:54,712 --> 00:05:56,075
+squared plus three.
+
+95
+00:05:57,555 --> 00:06:01,982
+The top should be the derivative of the inside, which is two x.
+
+96
+00:06:01,982 --> 00:06:05,495
+So the answer is two x, over x squared plus three.
+
+97
+00:06:06,915 --> 00:06:09,583
+To finish, an exam style question.
+
+98
+00:06:09,583 --> 00:06:16,018
+Find the stationary point of y equals x squared minus four x plus five, all cubed,
+
+99
+00:06:16,018 --> 00:06:17,745
+and decide its nature.
+
+100
+00:06:19,204 --> 00:06:21,575
+Pause the video and have a go first.
+
+101
+00:06:23,045 --> 00:06:24,253
+Welcome back.
+
+102
+00:06:24,253 --> 00:06:32,062
+d y by d x equals three times x squared minus four x plus five, squared, times two x
+
+103
+00:06:32,062 --> 00:06:33,084
+minus four.
+
+104
+00:06:34,435 --> 00:06:35,481
+Set it to zero.
+
+105
+00:06:35,481 --> 00:06:41,339
+The bracket squared can never be zero, because x squared minus four x plus five is x
+
+106
+00:06:41,339 --> 00:06:43,362
+minus two, squared, plus one.
+
+107
+00:06:43,362 --> 00:06:45,245
+That's always at least one.
+
+108
+00:06:46,704 --> 00:06:51,145
+So the only solution is two x minus four equals zero.
+
+109
+00:06:51,145 --> 00:06:52,235
+x equals two.
+
+110
+00:06:52,235 --> 00:06:55,084
+Then y is one cubed, which is one.
+
+111
+00:06:56,545 --> 00:06:57,704
+Check the signs.
+
+112
+00:06:57,704 --> 00:07:01,832
+At x equals one, the factor two x minus four is negative.
+
+113
+00:07:01,832 --> 00:07:04,221
+At x equals three, it's positive.
+
+114
+00:07:04,221 --> 00:07:07,625
+So the gradient goes from negative to positive.
+
+115
+00:07:09,084 --> 00:07:11,745
+That's a local minimum at the point two, one.
+
+116
+00:07:13,137 --> 00:07:14,420
+So, the chain rule.
+
+117
+00:07:14,420 --> 00:07:19,955
+Differentiate the outside, keep the inside, then multiply by the derivative of the
+
+118
+00:07:19,955 --> 00:07:20,427
+inside.
+
+119
+00:07:21,837 --> 00:07:24,334
+For a power, bring the power down.
+
+120
+00:07:24,334 --> 00:07:26,390
+For an exponential, e stays.
+
+121
+00:07:26,390 --> 00:07:28,740
+For a log, divide by the inside.
+
+122
+00:07:28,740 --> 00:07:33,807
+For trig, sin becomes cos, with the inside's derivative on the front.
+
+123
+00:07:35,257 --> 00:07:37,487
+Next in the playlist is the product rule.
+
+124
+00:07:38,987 --> 00:07:43,245
+And if you want more practice questions like these, the Show Your Working study
+
+125
+00:07:43,245 --> 00:07:45,293
+guide for your course is linked below.
+
+126
+00:07:45,293 --> 00:07:46,587
+See you in the next one.
