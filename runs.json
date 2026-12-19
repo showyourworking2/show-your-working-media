@@ -280,6 +280,10 @@
     {
       "at": "2026-12-19T09:45",
       "text": "Script run: reset stale narrating claims (>3 h, from 17 Dec) to scripted: CAL15, INT01, INT08, INT02, INT03. Buffer full (6 scripted), no new scripts needed."
+    },
+    {
+      "at": "2026-12-19T12:31",
+      "text": "Reel posted: Prove n² even means n even, the easy way"
     }
   ]
 }
