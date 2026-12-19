@@ -60,18 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-07T12:48:00+10:00",
-      "text": "Script run: 'Wages, salaries, overtime, commission and piecework' and 'Substituting into and rearranging formulas' scripted (sympy + fresh review); buffer 6/6"
-    },
-    {
-      "at": "2026-12-13T21:40:00+10:00",
-      "text": "Made 'Wages, salaries, overtime, commission and piecework' (+ Short): ready for today's upload"
-    },
-    {
-      "at": "2026-12-13T22:00:00+10:00",
-      "text": "Made 'Substituting into and rearranging formulas' (+ Short): ready for today's upload"
-    },
-    {
       "at": "2026-12-13T22:35:00+10:00",
       "text": "Scheduled 'Wages & Overtime: Don't Lose $124 Adding the Hours' for 14 Dec 5:30pm (+ Short 5:35pm)"
     },
@@ -288,6 +276,10 @@
     {
       "at": "2026-12-19T19:27",
       "text": "Reel posted: No real roots? Solve it anyway with i"
+    },
+    {
+      "at": "2026-12-20T05:46",
+      "text": "Script run: reset stale narrating claim on CAL15 (>3 h, from 19 Dec 22:49) to scripted. Buffer full (6 scripted), no new scripts needed."
     }
   ]
 }
