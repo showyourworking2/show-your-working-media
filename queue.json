@@ -831,8 +831,10 @@
      "status": "live",
      "yt_id": "z6wUWCuZLJk",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2026-12-19T19:26:57+10:00",
+     "ig_permalink": "https://www.instagram.com/reel/DhIADaCKt_H/",
+     "ig_media_id": "18177854107503588",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/260322a34b56d3aca926e820159fb37909f8b37c/short0.mp4",
      "ig_caption_file": "work/SCX01/short0.json"
     }
