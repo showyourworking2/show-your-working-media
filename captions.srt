@@ -1,0 +1,435 @@
+1
+00:00:00,750 --> 00:00:01,571
+Two shares.
+
+2
+00:00:01,571 --> 00:00:04,184
+Share A pays a two dollar dividend.
+
+3
+00:00:04,184 --> 00:00:06,498
+Share B pays only ninety cents.
+
+4
+00:00:06,498 --> 00:00:09,410
+Which one pays you more for your money?
+
+5
+00:00:10,970 --> 00:00:14,653
+It's tempting to pick A, because two dollars is bigger.
+
+6
+00:00:14,653 --> 00:00:18,336
+But A costs fifty dollars a share, and B costs fifteen.
+
+7
+00:00:18,336 --> 00:00:20,680
+Per dollar you invest, B pays more.
+
+8
+00:00:22,300 --> 00:00:25,613
+The number that settles it is the dividend yield.
+
+9
+00:00:25,613 --> 00:00:29,400
+Let's build it, then do the P E ratio and brokerage too.
+
+10
+00:00:30,820 --> 00:00:33,229
+A share is a small piece of a company.
+
+11
+00:00:33,229 --> 00:00:37,159
+If you own shares, the company may pay you part of its profit.
+
+12
+00:00:37,159 --> 00:00:38,870
+That payment is a dividend.
+
+13
+00:00:40,190 --> 00:00:43,331
+Dividends are quoted per share, usually in cents.
+
+14
+00:00:43,331 --> 00:00:48,010
+Your total dividend is the number of shares times the dividend per share.
+
+15
+00:00:49,520 --> 00:00:54,504
+The dividend yield is the yearly dividend per share, divided by the share price,
+
+16
+00:00:54,504 --> 00:00:55,625
+times one hundred.
+
+17
+00:00:55,625 --> 00:00:58,740
+It tells you the percentage return from dividends.
+
+18
+00:01:00,200 --> 00:01:04,934
+The price to earnings ratio, or P E ratio, is the share price divided by the
+
+19
+00:01:04,934 --> 00:01:06,118
+earnings per share.
+
+20
+00:01:06,118 --> 00:01:10,790
+Earnings per share is the company's profit divided by the number of shares.
+
+21
+00:01:12,210 --> 00:01:12,981
+Example one.
+
+22
+00:01:12,981 --> 00:01:18,317
+You own one thousand two hundred shares in a company that pays a dividend of thirty
+
+23
+00:01:18,317 --> 00:01:19,667
+four cents per share.
+
+24
+00:01:19,667 --> 00:01:22,174
+The share price is eight dollars fifty.
+
+25
+00:01:22,174 --> 00:01:25,260
+Find your total dividend and the dividend yield.
+
+26
+00:01:26,600 --> 00:01:31,051
+Total dividend is one thousand two hundred times thirty four cents.
+
+27
+00:01:31,051 --> 00:01:33,244
+Write the cents as dollars first.
+
+28
+00:01:33,244 --> 00:01:38,559
+One thousand two hundred times nought point three four is four hundred and eight
+
+29
+00:01:38,559 --> 00:01:39,090
+dollars.
+
+30
+00:01:40,550 --> 00:01:45,732
+Dividend yield is nought point three four divided by eight point five, times one
+
+31
+00:01:45,732 --> 00:01:46,250
+hundred.
+
+32
+00:01:47,690 --> 00:01:48,835
+That's four percent.
+
+33
+00:01:48,835 --> 00:01:53,360
+Every dollar you've got in this share earns you four cents a year in dividends.
+
+34
+00:01:54,780 --> 00:01:55,607
+Example two.
+
+35
+00:01:55,607 --> 00:02:01,395
+A company makes a profit of forty two million dollars, and has fifty million shares.
+
+36
+00:02:01,395 --> 00:02:04,151
+Its share price is twelve dollars sixty.
+
+37
+00:02:04,151 --> 00:02:05,460
+Find the P E ratio.
+
+38
+00:02:06,890 --> 00:02:08,678
+First the earnings per share.
+
+39
+00:02:08,678 --> 00:02:13,240
+Forty two million divided by fifty million is eighty four cents per share.
+
+40
+00:02:14,730 --> 00:02:16,115
+Now the P E ratio.
+
+41
+00:02:16,115 --> 00:02:21,270
+Twelve dollars sixty divided by nought point eight four is fifteen.
+
+42
+00:02:22,900 --> 00:02:27,844
+A P E of fifteen means buyers are paying fifteen dollars for every one dollar the
+
+43
+00:02:27,844 --> 00:02:29,309
+company earns per share.
+
+44
+00:02:29,309 --> 00:02:32,910
+A lower P E means you pay less for each dollar of earnings.
+
+45
+00:02:34,267 --> 00:02:36,261
+Example three, with brokerage.
+
+46
+00:02:36,261 --> 00:02:41,578
+Brokerage is the fee you pay a broker to buy or sell shares, and you pay it both
+
+47
+00:02:41,578 --> 00:02:41,977
+times.
+
+48
+00:02:43,457 --> 00:02:48,463
+You buy five hundred shares at six dollars forty, with one percent brokerage.
+
+49
+00:02:48,463 --> 00:02:53,860
+Five hundred times six forty is three thousand two hundred dollars, and one percent
+
+50
+00:02:53,860 --> 00:02:56,461
+of that is thirty two dollars brokerage.
+
+51
+00:02:56,461 --> 00:03:00,167
+Total, three thousand two hundred and thirty two dollars.
+
+52
+00:03:01,617 --> 00:03:04,238
+Later you sell them at seven dollars ten.
+
+53
+00:03:04,238 --> 00:03:09,224
+Five hundred times seven ten is three thousand five hundred and fifty dollars.
+
+54
+00:03:09,224 --> 00:03:13,124
+One percent brokerage is thirty five fifty, so take that off.
+
+55
+00:03:13,124 --> 00:03:17,407
+You receive three thousand five hundred and fourteen dollars fifty.
+
+56
+00:03:18,667 --> 00:03:24,048
+Profit is three thousand five hundred and fourteen fifty, minus three thousand two
+
+57
+00:03:24,048 --> 00:03:25,557
+hundred and thirty two.
+
+58
+00:03:25,557 --> 00:03:28,707
+That's two hundred and eighty two dollars fifty.
+
+59
+00:03:30,127 --> 00:03:32,506
+Now back to the opening question.
+
+60
+00:03:32,506 --> 00:03:36,038
+Share A pays two dollars and costs fifty dollars.
+
+61
+00:03:36,038 --> 00:03:39,787
+Share B pays ninety cents and costs fifteen dollars.
+
+62
+00:03:41,127 --> 00:03:45,511
+Share A's yield is two divided by fifty, times one hundred.
+
+63
+00:03:45,511 --> 00:03:46,997
+That's four percent.
+
+64
+00:03:48,417 --> 00:03:53,882
+Share B's yield is nought point nine divided by fifteen, times one hundred.
+
+65
+00:03:53,882 --> 00:03:55,267
+That's six percent.
+
+66
+00:03:56,727 --> 00:03:58,647
+So B pays more for your money.
+
+67
+00:03:58,647 --> 00:04:01,719
+Six cents a year for every dollar, against four.
+
+68
+00:04:01,719 --> 00:04:04,407
+The bigger dividend isn't the better deal.
+
+69
+00:04:05,827 --> 00:04:07,897
+Now, the mistakes that cost marks.
+
+70
+00:04:09,327 --> 00:04:10,262
+Mistake one.
+
+71
+00:04:10,262 --> 00:04:12,209
+Mixing cents and dollars.
+
+72
+00:04:12,209 --> 00:04:17,037
+Thirty four divided by eight fifty gives four hundred percent.
+
+73
+00:04:17,037 --> 00:04:18,517
+No share pays that.
+
+74
+00:04:19,967 --> 00:04:21,278
+Put both in dollars.
+
+75
+00:04:21,278 --> 00:04:25,737
+Nought point three four divided by eight point five is four percent.
+
+76
+00:04:27,157 --> 00:04:27,989
+Mistake two.
+
+77
+00:04:27,989 --> 00:04:29,444
+Forgetting brokerage.
+
+78
+00:04:29,444 --> 00:04:34,780
+Seven ten minus six forty is seventy cents a share, and seventy cents on five
+
+79
+00:04:34,780 --> 00:04:38,245
+hundred shares is three hundred and fifty dollars.
+
+80
+00:04:38,245 --> 00:04:40,047
+But that ignores the fees.
+
+81
+00:04:41,497 --> 00:04:44,724
+Take brokerage off on the way in and on the way out.
+
+82
+00:04:44,724 --> 00:04:48,447
+The real profit is two hundred and eighty two dollars fifty.
+
+83
+00:04:49,867 --> 00:04:52,225
+To finish, an exam style question.
+
+84
+00:04:52,225 --> 00:04:57,773
+A company earns a profit of eighteen million dollars and has twenty four million
+
+85
+00:04:57,773 --> 00:04:58,258
+shares.
+
+86
+00:04:58,258 --> 00:05:03,806
+Its shares trade at nine dollars, and it pays a dividend of forty five cents per
+
+87
+00:05:03,806 --> 00:05:04,222
+share.
+
+88
+00:05:04,222 --> 00:05:06,164
+Jo owns two thousand shares.
+
+89
+00:05:06,164 --> 00:05:11,781
+Find the earnings per share, the P E ratio, Jo's total dividend, and the dividend
+
+90
+00:05:11,781 --> 00:05:12,197
+yield.
+
+91
+00:05:13,677 --> 00:05:16,137
+Pause the video and have a go first.
+
+92
+00:05:17,617 --> 00:05:18,495
+Welcome back.
+
+93
+00:05:18,495 --> 00:05:23,833
+Earnings per share is eighteen million divided by twenty four million, which is
+
+94
+00:05:23,833 --> 00:05:25,117
+seventy five cents.
+
+95
+00:05:26,557 --> 00:05:31,577
+The P E ratio is nine divided by nought point seven five, which is twelve.
+
+96
+00:05:33,117 --> 00:05:38,298
+Jo's total dividend is two thousand times nought point four five, which is nine
+
+97
+00:05:38,298 --> 00:05:39,347
+hundred dollars.
+
+98
+00:05:40,827 --> 00:05:46,485
+And the dividend yield is nought point four five divided by nine, times one hundred,
+
+99
+00:05:46,485 --> 00:05:47,967
+which is five percent.
+
+100
+00:05:49,350 --> 00:05:50,189
+So, shares.
+
+101
+00:05:50,189 --> 00:05:54,000
+Total dividend is shares times dividend per share.
+
+102
+00:05:55,490 --> 00:05:59,368
+Dividend yield is dividend over price, times one hundred.
+
+103
+00:05:59,368 --> 00:06:01,750
+It's how you compare shares fairly.
+
+104
+00:06:03,220 --> 00:06:06,005
+The P E ratio is price over earnings per share.
+
+105
+00:06:06,005 --> 00:06:09,500
+And brokerage is paid when you buy and again when you sell.
+
+106
+00:06:10,980 --> 00:06:14,920
+Next in the playlist is simple interest and straight line depreciation.
+
+107
+00:06:16,350 --> 00:06:20,972
+And if you want more practice questions like these, the Show Your Working study
+
+108
+00:06:20,972 --> 00:06:23,196
+guide for your course is linked below.
+
+109
+00:06:23,196 --> 00:06:24,600
+See you in the next one.
