@@ -5179,11 +5179,12 @@
     }
    ],
    "order": 117,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
   },
   {
    "id": "FIN18",
@@ -5208,11 +5209,12 @@
     }
    ],
    "order": 118,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
   },
   {
    "id": "MEA02",
@@ -5286,11 +5288,12 @@
     }
    ],
    "order": 119,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
   },
   {
    "id": "MEA03",
@@ -5350,11 +5353,12 @@
     }
    ],
    "order": 120,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
   },
   {
    "id": "MEA04",
