@@ -39,7 +39,7 @@ SCENES.append(dict(padtop=100, beats=[
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">left: f(a) … skip f(b)</span></div>', "the last x value is not used", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">right: skip f(a) … f(b)</span></div>', "the first x value is not used", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + hl('increasing: left under, right over') + '</span></div>', "the left sum is an underestimate", ""),
-  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">decreasing: it flips</span></div>', "it flips", ""),]))
+  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">decreasing: it flips</span></div>', "If the curve is decreasing", ""),]))
 
 SCENES.append(dict(padtop=60, beats=[
     "Example one. Use four rectangles to find the left and right sums for y equals x squared plus one, from zero to two.",
@@ -99,7 +99,7 @@ SCENES.append(dict(padtop=120, beats=[
   (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">area ≈ ½ × 7.5 = 3.75</span></div></div>', "the width times the sum", ""),
   (3, "up",  '<div class="mono gap">Mistake 2 · left is always under</div>', None, ""),
   (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('left = underestimate, always') + '</span></div></div>', "always the underestimate", ""),
-  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">decreasing: left = overestimate</span></div></div>', "it flips", ""),]))
+  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">decreasing: left = overestimate</span></div></div>', "If the curve is decreasing", ""),]))
 
 SCENES.append(dict(padtop=0, beats=[
     "To finish, an exam style question. For y equals x cubed, from one to three, use four rectangles. Find the left sum, the right sum, and the average of the two.",
