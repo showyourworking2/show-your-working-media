@@ -27,7 +27,7 @@ SCENES.append(dict(padtop=100, beats=[
   (0, "up",  '<div class="mono">Trapezium rule</div>', None, ""),
   (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">curve → straight lines</span></div>', "straight lines", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">strip = ½h (y₁ + y₂)</span></div>', "half the strip width", ""),
-  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + hl('middle heights count twice') + '</span></div>', "counts twice", ""),]))
+  (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + hl('middles count twice') + '</span></div>', "counts twice", ""),]))
 
 SCENES.append(dict(padtop=100, beats=[
     "Here is the method for the trapezium rule.",

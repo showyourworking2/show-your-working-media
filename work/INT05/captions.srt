@@ -1,0 +1,419 @@
+1
+00:00:00,750 --> 00:00:01,595
+Quick one.
+
+2
+00:00:01,595 --> 00:00:08,438
+Find the area between y equals x squared minus four and the x axis, from x equals
+
+3
+00:00:08,438 --> 00:00:10,550
+nought to x equals three.
+
+4
+00:00:12,050 --> 00:00:17,444
+Lots of students integrate and get negative three, then write that the area is
+
+5
+00:00:17,444 --> 00:00:17,859
+three.
+
+6
+00:00:17,859 --> 00:00:18,896
+It looks right.
+
+7
+00:00:18,896 --> 00:00:22,147
+But the curve crosses the axis at x equals two.
+
+8
+00:00:22,147 --> 00:00:25,950
+Part of it is below, and part is above, so they cancel.
+
+9
+00:00:27,440 --> 00:00:32,123
+The fix is splitting at the intercept, and then we'll handle signed area and areas
+
+10
+00:00:32,123 --> 00:00:32,980
+under the axis.
+
+11
+00:00:34,400 --> 00:00:36,810
+A definite integral gives signed area.
+
+12
+00:00:38,290 --> 00:00:42,264
+Where the curve is above the x axis, the integral is positive.
+
+13
+00:00:42,264 --> 00:00:45,020
+Where it's below, the integral is negative.
+
+14
+00:00:46,450 --> 00:00:51,015
+So if the curve crosses the axis, the positive and negative parts can cancel.
+
+15
+00:00:51,015 --> 00:00:54,690
+That's why the integral and the area can be different numbers.
+
+16
+00:00:56,110 --> 00:01:00,130
+Here is the method for the area between a curve and the x axis.
+
+17
+00:01:01,430 --> 00:01:02,068
+Step one.
+
+18
+00:01:02,068 --> 00:01:06,608
+Find where the curve crosses the axis, by solving y equals zero.
+
+19
+00:01:06,608 --> 00:01:09,800
+Keep only the crossings inside your interval.
+
+20
+00:01:11,250 --> 00:01:11,898
+Step two.
+
+21
+00:01:11,898 --> 00:01:14,420
+Integrate on each piece separately.
+
+22
+00:01:15,830 --> 00:01:16,667
+Step three.
+
+23
+00:01:16,667 --> 00:01:21,614
+Take the absolute value of each piece, so every area is positive.
+
+24
+00:01:21,614 --> 00:01:22,680
+Then add them.
+
+25
+00:01:24,100 --> 00:01:25,198
+Example one.
+
+26
+00:01:25,198 --> 00:01:31,600
+Find the area between y equals x squared minus three x and the x axis.
+
+27
+00:01:33,010 --> 00:01:34,857
+Solve y equals zero.
+
+28
+00:01:34,857 --> 00:01:37,997
+x times x minus three equals zero.
+
+29
+00:01:37,997 --> 00:01:40,214
+So x is nought or three.
+
+30
+00:01:40,214 --> 00:01:42,800
+The curve sits between them.
+
+31
+00:01:44,250 --> 00:01:46,560
+Integrate from nought to three.
+
+32
+00:01:46,560 --> 00:01:52,000
+The antiderivative is x cubed over three, minus three x squared over two.
+
+33
+00:01:53,520 --> 00:01:58,811
+At three, that's nine minus thirteen and a half, which is negative four and a half.
+
+34
+00:01:58,811 --> 00:02:00,150
+At nought, it's zero.
+
+35
+00:02:01,610 --> 00:02:05,768
+The curve is below the axis, so the integral is negative.
+
+36
+00:02:05,768 --> 00:02:08,029
+The area is the absolute value.
+
+37
+00:02:08,029 --> 00:02:10,290
+So the area is four and a half.
+
+38
+00:02:11,710 --> 00:02:12,656
+Example two.
+
+39
+00:02:12,656 --> 00:02:19,196
+For y equals x cubed minus x, from x equals negative one to one, find the integral,
+
+40
+00:02:19,196 --> 00:02:20,220
+and the area.
+
+41
+00:02:21,630 --> 00:02:22,539
+Factorise.
+
+42
+00:02:22,539 --> 00:02:25,900
+x times x minus one times x plus one.
+
+43
+00:02:25,900 --> 00:02:30,170
+The crossings are negative one, nought and one.
+
+44
+00:02:31,630 --> 00:02:37,160
+The antiderivative is x to the fourth over four, minus x squared over two.
+
+45
+00:02:38,580 --> 00:02:43,248
+From negative one to nought, it's nought minus negative a quarter, which is a
+
+46
+00:02:43,248 --> 00:02:43,733
+quarter.
+
+47
+00:02:43,733 --> 00:02:46,400
+From nought to one, it's negative a quarter.
+
+48
+00:02:47,890 --> 00:02:51,816
+The integral is a quarter plus negative a quarter, which is zero.
+
+49
+00:02:51,816 --> 00:02:55,320
+But the area is a quarter plus a quarter, which is a half.
+
+50
+00:02:56,740 --> 00:02:57,869
+Example three.
+
+51
+00:02:57,869 --> 00:03:04,000
+Find the area between y equals sine x and the x axis, from nought to two pi.
+
+52
+00:03:05,450 --> 00:03:07,506
+The curve crosses the axis at pi.
+
+53
+00:03:07,506 --> 00:03:10,310
+Above on the first part, below on the second.
+
+54
+00:03:11,780 --> 00:03:15,364
+From nought to pi, the integral of sine x is two.
+
+55
+00:03:15,364 --> 00:03:18,070
+From pi to two pi, it's negative two.
+
+56
+00:03:19,550 --> 00:03:21,657
+The total integral is zero.
+
+57
+00:03:21,657 --> 00:03:25,090
+But the area is two plus two, which is four.
+
+58
+00:03:26,474 --> 00:03:28,803
+Now back to the opening question.
+
+59
+00:03:28,803 --> 00:03:34,591
+Find the area between y equals x squared minus four and the x axis, from nought to
+
+60
+00:03:34,591 --> 00:03:35,014
+three.
+
+61
+00:03:36,444 --> 00:03:38,215
+Solve y equals zero.
+
+62
+00:03:38,215 --> 00:03:40,429
+x is two or negative two.
+
+63
+00:03:40,429 --> 00:03:44,414
+Only two is in the interval, so split at two.
+
+64
+00:03:45,934 --> 00:03:51,766
+From nought to two, the antiderivative x cubed over three minus four x gives
+
+65
+00:03:51,766 --> 00:03:53,607
+negative sixteen thirds.
+
+66
+00:03:53,607 --> 00:03:57,674
+That's below the axis, so the area is sixteen thirds.
+
+67
+00:03:59,094 --> 00:04:02,924
+From two to three, it gives seven thirds, above the axis.
+
+68
+00:04:04,294 --> 00:04:05,349
+Add the areas.
+
+69
+00:04:05,349 --> 00:04:09,568
+Sixteen thirds plus seven thirds is twenty three thirds.
+
+70
+00:04:09,568 --> 00:04:11,150
+The area isn't three.
+
+71
+00:04:11,150 --> 00:04:13,034
+It's twenty three thirds.
+
+72
+00:04:14,454 --> 00:04:16,554
+Now, the mistakes that cost marks.
+
+73
+00:04:17,974 --> 00:04:18,889
+Mistake one.
+
+74
+00:04:18,889 --> 00:04:20,720
+Writing a negative area.
+
+75
+00:04:20,720 --> 00:04:23,009
+An area can never be negative.
+
+76
+00:04:23,009 --> 00:04:26,594
+If you get a negative, take the absolute value.
+
+77
+00:04:28,054 --> 00:04:28,931
+Mistake two.
+
+78
+00:04:28,931 --> 00:04:32,365
+Splitting at an intercept outside the interval.
+
+79
+00:04:32,365 --> 00:04:38,136
+For x squared minus four on nought to three, x equals negative two isn't in the
+
+80
+00:04:38,136 --> 00:04:38,794
+interval.
+
+81
+00:04:40,244 --> 00:04:43,254
+Only split where the curve crosses inside your limits.
+
+82
+00:04:44,674 --> 00:04:47,054
+To finish, an exam style question.
+
+83
+00:04:47,054 --> 00:04:52,514
+For y equals x cubed minus four x, from nought to three, find the value of the
+
+84
+00:04:52,514 --> 00:04:56,854
+integral, and the total area between the curve and the x axis.
+
+85
+00:04:58,284 --> 00:05:00,514
+Pause the video and have a go first.
+
+86
+00:05:01,934 --> 00:05:02,987
+Welcome back.
+
+87
+00:05:02,987 --> 00:05:03,797
+Factorise.
+
+88
+00:05:03,797 --> 00:05:06,794
+x times x minus two times x plus two.
+
+89
+00:05:06,794 --> 00:05:10,844
+In the interval, the crossings are nought and two.
+
+90
+00:05:12,304 --> 00:05:17,214
+The antiderivative is x to the fourth over four, minus two x squared.
+
+91
+00:05:18,674 --> 00:05:22,860
+From nought to two, it's four minus eight, which is negative four.
+
+92
+00:05:22,860 --> 00:05:28,061
+From two to three, it's twenty point two five minus eighteen, minus negative four,
+
+93
+00:05:28,061 --> 00:05:29,774
+which is six and a quarter.
+
+94
+00:05:31,244 --> 00:05:37,083
+The integral is negative four plus six and a quarter, which is two and a quarter.
+
+95
+00:05:37,083 --> 00:05:41,984
+The area is four plus six and a quarter, which is ten and a quarter.
+
+96
+00:05:43,444 --> 00:05:48,384
+So the integral is nine over four, and the area is forty one over four.
+
+97
+00:05:49,804 --> 00:05:51,584
+So, area under a curve.
+
+98
+00:05:51,584 --> 00:05:54,524
+A definite integral gives signed area.
+
+99
+00:05:55,994 --> 00:06:01,521
+To find the area, solve y equals zero inside the interval, integrate each piece,
+
+100
+00:06:01,521 --> 00:06:03,594
+take absolute values, and add.
+
+101
+00:06:05,044 --> 00:06:09,964
+Never write a negative area, and only split at crossings inside your limits.
+
+102
+00:06:11,414 --> 00:06:14,575
+Next in the playlist is the area between two curves.
+
+103
+00:06:16,024 --> 00:06:20,338
+And if you want more practice questions like these, the Show Your Working study
+
+104
+00:06:20,338 --> 00:06:22,413
+guide for your course is linked below.
+
+105
+00:06:22,413 --> 00:06:23,724
+See you in the next one.

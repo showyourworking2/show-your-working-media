@@ -59,7 +59,6 @@
     }
   ],
   "log": [
-    "Published 'Complex Numbers: How to Divide and Solve (4 Examples)' (+ Short) now",
     "Scripted 4 (sympy + fresh review passed): Surds, Quadratic equations, Graphing parabolas, Binomial theorem",
     "Scripted 2 (sympy + fresh review passed): Cubic and quartic graphs, Solving cubic and quartic equations",
     {
@@ -283,6 +282,10 @@
     {
       "at": "2026-12-21T01:07",
       "text": "Interactive run: INT02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:33",
+      "text": "Interactive run: INT05 and its Short published (public)"
     }
   ]
 }

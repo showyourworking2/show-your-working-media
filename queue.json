@@ -9651,11 +9651,25 @@
     }
    ],
    "order": 180,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "8P7HRPXZ_fk",
+   "publish_at": "2026-12-21T03:33:15+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Area of y = x² − 4 on [0,3]: it isn't 3 #shorts",
+     "status": "live",
+     "yt_id": "SXu-F602DaI",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/45871a57c583bf4ac2f9a270f9425d5d5cd877f1/short0.mp4",
+     "ig_caption_file": "work/INT05/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Area Under a Curve: Signed Area and the x-Axis",
+   "upload_sha": "45871a57c583bf4ac2f9a270f9425d5d5cd877f1"
   },
   {
    "id": "CAL03",

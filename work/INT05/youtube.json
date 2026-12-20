@@ -1,0 +1,46 @@
+{
+ "title": "Area Under a Curve: Signed Area and the x-Axis",
+ "description": "How to find the area between a curve and the x-axis, including curves that cross the axis. Signed area, splitting at the x-intercepts, absolute values, and why the integral and the area can differ. Worked examples with x^2 - 3x, x^3 - x and sin x, an exam-style x^3 - 4x question, plus the exam trap with y = x^2 - 4 from 0 to 3.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The curve that crosses the axis\n0:34 Integral equals signed area\n0:55 The three step method\n1:23 Example 1: entirely below the axis\n2:11 Example 2: the parts cancel\n2:56 Example 3: sin x\n3:26 Back to the hook: x^2 - 4\n4:14 Common mistakes that cost marks\n4:44 Exam-style integral and area\n5:49 Summary\n\nWhat's covered\n• Signed area and the definite integral\n• Finding where a curve crosses the x-axis\n• Splitting the interval at intercepts\n• Using absolute values for area\n• Integral versus area\n• Intercepts outside the interval\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know definite integrals and factorising.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "area under a curve",
+  "signed area",
+  "area between curve and x axis",
+  "integral vs area",
+  "area below the x axis",
+  "split at intercepts",
+  "integration maths methods",
+  "definite integral area",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the area between y = x^2 - 4 and the x-axis from x = 0 to x = 3.",
+  "1:24 Find the area between y = x^2 - 3x and the x-axis.",
+  "2:11 For y = x^3 - x on [-1, 1], find the integral and the area.",
+  "2:56 Find the area between y = sin x and the x-axis from 0 to 2 pi.",
+  "4:44 For y = x^3 - 4x on [0, 3], find the value of the integral and the total area."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
