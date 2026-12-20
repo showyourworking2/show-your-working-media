@@ -4419,11 +4419,12 @@
     }
    ],
    "order": 108,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:21:46Z"
   },
   {
    "id": "PRB09",
@@ -4504,11 +4505,12 @@
     }
    ],
    "order": 109,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:21:46Z"
   },
   {
    "id": "PRB10",
