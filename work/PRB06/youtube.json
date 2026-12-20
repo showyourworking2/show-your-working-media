@@ -1,0 +1,46 @@
+{
+ "title": "Expected Value of a Discrete Random Variable (E(X))",
+ "description": "How to find the expected value of a discrete random variable: checking a probability distribution adds to one, finding k, multiplying each value by its probability, and using relative frequencies from a table. Worked examples with a distribution table, finding k, a survey of cars, an exam-style game with an unknown probability, plus the exam trap of averaging values without weights.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The expected value trap\n0:34 What a distribution is\n1:00 The three step method\n1:22 Example 1: find k\n1:59 Example 2: expected value\n2:35 Example 3: from frequencies\n3:17 Back to the hook: E(X) = 0.7\n3:48 Common mistakes that cost marks\n4:16 Exam-style game\n5:13 Summary\n\nWhat's covered\n• Probability distributions and the sum to one\n• Finding an unknown probability k\n• Expected value E(X) as a weighted average\n• Using relative frequencies as probabilities\n• Expected gain in a game\n• Why a plain average is wrong\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know basic probability and fractions.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "expected value",
+  "discrete random variable",
+  "probability distribution",
+  "E(X)",
+  "expected value of a game",
+  "find k probability distribution",
+  "relative frequency expected value",
+  "probability maths methods",
+  "maths methods statistics",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find E(X) for x = 0, 1, 2 with P = 0.5, 0.3, 0.2.",
+  "1:22 P(X = x) = k(x + 1) for x = 0 to 3. Find k and P(X at least 2).",
+  "1:59 Find E(X) for x = 1, 2, 3, 4 with P = 0.1, 0.3, 0.4, 0.2.",
+  "2:35 Find the expected number of cars from a frequency table of 50 households.",
+  "4:17 Gains -2, 1, 5 with P = 0.5, 0.3, k. Find k and the expected gain."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -1,0 +1,423 @@
+1
+00:00:00,750 --> 00:00:01,461
+Quick one.
+
+2
+00:00:01,461 --> 00:00:07,367
+A random variable X takes the values nought, one and two, with probabilities nought
+
+3
+00:00:07,367 --> 00:00:11,067
+point five, nought point three and nought point two.
+
+4
+00:00:11,067 --> 00:00:13,130
+Find the expected value of X.
+
+5
+00:00:14,590 --> 00:00:17,945
+Lots of students add the values and divide by three.
+
+6
+00:00:17,945 --> 00:00:18,784
+They get one.
+
+7
+00:00:18,784 --> 00:00:19,752
+It looks right.
+
+8
+00:00:19,752 --> 00:00:24,850
+But the values aren't equally likely, so the average ignores the probabilities.
+
+9
+00:00:26,270 --> 00:00:31,336
+The fix is to weight each value by its probability, and then we'll handle valid
+
+10
+00:00:31,336 --> 00:00:33,580
+distributions and frequency tables.
+
+11
+00:00:35,000 --> 00:00:39,785
+A discrete random variable takes separate values, each with a probability.
+
+12
+00:00:39,785 --> 00:00:42,760
+Together they make a probability distribution.
+
+13
+00:00:44,250 --> 00:00:49,615
+Every probability is between nought and one, and all the probabilities add up to
+
+14
+00:00:49,615 --> 00:00:50,420
+exactly one.
+
+15
+00:00:51,890 --> 00:00:54,952
+The expected value is the long run average.
+
+16
+00:00:54,952 --> 00:00:58,940
+Multiply each value by its probability, and add them up.
+
+17
+00:01:00,360 --> 00:01:02,480
+Here is the method for expected value.
+
+18
+00:01:03,940 --> 00:01:04,586
+Step one.
+
+19
+00:01:04,586 --> 00:01:07,100
+Check the probabilities add to one.
+
+20
+00:01:07,100 --> 00:01:09,900
+If one is unknown, use that to find it.
+
+21
+00:01:11,390 --> 00:01:12,138
+Step two.
+
+22
+00:01:12,138 --> 00:01:15,380
+Multiply each value by its probability.
+
+23
+00:01:16,720 --> 00:01:17,732
+Step three.
+
+24
+00:01:17,732 --> 00:01:19,297
+Add the products.
+
+25
+00:01:19,297 --> 00:01:21,230
+That total is E of X.
+
+26
+00:01:22,650 --> 00:01:23,648
+Example one.
+
+27
+00:01:23,648 --> 00:01:30,221
+P of X equals x is k times x plus one, for x equals nought, one, two and three.
+
+28
+00:01:30,221 --> 00:01:34,880
+Find k, and then the probability that X is at least two.
+
+29
+00:01:36,390 --> 00:01:40,869
+The probabilities are k, two k, three k and four k.
+
+30
+00:01:40,869 --> 00:01:42,450
+They add to ten k.
+
+31
+00:01:43,840 --> 00:01:47,420
+So ten k equals one, and k is nought point one.
+
+32
+00:01:48,900 --> 00:01:51,041
+At least two means two or three.
+
+33
+00:01:51,041 --> 00:01:54,320
+That's nought point three plus nought point four.
+
+34
+00:01:55,760 --> 00:01:58,180
+The probability is nought point seven.
+
+35
+00:01:59,600 --> 00:02:00,524
+Example two.
+
+36
+00:02:00,524 --> 00:02:06,762
+X takes the values one, two, three and four, with probabilities nought point one,
+
+37
+00:02:06,762 --> 00:02:11,306
+nought point three, nought point four and nought point two.
+
+38
+00:02:11,306 --> 00:02:12,230
+Find E of X.
+
+39
+00:02:13,710 --> 00:02:15,208
+First check the sum.
+
+40
+00:02:15,208 --> 00:02:21,273
+Nought point one plus nought point three plus nought point four plus nought point
+
+41
+00:02:21,273 --> 00:02:22,096
+two is one.
+
+42
+00:02:22,096 --> 00:02:22,920
+It's valid.
+
+43
+00:02:24,400 --> 00:02:29,837
+The products are nought point one, nought point six, one point two and nought point
+
+44
+00:02:29,837 --> 00:02:30,230
+eight.
+
+45
+00:02:31,680 --> 00:02:32,415
+Add them.
+
+46
+00:02:32,415 --> 00:02:34,540
+E of X is two point seven.
+
+47
+00:02:35,960 --> 00:02:37,056
+Example three.
+
+48
+00:02:37,056 --> 00:02:40,579
+A survey of fifty households counts the cars.
+
+49
+00:02:40,579 --> 00:02:43,006
+Nought cars, twelve households.
+
+50
+00:02:43,006 --> 00:02:44,259
+One car, twenty.
+
+51
+00:02:44,259 --> 00:02:45,590
+Two cars, twelve.
+
+52
+00:02:45,590 --> 00:02:46,843
+Three cars, six.
+
+53
+00:02:46,843 --> 00:02:52,010
+Treat these as probabilities and find the expected number of cars.
+
+54
+00:02:53,350 --> 00:02:55,102
+Use relative frequencies.
+
+55
+00:02:55,102 --> 00:02:56,993
+Divide each count by fifty.
+
+56
+00:02:56,993 --> 00:03:02,459
+That gives nought point two four, nought point four, nought point two four and
+
+57
+00:03:02,459 --> 00:03:03,930
+nought point one two.
+
+58
+00:03:05,430 --> 00:03:10,769
+The products are zero, nought point four, nought point four eight and nought point
+
+59
+00:03:10,769 --> 00:03:11,420
+three six.
+
+60
+00:03:12,890 --> 00:03:13,497
+Add them.
+
+61
+00:03:13,497 --> 00:03:16,870
+The expected number of cars is one point two four.
+
+62
+00:03:18,239 --> 00:03:20,471
+Now back to the opening question.
+
+63
+00:03:20,471 --> 00:03:25,949
+X is nought, one or two, with probabilities nought point five, nought point three
+
+64
+00:03:25,949 --> 00:03:27,369
+and nought point two.
+
+65
+00:03:28,879 --> 00:03:31,728
+Multiply each value by its probability.
+
+66
+00:03:31,728 --> 00:03:34,577
+Nought times nought point five is zero.
+
+67
+00:03:34,577 --> 00:03:38,303
+One times nought point three is nought point three.
+
+68
+00:03:38,303 --> 00:03:41,809
+Two times nought point two is nought point four.
+
+69
+00:03:43,239 --> 00:03:43,889
+Add them.
+
+70
+00:03:43,889 --> 00:03:46,850
+The expected value is nought point seven.
+
+71
+00:03:46,850 --> 00:03:47,789
+It isn't one.
+
+72
+00:03:49,209 --> 00:03:51,389
+Now, the mistakes that cost marks.
+
+73
+00:03:52,819 --> 00:03:53,618
+Mistake one.
+
+74
+00:03:53,618 --> 00:03:56,745
+Averaging the values without the probabilities.
+
+75
+00:03:56,745 --> 00:03:58,409
+Always weight each value.
+
+76
+00:03:59,829 --> 00:04:00,642
+Mistake two.
+
+77
+00:04:00,642 --> 00:04:03,960
+Forgetting to check the probabilities add to one.
+
+78
+00:04:03,960 --> 00:04:09,649
+Nought point two, nought point three and nought point four add to nought point nine,
+
+79
+00:04:09,649 --> 00:04:12,019
+so that isn't a valid distribution.
+
+80
+00:04:13,469 --> 00:04:15,629
+Add them up before you do anything else.
+
+81
+00:04:17,049 --> 00:04:19,341
+To finish, an exam style question.
+
+82
+00:04:19,341 --> 00:04:24,936
+In a game, you win minus two dollars with probability nought point five, one dollar
+
+83
+00:04:24,936 --> 00:04:29,857
+with probability nought point three, and five dollars with probability k.
+
+84
+00:04:29,857 --> 00:04:31,879
+Find k, and the expected gain.
+
+85
+00:04:33,329 --> 00:04:35,489
+Pause the video and have a go first.
+
+86
+00:04:36,949 --> 00:04:37,949
+Welcome back.
+
+87
+00:04:37,949 --> 00:04:44,183
+The probabilities add to one, so nought point five plus nought point three plus k
+
+88
+00:04:44,183 --> 00:04:45,029
+equals one.
+
+89
+00:04:46,469 --> 00:04:48,809
+That gives k equals nought point two.
+
+90
+00:04:50,309 --> 00:04:51,349
+Now multiply.
+
+91
+00:04:51,349 --> 00:04:55,109
+Minus two times nought point five is minus one.
+
+92
+00:04:56,569 --> 00:05:02,314
+One times nought point three is nought point three, and five times nought point two
+
+93
+00:05:02,314 --> 00:05:02,799
+is one.
+
+94
+00:05:04,259 --> 00:05:04,926
+Add them.
+
+95
+00:05:04,926 --> 00:05:09,740
+Minus one plus nought point three plus one is nought point three.
+
+96
+00:05:09,740 --> 00:05:12,259
+The expected gain is thirty cents.
+
+97
+00:05:13,679 --> 00:05:15,576
+So, discrete random variables.
+
+98
+00:05:15,576 --> 00:05:19,559
+A distribution lists values with probabilities that add to one.
+
+99
+00:05:21,119 --> 00:05:25,418
+The expected value is each value times its probability, added up.
+
+100
+00:05:25,418 --> 00:05:28,129
+It's a weighted average, not a plain one.
+
+101
+00:05:29,599 --> 00:05:34,700
+Check the probabilities add to one first, and with a table of counts, divide by the
+
+102
+00:05:34,700 --> 00:05:35,069
+total.
+
+103
+00:05:36,489 --> 00:05:39,929
+Next in the playlist is variance and standard deviation.
+
+104
+00:05:41,379 --> 00:05:45,699
+And if you want more practice questions like these, the Show Your Working study
+
+105
+00:05:45,699 --> 00:05:47,777
+guide for your course is linked below.
+
+106
+00:05:47,777 --> 00:05:49,089
+See you in the next one.

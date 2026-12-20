@@ -4268,12 +4268,26 @@
     }
    ],
    "order": 106,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "p8Zumop7HHc",
+   "publish_at": "2026-12-21T04:39:46+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Expected value of X: it isn't 1 #shorts",
+     "status": "live",
+     "yt_id": "R-zZSDODxVk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/91ea80b54056922ca5ea6ec343d0b806345f5bbc/short0.mp4",
+     "ig_caption_file": "work/PRB06/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T18:09:33Z"
+   "claimed_at": "2026-12-20T18:09:33Z",
+   "yt_title": "Expected Value of a Discrete Random Variable (E(X))",
+   "upload_sha": "91ea80b54056922ca5ea6ec343d0b806345f5bbc"
   },
   {
    "id": "PRB07",

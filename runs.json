@@ -59,10 +59,6 @@
     }
   ],
   "log": [
-    {
-      "at": "2026-12-14T12:25+10:00",
-      "text": "Reel posted: Find k without solving the quadratic"
-    },
     "2026-12-14 12:40 Brisbane: FUN02, FUN03, FUN05, FUN11 narrated, rendered and published public (+ Shorts). studio.js playlist picker now searches before ticking.",
     {
       "at": "2026-12-14T13:33+10:00",
@@ -292,6 +288,10 @@
     {
       "at": "2026-12-21T04:06",
       "text": "Interactive run: INT09 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T04:39",
+      "text": "Interactive run: PRB06 and its Short published (public)"
     }
   ]
 }
