@@ -1,0 +1,539 @@
+1
+00:00:00,750 --> 00:00:01,649
+Quick one.
+
+2
+00:00:01,649 --> 00:00:06,860
+Sketch y equals x cubed, minus three x squared, plus four.
+
+3
+00:00:08,420 --> 00:00:12,102
+Lots of students plot a few points and join them up.
+
+4
+00:00:12,102 --> 00:00:15,146
+The curve crosses the x axis at two, right?
+
+5
+00:00:15,146 --> 00:00:15,925
+It doesn't.
+
+6
+00:00:15,925 --> 00:00:17,270
+It only touches it.
+
+7
+00:00:18,740 --> 00:00:23,954
+Get a four step checklist right and you can sketch any curve in a couple of minutes.
+
+8
+00:00:23,954 --> 00:00:28,920
+Then we'll use it on a cubic, an exponential, and on sketching a gradient graph.
+
+9
+00:00:30,340 --> 00:00:32,540
+A good sketch isn't a plot of points.
+
+10
+00:00:32,540 --> 00:00:35,930
+It's a list of features, put together in the right order.
+
+11
+00:00:37,340 --> 00:00:38,017
+Step one.
+
+12
+00:00:38,017 --> 00:00:38,845
+Intercepts.
+
+13
+00:00:38,845 --> 00:00:45,017
+Put x equal to zero for the y intercept, and y equal to zero for the x intercepts.
+
+14
+00:00:45,017 --> 00:00:48,780
+A squared factor means the curve touches the axis.
+
+15
+00:00:50,160 --> 00:00:50,788
+Step two.
+
+16
+00:00:50,788 --> 00:00:52,043
+Stationary points.
+
+17
+00:00:52,043 --> 00:00:57,415
+Solve the first derivative equals zero, find the y values, and use the second
+
+18
+00:00:57,415 --> 00:01:01,600
+derivative to see which is a maximum and which is a minimum.
+
+19
+00:01:02,990 --> 00:01:03,763
+Step three.
+
+20
+00:01:03,763 --> 00:01:05,029
+Inflection points.
+
+21
+00:01:05,029 --> 00:01:09,810
+Solve the second derivative equals zero, and check the sign changes.
+
+22
+00:01:11,080 --> 00:01:11,816
+Step four.
+
+23
+00:01:11,816 --> 00:01:12,847
+End behaviour.
+
+24
+00:01:12,847 --> 00:01:17,044
+What happens to y as x gets very large, or very negative.
+
+25
+00:01:17,044 --> 00:01:20,210
+Then join the features with a smooth curve.
+
+26
+00:01:21,630 --> 00:01:24,350
+Here's what each derivative tells you about the shape.
+
+27
+00:01:25,810 --> 00:01:29,534
+Where the first derivative is positive, the curve is rising.
+
+28
+00:01:29,534 --> 00:01:32,140
+Where it's negative, the curve is falling.
+
+29
+00:01:33,650 --> 00:01:38,226
+Where the second derivative is positive, the curve bends up, concave up.
+
+30
+00:01:38,226 --> 00:01:40,450
+Where it's negative, it bends down.
+
+31
+00:01:41,900 --> 00:01:44,099
+And the gradient graph is a mirror.
+
+32
+00:01:44,099 --> 00:01:48,371
+The first derivative is zero at every stationary point of the curve.
+
+33
+00:01:48,371 --> 00:01:52,140
+Its own turning points sit at the curve's inflection points.
+
+34
+00:01:53,560 --> 00:01:54,405
+Example one.
+
+35
+00:01:54,405 --> 00:02:00,249
+Sketch y equals x cubed minus twelve x, labelling the intercepts, stationary points
+
+36
+00:02:00,249 --> 00:02:02,220
+and the point of inflection.
+
+37
+00:02:03,660 --> 00:02:04,487
+Factorise.
+
+38
+00:02:04,487 --> 00:02:07,050
+x times x squared minus twelve.
+
+39
+00:02:07,050 --> 00:02:13,746
+So the curve meets the x axis at zero, and at plus or minus two root three, about
+
+40
+00:02:13,746 --> 00:02:16,640
+plus or minus three point four six.
+
+41
+00:02:18,120 --> 00:02:24,439
+d y by d x is three x squared minus twelve, which is zero at x equals two and
+
+42
+00:02:24,439 --> 00:02:25,505
+negative two.
+
+43
+00:02:25,505 --> 00:02:28,049
+The second derivative is six x.
+
+44
+00:02:28,049 --> 00:02:34,450
+At x equals negative two it's negative, so a maximum at negative two, sixteen.
+
+45
+00:02:35,870 --> 00:02:42,048
+At x equals two the second derivative is positive, a minimum at two, negative
+
+46
+00:02:42,048 --> 00:02:42,690
+sixteen.
+
+47
+00:02:44,100 --> 00:02:50,295
+The second derivative six x is zero at x equals zero and changes sign, so the origin
+
+48
+00:02:50,295 --> 00:02:51,991
+is an inflection point.
+
+49
+00:02:51,991 --> 00:02:57,670
+As x gets large, y goes to infinity, and the other way, to negative infinity.
+
+50
+00:02:59,030 --> 00:02:59,975
+Example two.
+
+51
+00:02:59,975 --> 00:03:02,968
+Sketch y equals x e to the negative x.
+
+52
+00:03:02,968 --> 00:03:09,585
+Find the intercepts, the stationary point, the inflection, and describe what happens
+
+53
+00:03:09,585 --> 00:03:10,530
+for large x.
+
+54
+00:03:11,970 --> 00:03:13,478
+Put y equal to zero.
+
+55
+00:03:13,478 --> 00:03:19,734
+x e to the negative x is zero only when x is zero, because the exponential is never
+
+56
+00:03:19,734 --> 00:03:20,111
+zero.
+
+57
+00:03:20,111 --> 00:03:22,900
+So the curve goes through the origin.
+
+58
+00:03:24,360 --> 00:03:28,475
+d y by d x is e to the negative x, times one minus x.
+
+59
+00:03:28,475 --> 00:03:34,609
+That's zero at x equals one, and y is one over e, about zero point three seven.
+
+60
+00:03:34,609 --> 00:03:39,190
+The sign goes from positive to negative, so it's a maximum.
+
+61
+00:03:40,660 --> 00:03:45,191
+The second derivative is e to the negative x, times x minus two.
+
+62
+00:03:45,191 --> 00:03:50,996
+It's zero at x equals two and changes sign, so the point of inflection is two, two
+
+63
+00:03:50,996 --> 00:03:54,040
+over e squared, about zero point two seven.
+
+64
+00:03:55,570 --> 00:04:01,657
+As x gets large, e to the negative x shrinks faster than x grows, so y approaches
+
+65
+00:04:01,657 --> 00:04:02,859
+zero from above.
+
+66
+00:04:02,859 --> 00:04:05,640
+The x axis is a horizontal asymptote.
+
+67
+00:04:07,060 --> 00:04:08,089
+Example three.
+
+68
+00:04:08,089 --> 00:04:13,971
+A function f has a graph with a maximum at x equals negative one, a minimum at x
+
+69
+00:04:13,971 --> 00:04:17,500
+equals three, and an inflection at x equals one.
+
+70
+00:04:17,500 --> 00:04:20,000
+Sketch the gradient graph, f dash.
+
+71
+00:04:21,480 --> 00:04:25,321
+At the maximum and the minimum, the gradient is zero.
+
+72
+00:04:25,321 --> 00:04:30,830
+So f dash crosses the x axis at x equals negative one and at x equals three.
+
+73
+00:04:32,300 --> 00:04:37,083
+To the left of negative one the curve rises, so f dash is positive.
+
+74
+00:04:37,083 --> 00:04:41,580
+Between negative one and three it falls, so f dash is negative.
+
+75
+00:04:41,580 --> 00:04:45,220
+Beyond three it rises again, so f dash is positive.
+
+76
+00:04:46,640 --> 00:04:49,867
+At the inflection, the curve is steepest downwards.
+
+77
+00:04:49,867 --> 00:04:55,120
+That's the lowest point on the gradient graph, a minimum of f dash at x equals one.
+
+78
+00:04:56,580 --> 00:05:01,577
+Here f of x is x cubed over three, minus x squared, minus three x.
+
+79
+00:05:01,577 --> 00:05:07,786
+Its gradient graph is the parabola x squared minus two x minus three, with minimum
+
+80
+00:05:07,786 --> 00:05:09,300
+value negative four.
+
+81
+00:05:10,720 --> 00:05:13,092
+Now back to the opening question.
+
+82
+00:05:13,092 --> 00:05:17,260
+Sketch y equals x cubed, minus three x squared, plus four.
+
+83
+00:05:18,750 --> 00:05:19,701
+Intercepts.
+
+84
+00:05:19,701 --> 00:05:22,121
+At x equals zero, y is four.
+
+85
+00:05:22,121 --> 00:05:27,047
+Factorising gives x plus one, times x minus two, squared.
+
+86
+00:05:27,047 --> 00:05:31,800
+So it crosses at negative one, and only touches at two.
+
+87
+00:05:33,310 --> 00:05:36,723
+d y by d x is three x, times x minus two.
+
+88
+00:05:36,723 --> 00:05:43,465
+So the stationary points are a maximum at zero, four, and a minimum at two, zero,
+
+89
+00:05:43,465 --> 00:05:45,380
+which sits on the axis.
+
+90
+00:05:46,820 --> 00:05:51,953
+The second derivative is six x minus six, zero at x equals one, so there's an
+
+91
+00:05:51,953 --> 00:05:53,487
+inflection at one, two.
+
+92
+00:05:53,487 --> 00:05:58,887
+And the curve rises to infinity on the right, falling to negative infinity on the
+
+93
+00:05:58,887 --> 00:05:59,220
+left.
+
+94
+00:06:00,534 --> 00:06:02,875
+Now, the mistakes that cost marks.
+
+95
+00:06:04,325 --> 00:06:05,163
+Mistake one.
+
+96
+00:06:05,163 --> 00:06:06,979
+Crossing at a double root.
+
+97
+00:06:06,979 --> 00:06:12,565
+Students see x minus two, squared, and draw the curve going straight through the
+
+98
+00:06:12,565 --> 00:06:12,914
+axis.
+
+99
+00:06:14,354 --> 00:06:19,068
+A squared factor means the curve touches the axis and turns back.
+
+100
+00:06:19,068 --> 00:06:23,565
+Only an odd power, like x minus two to the power one, crosses.
+
+101
+00:06:24,954 --> 00:06:25,881
+Mistake two.
+
+102
+00:06:25,881 --> 00:06:29,434
+Giving only the x value of a stationary point.
+
+103
+00:06:29,434 --> 00:06:32,524
+Students write maximum at x equals zero.
+
+104
+00:06:34,024 --> 00:06:36,257
+The question asks for the point.
+
+105
+00:06:36,257 --> 00:06:38,351
+Always put the y value in too.
+
+106
+00:06:38,351 --> 00:06:40,375
+The maximum is at zero, four.
+
+107
+00:06:41,794 --> 00:06:44,378
+To finish, an exam style question.
+
+108
+00:06:44,378 --> 00:06:48,786
+Sketch y equals x cubed, minus six x squared, plus nine x.
+
+109
+00:06:48,786 --> 00:06:53,954
+Label the intercepts, stationary points and the point of inflection.
+
+110
+00:06:55,404 --> 00:06:57,764
+Pause the video and have a go first.
+
+111
+00:06:59,214 --> 00:07:00,374
+Welcome back.
+
+112
+00:07:00,374 --> 00:07:01,266
+Factorise.
+
+113
+00:07:01,266 --> 00:07:04,032
+x times x minus three, squared.
+
+114
+00:07:04,032 --> 00:07:11,170
+So y is zero at x equals zero, where it crosses, and at x equals three, where it
+
+115
+00:07:11,170 --> 00:07:11,884
+touches.
+
+116
+00:07:13,314 --> 00:07:19,485
+d y by d x is three, times x minus one, times x minus three.
+
+117
+00:07:19,485 --> 00:07:21,645
+So x is one or three.
+
+118
+00:07:21,645 --> 00:07:24,421
+At x equals one, y is four.
+
+119
+00:07:24,421 --> 00:07:27,404
+At x equals three, y is zero.
+
+120
+00:07:28,894 --> 00:07:32,200
+The second derivative is six x minus twelve.
+
+121
+00:07:32,200 --> 00:07:35,807
+It's negative at one, so a maximum at one, four.
+
+122
+00:07:35,807 --> 00:07:39,714
+It's positive at three, so a minimum at three, zero.
+
+123
+00:07:41,234 --> 00:07:47,094
+The second derivative is zero at x equals two and changes sign, so the inflection is
+
+124
+00:07:47,094 --> 00:07:47,931
+at two, two.
+
+125
+00:07:47,931 --> 00:07:52,884
+And y goes to infinity on the right, and negative infinity on the left.
+
+126
+00:07:54,304 --> 00:07:55,836
+So, curve sketching.
+
+127
+00:07:55,836 --> 00:07:56,678
+Four steps.
+
+128
+00:07:56,678 --> 00:08:01,885
+Intercepts, stationary points, inflection points, and end behaviour.
+
+129
+00:08:03,464 --> 00:08:05,790
+A squared factor touches the axis.
+
+130
+00:08:05,790 --> 00:08:07,773
+Always give both coordinates.
+
+131
+00:08:07,773 --> 00:08:12,014
+And the gradient graph crosses zero at every stationary point.
+
+132
+00:08:13,495 --> 00:08:16,394
+Next in the playlist is optimisation problems.
+
+133
+00:08:17,894 --> 00:08:22,259
+And if you want more practice questions like these, the Show Your Working study
+
+134
+00:08:22,259 --> 00:08:24,358
+guide for your course is linked below.
+
+135
+00:08:24,358 --> 00:08:25,684
+See you in the next one.

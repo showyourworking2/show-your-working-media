@@ -3712,12 +3712,26 @@
     }
    ],
    "order": 101,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "Ak2sQirNoEA",
+   "publish_at": "2026-12-20T23:40:38+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Sketch x³ − 3x² + 4: it only touches at 2 #shorts",
+     "status": "live",
+     "yt_id": "H3_yYO0hzno",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/885d83b1ba5e9929c26d8adf82a2d6739ccd7306/short0.mp4",
+     "ig_caption_file": "work/CAL15/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T17:47:22Z"
+   "claimed_at": "2026-12-16T17:47:22Z",
+   "yt_title": "Curve Sketching with Calculus: A 4-Step Method",
+   "upload_sha": "885d83b1ba5e9929c26d8adf82a2d6739ccd7306"
   },
   {
    "id": "CAL06",

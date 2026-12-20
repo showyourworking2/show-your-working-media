@@ -1,0 +1,47 @@
+{
+ "title": "Curve Sketching with Calculus: A 4-Step Method",
+ "description": "How to sketch a curve with calculus: intercepts, stationary points, points of inflection and end behaviour, plus how to sketch the gradient graph f'(x) from f(x). Worked examples with x^3 - 12x, x e^(-x) and the exam trap with y = x^3 - 3x^2 + 4 (a double root touches the axis).\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:30 The four step checklist\n1:21 What the derivatives tell you\n1:53 Example 1: sketch x³ − 12x\n2:58 Example 2: sketch x e^(−x)\n4:06 Example 3: sketching f′ from f\n5:10 Back to the hook: x³ − 3x² + 4\n6:00 Common mistakes that cost marks\n6:41 Exam-style cubic sketch\n7:54 Summary\n\nWhat's covered\n• The four step sketching checklist\n• Intercepts and double roots that touch the axis\n• Stationary points and the second derivative test\n• Points of inflection\n• End behaviour and horizontal asymptotes\n• Sketching a gradient graph from the original curve\n• Labelling points with both coordinates\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the second derivative, stationary points and the product rule.\n\nShow your working.\n\n#maths #calculus #curvesketching",
+ "tags": [
+  "curve sketching",
+  "curve sketching calculus",
+  "sketch cubic function",
+  "sketching gradient graph",
+  "points of inflection",
+  "stationary points",
+  "double root touches axis",
+  "sketch f prime from f",
+  "maths methods calculus",
+  "calculus curve sketching steps",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Sketch y = x³ − 3x² + 4.",
+  "1:53 Sketch y = x³ − 12x, labelling intercepts, stationary points and the inflection.",
+  "2:59 Sketch y = x e^(−x) and find its stationary point and inflection.",
+  "4:07 Given the features of f, sketch the gradient graph f′.",
+  "6:41 Sketch y = x³ − 6x² + 9x, labelling intercepts, stationary points and the inflection."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
