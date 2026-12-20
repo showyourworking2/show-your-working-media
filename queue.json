@@ -9581,12 +9581,11 @@
     }
    ],
    "order": 180,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-20T13:42:03Z"
+   "notes": ""
   },
   {
    "id": "CAL03",
