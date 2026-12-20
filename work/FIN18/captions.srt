@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:06,248
+A petrol car costs twenty four thousand dollars and uses nine point five litres per
+
+2
+00:00:06,248 --> 00:00:07,506
+hundred kilometres.
+
+3
+00:00:07,506 --> 00:00:12,010
+A hybrid costs twenty seven thousand, but uses only four point five.
+
+4
+00:00:13,470 --> 00:00:16,515
+The hybrid costs three thousand dollars more.
+
+5
+00:00:16,515 --> 00:00:17,530
+Is it worth it?
+
+6
+00:00:19,030 --> 00:00:24,052
+By the end of this video you'll work out on-road costs, fuel consumption and yearly
+
+7
+00:00:24,052 --> 00:00:29,074
+running costs, and you'll know how long the hybrid's fuel savings take to cover the
+
+8
+00:00:29,074 --> 00:00:29,740
+extra cost.
+
+9
+00:00:31,160 --> 00:00:34,590
+The price on the windscreen isn't what a car really costs.
+
+10
+00:00:36,030 --> 00:00:41,597
+To get it on the road, you also pay stamp duty, a government charge on the purchase,
+
+11
+00:00:41,597 --> 00:00:46,103
+plus registration, and compulsory third party insurance, called CTP.
+
+12
+00:00:46,103 --> 00:00:48,820
+CTP covers injuries to people in a crash.
+
+13
+00:00:50,300 --> 00:00:54,974
+Most people also pay for comprehensive insurance, which covers damage to your own
+
+14
+00:00:54,974 --> 00:00:56,820
+car and other people's property.
+
+15
+00:00:58,370 --> 00:01:04,352
+Then there are running costs every year: fuel, servicing, tyres, rego and insurance
+
+16
+00:01:04,352 --> 00:01:04,785
+again.
+
+17
+00:01:04,785 --> 00:01:07,740
+Add them all up to compare cars properly.
+
+18
+00:01:09,160 --> 00:01:14,014
+Fuel consumption in Australia is measured in litres per hundred kilometres.
+
+19
+00:01:14,014 --> 00:01:15,050
+Lower is better.
+
+20
+00:01:16,520 --> 00:01:22,016
+To find how much fuel a trip uses, divide the distance by a hundred, then multiply
+
+21
+00:01:22,016 --> 00:01:22,820
+by the rate.
+
+22
+00:01:24,280 --> 00:01:29,358
+To find the rate from a trip, divide the litres by the kilometres, then multiply by
+
+23
+00:01:29,358 --> 00:01:29,970
+a hundred.
+
+24
+00:01:31,430 --> 00:01:35,520
+Then the fuel cost is just the litres, times the price per litre.
+
+25
+00:01:36,940 --> 00:01:37,898
+Let's try one.
+
+26
+00:01:37,898 --> 00:01:42,962
+A car is priced at twenty eight thousand, seven hundred and fifty dollars.
+
+27
+00:01:42,962 --> 00:01:48,711
+In this example, stamp duty is three dollars for every hundred dollars, or part of a
+
+28
+00:01:48,711 --> 00:01:49,806
+hundred dollars.
+
+29
+00:01:49,806 --> 00:01:54,939
+Rego is eight hundred and fifty dollars and CTP is five hundred and twenty.
+
+30
+00:01:54,939 --> 00:01:56,650
+Find the drive-away cost.
+
+31
+00:01:58,240 --> 00:02:00,051
+First, how many hundreds?
+
+32
+00:02:00,051 --> 00:02:05,992
+Twenty eight thousand, seven hundred and fifty divided by a hundred is two hundred
+
+33
+00:02:05,992 --> 00:02:08,020
+and eighty seven point five.
+
+34
+00:02:09,480 --> 00:02:14,355
+That half counts as a part of a hundred, so round up to two hundred and eighty
+
+35
+00:02:14,355 --> 00:02:14,730
+eight.
+
+36
+00:02:16,230 --> 00:02:20,473
+Two hundred and eighty eight times three dollars is eight hundred and sixty four
+
+37
+00:02:20,473 --> 00:02:21,640
+dollars of stamp duty.
+
+38
+00:02:23,100 --> 00:02:24,423
+Now add everything.
+
+39
+00:02:24,423 --> 00:02:30,062
+Twenty eight thousand, seven hundred and fifty, plus eight sixty four, plus eight
+
+40
+00:02:30,062 --> 00:02:31,733
+fifty, plus five twenty.
+
+41
+00:02:31,733 --> 00:02:35,980
+That's thirty thousand, nine hundred and eighty four dollars.
+
+42
+00:02:37,325 --> 00:02:37,966
+Next one.
+
+43
+00:02:37,966 --> 00:02:43,524
+You fill the tank, drive six hundred and forty kilometres, then fill it again.
+
+44
+00:02:43,524 --> 00:02:46,232
+It takes forty eight point six litres.
+
+45
+00:02:46,232 --> 00:02:48,085
+Find the fuel consumption.
+
+46
+00:02:49,565 --> 00:02:52,984
+Litres divided by kilometres, times a hundred.
+
+47
+00:02:52,984 --> 00:02:59,078
+Forty eight point six, divided by six forty, times a hundred, is about seven point
+
+48
+00:02:59,078 --> 00:03:01,605
+six litres per hundred kilometres.
+
+49
+00:03:03,125 --> 00:03:08,903
+Now, how much would a four hundred and twenty kilometre trip cost, with fuel at one
+
+50
+00:03:08,903 --> 00:03:10,783
+dollar ninety five a litre?
+
+51
+00:03:10,783 --> 00:03:12,175
+Use seven point six.
+
+52
+00:03:13,625 --> 00:03:19,690
+Fuel used is four hundred and twenty divided by a hundred, times seven point six.
+
+53
+00:03:19,690 --> 00:03:22,685
+That's thirty one point nine two litres.
+
+54
+00:03:24,145 --> 00:03:28,325
+Times one dollar ninety five is sixty two dollars and twenty four cents.
+
+55
+00:03:29,745 --> 00:03:32,545
+Now a running cost table, like a spreadsheet.
+
+56
+00:03:32,545 --> 00:03:35,905
+The same car drives twelve thousand kilometres a year.
+
+57
+00:03:37,225 --> 00:03:41,610
+Fuel: twelve thousand kilometres is a hundred and twenty hundreds.
+
+58
+00:03:41,610 --> 00:03:45,664
+Times seven point six, that's nine hundred and twelve litres.
+
+59
+00:03:45,664 --> 00:03:50,846
+At one ninety five a litre, that's seventeen hundred and seventy eight dollars
+
+60
+00:03:50,846 --> 00:03:51,245
+forty.
+
+61
+00:03:52,765 --> 00:03:56,908
+Add comprehensive insurance, twelve hundred and forty.
+
+62
+00:03:56,908 --> 00:04:00,208
+Rego and CTP, thirteen hundred and seventy.
+
+63
+00:04:00,208 --> 00:04:02,817
+Servicing, six hundred and eighty.
+
+64
+00:04:02,817 --> 00:04:04,735
+And tyres, three hundred.
+
+65
+00:04:06,215 --> 00:04:11,375
+The total is five thousand, three hundred and sixty eight dollars forty a year.
+
+66
+00:04:12,835 --> 00:04:15,651
+That's about a hundred and three dollars a week.
+
+67
+00:04:15,651 --> 00:04:20,052
+And divided by twelve thousand kilometres, about forty five cents for every
+
+68
+00:04:20,052 --> 00:04:21,225
+kilometre you drive.
+
+69
+00:04:22,646 --> 00:04:24,021
+Now back to the hybrid.
+
+70
+00:04:24,021 --> 00:04:28,925
+Say you drive fifteen thousand kilometres a year, and fuel is two dollars a litre.
+
+71
+00:04:30,396 --> 00:04:35,488
+The petrol car uses a hundred and fifty, times nine point five, which is fourteen
+
+72
+00:04:35,488 --> 00:04:37,437
+hundred and twenty five litres.
+
+73
+00:04:37,437 --> 00:04:41,146
+That's two thousand eight hundred and fifty dollars a year.
+
+74
+00:04:42,625 --> 00:04:47,978
+The hybrid uses a hundred and fifty, times four point five, which is six hundred and
+
+75
+00:04:47,978 --> 00:04:49,252
+seventy five litres.
+
+76
+00:04:49,252 --> 00:04:52,375
+That's thirteen hundred and fifty dollars a year.
+
+77
+00:04:53,826 --> 00:04:57,395
+So the hybrid saves fifteen hundred dollars a year on fuel.
+
+78
+00:04:58,916 --> 00:05:04,316
+It cost three thousand dollars more, so on fuel alone it pays for itself in three
+
+79
+00:05:04,316 --> 00:05:08,049
+thousand divided by fifteen hundred, which is two years.
+
+80
+00:05:08,049 --> 00:05:10,315
+After that, the savings are yours.
+
+81
+00:05:11,676 --> 00:05:14,066
+Now, the mistakes that cost marks.
+
+82
+00:05:15,446 --> 00:05:16,258
+Mistake one.
+
+83
+00:05:16,258 --> 00:05:17,813
+Dividing the wrong way.
+
+84
+00:05:17,813 --> 00:05:23,426
+Six hundred and forty divided by forty eight point six is about thirteen point two.
+
+85
+00:05:24,906 --> 00:05:29,448
+That's kilometres per litre, not litres per hundred kilometres.
+
+86
+00:05:29,448 --> 00:05:30,746
+Put litres on top.
+
+87
+00:05:30,746 --> 00:05:36,586
+Forty eight point six, divided by six forty, times a hundred, is seven point six.
+
+88
+00:05:38,076 --> 00:05:38,894
+Mistake two.
+
+89
+00:05:38,894 --> 00:05:44,413
+Two hundred and eighty seven point five hundreds, rounded down to two hundred and
+
+90
+00:05:44,413 --> 00:05:45,298
+eighty seven.
+
+91
+00:05:45,298 --> 00:05:49,046
+That gives eight hundred and sixty one dollars of duty.
+
+92
+00:05:50,536 --> 00:05:54,476
+Or part of a hundred means any part counts, so always round up.
+
+93
+00:05:54,476 --> 00:05:58,916
+Two hundred and eighty eight, and eight hundred and sixty four dollars.
+
+94
+00:06:00,336 --> 00:06:02,891
+Here's an exam style question to finish.
+
+95
+00:06:02,891 --> 00:06:06,915
+Priya's car uses six point eight litres per hundred kilometres.
+
+96
+00:06:06,915 --> 00:06:12,280
+She drives two hundred and thirty kilometres a week, and fuel costs two dollars five
+
+97
+00:06:12,280 --> 00:06:12,791
+a litre.
+
+98
+00:06:12,791 --> 00:06:17,454
+Her insurance and rego come to eighteen hundred and fifty dollars a year.
+
+99
+00:06:17,454 --> 00:06:22,436
+Find her yearly cost for fuel, insurance and rego, and the cost per kilometre.
+
+100
+00:06:23,896 --> 00:06:26,226
+Pause the video and have a go first.
+
+101
+00:06:27,706 --> 00:06:28,571
+Welcome back.
+
+102
+00:06:28,571 --> 00:06:34,026
+Fuel each week is two thirty divided by a hundred, which is two point three, times
+
+103
+00:06:34,026 --> 00:06:37,752
+six point eight, which is fifteen point six four litres.
+
+104
+00:06:37,752 --> 00:06:42,476
+Times two dollars five, that's thirty two dollars and six cents a week.
+
+105
+00:06:43,996 --> 00:06:48,982
+Keep the unrounded weekly cost, thirty two point zero six two, for the year.
+
+106
+00:06:48,982 --> 00:06:54,164
+Over fifty two weeks, the fuel is about sixteen hundred and sixty seven dollars
+
+107
+00:06:54,164 --> 00:06:54,886
+twenty two.
+
+108
+00:06:56,366 --> 00:06:57,823
+Add the eighteen fifty.
+
+109
+00:06:57,823 --> 00:07:03,016
+The yearly total is three thousand, five hundred and seventeen dollars twenty two.
+
+110
+00:07:04,516 --> 00:07:09,858
+She drives two thirty times fifty two, which is eleven thousand, nine hundred and
+
+111
+00:07:09,858 --> 00:07:11,440
+sixty kilometres a year.
+
+112
+00:07:11,440 --> 00:07:16,716
+So the cost per kilometre is the total divided by that, about twenty nine cents.
+
+113
+00:07:18,136 --> 00:07:20,843
+So, buying and running a car in one line.
+
+114
+00:07:20,843 --> 00:07:26,192
+Add the on-road costs to the price, find fuel with litres per hundred kilometres,
+
+115
+00:07:26,192 --> 00:07:29,626
+and add every running cost to compare cars properly.
+
+116
+00:07:31,106 --> 00:07:36,119
+Next in the playlist is reducing balance depreciation, where you'll see how fast
+
+117
+00:07:36,119 --> 00:07:37,686
+that car loses its value.
+
+118
+00:07:39,196 --> 00:07:43,493
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:07:43,493 --> 00:07:45,560
+guide for your course is linked below.
+
+120
+00:07:45,560 --> 00:07:46,866
+See you in the next one.
