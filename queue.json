@@ -4755,12 +4755,26 @@
     }
    ],
    "order": 112,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "MzQxVj2CF5s",
+   "publish_at": "2026-12-21T06:34:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Rice: 500 g for $4 or 1.5 kg for $13.50 #shorts",
+     "status": "live",
+     "yt_id": "NZCzJ7TH9Uw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1ea356c0b81076b1dbdac4480ce85dc22f3bf449/short0.mp4",
+     "ig_caption_file": "work/FIN03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T19:14:24Z"
+   "claimed_at": "2026-12-20T19:14:24Z",
+   "yt_title": "Budgets and Unit Pricing: Which Is the Better Buy?",
+   "upload_sha": "1ea356c0b81076b1dbdac4480ce85dc22f3bf449"
   },
   {
    "id": "FIN04",
