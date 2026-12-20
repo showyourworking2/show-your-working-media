@@ -1,0 +1,415 @@
+1
+00:00:00,750 --> 00:00:04,870
+You change one thousand Australian dollars into US dollars for a trip.
+
+2
+00:00:04,870 --> 00:00:08,520
+Then the trip's cancelled, so you change it all straight back.
+
+3
+00:00:09,970 --> 00:00:12,234
+Do you get your thousand dollars back?
+
+4
+00:00:12,234 --> 00:00:12,413
+No.
+
+5
+00:00:12,413 --> 00:00:15,750
+You lose almost ninety dollars, without spending a cent.
+
+6
+00:00:17,230 --> 00:00:21,871
+By the end of this video you'll know which way to multiply and divide, which rate
+
+7
+00:00:21,871 --> 00:00:24,220
+the bank uses, and where that money went.
+
+8
+00:00:25,640 --> 00:00:31,235
+An exchange rate like A U D one equals U S D nought point six five means one
+
+9
+00:00:31,235 --> 00:00:34,400
+Australian dollar buys sixty five US cents.
+
+10
+00:00:35,860 --> 00:00:40,440
+To change Australian dollars into the foreign currency, multiply by the rate.
+
+11
+00:00:41,910 --> 00:00:46,330
+To change foreign currency back into Australian dollars, divide by the rate.
+
+12
+00:00:47,860 --> 00:00:49,484
+Then do a quick sense check.
+
+13
+00:00:49,484 --> 00:00:54,298
+Here one Aussie dollar is worth less than one US dollar, so you should get fewer US
+
+14
+00:00:54,298 --> 00:00:57,140
+dollars than the Aussie dollars you started with.
+
+15
+00:00:58,560 --> 00:01:03,190
+Banks and exchange booths quote two rates, so they make money both ways.
+
+16
+00:01:04,670 --> 00:01:08,182
+The sell rate is used when the bank sells you foreign currency.
+
+17
+00:01:08,182 --> 00:01:11,360
+The buy rate is used when the bank buys it back from you.
+
+18
+00:01:12,800 --> 00:01:14,731
+Here's the easy way to remember it.
+
+19
+00:01:14,731 --> 00:01:17,490
+The bank always uses the rate that gives you less.
+
+20
+00:01:18,950 --> 00:01:20,360
+Some also charge a fee.
+
+21
+00:01:20,360 --> 00:01:25,450
+Either a flat fee, or a commission, which is a percentage of the amount you change.
+
+22
+00:01:26,870 --> 00:01:27,783
+Example one.
+
+23
+00:01:27,783 --> 00:01:34,096
+Change one thousand five hundred Australian dollars into euros, at A U D one equals
+
+24
+00:01:34,096 --> 00:01:36,150
+E U R nought point six one.
+
+25
+00:01:37,590 --> 00:01:40,008
+Australian to foreign, so multiply.
+
+26
+00:01:40,008 --> 00:01:45,535
+One thousand five hundred times nought point six one is nine hundred and fifteen
+
+27
+00:01:45,535 --> 00:01:45,950
+euros.
+
+28
+00:01:47,340 --> 00:01:48,179
+Sense check.
+
+29
+00:01:48,179 --> 00:01:53,070
+One Aussie dollar buys less than one euro, so fewer euros makes sense.
+
+30
+00:01:54,490 --> 00:01:55,362
+Example two.
+
+31
+00:01:55,362 --> 00:01:59,286
+You come home from Japan with forty five thousand yen.
+
+32
+00:01:59,286 --> 00:02:03,574
+The rate is A U D one equals J P Y ninety seven point five.
+
+33
+00:02:03,574 --> 00:02:06,190
+How many Australian dollars is that?
+
+34
+00:02:07,650 --> 00:02:09,915
+Foreign to Australian, so divide.
+
+35
+00:02:09,915 --> 00:02:13,690
+Forty five thousand divided by ninety seven point five.
+
+36
+00:02:15,200 --> 00:02:19,785
+That's four hundred and sixty one point five three eight and so on.
+
+37
+00:02:19,785 --> 00:02:24,370
+To the nearest cent, four hundred and sixty one dollars fifty four.
+
+38
+00:02:25,710 --> 00:02:26,495
+Sense check.
+
+39
+00:02:26,495 --> 00:02:31,923
+One Aussie dollar buys almost a hundred yen, so a big pile of yen is a much smaller
+
+40
+00:02:31,923 --> 00:02:33,100
+number of dollars.
+
+41
+00:02:34,520 --> 00:02:36,148
+Example three, with a fee.
+
+42
+00:02:36,148 --> 00:02:41,344
+You change eight hundred Australian dollars into US dollars at A U D one equals U S
+
+43
+00:02:41,344 --> 00:02:42,784
+D nought point six six.
+
+44
+00:02:42,784 --> 00:02:47,980
+The booth takes a one and a half percent commission from your Aussie dollars first.
+
+45
+00:02:49,450 --> 00:02:53,800
+The commission is one and a half percent of eight hundred, which is twelve dollars.
+
+46
+00:02:55,260 --> 00:02:59,010
+That leaves seven hundred and eighty eight Australian dollars to change.
+
+47
+00:03:00,360 --> 00:03:05,147
+Seven hundred and eighty eight times nought point six six is five hundred and twenty
+
+48
+00:03:05,147 --> 00:03:07,370
+dollars and eight cents, in US dollars.
+
+49
+00:03:08,718 --> 00:03:10,736
+Now back to the opening question.
+
+50
+00:03:10,736 --> 00:03:15,874
+One thousand Australian dollars to US dollars and straight back, using the two rates
+
+51
+00:03:15,874 --> 00:03:16,608
+from before.
+
+52
+00:03:18,058 --> 00:03:22,439
+Going out, the bank sells you US dollars at nought point six two.
+
+53
+00:03:22,439 --> 00:03:27,628
+One thousand times nought point six two is six hundred and twenty US dollars.
+
+54
+00:03:29,058 --> 00:03:32,542
+Coming back, the bank buys them at nought point six eight.
+
+55
+00:03:32,542 --> 00:03:37,527
+Six hundred and twenty divided by nought point six eight is nine hundred and eleven
+
+56
+00:03:37,527 --> 00:03:38,728
+dollars seventy six.
+
+57
+00:03:40,168 --> 00:03:43,199
+You've lost eighty eight dollars and twenty four cents.
+
+58
+00:03:43,199 --> 00:03:47,388
+That's the gap between the two rates, and it's how the bank makes its money.
+
+59
+00:03:48,808 --> 00:03:51,178
+Now, the mistakes that cost marks.
+
+60
+00:03:52,548 --> 00:03:53,364
+Mistake one.
+
+61
+00:03:53,364 --> 00:03:56,082
+Multiplying when you're converting back.
+
+62
+00:03:56,082 --> 00:04:01,655
+Two hundred and forty euros times nought point six one gives one hundred and forty
+
+63
+00:04:01,655 --> 00:04:02,878
+six dollars forty.
+
+64
+00:04:04,358 --> 00:04:09,724
+But a euro is worth more than an Aussie dollar here, so you should get more dollars,
+
+65
+00:04:09,724 --> 00:04:10,363
+not fewer.
+
+66
+00:04:10,363 --> 00:04:10,810
+Divide.
+
+67
+00:04:10,810 --> 00:04:15,984
+Two hundred and forty over nought point six one is three hundred and ninety three
+
+68
+00:04:15,984 --> 00:04:17,198
+dollars forty four.
+
+69
+00:04:18,628 --> 00:04:19,413
+Mistake two.
+
+70
+00:04:19,413 --> 00:04:21,375
+Using the rate that suits you.
+
+71
+00:04:21,375 --> 00:04:26,869
+Changing five hundred Aussie dollars at the buy rate of nought point six eight gives
+
+72
+00:04:26,869 --> 00:04:29,158
+three hundred and forty US dollars.
+
+73
+00:04:30,578 --> 00:04:35,094
+The bank sells you US dollars at the sell rate, nought point six two.
+
+74
+00:04:35,094 --> 00:04:37,778
+You get three hundred and ten US dollars.
+
+75
+00:04:39,198 --> 00:04:41,357
+To finish, an exam style question.
+
+76
+00:04:41,357 --> 00:04:46,627
+Priya changes two thousand four hundred Australian dollars into New Zealand dollars
+
+77
+00:04:46,627 --> 00:04:51,643
+at a sell rate of A U D one equals N Z D one point nought eight, and pays a two
+
+78
+00:04:51,643 --> 00:04:54,247
+percent commission on the Aussie dollars.
+
+79
+00:04:54,247 --> 00:04:59,580
+After the trip she changes three hundred and fifty New Zealand dollars back at a buy
+
+80
+00:04:59,580 --> 00:05:02,120
+rate of one point one four, with no fee.
+
+81
+00:05:02,120 --> 00:05:07,391
+How many New Zealand dollars does she get, and how many Aussie dollars does she get
+
+82
+00:05:07,391 --> 00:05:07,708
+back?
+
+83
+00:05:09,118 --> 00:05:11,288
+Pause the video and have a go first.
+
+84
+00:05:12,858 --> 00:05:13,647
+Welcome back.
+
+85
+00:05:13,647 --> 00:05:18,504
+The commission is two percent of two thousand four hundred, which is forty eight
+
+86
+00:05:18,504 --> 00:05:18,990
+dollars.
+
+87
+00:05:18,990 --> 00:05:23,118
+That leaves two thousand three hundred and fifty two Aussie dollars.
+
+88
+00:05:24,548 --> 00:05:26,838
+Australian to foreign, so multiply.
+
+89
+00:05:26,838 --> 00:05:31,809
+Two thousand three hundred and fifty two times one point nought eight is two
+
+90
+00:05:31,809 --> 00:05:36,388
+thousand five hundred and forty New Zealand dollars and sixteen cents.
+
+91
+00:05:37,798 --> 00:05:40,783
+Coming back, foreign to Australian, so divide.
+
+92
+00:05:40,783 --> 00:05:45,976
+Three hundred and fifty over one point one four is three hundred and seven point
+
+93
+00:05:45,976 --> 00:05:47,728
+nought one seven and so on.
+
+94
+00:05:49,188 --> 00:05:53,898
+So she gets back three hundred and seven dollars and two cents, in Aussie dollars.
+
+95
+00:05:55,255 --> 00:05:56,888
+So, currency exchange.
+
+96
+00:05:56,888 --> 00:06:00,747
+Australian dollars to foreign, multiply by the rate.
+
+97
+00:06:00,747 --> 00:06:03,345
+Foreign back to Australian, divide.
+
+98
+00:06:04,815 --> 00:06:07,184
+The bank uses the rate that gives you less.
+
+99
+00:06:07,184 --> 00:06:10,215
+And take any commission off the amount it's charged on.
+
+100
+00:06:11,695 --> 00:06:14,555
+And always sense check which way the answer should go.
+
+101
+00:06:16,075 --> 00:06:20,345
+Next in the playlist is shares, dividends and the P E ratio.
+
+102
+00:06:21,845 --> 00:06:26,002
+And if you want more practice questions like these, the Show Your Working study
+
+103
+00:06:26,002 --> 00:06:28,002
+guide for your course is linked below.
+
+104
+00:06:28,002 --> 00:06:29,265
+See you in the next one.
