@@ -1,0 +1,403 @@
+1
+00:00:00,750 --> 00:00:01,416
+Quick one.
+
+2
+00:00:01,416 --> 00:00:05,810
+Evaluate the integral from negative one to two of three x squared.
+
+3
+00:00:07,260 --> 00:00:13,089
+Lots of students get the antiderivative right, x cubed, then write eight minus one,
+
+4
+00:00:13,089 --> 00:00:14,143
+which is seven.
+
+5
+00:00:14,143 --> 00:00:15,196
+It looks right.
+
+6
+00:00:15,196 --> 00:00:20,534
+But the lower limit is negative one, and negative one cubed is negative one.
+
+7
+00:00:20,534 --> 00:00:22,500
+Subtracting a negative adds.
+
+8
+00:00:23,980 --> 00:00:28,930
+The fix is brackets, and then we'll use the fundamental theorem on harder questions.
+
+9
+00:00:30,350 --> 00:00:34,550
+The fundamental theorem of calculus links integrals to antiderivatives.
+
+10
+00:00:36,040 --> 00:00:42,416
+If capital F is an antiderivative of f, then the definite integral from a to b of f
+
+11
+00:00:42,416 --> 00:00:44,260
+is F of b, minus F of a.
+
+12
+00:00:45,830 --> 00:00:47,126
+You don't need plus c.
+
+13
+00:00:47,126 --> 00:00:49,129
+It would cancel when you subtract.
+
+14
+00:00:49,129 --> 00:00:54,076
+Write the antiderivative in square brackets with the limits, then substitute the top
+
+15
+00:00:54,076 --> 00:00:55,490
+limit, minus the bottom.
+
+16
+00:00:56,910 --> 00:00:59,730
+Four properties make definite integrals easier.
+
+17
+00:01:01,140 --> 00:01:03,405
+Swapping the limits flips the sign.
+
+18
+00:01:03,405 --> 00:01:06,900
+And if both limits are the same, the integral is zero.
+
+19
+00:01:08,340 --> 00:01:10,998
+You can split at a point in the middle.
+
+20
+00:01:10,998 --> 00:01:14,270
+The integral from a to c is a to b, plus b to c.
+
+21
+00:01:15,730 --> 00:01:18,404
+And constants and sums come out.
+
+22
+00:01:18,404 --> 00:01:25,422
+The integral of k f plus m g is k times the integral of f, plus m times the integral
+
+23
+00:01:25,422 --> 00:01:25,840
+of g.
+
+24
+00:01:27,260 --> 00:01:28,246
+Example one.
+
+25
+00:01:28,246 --> 00:01:34,000
+Evaluate the integral from one to four of two x, plus one over root x.
+
+26
+00:01:35,410 --> 00:01:39,488
+Write one over root x as x to the negative half.
+
+27
+00:01:39,488 --> 00:01:43,650
+The antiderivative is x squared, plus two root x.
+
+28
+00:01:45,060 --> 00:01:48,780
+At four, that's sixteen plus four, which is twenty.
+
+29
+00:01:48,780 --> 00:01:51,990
+At one, that's one plus two, which is three.
+
+30
+00:01:53,390 --> 00:01:54,132
+Subtract.
+
+31
+00:01:54,132 --> 00:01:56,770
+Twenty minus three is seventeen.
+
+32
+00:01:58,180 --> 00:01:59,730
+The answer is seventeen.
+
+33
+00:02:01,150 --> 00:02:01,956
+Example two.
+
+34
+00:02:01,956 --> 00:02:07,394
+Given that the integral from nought to two of f is five, the integral from two to
+
+35
+00:02:07,394 --> 00:02:12,967
+five of f is negative three, and the integral from nought to two of g is four, find
+
+36
+00:02:12,967 --> 00:02:13,840
+three values.
+
+37
+00:02:15,410 --> 00:02:19,325
+First, the integral from nought to five of f.
+
+38
+00:02:19,325 --> 00:02:20,456
+Split at two.
+
+39
+00:02:20,456 --> 00:02:23,240
+Five plus negative three is two.
+
+40
+00:02:24,590 --> 00:02:27,686
+Second, the integral from two to nought of f.
+
+41
+00:02:27,686 --> 00:02:30,370
+Swap the limits, so it's negative five.
+
+42
+00:02:31,860 --> 00:02:36,766
+Third, the integral from nought to two of three f minus two g.
+
+43
+00:02:36,766 --> 00:02:40,405
+That's three times five, minus two times four.
+
+44
+00:02:40,405 --> 00:02:42,700
+Fifteen minus eight is seven.
+
+45
+00:02:44,120 --> 00:02:45,232
+Example three.
+
+46
+00:02:45,232 --> 00:02:51,586
+Find k, given k is positive, and the integral from nought to k of two x plus one
+
+47
+00:02:51,586 --> 00:02:52,460
+equals six.
+
+48
+00:02:53,870 --> 00:02:57,527
+The antiderivative is x squared plus x.
+
+49
+00:02:57,527 --> 00:03:00,341
+At k, that's k squared plus k.
+
+50
+00:03:00,341 --> 00:03:02,310
+At nought, it's zero.
+
+51
+00:03:03,690 --> 00:03:06,511
+So k squared plus k equals six.
+
+52
+00:03:06,511 --> 00:03:07,421
+Rearrange.
+
+53
+00:03:07,421 --> 00:03:10,969
+k squared plus k minus six equals zero.
+
+54
+00:03:10,969 --> 00:03:15,610
+That factorises as k plus three, times k minus two.
+
+55
+00:03:17,070 --> 00:03:19,548
+So k is negative three or two.
+
+56
+00:03:19,548 --> 00:03:22,440
+But k is positive, so k equals two.
+
+57
+00:03:23,858 --> 00:03:26,071
+Now back to the opening question.
+
+58
+00:03:26,071 --> 00:03:30,498
+Evaluate the integral from negative one to two of three x squared.
+
+59
+00:03:31,978 --> 00:03:33,990
+The antiderivative is x cubed.
+
+60
+00:03:33,990 --> 00:03:36,808
+Put it in square brackets with the limits.
+
+61
+00:03:38,248 --> 00:03:39,895
+At two, that's eight.
+
+62
+00:03:39,895 --> 00:03:42,797
+At negative one, that's negative one.
+
+63
+00:03:42,797 --> 00:03:43,817
+Use brackets.
+
+64
+00:03:43,817 --> 00:03:45,778
+Eight minus negative one.
+
+65
+00:03:47,278 --> 00:03:49,167
+That's eight plus one.
+
+66
+00:03:49,167 --> 00:03:50,798
+The answer is nine.
+
+67
+00:03:52,198 --> 00:03:53,467
+So seven was wrong.
+
+68
+00:03:53,467 --> 00:03:55,938
+The negative lower limit is the mark.
+
+69
+00:03:57,358 --> 00:03:59,528
+Now, the mistakes that cost marks.
+
+70
+00:04:00,968 --> 00:04:01,894
+Mistake one.
+
+71
+00:04:01,894 --> 00:04:04,364
+Subtracting the wrong way round.
+
+72
+00:04:04,364 --> 00:04:07,143
+Students write F of a, minus F of b.
+
+73
+00:04:07,143 --> 00:04:09,768
+That flips the sign of the answer.
+
+74
+00:04:11,258 --> 00:04:14,458
+It's always the top limit, minus the bottom limit.
+
+75
+00:04:15,838 --> 00:04:16,773
+Mistake two.
+
+76
+00:04:16,773 --> 00:04:19,657
+Adding plus c in a definite integral.
+
+77
+00:04:19,657 --> 00:04:24,178
+It cancels, so it's wasted effort, and it can hide errors.
+
+78
+00:04:25,548 --> 00:04:27,678
+Leave it out, and keep your brackets.
+
+79
+00:04:29,098 --> 00:04:31,610
+To finish, an exam style question.
+
+80
+00:04:31,610 --> 00:04:37,667
+Evaluate the integral from one to two of six x squared, minus four over x squared.
+
+81
+00:04:37,667 --> 00:04:39,218
+Give an exact answer.
+
+82
+00:04:40,698 --> 00:04:42,878
+Pause the video and have a go first.
+
+83
+00:04:44,368 --> 00:04:45,322
+Welcome back.
+
+84
+00:04:45,322 --> 00:04:49,431
+Write four over x squared as four x to the negative two.
+
+85
+00:04:49,431 --> 00:04:54,348
+So the function is six x squared, minus four x to the negative two.
+
+86
+00:04:55,838 --> 00:05:00,098
+The antiderivative is two x cubed, plus four over x.
+
+87
+00:05:01,568 --> 00:05:05,127
+At two, that's sixteen plus two, which is eighteen.
+
+88
+00:05:05,127 --> 00:05:08,128
+At one, that's two plus four, which is six.
+
+89
+00:05:09,508 --> 00:05:10,273
+Subtract.
+
+90
+00:05:10,273 --> 00:05:12,738
+Eighteen minus six is twelve.
+
+91
+00:05:14,128 --> 00:05:15,838
+So the answer is twelve.
+
+92
+00:05:17,258 --> 00:05:19,162
+So, definite integrals.
+
+93
+00:05:19,162 --> 00:05:23,218
+The integral from a to b is F of b, minus F of a.
+
+94
+00:05:24,588 --> 00:05:30,691
+Use square brackets, top minus bottom, and keep brackets around negative values.
+
+95
+00:05:30,691 --> 00:05:31,988
+No plus c needed.
+
+96
+00:05:33,448 --> 00:05:38,782
+Swap limits to flip the sign, split at a point in the middle, and take constants and
+
+97
+00:05:38,782 --> 00:05:39,608
+sums outside.
+
+98
+00:05:41,108 --> 00:05:44,898
+Next in the playlist is area under a curve and signed area.
+
+99
+00:05:46,358 --> 00:05:50,655
+And if you want more practice questions like these, the Show Your Working study
+
+100
+00:05:50,655 --> 00:05:52,722
+guide for your course is linked below.
+
+101
+00:05:52,722 --> 00:05:54,028
+See you in the next one.
