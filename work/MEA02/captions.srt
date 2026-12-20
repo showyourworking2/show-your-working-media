@@ -1,0 +1,467 @@
+1
+00:00:00,750 --> 00:00:05,536
+You've got an umbrella one hundred and five centimetres long, and a box that's
+
+2
+00:00:05,536 --> 00:00:08,114
+eighty by sixty by forty five centimetres.
+
+3
+00:00:08,114 --> 00:00:08,850
+Will it fit?
+
+4
+00:00:10,280 --> 00:00:12,114
+It won't lie flat on the bottom.
+
+5
+00:00:12,114 --> 00:00:14,120
+But that doesn't mean it won't fit.
+
+6
+00:00:15,710 --> 00:00:20,886
+By the end of this video you'll use Pythagoras' theorem to find any side of a right
+
+7
+00:00:20,886 --> 00:00:24,940
+angled triangle, and then the longest straight line inside a box.
+
+8
+00:00:26,360 --> 00:00:30,040
+Pythagoras' theorem works in any right angled triangle.
+
+9
+00:00:31,520 --> 00:00:34,264
+The longest side is called the hypotenuse.
+
+10
+00:00:34,264 --> 00:00:36,681
+It's always opposite the right angle.
+
+11
+00:00:36,681 --> 00:00:37,530
+We call it c.
+
+12
+00:00:38,930 --> 00:00:42,717
+The theorem says c squared equals a squared plus b squared.
+
+13
+00:00:42,717 --> 00:00:47,980
+The square on the hypotenuse equals the sum of the squares on the other two sides.
+
+14
+00:00:49,420 --> 00:00:53,412
+To find the hypotenuse, add the squares, then take the square root.
+
+15
+00:00:53,412 --> 00:00:56,570
+To find a shorter side, subtract the squares instead.
+
+16
+00:00:57,990 --> 00:00:58,993
+Let's try one.
+
+17
+00:00:58,993 --> 00:01:04,794
+A ramp rises one point four metres over a horizontal distance of four point eight
+
+18
+00:01:04,794 --> 00:01:05,296
+metres.
+
+19
+00:01:05,296 --> 00:01:06,800
+How long is the ramp?
+
+20
+00:01:08,300 --> 00:01:13,316
+The ramp is the sloping side, opposite the right angle, so it's the hypotenuse.
+
+21
+00:01:13,316 --> 00:01:13,760
+We add.
+
+22
+00:01:15,120 --> 00:01:19,901
+c squared equals four point eight squared, plus one point four squared.
+
+23
+00:01:19,901 --> 00:01:25,490
+That's twenty three point zero four, plus one point nine six, which is twenty five.
+
+24
+00:01:26,960 --> 00:01:29,650
+The square root of twenty five is five.
+
+25
+00:01:29,650 --> 00:01:31,650
+The ramp is five metres long.
+
+26
+00:01:33,070 --> 00:01:33,704
+Next one.
+
+27
+00:01:33,704 --> 00:01:37,300
+A five point two metre ladder leans against a wall.
+
+28
+00:01:37,300 --> 00:01:40,613
+Its foot is one point six metres from the wall.
+
+29
+00:01:40,613 --> 00:01:43,080
+How high up the wall does it reach?
+
+30
+00:01:44,580 --> 00:01:49,412
+This time the ladder is the hypotenuse, and we want a shorter side, the height.
+
+31
+00:01:49,412 --> 00:01:50,330
+So we subtract.
+
+32
+00:01:51,770 --> 00:01:56,818
+The height squared equals five point two squared, minus one point six squared.
+
+33
+00:01:56,818 --> 00:02:02,190
+That's twenty seven point zero four, minus two point five six, which is twenty four
+
+34
+00:02:02,190 --> 00:02:03,290
+point four eight.
+
+35
+00:02:04,730 --> 00:02:09,407
+The square root of twenty four point four eight is about four point nine five, to
+
+36
+00:02:09,407 --> 00:02:10,504
+two decimal places.
+
+37
+00:02:10,504 --> 00:02:13,910
+The ladder reaches four point nine five metres up the wall.
+
+38
+00:02:15,310 --> 00:02:16,043
+Quick check.
+
+39
+00:02:16,043 --> 00:02:18,363
+The height is shorter than the ladder.
+
+40
+00:02:18,363 --> 00:02:22,270
+It has to be, because the hypotenuse is always the longest side.
+
+41
+00:02:23,690 --> 00:02:25,998
+Pythagoras also works backwards.
+
+42
+00:02:25,998 --> 00:02:32,057
+If the sides fit c squared equals a squared plus b squared, the triangle has a right
+
+43
+00:02:32,057 --> 00:02:32,490
+angle.
+
+44
+00:02:34,130 --> 00:02:38,737
+Is a triangle with sides nine, twelve and fifteen right angled?
+
+45
+00:02:38,737 --> 00:02:41,223
+Always test the longest side as c.
+
+46
+00:02:41,223 --> 00:02:44,660
+Fifteen squared is two hundred and twenty five.
+
+47
+00:02:46,210 --> 00:02:51,646
+Nine squared plus twelve squared is eighty one plus one hundred and forty four,
+
+48
+00:02:51,646 --> 00:02:54,535
+which is also two hundred and twenty five.
+
+49
+00:02:54,535 --> 00:02:57,150
+They match, so yes, it's right angled.
+
+50
+00:02:58,630 --> 00:03:00,833
+What about seven, nine and twelve?
+
+51
+00:03:00,833 --> 00:03:06,211
+Seven squared plus nine squared is forty nine plus eighty one, which is one hundred
+
+52
+00:03:06,211 --> 00:03:06,924
+and thirty.
+
+53
+00:03:06,924 --> 00:03:10,099
+But twelve squared is one hundred and forty four.
+
+54
+00:03:10,099 --> 00:03:12,950
+They don't match, so there's no right angle.
+
+55
+00:03:14,344 --> 00:03:16,084
+Now into three dimensions.
+
+56
+00:03:16,084 --> 00:03:21,573
+The longest straight line inside a box goes from one bottom corner to the opposite
+
+57
+00:03:21,573 --> 00:03:22,309
+top corner.
+
+58
+00:03:22,309 --> 00:03:24,384
+It's called the space diagonal.
+
+59
+00:03:25,834 --> 00:03:27,171
+Find it in two steps.
+
+60
+00:03:27,171 --> 00:03:32,264
+First, the diagonal across the floor of the box, using the length and the width.
+
+61
+00:03:33,704 --> 00:03:38,418
+That floor diagonal, together with the height, makes a second right angled triangle.
+
+62
+00:03:38,418 --> 00:03:40,494
+Its hypotenuse is the space diagonal.
+
+63
+00:03:41,964 --> 00:03:45,090
+Put the two steps together and you get one formula.
+
+64
+00:03:45,090 --> 00:03:49,564
+d squared equals length squared, plus width squared, plus height squared.
+
+65
+00:03:50,984 --> 00:03:52,827
+Now back to the umbrella.
+
+66
+00:03:52,827 --> 00:03:56,734
+The box is eighty by sixty by forty five centimetres.
+
+67
+00:03:58,204 --> 00:04:03,280
+Across the floor, the diagonal squared is eighty squared plus sixty squared.
+
+68
+00:04:03,280 --> 00:04:08,556
+That's six thousand four hundred, plus three thousand six hundred, which is ten
+
+69
+00:04:08,556 --> 00:04:09,157
+thousand.
+
+70
+00:04:09,157 --> 00:04:12,964
+So the floor diagonal is exactly one hundred centimetres.
+
+71
+00:04:14,424 --> 00:04:18,024
+The umbrella is one hundred and five, so it won't lie flat.
+
+72
+00:04:19,524 --> 00:04:21,142
+Now the space diagonal.
+
+73
+00:04:21,142 --> 00:04:27,049
+d squared is ten thousand, plus forty five squared, which is two thousand and twenty
+
+74
+00:04:27,049 --> 00:04:27,401
+five.
+
+75
+00:04:27,401 --> 00:04:30,144
+That's twelve thousand and twenty five.
+
+76
+00:04:31,674 --> 00:04:36,415
+The square root is about one hundred and nine point seven centimetres.
+
+77
+00:04:36,415 --> 00:04:40,614
+That's longer than the umbrella, so it fits, corner to corner.
+
+78
+00:04:42,034 --> 00:04:44,304
+Now, the mistakes that cost marks.
+
+79
+00:04:45,724 --> 00:04:46,630
+Mistake one.
+
+80
+00:04:46,630 --> 00:04:49,046
+Adding when you should subtract.
+
+81
+00:04:49,046 --> 00:04:55,237
+For the ladder, five point two squared plus one point six squared gives about five
+
+82
+00:04:55,237 --> 00:04:56,974
+point four four metres.
+
+83
+00:04:58,454 --> 00:05:02,213
+That's longer than the ladder itself, which is impossible.
+
+84
+00:05:02,213 --> 00:05:06,296
+When you know the hypotenuse and want a shorter side, subtract.
+
+85
+00:05:06,296 --> 00:05:08,564
+The answer is four point nine five.
+
+86
+00:05:09,994 --> 00:05:10,817
+Mistake two.
+
+87
+00:05:10,817 --> 00:05:15,619
+Thinking the square root of a squared plus b squared is just a plus b.
+
+88
+00:05:15,619 --> 00:05:20,284
+For the ramp, four point eight plus one point four is six point two.
+
+89
+00:05:21,834 --> 00:05:25,312
+You can't split a square root over a plus sign.
+
+90
+00:05:25,312 --> 00:05:27,532
+Square, add, then square root.
+
+91
+00:05:27,532 --> 00:05:30,714
+The ramp is five metres, not six point two.
+
+92
+00:05:32,062 --> 00:05:34,671
+Here's an exam style question to finish.
+
+93
+00:05:34,671 --> 00:05:38,519
+A square based pyramid has a base ten metres by ten metres.
+
+94
+00:05:38,519 --> 00:05:43,540
+Each sloping edge, from a base corner up to the top, is thirteen metres long.
+
+95
+00:05:43,540 --> 00:05:45,562
+Find the height of the pyramid.
+
+96
+00:05:47,033 --> 00:05:49,312
+Pause the video and have a go first.
+
+97
+00:05:50,812 --> 00:05:51,620
+Welcome back.
+
+98
+00:05:51,620 --> 00:05:54,789
+The top sits directly above the centre of the base.
+
+99
+00:05:54,789 --> 00:05:58,393
+So we need the distance from a corner to the centre first.
+
+100
+00:05:58,393 --> 00:06:00,692
+That's half the diagonal of the base.
+
+101
+00:06:02,322 --> 00:06:07,587
+The base diagonal squared is ten squared plus ten squared, which is two hundred.
+
+102
+00:06:07,587 --> 00:06:12,062
+Half of the diagonal, squared, is a quarter of that, which is fifty.
+
+103
+00:06:13,583 --> 00:06:19,198
+Now the height, half the diagonal and the sloping edge make a right angled triangle,
+
+104
+00:06:19,198 --> 00:06:21,337
+with the edge as the hypotenuse.
+
+105
+00:06:21,337 --> 00:06:25,013
+So the height squared is thirteen squared, minus fifty.
+
+106
+00:06:26,452 --> 00:06:31,596
+That's one hundred and sixty nine minus fifty, which is one hundred and nineteen.
+
+107
+00:06:31,596 --> 00:06:36,867
+The height is the square root of one hundred and nineteen, about ten point nine one
+
+108
+00:06:36,867 --> 00:06:37,312
+metres.
+
+109
+00:06:38,733 --> 00:06:40,924
+So, Pythagoras in one line.
+
+110
+00:06:40,924 --> 00:06:44,332
+c squared equals a squared plus b squared.
+
+111
+00:06:44,332 --> 00:06:50,987
+Add to find the hypotenuse, subtract to find a shorter side, and in a box, add all
+
+112
+00:06:50,987 --> 00:06:52,123
+three squares.
+
+113
+00:06:53,663 --> 00:06:59,626
+Next in the playlist is perimeter and area, including circles, sectors and composite
+
+114
+00:06:59,626 --> 00:07:00,123
+shapes.
+
+115
+00:07:01,593 --> 00:07:05,773
+And if you want more practice questions like these, the Show Your Working study
+
+116
+00:07:05,773 --> 00:07:07,783
+guide for your course is linked below.
+
+117
+00:07:07,783 --> 00:07:09,053
+See you in the next one.

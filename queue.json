@@ -5330,12 +5330,26 @@
     }
    ],
    "order": 119,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "MghiW89SDdg",
+   "publish_at": "2026-12-21T09:39:50+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Will a 105 cm umbrella fit in this box? #shorts",
+     "status": "live",
+     "yt_id": "2edOYCa_330",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/239074ca50631abb4169ac75c95fc77b24148c39/short0.mp4",
+     "ig_caption_file": "work/MEA02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00",
+   "yt_title": "Pythagoras in 3D: Will the Umbrella Fit?",
+   "upload_sha": "239074ca50631abb4169ac75c95fc77b24148c39"
   },
   {
    "id": "MEA03",
