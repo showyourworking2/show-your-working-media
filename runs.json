@@ -1,303 +1,303 @@
 {
- "config": {
-  "videos_per_day": 4,
-  "publish_slots": [
-   "17:30",
-   "18:30",
-   "19:30",
-   "20:30"
+  "config": {
+    "videos_per_day": 4,
+    "publish_slots": [
+      "17:30",
+      "18:30",
+      "19:30",
+      "20:30"
+    ],
+    "review_hours": 0,
+    "ig_slots": [
+      "12:23",
+      "19:23"
+    ],
+    "running": true,
+    "ig_start": "2026-12-07",
+    "short_slots": [],
+    "run_times": [
+      "08:17",
+      "10:17",
+      "12:17",
+      "14:17",
+      "16:17"
+    ],
+    "videos_per_run": 2,
+    "scripts_per_run": 4,
+    "scripted_buffer": 6,
+    "script_run_times": [
+      "05:43",
+      "07:43",
+      "09:43",
+      "11:43",
+      "13:43",
+      "15:43"
+    ],
+    "upload_time": "16:43 and 18:43 (retry)"
+  },
+  "attention": [
+    {
+      "level": "info",
+      "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
+      "link": "https://myaccount.google.com/video-verification"
+    },
+    {
+      "level": "warn",
+      "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
+    },
+    {
+      "level": "warn",
+      "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
+    },
+    {
+      "level": "info",
+      "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
+    },
+    {
+      "level": "warn",
+      "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
+    }
   ],
-  "review_hours": 0,
-  "ig_slots": [
-   "12:23",
-   "19:23"
-  ],
-  "running": true,
-  "ig_start": "2026-12-07",
-  "short_slots": [],
-  "run_times": [
-   "08:17",
-   "10:17",
-   "12:17",
-   "14:17",
-   "16:17"
-  ],
-  "videos_per_run": 2,
-  "scripts_per_run": 4,
-  "scripted_buffer": 6,
-  "script_run_times": [
-   "05:43",
-   "07:43",
-   "09:43",
-   "11:43",
-   "13:43",
-   "15:43"
-  ],
-  "upload_time": "16:43 and 18:43 (retry)"
- },
- "attention": [
-  {
-   "level": "info",
-   "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
-   "link": "https://myaccount.google.com/video-verification"
-  },
-  {
-   "level": "warn",
-   "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
-  },
-  {
-   "level": "warn",
-   "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
-  },
-  {
-   "level": "info",
-   "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
-  },
-  {
-   "level": "warn",
-   "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
-  }
- ],
- "log": [
-  {
-   "at": "2026-12-14T19:25:00+10:00",
-   "text": "Reel posted: 18 sport, 12 music, 5 both. How many do neither?"
-  },
-  {
-   "at": "2026-12-15T05:45+10:00",
-   "text": "Script run: reset stale FUN08 'narrating' claim (>3 h) to scripted; buffer full (6 scripted), no new scripts needed"
-  },
-  {
-   "at": "2026-12-15T09:45+10:00",
-   "text": "Script run: FIN01 and ALG01 Shorts now live; buffer full (6 scripted), no new scripts needed"
-  },
-  {
-   "at": "2026-12-15T11:45+10:00",
-   "text": "Script run: buffer full (6 scripted), no new scripts needed"
-  },
-  {
-   "at": "2026-12-15T12:26+10:00",
-   "text": "Reel posted: Don't add the overtime hours #shorts (FIN01)"
-  },
-  {
-   "at": "2026-12-15T12:43",
-   "text": "Interactive run: FUN08 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T13:07",
-   "text": "Interactive run: FUN10 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T13:35",
-   "text": "Interactive run: TRG01 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T13:49",
-   "text": "Interactive run: TRG02 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T14:10",
-   "text": "Script run: scripted 'Solving trig equations', 'Modelling with trig functions', 'The addition rule and mutually exclusive events', 'Conditional probability' (sympy + fresh review passed)"
-  },
-  {
-   "at": "2026-12-15T14:27",
-   "text": "Production run stopped: VoiceStudio narration worked, but the Show Your Working Audio folder isn't connected so the wav files can't be read. PRB02/PRB03 back to scripted."
-  },
-  {
-   "at": "2026-12-15T14:36",
-   "text": "Interactive run: TRG03 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T14:40",
-   "text": "Made 'The addition rule and mutually exclusive events' (+ Short): ready for today's upload"
-  },
-  {
-   "at": "2026-12-15T14:55",
-   "text": "Interactive run: TRG05 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T15:02",
-   "text": "Made 'Conditional probability' (+ Short): ready for today's upload"
-  },
-  {
-   "at": "2026-12-15T15:09",
-   "text": "Scheduled 'Addition Rule of Probability: P(A or B) in 4 Examples' for 5:30pm (+ Short 5:35pm)"
-  },
-  {
-   "at": "2026-12-15T15:11",
-   "text": "Interactive run: TRG04 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T15:12",
-   "text": "Scheduled 'Conditional Probability: P(A | B) in 3 Examples' for 6:30pm (+ Short 6:35pm). Related video still pending for PRB02/PRB03 (new videos not yet in the picker)"
-  },
-  {
-   "at": "2026-12-15T15:14",
-   "text": "Yushan asked: PRB02 and PRB03 (+ Shorts) made public now. Related video done for PRB02 Short; pending for PRB03 Short"
-  },
-  {
-   "at": "2026-12-15T15:21",
-   "text": "Interactive run: TRG07 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-15T16:41",
-   "text": "Production run: no scripts ready (4 still being scripted)"
-  },
-  {
-   "at": "2026-12-15T19:26",
-   "text": "Reel posted: Don't divide first when changing the subject"
-  },
-  {
-   "at": "2026-12-16T06:15",
-   "text": "Script run: Independent events, Tree diagrams and the law of total probability, Euler's number e and the natural log, Differentiating exponentials scripted (sympy checks + fresh review)"
-  },
-  {
-   "at": "2026-12-16T07:51+10:00",
-   "text": "Script run: 'Differentiating logarithms' and 'Differentiating sin, cos and tan' scripted (sympy checks + fresh review). Buffer full: 6 scripted."
-  },
-  {
-   "at": "2026-12-16T12:26+10:00",
-   "text": "Reel posted: Index laws, negative and fractional indices"
-  },
-  {
-   "at": "2026-12-16T13:40:00+10:00",
-   "text": "Production run stopped: VoiceStudio script box would not accept typed text (write not confirmed) and a retry was blocked; PRB04 back to scripted"
-  },
-  {
-   "at": "2026-12-16T17:03+10:00",
-   "text": "Made 'Independent Events: The One-Line Test (+ 3 Examples)' (+ Short): ready for today's upload"
-  },
-  {
-   "at": "2026-12-16T18:09:29+10:00",
-   "text": "PRB05 live: https://youtu.be/28A6-CJ9JTI, Short gjZC4-pZDcQ"
-  },
-  {
-   "at": "2026-12-16T18:16",
-   "text": "Interactive run: EXP06 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-16T18:24",
-   "text": "Interactive run: CAL11 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-16T18:43",
-   "text": "Interactive run: CAL12 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-16T19:25",
-   "text": "Reel posted: Postcodes are numbers. So why aren't they numerical?"
-  },
-  {
-   "at": "2026-12-17T01:29",
-   "text": "Interactive run: CAL13 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T03:11",
-   "text": "Interactive run: CAL08 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T03:41",
-   "text": "Interactive run: CAL09 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T04:14",
-   "text": "Interactive run: CAL14 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T04:22",
-   "text": "Interactive run: CAL10 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T04:36",
-   "text": "Interactive run: CAL06 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-17T04:52",
-   "text": "Interactive run: CAL17 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-19T09:45",
-   "text": "Script run: reset stale narrating claims (>3 h, from 17 Dec) to scripted: CAL15, INT01, INT08, INT02, INT03. Buffer full (6 scripted), no new scripts needed."
-  },
-  {
-   "at": "2026-12-19T12:31",
-   "text": "Reel posted: Prove n² even means n even, the easy way"
-  },
-  {
-   "at": "2026-12-19T19:27",
-   "text": "Reel posted: No real roots? Solve it anyway with i"
-  },
-  {
-   "at": "2026-12-20T05:46",
-   "text": "Script run: reset stale narrating claim on CAL15 (>3 h, from 19 Dec 22:49) to scripted. Buffer full (6 scripted), no new scripts needed."
-  },
-  {
-   "at": "2026-12-20T12:26",
-   "text": "Reel posted: Rationalise this in 3 lines"
-  },
-  {
-   "at": "2026-12-20T19:26",
-   "text": "Reel posted: Quadratic equations: factorising, completing the square and the formula"
-  },
-  {
-   "at": "2026-12-20T23:40",
-   "text": "Interactive run: CAL15 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T00:13",
-   "text": "Interactive run: INT01 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T00:20",
-   "text": "Interactive run: INT03 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T00:42",
-   "text": "Interactive run: INT08 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T00:52",
-   "text": "Interactive run: INT04 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T01:07",
-   "text": "Interactive run: INT02 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T03:33",
-   "text": "Interactive run: INT05 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T03:44",
-   "text": "Interactive run: INT06 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T03:55",
-   "text": "Interactive run: INT07 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T04:06",
-   "text": "Interactive run: INT09 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T04:39",
-   "text": "Interactive run: PRB06 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T05:31",
-   "text": "Interactive run: PRB07 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T05:39",
-   "text": "Interactive run: PRB08 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T05:44",
-   "text": "Interactive run: PRB10 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-21T05:54",
-   "text": "Script run: FIN02, FIN06, FIN07, FIN08 scripted (sympy check + fresh review passed)"
-  }
- ]
+  "log": [
+    {
+      "at": "2026-12-14T19:25:00+10:00",
+      "text": "Reel posted: 18 sport, 12 music, 5 both. How many do neither?"
+    },
+    {
+      "at": "2026-12-15T05:45+10:00",
+      "text": "Script run: reset stale FUN08 'narrating' claim (>3 h) to scripted; buffer full (6 scripted), no new scripts needed"
+    },
+    {
+      "at": "2026-12-15T09:45+10:00",
+      "text": "Script run: FIN01 and ALG01 Shorts now live; buffer full (6 scripted), no new scripts needed"
+    },
+    {
+      "at": "2026-12-15T11:45+10:00",
+      "text": "Script run: buffer full (6 scripted), no new scripts needed"
+    },
+    {
+      "at": "2026-12-15T12:26+10:00",
+      "text": "Reel posted: Don't add the overtime hours #shorts (FIN01)"
+    },
+    {
+      "at": "2026-12-15T12:43",
+      "text": "Interactive run: FUN08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T13:07",
+      "text": "Interactive run: FUN10 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T13:35",
+      "text": "Interactive run: TRG01 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T13:49",
+      "text": "Interactive run: TRG02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T14:10",
+      "text": "Script run: scripted 'Solving trig equations', 'Modelling with trig functions', 'The addition rule and mutually exclusive events', 'Conditional probability' (sympy + fresh review passed)"
+    },
+    {
+      "at": "2026-12-15T14:27",
+      "text": "Production run stopped: VoiceStudio narration worked, but the Show Your Working Audio folder isn't connected so the wav files can't be read. PRB02/PRB03 back to scripted."
+    },
+    {
+      "at": "2026-12-15T14:36",
+      "text": "Interactive run: TRG03 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T14:40",
+      "text": "Made 'The addition rule and mutually exclusive events' (+ Short): ready for today's upload"
+    },
+    {
+      "at": "2026-12-15T14:55",
+      "text": "Interactive run: TRG05 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T15:02",
+      "text": "Made 'Conditional probability' (+ Short): ready for today's upload"
+    },
+    {
+      "at": "2026-12-15T15:09",
+      "text": "Scheduled 'Addition Rule of Probability: P(A or B) in 4 Examples' for 5:30pm (+ Short 5:35pm)"
+    },
+    {
+      "at": "2026-12-15T15:11",
+      "text": "Interactive run: TRG04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T15:12",
+      "text": "Scheduled 'Conditional Probability: P(A | B) in 3 Examples' for 6:30pm (+ Short 6:35pm). Related video still pending for PRB02/PRB03 (new videos not yet in the picker)"
+    },
+    {
+      "at": "2026-12-15T15:14",
+      "text": "Yushan asked: PRB02 and PRB03 (+ Shorts) made public now. Related video done for PRB02 Short; pending for PRB03 Short"
+    },
+    {
+      "at": "2026-12-15T15:21",
+      "text": "Interactive run: TRG07 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-15T16:41",
+      "text": "Production run: no scripts ready (4 still being scripted)"
+    },
+    {
+      "at": "2026-12-15T19:26",
+      "text": "Reel posted: Don't divide first when changing the subject"
+    },
+    {
+      "at": "2026-12-16T06:15",
+      "text": "Script run: Independent events, Tree diagrams and the law of total probability, Euler's number e and the natural log, Differentiating exponentials scripted (sympy checks + fresh review)"
+    },
+    {
+      "at": "2026-12-16T07:51+10:00",
+      "text": "Script run: 'Differentiating logarithms' and 'Differentiating sin, cos and tan' scripted (sympy checks + fresh review). Buffer full: 6 scripted."
+    },
+    {
+      "at": "2026-12-16T12:26+10:00",
+      "text": "Reel posted: Index laws, negative and fractional indices"
+    },
+    {
+      "at": "2026-12-16T13:40:00+10:00",
+      "text": "Production run stopped: VoiceStudio script box would not accept typed text (write not confirmed) and a retry was blocked; PRB04 back to scripted"
+    },
+    {
+      "at": "2026-12-16T17:03+10:00",
+      "text": "Made 'Independent Events: The One-Line Test (+ 3 Examples)' (+ Short): ready for today's upload"
+    },
+    {
+      "at": "2026-12-16T18:09:29+10:00",
+      "text": "PRB05 live: https://youtu.be/28A6-CJ9JTI, Short gjZC4-pZDcQ"
+    },
+    {
+      "at": "2026-12-16T18:16",
+      "text": "Interactive run: EXP06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-16T18:24",
+      "text": "Interactive run: CAL11 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-16T18:43",
+      "text": "Interactive run: CAL12 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-16T19:25",
+      "text": "Reel posted: Postcodes are numbers. So why aren't they numerical?"
+    },
+    {
+      "at": "2026-12-17T01:29",
+      "text": "Interactive run: CAL13 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T03:11",
+      "text": "Interactive run: CAL08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T03:41",
+      "text": "Interactive run: CAL09 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T04:14",
+      "text": "Interactive run: CAL14 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T04:22",
+      "text": "Interactive run: CAL10 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T04:36",
+      "text": "Interactive run: CAL06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-17T04:52",
+      "text": "Interactive run: CAL17 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-19T09:45",
+      "text": "Script run: reset stale narrating claims (>3 h, from 17 Dec) to scripted: CAL15, INT01, INT08, INT02, INT03. Buffer full (6 scripted), no new scripts needed."
+    },
+    {
+      "at": "2026-12-19T12:31",
+      "text": "Reel posted: Prove n² even means n even, the easy way"
+    },
+    {
+      "at": "2026-12-19T19:27",
+      "text": "Reel posted: No real roots? Solve it anyway with i"
+    },
+    {
+      "at": "2026-12-20T05:46",
+      "text": "Script run: reset stale narrating claim on CAL15 (>3 h, from 19 Dec 22:49) to scripted. Buffer full (6 scripted), no new scripts needed."
+    },
+    {
+      "at": "2026-12-20T12:26",
+      "text": "Reel posted: Rationalise this in 3 lines"
+    },
+    {
+      "at": "2026-12-20T19:26",
+      "text": "Reel posted: Quadratic equations: factorising, completing the square and the formula"
+    },
+    {
+      "at": "2026-12-20T23:40",
+      "text": "Interactive run: CAL15 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:13",
+      "text": "Interactive run: INT01 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:20",
+      "text": "Interactive run: INT03 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:42",
+      "text": "Interactive run: INT08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:52",
+      "text": "Interactive run: INT04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T01:07",
+      "text": "Interactive run: INT02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:33",
+      "text": "Interactive run: INT05 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:44",
+      "text": "Interactive run: INT06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:55",
+      "text": "Interactive run: INT07 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T04:06",
+      "text": "Interactive run: INT09 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T04:39",
+      "text": "Interactive run: PRB06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:31",
+      "text": "Interactive run: PRB07 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:39",
+      "text": "Interactive run: PRB08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:44",
+      "text": "Interactive run: PRB10 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:54",
+      "text": "Script run: FIN02, FIN06, FIN07, FIN08 scripted (sympy check + fresh review passed)"
+    }
+  ]
 }
