@@ -4705,11 +4705,12 @@
     }
    ],
    "order": 111,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T20:41:11Z"
   },
   {
    "id": "FIN03",
@@ -4892,11 +4893,12 @@
     }
    ],
    "order": 114,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T20:41:11Z"
   },
   {
    "id": "FIN07",
@@ -4935,11 +4937,12 @@
     }
    ],
    "order": 115,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T20:41:11Z"
   },
   {
    "id": "FIN08",
@@ -5027,11 +5030,12 @@
     }
    ],
    "order": 116,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T20:41:11Z"
   },
   {
    "id": "FIN09",
