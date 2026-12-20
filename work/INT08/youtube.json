@@ -1,0 +1,48 @@
+{
+ "title": "Integration Applications: Displacement vs Distance",
+ "description": "How to use integration for total change and motion: displacement, distance travelled and position from velocity and acceleration. Why the plain integral of velocity is displacement, how to split at the zeros of velocity to find distance, and how to use starting values. Worked examples with water flowing into a tank, v = t^2 - 6t + 8 and finding position from acceleration, plus the exam trap with v = t^2 - 4t + 3.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The displacement vs distance trap\n0:28 Rates and total change\n0:56 Two methods: displacement and distance\n1:26 Example 1: water in a tank\n2:07 Example 2: displacement and distance\n3:06 Example 3: position from acceleration\n4:01 Back to the hook: distance is 4\n4:45 Common mistakes that cost marks\n5:20 Exam-style total distance\n6:27 Summary\n\nWhat's covered\n• Total change as the integral of a rate\n• Displacement as the integral of velocity\n• Distance travelled by splitting at zeros of velocity\n• Velocity and position from acceleration\n• Using starting values to find constants\n• Final amount as start plus total change\n• Why the plain integral can cancel\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know antidifferentiation, definite integrals and the link between displacement, velocity and acceleration.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "displacement vs distance",
+  "integration applications",
+  "distance travelled calculus",
+  "velocity integral",
+  "position from acceleration",
+  "total change integral",
+  "rate of change integration",
+  "maths methods calculus",
+  "definite integral motion",
+  "particle motion calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the displacement and the distance for v = t² − 4t + 3 from t = 0 to t = 4.",
+  "1:27 Water flows into a tank at 12 − 2t litres per minute. It starts with 20 litres. Find the volume after 5 minutes.",
+  "2:07 A particle has velocity v = t² − 6t + 8 for 0 ≤ t ≤ 5. Find the displacement and the distance.",
+  "3:06 A particle has acceleration 6t − 4, v(0) = 5 and s(0) = 2. Find s(2).",
+  "5:20 A particle has velocity v = t² − 5t + 4 for 0 ≤ t ≤ 5. Find the total distance."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
