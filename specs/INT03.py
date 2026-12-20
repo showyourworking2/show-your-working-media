@@ -99,7 +99,7 @@ SCENES.append(dict(padtop=120, beats=[
   (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">area ≈ ½ × 7.5 = 3.75</span></div></div>', "the width times the sum", ""),
   (3, "up",  '<div class="mono gap">Mistake 2 · left is always under</div>', None, ""),
   (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('left = underestimate, always') + '</span></div></div>', "always the underestimate", ""),
-  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">decreasing: left = overestimate</span></div></div>', "If the curve is decreasing", ""),]))
+  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">decreasing: left = overestimate</span></div></div>', "it flips", ""),]))
 
 SCENES.append(dict(padtop=0, beats=[
     "To finish, an exam style question. For y equals x cubed, from one to three, use four rectangles. Find the left sum, the right sum, and the average of the two.",
