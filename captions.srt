@@ -1,0 +1,391 @@
+1
+00:00:00,750 --> 00:00:01,398
+Quick one.
+
+2
+00:00:01,398 --> 00:00:03,407
+A shop sells rice in two packs.
+
+3
+00:00:03,407 --> 00:00:08,397
+Five hundred grams for four dollars, or one and a half kilograms for thirteen
+
+4
+00:00:08,397 --> 00:00:09,305
+dollars fifty.
+
+5
+00:00:09,305 --> 00:00:10,860
+Which is the better buy?
+
+6
+00:00:12,360 --> 00:00:16,169
+Lots of students pick the bigger pack, because bigger packs are cheaper.
+
+7
+00:00:16,169 --> 00:00:16,963
+It looks right.
+
+8
+00:00:16,963 --> 00:00:19,820
+But you have to compare the price for the same amount.
+
+9
+00:00:21,300 --> 00:00:25,110
+The fix is the unit price, and then we'll handle budgets as well.
+
+10
+00:00:26,500 --> 00:00:32,865
+A unit price is the cost of one unit, such as one kilogram, one litre or one hundred
+
+11
+00:00:32,865 --> 00:00:33,320
+grams.
+
+12
+00:00:34,770 --> 00:00:37,546
+To find it, divide the price by the amount.
+
+13
+00:00:37,546 --> 00:00:40,580
+The lower the unit price, the better the value.
+
+14
+00:00:42,080 --> 00:00:44,514
+Both packs must use the same unit.
+
+15
+00:00:44,514 --> 00:00:48,810
+Convert grams to kilograms, or millilitres to litres, first.
+
+16
+00:00:50,230 --> 00:00:51,920
+Here are the rules for budgets.
+
+17
+00:00:53,380 --> 00:00:55,385
+Income is the money coming in.
+
+18
+00:00:55,385 --> 00:00:57,590
+Expenses are the money going out.
+
+19
+00:00:59,060 --> 00:01:01,808
+Fixed expenses stay the same, like rent.
+
+20
+00:01:01,808 --> 00:01:05,380
+Discretionary expenses are choices, like eating out.
+
+21
+00:01:06,800 --> 00:01:09,155
+Surplus is income minus expenses.
+
+22
+00:01:09,155 --> 00:01:11,510
+If it's negative, it's a deficit.
+
+23
+00:01:12,930 --> 00:01:13,719
+Example one.
+
+24
+00:01:13,719 --> 00:01:16,743
+Two litres of juice costs five dollars eighty.
+
+25
+00:01:16,743 --> 00:01:21,082
+Seven hundred and fifty millilitres costs two dollars twenty five.
+
+26
+00:01:21,082 --> 00:01:22,660
+Which is the better buy?
+
+27
+00:01:24,060 --> 00:01:26,257
+Convert the small bottle to litres.
+
+28
+00:01:26,257 --> 00:01:30,650
+Seven hundred and fifty millilitres is nought point seven five litres.
+
+29
+00:01:32,140 --> 00:01:37,210
+The large bottle costs five eighty divided by two, which is two dollars ninety a
+
+30
+00:01:37,210 --> 00:01:37,590
+litre.
+
+31
+00:01:39,110 --> 00:01:44,365
+The small bottle costs two twenty five divided by nought point seven five, which is
+
+32
+00:01:44,365 --> 00:01:45,757
+three dollars a litre.
+
+33
+00:01:45,757 --> 00:01:47,530
+The large bottle is cheaper.
+
+34
+00:01:48,950 --> 00:01:49,769
+Example two.
+
+35
+00:01:49,769 --> 00:01:51,682
+Cereal comes in three boxes.
+
+36
+00:01:51,682 --> 00:01:54,960
+Two hundred and fifty grams for two dollars ten.
+
+37
+00:01:54,960 --> 00:01:57,964
+Four hundred grams for three dollars twenty.
+
+38
+00:01:57,964 --> 00:02:00,491
+One kilogram for eight dollars fifty.
+
+39
+00:02:00,491 --> 00:02:02,130
+Which is the best value?
+
+40
+00:02:03,600 --> 00:02:06,042
+Use the price per hundred grams.
+
+41
+00:02:06,042 --> 00:02:10,240
+Two ten divided by two point five is eighty four cents.
+
+42
+00:02:11,690 --> 00:02:14,770
+Three twenty divided by four is eighty cents.
+
+43
+00:02:16,240 --> 00:02:19,673
+Eight fifty divided by ten is eighty five cents.
+
+44
+00:02:19,673 --> 00:02:22,820
+The four hundred gram box is the best value.
+
+45
+00:02:24,240 --> 00:02:25,252
+Example three.
+
+46
+00:02:25,252 --> 00:02:29,226
+Sam earns two thousand six hundred dollars a fortnight.
+
+47
+00:02:29,226 --> 00:02:35,223
+Fixed expenses are rent eleven hundred, bills three eighty and transport two sixty.
+
+48
+00:02:35,223 --> 00:02:40,642
+Discretionary spending is food four twenty and entertainment three hundred.
+
+49
+00:02:40,642 --> 00:02:41,870
+Find the surplus.
+
+50
+00:02:43,290 --> 00:02:45,890
+Fixed expenses add to seventeen forty.
+
+51
+00:02:47,340 --> 00:02:50,120
+Discretionary spending adds to seven twenty.
+
+52
+00:02:51,530 --> 00:02:55,297
+Total expenses are two thousand four hundred and sixty.
+
+53
+00:02:55,297 --> 00:02:58,380
+The surplus is one hundred and forty dollars.
+
+54
+00:02:59,699 --> 00:03:01,844
+Now back to the opening question.
+
+55
+00:03:01,844 --> 00:03:06,849
+Five hundred grams for four dollars, or one and a half kilograms for thirteen
+
+56
+00:03:06,849 --> 00:03:07,759
+dollars fifty.
+
+57
+00:03:09,209 --> 00:03:12,682
+Five hundred grams is nought point five kilograms.
+
+58
+00:03:12,682 --> 00:03:16,989
+Four divided by nought point five is eight dollars a kilogram.
+
+59
+00:03:18,439 --> 00:03:23,275
+Thirteen fifty divided by one point five is nine dollars a kilogram.
+
+60
+00:03:23,275 --> 00:03:26,049
+The small pack is cheaper per kilogram.
+
+61
+00:03:27,469 --> 00:03:29,819
+Now, the mistakes that cost marks.
+
+62
+00:03:31,259 --> 00:03:32,086
+Mistake one.
+
+63
+00:03:32,086 --> 00:03:34,980
+Comparing prices without converting units.
+
+64
+00:03:34,980 --> 00:03:40,079
+Seven hundred and fifty millilitres is not seven hundred and fifty litres.
+
+65
+00:03:41,349 --> 00:03:42,137
+Mistake two.
+
+66
+00:03:42,137 --> 00:03:45,488
+Finding a percentage of expenses instead of income.
+
+67
+00:03:45,488 --> 00:03:48,379
+A budget percentage is always out of income.
+
+68
+00:03:49,879 --> 00:03:52,089
+Convert first, then divide.
+
+69
+00:03:53,509 --> 00:03:55,779
+To finish, an exam style question.
+
+70
+00:03:55,779 --> 00:03:59,385
+Priya earns four thousand two hundred dollars a month.
+
+71
+00:03:59,385 --> 00:04:04,995
+Fixed expenses are rent sixteen hundred, loan repayment four fifty and insurance one
+
+72
+00:04:04,995 --> 00:04:05,395
+fifty.
+
+73
+00:04:05,395 --> 00:04:10,270
+Discretionary spending is groceries six hundred, eating out two fifty and
+
+74
+00:04:10,270 --> 00:04:11,672
+subscriptions ninety.
+
+75
+00:04:11,672 --> 00:04:14,811
+She wants to save twenty percent of her income.
+
+76
+00:04:14,811 --> 00:04:19,819
+What percentage of her income is fixed expenses, and can she meet her goal?
+
+77
+00:04:21,289 --> 00:04:23,639
+Pause the video and have a go first.
+
+78
+00:04:25,089 --> 00:04:25,987
+Welcome back.
+
+79
+00:04:25,987 --> 00:04:31,650
+Fixed expenses are sixteen hundred plus four fifty plus one fifty, which is twenty
+
+80
+00:04:31,650 --> 00:04:32,479
+two hundred.
+
+81
+00:04:33,969 --> 00:04:38,697
+As a percentage of income, that's twenty two hundred over forty two hundred, about
+
+82
+00:04:38,697 --> 00:04:40,369
+fifty two point four percent.
+
+83
+00:04:41,799 --> 00:04:46,783
+Discretionary spending is six hundred plus two fifty plus ninety, which is nine
+
+84
+00:04:46,783 --> 00:04:47,919
+hundred and forty.
+
+85
+00:04:49,279 --> 00:04:51,767
+Total expenses are thirty one forty.
+
+86
+00:04:51,767 --> 00:04:53,288
+That leaves ten sixty.
+
+87
+00:04:53,288 --> 00:04:56,329
+Twenty percent of her income is eight forty.
+
+88
+00:04:57,699 --> 00:05:02,769
+Ten sixty is more than eight forty, so yes, she can meet her goal, with two hundred
+
+89
+00:05:02,769 --> 00:05:04,479
+and twenty dollars to spare.
+
+90
+00:05:05,899 --> 00:05:07,837
+So, budgets and unit pricing.
+
+91
+00:05:07,837 --> 00:05:13,249
+The unit price is price divided by amount, in the same unit, and lower is better.
+
+92
+00:05:14,709 --> 00:05:17,175
+A budget is income minus expenses.
+
+93
+00:05:17,175 --> 00:05:21,889
+Fixed expenses stay the same, and discretionary ones are choices.
+
+94
+00:05:23,329 --> 00:05:25,009
+Percentages are out of income.
+
+95
+00:05:26,479 --> 00:05:32,059
+Next in the playlist is percentage change, with mark ups, discounts and G S T.
+
+96
+00:05:33,539 --> 00:05:37,803
+And if you want more practice questions like these, the Show Your Working study
+
+97
+00:05:37,803 --> 00:05:39,854
+guide for your course is linked below.
+
+98
+00:05:39,854 --> 00:05:41,149
+See you in the next one.
