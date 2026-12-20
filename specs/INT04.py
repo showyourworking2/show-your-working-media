@@ -61,7 +61,7 @@ SCENES.append(dict(padtop=60, beats=[
     "Third, the integral from nought to two of three f minus two g. That's three times five, minus two times four. Fifteen minus eight is seven."],
   label="Example 2", els=[
   (0, "up",  '<div class="mono">Example 2 · using the properties</div>', None, ""),
-  (0, "pen", '<div class="wl s">∫₀² f = 5, ∫₂⁵ f = −3, ∫₀² g = 4</div>', "the integral from nought to two of f is five", ""),
+  (0, "pen", '<div class="sm">∫₀² f = 5 · ∫₂⁵ f = −3 · ∫₀² g = 4</div>', "the integral from nought to two of f is five", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">∫₀⁵ f = 5 + (−3) = 2</span></div>', "Split at two", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">∫₂⁰ f = −5</span></div>', "Swap the limits", ""),
   (3, "up",  '<div class="res">' + TICK + '<span class="sm"><b>∫₀²(3f − 2g) = 15 − 8 = 7</b></span></div>', "Fifteen minus eight is seven", ""),]))
