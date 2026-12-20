@@ -1,0 +1,487 @@
+1
+00:00:00,750 --> 00:00:03,676
+Your taxable income is fifty thousand dollars.
+
+2
+00:00:03,676 --> 00:00:06,730
+That puts you in the thirty percent tax bracket.
+
+3
+00:00:08,190 --> 00:00:11,528
+So your tax is thirty percent of fifty thousand.
+
+4
+00:00:11,528 --> 00:00:13,754
+Fifteen thousand dollars, right?
+
+5
+00:00:13,754 --> 00:00:14,171
+Wrong.
+
+6
+00:00:14,171 --> 00:00:15,840
+It's under six thousand.
+
+7
+00:00:17,330 --> 00:00:19,656
+By the end of this video you'll see why.
+
+8
+00:00:19,656 --> 00:00:23,321
+Each rate only hits the part of your income over its threshold.
+
+9
+00:00:23,321 --> 00:00:27,450
+Then we'll add the Medicare levy and work out whether you get a refund.
+
+10
+00:00:28,870 --> 00:00:30,465
+Start with gross income.
+
+11
+00:00:30,465 --> 00:00:35,850
+That's everything you earn in the year: wages, overtime, bonuses, allowances, and
+
+12
+00:00:35,850 --> 00:00:38,110
+government payments like pensions.
+
+13
+00:00:39,740 --> 00:00:44,654
+Payments that come weekly or fortnightly get turned into a yearly amount.
+
+14
+00:00:44,654 --> 00:00:48,760
+Times fifty two for weekly, times twenty six for fortnightly.
+
+15
+00:00:50,240 --> 00:00:52,340
+Then take away your deductions.
+
+16
+00:00:52,340 --> 00:00:56,880
+Those are work related costs, like a uniform, tools, or union fees.
+
+17
+00:00:58,360 --> 00:01:00,980
+What's left is your taxable income.
+
+18
+00:01:00,980 --> 00:01:03,300
+Gross income, minus deductions.
+
+19
+00:01:03,300 --> 00:01:05,620
+Every tax question starts here.
+
+20
+00:01:07,040 --> 00:01:09,165
+In the exam you're given a tax table.
+
+21
+00:01:09,165 --> 00:01:10,601
+Here's the one we'll use.
+
+22
+00:01:10,601 --> 00:01:13,070
+Always use the one your question gives you.
+
+23
+00:01:14,580 --> 00:01:19,540
+The key idea is that each rate only applies to the dollars inside its own bracket.
+
+24
+00:01:20,950 --> 00:01:25,890
+So in the thirty percent row, you pay four thousand two hundred and eighty eight
+
+25
+00:01:25,890 --> 00:01:31,016
+dollars for everything below forty five thousand, plus thirty cents for each dollar
+
+26
+00:01:31,016 --> 00:01:32,560
+over forty five thousand.
+
+27
+00:01:34,020 --> 00:01:36,659
+On top of income tax there's the Medicare levy.
+
+28
+00:01:36,659 --> 00:01:38,905
+It's two percent of your taxable income.
+
+29
+00:01:38,905 --> 00:01:43,060
+We'll ignore tax offsets here, so check what your exam question tells you.
+
+30
+00:01:44,480 --> 00:01:45,278
+Example one.
+
+31
+00:01:45,278 --> 00:01:50,531
+Lena earns sixty eight thousand five hundred dollars and has two thousand three
+
+32
+00:01:50,531 --> 00:01:52,525
+hundred dollars of deductions.
+
+33
+00:01:52,525 --> 00:01:55,850
+Find her tax payable, including the Medicare levy.
+
+34
+00:01:57,280 --> 00:02:02,182
+Taxable income is sixty eight thousand five hundred, minus two thousand three
+
+35
+00:02:02,182 --> 00:02:02,691
+hundred.
+
+36
+00:02:02,691 --> 00:02:05,620
+That's sixty six thousand two hundred dollars.
+
+37
+00:02:07,190 --> 00:02:09,653
+That's in the thirty percent bracket.
+
+38
+00:02:09,653 --> 00:02:15,046
+Sixty six thousand two hundred, minus forty five thousand, is twenty one thousand
+
+39
+00:02:15,046 --> 00:02:16,710
+two hundred dollars over.
+
+40
+00:02:18,110 --> 00:02:23,147
+Tax is four thousand two hundred and eighty eight, plus thirty percent of twenty one
+
+41
+00:02:23,147 --> 00:02:24,406
+thousand two hundred.
+
+42
+00:02:24,406 --> 00:02:29,323
+That's four thousand two hundred and eighty eight, plus six thousand three hundred
+
+43
+00:02:29,323 --> 00:02:33,460
+and sixty, which is ten thousand six hundred and forty eight dollars.
+
+44
+00:02:34,950 --> 00:02:39,630
+The Medicare levy is two percent of sixty six thousand two hundred, which is one
+
+45
+00:02:39,630 --> 00:02:42,380
+thousand three hundred and twenty four dollars.
+
+46
+00:02:43,840 --> 00:02:48,980
+So the total tax payable is eleven thousand nine hundred and seventy two dollars.
+
+47
+00:02:50,291 --> 00:02:51,198
+Now, refunds.
+
+48
+00:02:51,198 --> 00:02:55,178
+During the year your employer takes tax out of every pay.
+
+49
+00:02:55,178 --> 00:02:57,551
+That's called PAYG, pay as you go.
+
+50
+00:02:59,071 --> 00:03:00,731
+At tax time you compare.
+
+51
+00:03:00,731 --> 00:03:04,328
+If more was withheld than you owe, you get a refund.
+
+52
+00:03:04,328 --> 00:03:07,441
+If less was withheld, you pay the difference.
+
+53
+00:03:08,861 --> 00:03:09,661
+Example two.
+
+54
+00:03:09,661 --> 00:03:14,996
+Sam's taxable income is thirty eight thousand dollars, and his employer withheld
+
+55
+00:03:14,996 --> 00:03:17,997
+three thousand six hundred and fifty dollars.
+
+56
+00:03:17,997 --> 00:03:19,531
+Refund or amount owing?
+
+57
+00:03:21,011 --> 00:03:24,240
+Thirty eight thousand is in the sixteen percent bracket.
+
+58
+00:03:24,240 --> 00:03:28,449
+So it's sixteen percent of the amount over eighteen thousand two hundred.
+
+59
+00:03:28,449 --> 00:03:33,292
+Thirty eight thousand minus eighteen thousand two hundred is nineteen thousand eight
+
+60
+00:03:33,292 --> 00:03:38,020
+hundred, and sixteen percent of that is three thousand one hundred and sixty eight
+
+61
+00:03:38,020 --> 00:03:38,481
+dollars.
+
+62
+00:03:39,901 --> 00:03:45,269
+Medicare is two percent of thirty eight thousand, which is seven hundred and sixty
+
+63
+00:03:45,269 --> 00:03:45,793
+dollars.
+
+64
+00:03:45,793 --> 00:03:49,721
+Total, three thousand nine hundred and twenty eight dollars.
+
+65
+00:03:51,171 --> 00:03:56,119
+Only three thousand six hundred and fifty was withheld, so Sam owes two hundred and
+
+66
+00:03:56,119 --> 00:03:57,431
+seventy eight dollars.
+
+67
+00:03:58,851 --> 00:04:00,813
+Now back to the opening question.
+
+68
+00:04:00,813 --> 00:04:03,131
+Taxable income, fifty thousand dollars.
+
+69
+00:04:04,601 --> 00:04:08,665
+Fifty thousand minus forty five thousand is five thousand.
+
+70
+00:04:08,665 --> 00:04:14,130
+Only that five thousand is taxed at thirty percent, which is one thousand five
+
+71
+00:04:14,130 --> 00:04:15,251
+hundred dollars.
+
+72
+00:04:16,671 --> 00:04:21,118
+Add the four thousand two hundred and eighty eight for everything below.
+
+73
+00:04:21,118 --> 00:04:25,070
+The tax is five thousand seven hundred and eighty eight dollars.
+
+74
+00:04:25,070 --> 00:04:26,861
+Not fifteen thousand dollars.
+
+75
+00:04:28,271 --> 00:04:33,392
+Add the Medicare levy, two percent of fifty thousand, which is one thousand dollars.
+
+76
+00:04:33,392 --> 00:04:37,111
+Six thousand seven hundred and eighty eight dollars in total.
+
+77
+00:04:38,531 --> 00:04:40,521
+Now, the mistakes that cost marks.
+
+78
+00:04:41,951 --> 00:04:42,788
+Mistake one.
+
+79
+00:04:42,788 --> 00:04:45,785
+Applying the top rate to your whole income.
+
+80
+00:04:45,785 --> 00:04:49,131
+Thirty percent of fifty thousand is not the tax.
+
+81
+00:04:50,541 --> 00:04:51,292
+Use the row.
+
+82
+00:04:51,292 --> 00:04:56,299
+Four thousand two hundred and eighty eight, plus thirty percent of only the five
+
+83
+00:04:56,299 --> 00:04:58,051
+thousand over the threshold.
+
+84
+00:04:59,401 --> 00:05:00,215
+Mistake two.
+
+85
+00:05:00,215 --> 00:05:03,675
+Taking the Medicare levy as two percent of the tax.
+
+86
+00:05:03,675 --> 00:05:06,321
+It's two percent of the taxable income.
+
+87
+00:05:07,831 --> 00:05:12,941
+Two percent of five thousand seven hundred and eighty eight is the wrong number.
+
+88
+00:05:12,941 --> 00:05:16,901
+Two percent of fifty thousand, one thousand dollars, is right.
+
+89
+00:05:18,269 --> 00:05:20,494
+To finish, an exam style question.
+
+90
+00:05:20,494 --> 00:05:25,599
+Mia earns one thousand one hundred and fifty dollars a week, plus a forty five
+
+91
+00:05:25,599 --> 00:05:28,872
+dollar weekly tool allowance, for fifty two weeks.
+
+92
+00:05:28,872 --> 00:05:34,173
+She has one thousand six hundred and forty dollars of deductions, and two hundred
+
+93
+00:05:34,173 --> 00:05:36,726
+dollars PAYG tax is withheld each week.
+
+94
+00:05:36,726 --> 00:05:37,904
+Use the tax table.
+
+95
+00:05:37,904 --> 00:05:40,129
+Does she get a refund, or owe tax?
+
+96
+00:05:41,569 --> 00:05:43,839
+Pause the video and have a go first.
+
+97
+00:05:45,279 --> 00:05:46,089
+Welcome back.
+
+98
+00:05:46,089 --> 00:05:48,020
+The allowance counts as income.
+
+99
+00:05:48,020 --> 00:05:53,252
+Gross income is one thousand one hundred and ninety five dollars a week, times fifty
+
+100
+00:05:53,252 --> 00:05:53,501
+two.
+
+101
+00:05:53,501 --> 00:05:56,989
+That's sixty two thousand one hundred and forty dollars.
+
+102
+00:05:58,399 --> 00:06:03,309
+Minus the deductions, her taxable income is sixty thousand five hundred dollars.
+
+103
+00:06:04,539 --> 00:06:09,409
+Tax is four thousand two hundred and eighty eight, plus thirty percent of fifteen
+
+104
+00:06:09,409 --> 00:06:10,732
+thousand five hundred.
+
+105
+00:06:10,732 --> 00:06:14,339
+That's eight thousand nine hundred and thirty eight dollars.
+
+106
+00:06:15,789 --> 00:06:21,051
+Medicare is two percent of sixty thousand five hundred, which is one thousand two
+
+107
+00:06:21,051 --> 00:06:22,611
+hundred and ten dollars.
+
+108
+00:06:22,611 --> 00:06:26,249
+Total, ten thousand one hundred and forty eight dollars.
+
+109
+00:06:27,669 --> 00:06:32,596
+PAYG withheld is two hundred times fifty two, which is ten thousand four hundred
+
+110
+00:06:32,596 --> 00:06:33,089
+dollars.
+
+111
+00:06:34,499 --> 00:06:39,419
+More was withheld than she owes, so Mia gets a refund of two hundred and fifty two
+
+112
+00:06:39,419 --> 00:06:39,899
+dollars.
+
+113
+00:06:41,319 --> 00:06:43,703
+So, income tax in four steps.
+
+114
+00:06:43,703 --> 00:06:47,649
+Taxable income is gross income minus deductions.
+
+115
+00:06:49,039 --> 00:06:53,924
+Use the row of the tax table you land in, and only tax the part over the threshold
+
+116
+00:06:53,924 --> 00:06:54,699
+at that rate.
+
+117
+00:06:56,139 --> 00:06:59,690
+Add the Medicare levy, two percent of taxable income.
+
+118
+00:06:59,690 --> 00:07:03,979
+Then compare with PAYG withheld for a refund or an amount owing.
+
+119
+00:07:05,479 --> 00:07:08,559
+Next in the playlist is budgets and unit pricing.
+
+120
+00:07:10,049 --> 00:07:14,234
+And if you want more practice questions like these, the Show Your Working study
+
+121
+00:07:14,234 --> 00:07:16,248
+guide for your course is linked below.
+
+122
+00:07:16,248 --> 00:07:17,519
+See you in the next one.
