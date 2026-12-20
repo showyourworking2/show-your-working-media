@@ -1,0 +1,46 @@
+{
+ "title": "Definite Integrals and the Fundamental Theorem of Calculus",
+ "description": "How to evaluate a definite integral: the fundamental theorem F(b) - F(a), why there is no +c, and the four properties (swap limits, split at a point, constants and sums). Worked examples with 2x + 1/sqrt(x), properties from given integrals, finding the limit k, and an exam-style 6x^2 - 4/x^2, plus the exam trap with a negative lower limit.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The negative lower limit trap\n0:30 The fundamental theorem\n0:56 Four properties of definite integrals\n1:26 Example 1: evaluate with the theorem\n2:00 Example 2: using the properties\n2:43 Example 3: find the limit k\n3:23 Back to the hook: negative one to two\n3:57 Common mistakes that cost marks\n4:28 Exam-style exact integral\n5:16 Summary\n\nWhat's covered\n• The fundamental theorem of calculus\n• Evaluating definite integrals with F(b) - F(a)\n• Swapping limits and splitting the interval\n• Constants and sums inside an integral\n• Finding an unknown limit\n• Negative lower limits and brackets\n• Rewriting fractions as negative powers\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know antidifferentiation of powers and roots.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "definite integral",
+  "fundamental theorem of calculus",
+  "evaluate definite integrals",
+  "properties of definite integrals",
+  "integration limits",
+  "negative lower limit",
+  "integration maths methods",
+  "find k integral",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Evaluate the integral from -1 to 2 of 3x^2.",
+  "1:27 Evaluate the integral from 1 to 4 of 2x + 1/sqrt(x).",
+  "2:01 Given integrals of f and g over given intervals, find the integral from 0 to 5 of f, from 2 to 0 of f, and from 0 to 2 of 3f - 2g.",
+  "2:44 Find k > 0 given that the integral from 0 to k of 2x + 1 equals 6.",
+  "4:29 Evaluate the integral from 1 to 2 of 6x^2 - 4/x^2. Give an exact answer."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -9537,12 +9537,26 @@
     }
    ],
    "order": 179,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "zkbKOImn754",
+   "publish_at": "2026-12-21T00:52:48+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "∫₋₁² 3x² dx: why the answer isn't 7 #shorts",
+     "status": "live",
+     "yt_id": "gp0mkQcR1r8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/821ce137bc3e0ed2df4ac6454fc6af189d76b86b/short0.mp4",
+     "ig_caption_file": "work/INT04/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T13:42:03Z"
+   "claimed_at": "2026-12-20T13:42:03Z",
+   "yt_title": "Definite Integrals and the Fundamental Theorem of Calculus",
+   "upload_sha": "821ce137bc3e0ed2df4ac6454fc6af189d76b86b"
   },
   {
    "id": "INT05",

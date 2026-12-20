@@ -59,10 +59,6 @@
     }
   ],
   "log": [
-    {
-      "at": "2026-12-13T23:30:00+10:00",
-      "text": "Published now at Yushan's request: 'Index Laws: Negative & Fractional Indices' (https://youtu.be/CUqxG7STXE0) and 'Types of Data: Categorical vs Numerical in 1 Quick Test' (https://youtu.be/ooITdwkfKn8), each with a Short. A stray duplicate empty playlist 'QCE Maths Methods Unit 2 — Calculus & further functions' was created by studio.js longA."
-    },
     "Published 'Proof Techniques: √2 Irrational and Infinitely Many Primes' (+ Short) now",
     "Published 'Complex Numbers: How to Divide and Solve (4 Examples)' (+ Short) now",
     "Scripted 4 (sympy + fresh review passed): Surds, Quadratic equations, Graphing parabolas, Binomial theorem",
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-21T00:42",
       "text": "Interactive run: INT08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:52",
+      "text": "Interactive run: INT04 and its Short published (public)"
     }
   ]
 }
