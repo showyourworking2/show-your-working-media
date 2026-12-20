@@ -4591,11 +4591,12 @@
     }
    ],
    "order": 110,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:29:28Z"
   },
   {
    "id": "FIN02",
@@ -14678,11 +14679,12 @@
     }
    ],
    "order": 261,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:29:28Z"
   },
   {
    "id": "PRB12",
