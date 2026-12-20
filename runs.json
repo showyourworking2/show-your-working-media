@@ -59,10 +59,6 @@
     }
   ],
   "log": [
-    {
-      "at": "2026-12-14T14:20:00+10:00",
-      "text": "Scripted 4 (maths checked + fresh review): 'Radians, arc length and sector area', 'The unit circle and exact values', 'Graphing sin, cos and tan', 'Trig identities and symmetry properties'"
-    },
     "2026-12-14 ~16:30 Brisbane: FUN06, FUN07, FUN14, FUN13 narrated, rendered and published public (+ Shorts); card/summary layout fixes; new playlists created",
     {
       "at": "2026-12-14T19:25:00+10:00",
@@ -295,6 +291,10 @@
     {
       "at": "2026-12-21T05:39",
       "text": "Interactive run: PRB08 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:44",
+      "text": "Interactive run: PRB10 and its Short published (public)"
     }
   ]
 }

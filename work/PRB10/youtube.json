@@ -1,0 +1,46 @@
+{
+ "title": "Binomial Mean, Variance and How Many Trials (Find n, p)",
+ "description": "Binomial mean, variance and how many trials problems: E(X) = np, Var(X) = np(1 - p), finding n and p from the mean and variance, and solving at least one problems with logs. Worked examples, an exam-style question, plus the exam trap of dividing mean by variance.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The n and p trap\n0:28 Two facts, two unknowns\n0:51 The method\n1:17 Example 1: find n\n1:45 Example 2: find n and p\n2:12 Example 3: how many trials\n2:59 Back to the hook: mean 6, variance 4.2\n3:20 Common mistakes that cost marks\n3:45 Exam-style question\n4:27 Summary\n\nWhat's covered\n• E(X) = np and Var(X) = np(1 - p)\n• Variance divided by mean equals 1 - p\n• Finding n and p from the mean and variance\n• At least one problems with logarithms\n• Why n must be rounded up\n• Checking n is a whole number\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Extension 1, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the binomial distribution.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "binomial mean and variance",
+  "find n and p binomial",
+  "binomial how many trials",
+  "at least one binomial logs",
+  "np(1-p)",
+  "binomial distribution",
+  "probability maths methods",
+  "maths methods statistics",
+  "discrete random variable",
+  "ACT Maths Methods maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Binomial with mean 6 and variance 4.2. Find n and p.",
+  "1:17 X ~ B(n, 0.4) with mean 8. Find n and the variance.",
+  "1:45 Binomial with mean 12 and variance 3. Find n and p.",
+  "2:12 p = 0.2. Find the least n so P(at least one success) > 0.9.",
+  "3:45 Binomial with mean 12 and variance 7.2. Find n, p and the SD."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "NSW Maths Extension 1 Year 12",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
