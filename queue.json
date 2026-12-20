@@ -5193,12 +5193,26 @@
     }
    ],
    "order": 117,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "kW3urv033K8",
+   "publish_at": "2026-12-21T08:53:28+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "6% vs 6.1%: the bigger rate can lose #shorts",
+     "status": "live",
+     "yt_id": "7Fz4HaK6iTc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/fe698f5684bac1801239e7127429fa5e57511f20/short0.mp4",
+     "ig_caption_file": "work/FIN09/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00",
+   "yt_title": "Compound Interest: Why 6% Can Beat 6.1%",
+   "upload_sha": "fe698f5684bac1801239e7127429fa5e57511f20"
   },
   {
    "id": "FIN18",
