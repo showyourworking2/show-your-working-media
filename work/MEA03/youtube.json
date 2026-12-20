@@ -1,0 +1,42 @@
+{
+ "title": "Area of a Circle: 1 Big Pizza vs 2 Small",
+ "description": "How to find the perimeter and area of circles, sectors, annuli (rings) and composite shapes, plus triangles, parallelograms and trapeziums: A = πr², C = 2πr, sector area and arc length with θ/360. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 One 30 cm pizza or two 20 cm?\n0:25 Area formulas: triangle, parallelogram, trapezium\n1:02 Circles and sectors\n1:47 Example 1: area and perimeter of a sector\n2:34 Example 2: area of an annulus\n3:10 Example 3: composite shape\n4:09 Back to the hook: the pizza deal\n4:54 Common mistakes that cost marks\n5:46 Exam-style question: lawn and pond\n6:52 Summary\n\nWhat's covered\n• Perimeter vs area and their units\n• Area of rectangles, triangles, parallelograms and trapeziums\n• Circumference and area of a circle\n• Area, arc length and perimeter of a sector using θ/360\n• Annuli and composite shapes: add and subtract areas, count only outside edges\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths (UK and international syllabuses; check your own exam board's wording). It assumes you know squaring and using π on a calculator.\n\nShow your working.\n\n#maths #area #geometry",
+ "tags": [
+  "area of a circle",
+  "perimeter and area",
+  "area of a sector",
+  "arc length",
+  "perimeter of a sector",
+  "area of an annulus",
+  "composite shapes area",
+  "area of a trapezium",
+  "general maths",
+  "measurement",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Which has more pizza: one 30 cm pizza or two 20 cm pizzas?",
+  "1:47 Find the area and perimeter of a sector with radius 9 cm and angle 120°.",
+  "2:34 Find the area of a path between radius 6 m and radius 10 m.",
+  "3:10 A 12 m by 8 m rectangle has a semicircle on a short end. Find its area and perimeter.",
+  "5:46 A trapezium garden (9 m, 5 m, height 4 m) has a pond of radius 1.2 m. Find the lawn area and pond edging."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+  "VCE General Maths Unit 2",
+  "NSW Maths Standard Year 11",
+  "WACE Mathematics Applications ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)"
+ ]
+}

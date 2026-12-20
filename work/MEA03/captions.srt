@@ -1,0 +1,451 @@
+1
+00:00:00,750 --> 00:00:06,026
+One thirty centimetre pizza, or two twenty centimetre pizzas, for the same price.
+
+2
+00:00:06,026 --> 00:00:07,720
+Which gets you more pizza?
+
+3
+00:00:09,140 --> 00:00:11,078
+Two pizzas sounds like more.
+
+4
+00:00:11,078 --> 00:00:13,709
+Forty centimetres beats thirty, right?
+
+5
+00:00:13,709 --> 00:00:14,540
+Not so fast.
+
+6
+00:00:16,110 --> 00:00:20,797
+By the end of this video you'll find the perimeter and area of circles, sectors,
+
+7
+00:00:20,797 --> 00:00:24,840
+rings and composite shapes, and you'll know which pizza deal to take.
+
+8
+00:00:26,260 --> 00:00:27,867
+First, the difference.
+
+9
+00:00:27,867 --> 00:00:32,763
+Perimeter is the distance around the outside, in units like metres.
+
+10
+00:00:32,763 --> 00:00:37,220
+Area is the space inside, in square units like square metres.
+
+11
+00:00:38,710 --> 00:00:41,404
+A rectangle's area is length times width.
+
+12
+00:00:41,404 --> 00:00:45,280
+A triangle is half the base times the perpendicular height.
+
+13
+00:00:46,710 --> 00:00:50,273
+A parallelogram is base times perpendicular height.
+
+14
+00:00:50,273 --> 00:00:51,740
+Not the sloping side.
+
+15
+00:00:53,230 --> 00:00:58,042
+And a trapezium is half the sum of the parallel sides, times the height.
+
+16
+00:00:58,042 --> 00:01:01,450
+Half of a plus b, times the perpendicular height h.
+
+17
+00:01:02,870 --> 00:01:03,765
+Now circles.
+
+18
+00:01:03,765 --> 00:01:07,790
+The perimeter of a circle is called the circumference.
+
+19
+00:01:07,790 --> 00:01:11,070
+C equals two pi r, or pi times the diameter.
+
+20
+00:01:12,540 --> 00:01:14,350
+The area is pi r squared.
+
+21
+00:01:14,350 --> 00:01:17,680
+Always the radius, which is half the diameter.
+
+22
+00:01:19,270 --> 00:01:24,175
+A sector is a slice of a circle, like a pizza slice, with an angle theta at the
+
+23
+00:01:24,175 --> 00:01:24,610
+centre.
+
+24
+00:01:24,610 --> 00:01:27,590
+It's theta over three sixty of the whole circle.
+
+25
+00:01:29,020 --> 00:01:34,079
+So its area is theta over three sixty, times pi r squared.
+
+26
+00:01:34,079 --> 00:01:40,360
+And its curved edge, the arc, is theta over three sixty, times two pi r.
+
+27
+00:01:41,780 --> 00:01:46,080
+The perimeter of the sector is the arc plus the two straight radii.
+
+28
+00:01:47,500 --> 00:01:48,456
+Let's try one.
+
+29
+00:01:48,456 --> 00:01:54,189
+A sector has radius nine centimetres and an angle of one hundred and twenty degrees.
+
+30
+00:01:54,189 --> 00:01:56,100
+Find its area and perimeter.
+
+31
+00:01:57,560 --> 00:02:00,906
+One hundred and twenty over three sixty is one third.
+
+32
+00:02:00,906 --> 00:02:02,800
+So it's a third of the circle.
+
+33
+00:02:04,340 --> 00:02:07,343
+The area is a third of pi times nine squared.
+
+34
+00:02:07,343 --> 00:02:12,815
+That's a third of eighty one pi, which is twenty seven pi, about eighty four point
+
+35
+00:02:12,815 --> 00:02:14,750
+eight two square centimetres.
+
+36
+00:02:16,230 --> 00:02:19,062
+The arc is a third of two pi times nine.
+
+37
+00:02:19,062 --> 00:02:23,240
+That's six pi, about eighteen point eight five centimetres.
+
+38
+00:02:24,760 --> 00:02:26,836
+The perimeter adds the two radii.
+
+39
+00:02:26,836 --> 00:02:32,121
+Eighteen point eight five plus nine plus nine, which is about thirty six point eight
+
+40
+00:02:32,121 --> 00:02:33,190
+five centimetres.
+
+41
+00:02:34,610 --> 00:02:35,289
+Next one.
+
+42
+00:02:35,289 --> 00:02:38,154
+A circular pond has radius six metres.
+
+43
+00:02:38,154 --> 00:02:42,150
+A path goes around it, out to a radius of ten metres.
+
+44
+00:02:42,150 --> 00:02:44,110
+Find the area of the path.
+
+45
+00:02:45,600 --> 00:02:48,313
+This ring shape is called an annulus.
+
+46
+00:02:48,313 --> 00:02:51,980
+Its area is the big circle minus the small circle.
+
+47
+00:02:53,480 --> 00:02:57,906
+That's pi times ten squared, minus pi times six squared.
+
+48
+00:02:57,906 --> 00:03:02,570
+One hundred pi minus thirty six pi, which is sixty four pi.
+
+49
+00:03:04,000 --> 00:03:09,200
+Sixty four pi is about two hundred and one point zero six square metres.
+
+50
+00:03:10,566 --> 00:03:12,070
+Now a composite shape.
+
+51
+00:03:12,070 --> 00:03:17,811
+A lawn is a rectangle twelve metres by eight metres, with a semicircle on one of the
+
+52
+00:03:17,811 --> 00:03:18,562
+short ends.
+
+53
+00:03:18,562 --> 00:03:20,476
+Find its area and perimeter.
+
+54
+00:03:21,906 --> 00:03:23,887
+Split it into shapes you know.
+
+55
+00:03:23,887 --> 00:03:28,576
+The rectangle is twelve times eight, which is ninety six square metres.
+
+56
+00:03:30,036 --> 00:03:33,822
+The semicircle has diameter eight, so its radius is four.
+
+57
+00:03:33,822 --> 00:03:38,936
+Half of pi times four squared is eight pi, about twenty five point one three.
+
+58
+00:03:40,336 --> 00:03:45,436
+Total area, about one hundred and twenty one point one three square metres.
+
+59
+00:03:46,976 --> 00:03:50,622
+For the perimeter, only count the outside edges.
+
+60
+00:03:50,622 --> 00:03:56,851
+Twelve, plus eight, plus twelve, then the curved half circle, which is half of two
+
+61
+00:03:56,851 --> 00:03:58,826
+pi times four, or four pi.
+
+62
+00:03:58,826 --> 00:04:01,636
+The dashed line inside doesn't count.
+
+63
+00:04:03,086 --> 00:04:08,156
+That's thirty two plus four pi, about forty four point five seven metres.
+
+64
+00:04:09,576 --> 00:04:11,281
+Now back to the pizzas.
+
+65
+00:04:11,281 --> 00:04:14,766
+Pizza sizes are diameters, so halve them first.
+
+66
+00:04:16,246 --> 00:04:19,451
+The thirty centimetre pizza has radius fifteen.
+
+67
+00:04:19,451 --> 00:04:25,179
+Its area is pi times fifteen squared, which is two hundred and twenty five pi, about
+
+68
+00:04:25,179 --> 00:04:29,066
+seven hundred and six point eight six square centimetres.
+
+69
+00:04:30,496 --> 00:04:35,712
+Each twenty centimetre pizza has radius ten, so its area is one hundred pi.
+
+70
+00:04:35,712 --> 00:04:41,485
+Two of them make two hundred pi, about six hundred and twenty eight point three two
+
+71
+00:04:41,485 --> 00:04:42,806
+square centimetres.
+
+72
+00:04:44,346 --> 00:04:48,842
+So the one big pizza wins, by about seventy nine square centimetres.
+
+73
+00:04:48,842 --> 00:04:53,206
+That's because area grows with the radius squared, not the radius.
+
+74
+00:04:54,626 --> 00:04:56,886
+Now, the mistakes that cost marks.
+
+75
+00:04:58,316 --> 00:04:59,136
+Mistake one.
+
+76
+00:04:59,136 --> 00:05:01,527
+Using the diameter in pi r squared.
+
+77
+00:05:01,527 --> 00:05:07,060
+For the thirty centimetre pizza, pi times thirty squared gives about two thousand
+
+78
+00:05:07,060 --> 00:05:10,476
+eight hundred and twenty seven square centimetres.
+
+79
+00:05:11,966 --> 00:05:13,929
+That's four times too big.
+
+80
+00:05:13,929 --> 00:05:16,119
+The formula needs the radius.
+
+81
+00:05:16,119 --> 00:05:18,989
+Halve the diameter first, then square.
+
+82
+00:05:18,989 --> 00:05:24,426
+Pi times fifteen squared is about seven hundred and six point eight six.
+
+83
+00:05:25,876 --> 00:05:26,727
+Mistake two.
+
+84
+00:05:26,727 --> 00:05:30,201
+Giving just the arc as the perimeter of a sector.
+
+85
+00:05:30,201 --> 00:05:34,526
+For our sector, that's eighteen point eight five centimetres.
+
+86
+00:05:35,986 --> 00:05:39,738
+The perimeter goes all the way around, so add the two radii.
+
+87
+00:05:39,738 --> 00:05:44,866
+Eighteen point eight five plus nine plus nine is about thirty six point eight five
+
+88
+00:05:44,866 --> 00:05:45,616
+centimetres.
+
+89
+00:05:46,988 --> 00:05:49,591
+Here's an exam style question to finish.
+
+90
+00:05:49,591 --> 00:05:54,668
+A garden is a trapezium with parallel sides nine metres and five metres, and a
+
+91
+00:05:54,668 --> 00:05:57,011
+perpendicular height of four metres.
+
+92
+00:05:57,011 --> 00:06:01,957
+It has a circular pond of radius one point two metres, and the rest is lawn.
+
+93
+00:06:01,957 --> 00:06:06,578
+Find the area of lawn, and the length of edging needed around the pond.
+
+94
+00:06:08,038 --> 00:06:10,228
+Pause the video and have a go first.
+
+95
+00:06:11,678 --> 00:06:12,518
+Welcome back.
+
+96
+00:06:12,518 --> 00:06:16,331
+The trapezium's area is half of nine plus five, times four.
+
+97
+00:06:16,331 --> 00:06:21,048
+That's half of fourteen, times four, which is twenty eight square metres.
+
+98
+00:06:22,568 --> 00:06:28,506
+The pond's area is pi times one point two squared, which is one point four four pi,
+
+99
+00:06:28,506 --> 00:06:31,368
+about four point five two square metres.
+
+100
+00:06:32,798 --> 00:06:35,531
+The lawn is the trapezium minus the pond.
+
+101
+00:06:35,531 --> 00:06:40,865
+Twenty eight minus one point four four pi is about twenty three point four eight
+
+102
+00:06:40,865 --> 00:06:41,798
+square metres.
+
+103
+00:06:43,248 --> 00:06:46,955
+The edging goes around the pond, so it's the circumference.
+
+104
+00:06:46,955 --> 00:06:51,038
+Two pi times one point two is about seven point five four metres.
+
+105
+00:06:52,458 --> 00:06:55,035
+So, perimeter and area in one line.
+
+106
+00:06:55,035 --> 00:06:58,349
+Perimeter goes around, area fills the inside.
+
+107
+00:06:58,349 --> 00:07:04,460
+Use the radius in pi r squared, take theta over three sixty for a sector, and split
+
+108
+00:07:04,460 --> 00:07:07,258
+composite shapes into pieces you know.
+
+109
+00:07:08,828 --> 00:07:14,130
+Next in the playlist is surface area of solids, where these same shapes wrap around
+
+110
+00:07:14,130 --> 00:07:15,918
+prisms, cylinders and cones.
+
+111
+00:07:17,368 --> 00:07:21,598
+And if you want more practice questions like these, the Show Your Working study
+
+112
+00:07:21,598 --> 00:07:23,633
+guide for your course is linked below.
+
+113
+00:07:23,633 --> 00:07:24,918
+See you in the next one.

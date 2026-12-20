@@ -5409,12 +5409,26 @@
     }
    ],
    "order": 120,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "shC_gWdtiLs",
+   "publish_at": "2026-12-21T09:56:53+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "One 30 cm pizza or two 20 cm pizzas? #shorts",
+     "status": "live",
+     "yt_id": "bN1ZX296hIc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/484237cd2b7f07e7d3606476b3b537f264659d46/short0.mp4",
+     "ig_caption_file": "work/MEA03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T22:11:34.556732+00:00"
+   "claimed_at": "2026-12-20T22:11:34.556732+00:00",
+   "yt_title": "Area of a Circle: 1 Big Pizza vs 2 Small",
+   "upload_sha": "484237cd2b7f07e7d3606476b3b537f264659d46"
   },
   {
    "id": "MEA04",
