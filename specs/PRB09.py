@@ -119,14 +119,14 @@ SCENES.append(dict(padtop=150, beats=[
     "So, the binomial distribution. Count the successes in n independent trials, each with probability p.",
     "The probability of k successes is n choose k, times p to the k, times one minus p to the n minus k.",
     "The mean is n p, and the variance is n p times one minus p.",
-    "Next in the playlist is the normal distribution.",
+    "Next in the playlist is binomial mean, variance and how many trials problems.",
     "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('B(n, p)') + '</div>', None, ""),
   (0, "up",  '<div class="srow"><span class="eq">ⁿCₖ</span><span class="sm">ways to place k successes</span></div>', "successes in n independent trials", ""),
   (1, "up",  '<div class="srow"><span class="eq pn">pᵏ</span><span class="sm">times (1 − p)ⁿ⁻ᵏ</span></div>', "p to the k", ""),
   (2, "up",  '<div class="srow"><span class="eq mr">np</span><span class="sm">mean, var np(1 − p)</span></div>', "The mean is n p", ""),
-  (3, "stamp", '<div class="tag gap">Next up: The normal distribution →</div>', None, ""),]))
+  (3, "stamp", '<div class="tag gap">Next up: Binomial mean, variance and trials →</div>', None, ""),]))
 
 YT = dict(
     title="The Binomial Distribution: Formula, Mean and Variance",
