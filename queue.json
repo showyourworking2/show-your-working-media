@@ -9409,12 +9409,12 @@
     }
    ],
    "order": 178,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-16T18:57:16Z"
+   "claimed_at": "2026-12-20T13:42:03Z"
   },
   {
    "id": "INT04",
@@ -9495,11 +9495,12 @@
     }
    ],
    "order": 179,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T13:42:03Z"
   },
   {
    "id": "INT05",
@@ -9580,11 +9581,12 @@
     }
    ],
    "order": 180,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T13:42:03Z"
   },
   {
    "id": "CAL03",
