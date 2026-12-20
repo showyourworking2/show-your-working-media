@@ -14,7 +14,7 @@ SCENES.append(dict(padtop=130, beats=[
   (0, "up",  '<div class="mono">Exam favourite · doubling time</div>', None, ""),
   (0, "pen", '<div class="pen huge">$5000 at 4% p.a. → $10 000?</div>', "five thousand dollars", ""),
   (1, "stamp", '<div class="tag">One line.</div>', "in one line", ""),
-  (2, "up",  '<div class="big gap">' + hl('I = Prn') + '</div>', "I equals P r n", ""),]))
+  (2, "up",  '<div class="big gap">' + hl('I = P r n') + '</div>', "I equals P r n", ""),]))
 
 SCENES.append(dict(padtop=90, beats=[
     "Simple interest is paid on the original amount only, called the principal, P.",
@@ -127,7 +127,7 @@ SCENES.append(dict(padtop=150, beats=[
     "Next in the playlist is compound interest, where the interest itself earns interest.",
     "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
-  (0, "up",  '<div class="big">' + hl('I = Prn') + '</div>', None, ""),
+  (0, "up",  '<div class="big">' + hl('I = P r n') + '</div>', None, ""),
   (0, "up",  '<div class="srow"><span class="eq">interest</span><span class="sm">same amount up each year</span></div>', "grows by the same amount", ""),
   (1, "up",  '<div class="srow"><span class="eq mr">V = V₀ − Dn</span><span class="sm">same amount down each year</span></div>', "drops by the same amount", ""),
   (2, "up",  '<div class="srow"><span class="eq pn">both</span><span class="sm">arithmetic · straight-line graphs</span></div>', "arithmetic sequences", ""),

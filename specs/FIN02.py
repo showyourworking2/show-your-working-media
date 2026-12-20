@@ -105,7 +105,7 @@ SCENES.append(dict(padtop=120, beats=[
   (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">4288 + 0.30 × 5000</span></div></div>', "Use the row", ""),
   (3, "up",  '<div class="mono gap">Mistake 2 · Medicare on the wrong amount</div>', None, ""),
   (4, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('0.02 × 5788') + '</span></div></div>', "wrong number", ""),
-  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">0.02 × 50 000 = $1000</span></div></div>', "is right", ""),]))
+  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">2% × 50 000 = $1000</span></div></div>', "is right", ""),]))
 
 SCENES.append(dict(padtop=0, beats=[
     "To finish, an exam style question. Mia earns one thousand one hundred and fifty dollars a week, plus a forty five dollar weekly tool allowance, for fifty two weeks. She has one thousand six hundred and forty dollars of deductions, and two hundred dollars PAYG tax is withheld each week. Use the tax table. Does she get a refund, or owe tax?",
