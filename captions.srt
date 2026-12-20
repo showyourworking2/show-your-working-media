@@ -1,0 +1,335 @@
+1
+00:00:00,750 --> 00:00:01,451
+Quick one.
+
+2
+00:00:01,451 --> 00:00:05,795
+A biased coin lands heads with probability nought point three.
+
+3
+00:00:05,795 --> 00:00:08,598
+X is one for heads and nought for tails.
+
+4
+00:00:08,598 --> 00:00:10,210
+Find the variance of X.
+
+5
+00:00:11,810 --> 00:00:16,520
+Lots of students say it's nought point three, because the mean is nought point
+
+6
+00:00:16,520 --> 00:00:16,883
+three.
+
+7
+00:00:16,883 --> 00:00:17,788
+It looks right.
+
+8
+00:00:17,788 --> 00:00:21,170
+But the variance needs the probability of tails as well.
+
+9
+00:00:22,690 --> 00:00:27,797
+The fix is the rule variance equals p times one minus p, and then we'll handle the
+
+10
+00:00:27,797 --> 00:00:29,790
+Bernoulli distribution properly.
+
+11
+00:00:31,190 --> 00:00:34,343
+A Bernoulli trial has just two outcomes.
+
+12
+00:00:34,343 --> 00:00:39,940
+Success, with probability p, and failure, with probability one minus p.
+
+13
+00:00:41,430 --> 00:00:44,699
+We code success as one and failure as nought.
+
+14
+00:00:44,699 --> 00:00:49,930
+So X is one with probability p, and nought with probability one minus p.
+
+15
+00:00:51,380 --> 00:00:53,194
+That's the Bernoulli distribution.
+
+16
+00:00:53,194 --> 00:00:56,930
+It's the building block for the binomial distribution that comes next.
+
+17
+00:00:58,350 --> 00:01:00,670
+Here are the rules for the Bernoulli distribution.
+
+18
+00:01:02,130 --> 00:01:04,265
+The expected value is p.
+
+19
+00:01:04,265 --> 00:01:09,070
+Nought times one minus p, plus one times p, is just p.
+
+20
+00:01:10,540 --> 00:01:16,359
+For E of X squared, the values are nought and one, so squaring changes nothing.
+
+21
+00:01:16,359 --> 00:01:18,200
+E of X squared is also p.
+
+22
+00:01:19,660 --> 00:01:25,610
+So the variance is p minus p squared, which factorises to p times one minus p.
+
+23
+00:01:27,030 --> 00:01:27,907
+Example one.
+
+24
+00:01:27,907 --> 00:01:33,387
+A basketball player makes a free throw with probability nought point eight.
+
+25
+00:01:33,387 --> 00:01:36,236
+X is one for a make, nought for a miss.
+
+26
+00:01:36,236 --> 00:01:39,670
+Find the mean, variance and standard deviation.
+
+27
+00:01:41,170 --> 00:01:43,840
+The mean is p, so it's nought point eight.
+
+28
+00:01:45,310 --> 00:01:50,503
+The variance is nought point eight times nought point two, which is nought point one
+
+29
+00:01:50,503 --> 00:01:50,750
+six.
+
+30
+00:01:52,230 --> 00:01:56,930
+The standard deviation is the square root of nought point one six, which is nought
+
+31
+00:01:56,930 --> 00:01:57,560
+point four.
+
+32
+00:01:58,980 --> 00:01:59,976
+Example two.
+
+33
+00:01:59,976 --> 00:02:02,135
+A fair die is rolled once.
+
+34
+00:02:02,135 --> 00:02:06,203
+X is one if it shows a six, and nought otherwise.
+
+35
+00:02:06,203 --> 00:02:08,610
+Find E of X and the variance.
+
+36
+00:02:09,950 --> 00:02:13,320
+Success is rolling a six, so p is one sixth.
+
+37
+00:02:14,800 --> 00:02:16,140
+The mean is one sixth.
+
+38
+00:02:17,610 --> 00:02:22,750
+The variance is one sixth times five sixths, which is five over thirty six.
+
+39
+00:02:24,170 --> 00:02:25,174
+Example three.
+
+40
+00:02:25,174 --> 00:02:29,619
+X is a Bernoulli variable with variance nought point two four.
+
+41
+00:02:29,619 --> 00:02:31,770
+Find the possible values of p.
+
+42
+00:02:33,210 --> 00:02:38,020
+Set p times one minus p equal to nought point two four.
+
+43
+00:02:39,430 --> 00:02:41,072
+Expand and rearrange.
+
+44
+00:02:41,072 --> 00:02:45,840
+p squared minus p, plus nought point two four, equals nought.
+
+45
+00:02:47,250 --> 00:02:53,000
+That factorises as p minus nought point four, times p minus nought point six.
+
+46
+00:02:54,460 --> 00:02:58,009
+So p is nought point four or nought point six.
+
+47
+00:02:58,009 --> 00:03:01,480
+Both work, because the variance is symmetric.
+
+48
+00:03:02,900 --> 00:03:04,909
+Now back to the opening question.
+
+49
+00:03:04,909 --> 00:03:08,380
+The coin lands heads with probability nought point three.
+
+50
+00:03:09,830 --> 00:03:11,827
+The mean is nought point three.
+
+51
+00:03:11,827 --> 00:03:15,950
+But the variance is nought point three times nought point seven.
+
+52
+00:03:17,410 --> 00:03:19,095
+That's nought point two one.
+
+53
+00:03:19,095 --> 00:03:20,780
+It isn't nought point three.
+
+54
+00:03:22,147 --> 00:03:24,227
+Now, the mistakes that cost marks.
+
+55
+00:03:25,677 --> 00:03:26,688
+Mistake one.
+
+56
+00:03:26,688 --> 00:03:28,794
+Saying the variance is p.
+
+57
+00:03:28,794 --> 00:03:33,427
+The mean is p, but the variance is p times one minus p.
+
+58
+00:03:34,917 --> 00:03:35,933
+Mistake two.
+
+59
+00:03:35,933 --> 00:03:39,318
+Writing the probability of failure as p.
+
+60
+00:03:39,318 --> 00:03:40,757
+It's one minus p.
+
+61
+00:03:42,267 --> 00:03:45,377
+Always write the table first, with both outcomes.
+
+62
+00:03:46,797 --> 00:03:49,381
+To finish, an exam style question.
+
+63
+00:03:49,381 --> 00:03:54,626
+A part from a factory is defective with probability nought point one.
+
+64
+00:03:54,626 --> 00:03:58,350
+X is one if it's defective, and nought otherwise.
+
+65
+00:03:58,350 --> 00:04:01,314
+Find E of X and the standard deviation.
+
+66
+00:04:01,314 --> 00:04:04,203
+Then Y is five X, the cost in dollars.
+
+67
+00:04:04,203 --> 00:04:07,547
+Find E of Y and the standard deviation of Y.
+
+68
+00:04:08,947 --> 00:04:11,227
+Pause the video and have a go first.
+
+69
+00:04:12,647 --> 00:04:13,615
+Welcome back.
+
+70
+00:04:13,615 --> 00:04:19,497
+X is Bernoulli with p equal to nought point one, so E of X is nought point one.
+
+71
+00:04:21,007 --> 00:04:26,443
+The variance is nought point one times nought point nine, which is nought point zero
+
+72
+00:04:26,443 --> 00:04:26,767
+nine.
+
+73
+00:04:28,277 --> 00:04:31,197
+The standard deviation of X is nought point three.
+
+74
+00:04:32,677 --> 00:04:37,877
+For Y, the mean is five times nought point one, which is nought point five.
+
+75
+00:04:39,337 --> 00:04:44,564
+The standard deviation is five times nought point three, which is one point five
+
+76
+00:04:44,564 --> 00:04:45,087
+dollars.
+
+77
+00:04:46,507 --> 00:04:48,804
+So, the Bernoulli distribution.
+
+78
+00:04:48,804 --> 00:04:52,657
+One trial, success with probability p, coded as one.
+
+79
+00:04:54,107 --> 00:04:58,577
+The mean is p, and the variance is p times one minus p.
+
+80
+00:05:00,017 --> 00:05:03,647
+Failure has probability one minus p, never p.
+
+81
+00:05:05,077 --> 00:05:07,917
+Next in the playlist is the binomial distribution.
+
+82
+00:05:09,297 --> 00:05:13,790
+And if you want more practice questions like these, the Show Your Working study
+
+83
+00:05:13,790 --> 00:05:15,952
+guide for your course is linked below.
+
+84
+00:05:15,952 --> 00:05:17,317
+See you in the next one.
