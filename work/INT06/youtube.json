@@ -1,0 +1,46 @@
+{
+ "title": "Area Between Two Curves: Top Minus Bottom",
+ "description": "How to find the area between two curves: finding the intersections, deciding which curve is on top, integrating top minus bottom, and splitting when the curves cross. Worked examples with a line and a parabola, x^3 and x, and e^x and e^(-x), an exam-style enclosed area, plus the exam trap with y = x and y = x^2 on [0, 2].\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The curves that cross\n0:35 Area is top minus bottom\n0:54 The three step method\n1:18 Example 1: line and parabola\n2:20 Example 2: two regions\n3:03 Example 3: exponentials\n3:42 Back to the hook: x and x^2\n4:31 Common mistakes that cost marks\n4:57 Exam-style enclosed area\n6:17 Summary\n\nWhat's covered\n• Area between two curves as top minus bottom\n• Finding intersections by setting functions equal\n• Deciding which curve is on top\n• Splitting at crossings inside the interval\n• Exact answers with exponentials\n• Subtracting the wrong way round\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know definite integrals and solving quadratics.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "area between two curves",
+  "top minus bottom",
+  "area enclosed by curves",
+  "integration area between curves",
+  "intersection of curves integral",
+  "split at intersection",
+  "integration maths methods",
+  "definite integral area",
+  "maths methods calculus",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the area between y = x and y = x^2 from x = 0 to x = 2.",
+  "1:19 Find the area enclosed between y = x + 2 and y = x^2.",
+  "2:20 Find the total area between y = x^3 and y = x from x = -1 to 1.",
+  "3:03 Find the exact area between y = e^x and y = e^(-x) from x = 0 to 1.",
+  "4:58 Find the area enclosed between y = x^2 - 2x and y = 4 - x^2."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

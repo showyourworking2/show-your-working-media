@@ -10235,11 +10235,25 @@
     }
    ],
    "order": 190,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "U6aMJKmYIaE",
+   "publish_at": "2026-12-21T03:44:18+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Area between y = x and y = x² on [0,2]: it isn't 2/3 #shorts",
+     "status": "live",
+     "yt_id": "tHCXrAVhRwM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/31e0da7b82a63147de55bd8bebca163532af52a2/short0.mp4",
+     "ig_caption_file": "work/INT06/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Area Between Two Curves: Top Minus Bottom",
+   "upload_sha": "31e0da7b82a63147de55bd8bebca163532af52a2"
   },
   {
    "id": "MAT03",

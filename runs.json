@@ -59,7 +59,6 @@
     }
   ],
   "log": [
-    "Scripted 4 (sympy + fresh review passed): Surds, Quadratic equations, Graphing parabolas, Binomial theorem",
     "Scripted 2 (sympy + fresh review passed): Cubic and quartic graphs, Solving cubic and quartic equations",
     {
       "at": "2026-12-14T11:52+10:00",
@@ -286,6 +285,10 @@
     {
       "at": "2026-12-21T03:33",
       "text": "Interactive run: INT05 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:44",
+      "text": "Interactive run: INT06 and its Short published (public)"
     }
   ]
 }
