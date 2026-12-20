@@ -5072,12 +5072,26 @@
     }
    ],
    "order": 116,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "tF93AKjLSE8",
+   "publish_at": "2026-12-21T08:23:57+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How long to double your money at 4% simple interest? #shorts",
+     "status": "live",
+     "yt_id": "HwGpgwQ_rtA",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/ee82b1a7eef87d6190f756581e014d402039047d/short0.mp4",
+     "ig_caption_file": "work/FIN08/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T20:41:11Z"
+   "claimed_at": "2026-12-20T20:41:11Z",
+   "yt_title": "Simple Interest: How Long to Double $5000 at 4%?",
+   "upload_sha": "ee82b1a7eef87d6190f756581e014d402039047d"
   },
   {
    "id": "FIN09",

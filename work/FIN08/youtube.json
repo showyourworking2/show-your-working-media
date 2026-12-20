@@ -1,0 +1,48 @@
+{
+ "title": "Simple Interest: How Long to Double $5000 at 4%?",
+ "description": "How to use the simple interest formula I = Prn and straight-line (flat rate) depreciation V = V0 − Dn: finding interest, the rate and the time, depreciation as a percentage of the purchase price, recurrence relations and straight-line graphs. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How long to double your money?\n0:28 Simple interest: I = Prn\n1:04 Straight-line depreciation\n1:45 Example 1: interest over months\n2:18 Example 2: finding the rate\n2:59 Example 3: depreciating a ute\n3:59 Back to the hook: 25 years\n4:35 Common mistakes that cost marks\n5:23 Exam-style question: laptop depreciation\n6:35 Summary\n\nWhat's covered\n• Simple interest I = Prn and total value A = P + I\n• Finding the interest rate or time from I = Prn\n• Straight-line depreciation V = V0 − Dn, including D as a percentage of the purchase price\n• Both as linear growth and decay: arithmetic sequences, recurrence relations and straight-line graphs\n• Scrap value and when an item drops below a given value\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know percentages and substituting into a formula.\n\nShow your working.\n\n#maths #financialmaths #simpleinterest",
+ "tags": [
+  "simple interest",
+  "I = Prn",
+  "simple interest formula",
+  "straight line depreciation",
+  "flat rate depreciation",
+  "linear growth and decay",
+  "arithmetic sequence finance",
+  "recurrence relation depreciation",
+  "financial maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 $5000 is invested at 4% p.a. simple interest. How many years until it is worth $10 000?",
+  "1:45 $8000 at 3.5% p.a. simple interest for 30 months. Find the interest and final value.",
+  "2:18 $2400 earns $378 simple interest in 3.5 years. Find the rate.",
+  "2:59 A $36 000 ute depreciates by 12% of its price each year. Find its value after 5 years and when it drops below $10 000.",
+  "5:23 A $2400 laptop depreciates $350 a year to a $650 scrap value. Rule, recurrence, value after 3 years, years to scrap."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard 2 Year 12",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
