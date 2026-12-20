@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-13T22:40:00+10:00",
-      "text": "FUN01 narration stopped: Mac screen locked mid-run. Set back to scripted; next run retries."
-    },
-    {
       "at": "2026-12-13T22:50:00+10:00",
       "text": "Made 'Index laws, negative and fractional indices' (+ Short): ready for today's upload"
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-20T23:40",
       "text": "Interactive run: CAL15 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:13",
+      "text": "Interactive run: INT01 and its Short published (public)"
     }
   ]
 }

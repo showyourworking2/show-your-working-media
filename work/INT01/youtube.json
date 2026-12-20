@@ -1,0 +1,47 @@
+{
+ "title": "Antiderivatives of e^x, sin and cos: Divide by k",
+ "description": "How to find antiderivatives of exponentials and trig functions: e^(kx), sin(kx), cos(kx) and (ax + b)^n. The reverse chain rule shortcut, why you divide by the coefficient of x, and the sign of the sine antiderivative. Worked examples including 4e^(2x) - 3e^(-x), 3 sin 2x + 4 cos 4x and finding f(x) from f'(x), plus the exam trap with the integral of cos 3x.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The cos 3x trap\n0:26 Reverse the chain rule: divide by k\n1:09 Any linear inside: ax + b\n1:47 Example 1: exponentials\n2:34 Example 2: sin and cos\n3:25 Example 3: brackets and e^(ax+b)\n4:22 Back to the hook: cos 3x\n4:57 Common mistakes that cost marks\n5:37 Exam-style find f(x)\n6:45 Summary\n\nWhat's covered\n• Antiderivative of e^(kx)\n• Antiderivatives of sin(kx) and cos(kx)\n• Antiderivative of (ax + b)^n\n• Why you divide by the inner gradient\n• The sign of the antiderivative of sine\n• Finding the constant from a given value\n• Checking by differentiating\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the chain rule, derivatives of e^x, sin and cos, and basic antidifferentiation.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "antiderivative of exponential",
+  "integral of e^kx",
+  "integral of sin kx",
+  "integral of cos kx",
+  "integration of trig functions",
+  "integral of (ax+b)^n",
+  "reverse chain rule",
+  "integration shortcut",
+  "maths methods calculus",
+  "find f(x) from f'(x)",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the integral of cos 3x.",
+  "1:47 Find the antiderivative of 4e^(2x) − 3e^(−x).",
+  "2:35 Find the antiderivative of 3 sin 2x + 4 cos 4x.",
+  "3:26 Given f′(x) = 8(2x − 1)³ + 2e^(2x−1) and f(1/2) = 4, find f(x).",
+  "5:37 Given f′(x) = 4cos 2x − 6e^(−3x) and f(0) = 5, find f(x)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

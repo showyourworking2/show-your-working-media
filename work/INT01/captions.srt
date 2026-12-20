@@ -1,0 +1,443 @@
+1
+00:00:00,750 --> 00:00:01,548
+Quick one.
+
+2
+00:00:01,548 --> 00:00:04,180
+Antidifferentiate cos of three x.
+
+3
+00:00:05,610 --> 00:00:08,693
+Lots of students write sin three x, plus c.
+
+4
+00:00:08,693 --> 00:00:09,768
+It looks right.
+
+5
+00:00:09,768 --> 00:00:15,074
+But differentiate it to check, and the chain rule gives three cos three x.
+
+6
+00:00:15,074 --> 00:00:17,010
+That's three times too big.
+
+7
+00:00:18,500 --> 00:00:24,162
+A one line fix, and then we'll use it on exponentials, trig functions, and brackets
+
+8
+00:00:24,162 --> 00:00:25,390
+raised to a power.
+
+9
+00:00:26,810 --> 00:00:32,073
+Differentiating a function of a linear expression multiplies by the inner gradient.
+
+10
+00:00:32,073 --> 00:00:35,370
+So when you reverse it, you divide by that gradient.
+
+11
+00:00:36,790 --> 00:00:41,598
+For e to the k x, differentiating gives k e to the k x.
+
+12
+00:00:41,598 --> 00:00:44,482
+So reversing it, you divide by k.
+
+13
+00:00:44,482 --> 00:00:48,940
+The antiderivative is e to the k x, over k, plus c.
+
+14
+00:00:50,380 --> 00:00:55,245
+For cos of k x, differentiating gives minus k sin k x.
+
+15
+00:00:55,245 --> 00:01:00,470
+So the antiderivative of sin k x is minus cos k x, over k.
+
+16
+00:01:01,960 --> 00:01:06,355
+And the antiderivative of cos k x is sin k x, over k.
+
+17
+00:01:06,355 --> 00:01:08,760
+Angles are always in radians.
+
+18
+00:01:10,180 --> 00:01:14,560
+The same idea works for any linear inside, a x plus b.
+
+19
+00:01:16,010 --> 00:01:22,351
+For e to the a x plus b, the antiderivative is e to the a x plus b, over a.
+
+20
+00:01:22,351 --> 00:01:26,410
+The same goes for sine and cosine of a x plus b.
+
+21
+00:01:28,060 --> 00:01:34,279
+For a bracket raised to a power, a x plus b, to the n, add one to the power, then
+
+22
+00:01:34,279 --> 00:01:36,736
+divide by a times the new power.
+
+23
+00:01:36,736 --> 00:01:39,730
+This needs n not equal to negative one.
+
+24
+00:01:41,200 --> 00:01:42,327
+And it's linear.
+
+25
+00:01:42,327 --> 00:01:45,920
+Constants come out, and sums are done term by term.
+
+26
+00:01:47,340 --> 00:01:48,287
+Example one.
+
+27
+00:01:48,287 --> 00:01:54,600
+Find the antiderivative of four e to the two x, minus three e to the negative x.
+
+28
+00:01:56,010 --> 00:01:58,226
+Take each term separately.
+
+29
+00:01:58,226 --> 00:02:01,550
+For four e to the two x, divide by two.
+
+30
+00:02:01,550 --> 00:02:05,300
+Four over two is two, so two e to the two x.
+
+31
+00:02:06,750 --> 00:02:10,937
+For minus three e to the negative x, divide by negative one.
+
+32
+00:02:10,937 --> 00:02:14,007
+Minus three over negative one is plus three.
+
+33
+00:02:14,007 --> 00:02:16,380
+So plus three e to the negative x.
+
+34
+00:02:17,800 --> 00:02:19,209
+Add the constant.
+
+35
+00:02:19,209 --> 00:02:25,260
+The answer is two e to the two x, plus three e to the negative x, plus c.
+
+36
+00:02:26,720 --> 00:02:28,703
+Check by differentiating.
+
+37
+00:02:28,703 --> 00:02:32,907
+Four e to the two x, minus three e to the negative x.
+
+38
+00:02:32,907 --> 00:02:33,780
+It matches.
+
+39
+00:02:35,200 --> 00:02:36,261
+Example two.
+
+40
+00:02:36,261 --> 00:02:42,010
+Find the antiderivative of three sin two x, plus four cos four x.
+
+41
+00:02:43,540 --> 00:02:50,338
+For three sin two x, the antiderivative of sin two x is minus cos two x over two.
+
+42
+00:02:50,338 --> 00:02:54,450
+Times three, that's minus three halves cos two x.
+
+43
+00:02:55,910 --> 00:03:02,656
+For four cos four x, the antiderivative of cos four x is sin four x over four.
+
+44
+00:03:02,656 --> 00:03:05,250
+Times four, that's sin four x.
+
+45
+00:03:06,710 --> 00:03:12,380
+So the answer is minus three halves cos two x, plus sin four x, plus c.
+
+46
+00:03:13,680 --> 00:03:14,183
+Check.
+
+47
+00:03:14,183 --> 00:03:19,805
+Differentiating minus three halves cos two x gives three sin two x.
+
+48
+00:03:19,805 --> 00:03:23,917
+Differentiating sin four x gives four cos four x.
+
+49
+00:03:23,917 --> 00:03:24,840
+It matches.
+
+50
+00:03:26,146 --> 00:03:27,367
+Example three.
+
+51
+00:03:27,367 --> 00:03:34,430
+Given f dash of x is eight, times two x minus one, cubed, plus two e to the two x
+
+52
+00:03:34,430 --> 00:03:38,616
+minus one, and f of a half is four, find f of x.
+
+53
+00:03:40,076 --> 00:03:45,991
+For the bracket, add one to the power to get four, then divide by two times four.
+
+54
+00:03:45,991 --> 00:03:47,743
+Eight over eight is one.
+
+55
+00:03:47,743 --> 00:03:50,226
+So two x minus one, to the fourth.
+
+56
+00:03:51,806 --> 00:03:54,737
+For the exponential, divide by two.
+
+57
+00:03:54,737 --> 00:03:56,411
+Two over two is one.
+
+58
+00:03:56,411 --> 00:03:58,756
+So e to the two x minus one.
+
+59
+00:04:00,206 --> 00:04:06,526
+So f of x is two x minus one, to the fourth, plus e to the two x minus one, plus c.
+
+60
+00:04:07,996 --> 00:04:09,487
+Now f of a half.
+
+61
+00:04:09,487 --> 00:04:13,401
+When x is a half, two x minus one is zero.
+
+62
+00:04:13,401 --> 00:04:17,967
+So zero, plus e to the zero, plus c, equals four.
+
+63
+00:04:17,967 --> 00:04:21,136
+One plus c is four, so c is three.
+
+64
+00:04:22,556 --> 00:04:24,701
+Now back to the opening question.
+
+65
+00:04:24,701 --> 00:04:26,846
+Antidifferentiate cos of three x.
+
+66
+00:04:28,316 --> 00:04:32,087
+The rule says, divide by the number in front of x.
+
+67
+00:04:32,087 --> 00:04:36,386
+So the antiderivative is sin three x, over three, plus c.
+
+68
+00:04:37,786 --> 00:04:39,679
+Check by differentiating.
+
+69
+00:04:39,679 --> 00:04:45,284
+The derivative of sin three x over three is three cos three x, over three.
+
+70
+00:04:45,284 --> 00:04:46,723
+That's cos three x.
+
+71
+00:04:46,723 --> 00:04:47,556
+It matches.
+
+72
+00:04:48,956 --> 00:04:51,667
+So it's one third sin three x, plus c.
+
+73
+00:04:51,667 --> 00:04:53,521
+The one third is the mark.
+
+74
+00:04:53,521 --> 00:04:56,446
+It cancels the three from the chain rule.
+
+75
+00:04:57,866 --> 00:04:59,996
+Now, the mistakes that cost marks.
+
+76
+00:05:01,456 --> 00:05:02,335
+Mistake one.
+
+77
+00:05:02,335 --> 00:05:04,240
+Forgetting to divide by k.
+
+78
+00:05:04,240 --> 00:05:09,956
+Students write the antiderivative of e to the two x as e to the two x, plus c.
+
+79
+00:05:11,396 --> 00:05:15,010
+Differentiate it and you get two e to the two x.
+
+80
+00:05:15,010 --> 00:05:16,290
+So divide by two.
+
+81
+00:05:16,290 --> 00:05:19,076
+The answer is a half, e to the two x.
+
+82
+00:05:20,556 --> 00:05:21,447
+Mistake two.
+
+83
+00:05:21,447 --> 00:05:23,747
+Getting the sign of sine wrong.
+
+84
+00:05:23,747 --> 00:05:27,606
+Students write the antiderivative of sin x as cos x.
+
+85
+00:05:29,146 --> 00:05:32,588
+Differentiating cos x gives minus sin x.
+
+86
+00:05:32,588 --> 00:05:36,546
+So the antiderivative of sin x is minus cos x.
+
+87
+00:05:37,966 --> 00:05:40,697
+To finish, an exam style question.
+
+88
+00:05:40,697 --> 00:05:47,365
+Given f dash of x equals four cos two x, minus six e to the negative three x, and f
+
+89
+00:05:47,365 --> 00:05:50,016
+of zero equals five, find f of x.
+
+90
+00:05:51,476 --> 00:05:53,766
+Pause the video and have a go first.
+
+91
+00:05:55,216 --> 00:05:56,340
+Welcome back.
+
+92
+00:05:56,340 --> 00:05:59,280
+For four cos two x, divide by two.
+
+93
+00:05:59,280 --> 00:06:01,096
+That's two sin two x.
+
+94
+00:06:02,546 --> 00:06:08,043
+For minus six e to the negative three x, divide by negative three.
+
+95
+00:06:08,043 --> 00:06:11,541
+Minus six over negative three is plus two.
+
+96
+00:06:11,541 --> 00:06:14,706
+So plus two e to the negative three x.
+
+97
+00:06:16,126 --> 00:06:22,506
+So f of x is two sin two x, plus two e to the negative three x, plus c.
+
+98
+00:06:23,996 --> 00:06:26,618
+Use f of zero equals five.
+
+99
+00:06:26,618 --> 00:06:30,954
+Sin zero is zero, and e to the zero is one.
+
+100
+00:06:30,954 --> 00:06:34,887
+So zero, plus two, plus c, equals five.
+
+101
+00:06:34,887 --> 00:06:35,996
+c is three.
+
+102
+00:06:37,456 --> 00:06:44,216
+So f of x is two sin two x, plus two e to the negative three x, plus three.
+
+103
+00:06:45,582 --> 00:06:48,506
+So, antiderivatives with a linear inside.
+
+104
+00:06:48,506 --> 00:06:51,002
+Divide by the number in front of x.
+
+105
+00:06:52,472 --> 00:06:55,398
+Exponentials give e to the k x over k.
+
+106
+00:06:55,398 --> 00:06:59,787
+Sine gives minus cos over k, and cosine gives sin over k.
+
+107
+00:06:59,787 --> 00:07:03,252
+Watch the sign, and check by differentiating.
+
+108
+00:07:04,702 --> 00:07:07,702
+Next in the playlist is applications of integration.
+
+109
+00:07:09,192 --> 00:07:13,512
+And if you want more practice questions like these, the Show Your Working study
+
+110
+00:07:13,512 --> 00:07:15,590
+guide for your course is linked below.
+
+111
+00:07:15,590 --> 00:07:16,902
+See you in the next one.

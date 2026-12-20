@@ -4061,12 +4061,26 @@
     }
    ],
    "order": 104,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "Hkkhu51sXes",
+   "publish_at": "2026-12-21T00:13:24+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "∫cos 3x dx: why 'sin 3x' is wrong #shorts",
+     "status": "live",
+     "yt_id": "3hSJcjkQHrc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f57d3bb1b189ef10385d8006fa63324571b789b1/short0.mp4",
+     "ig_caption_file": "work/INT01/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T18:22:29Z"
+   "claimed_at": "2026-12-16T18:22:29Z",
+   "yt_title": "Antiderivatives of e^x, sin and cos: Divide by k",
+   "upload_sha": "f57d3bb1b189ef10385d8006fa63324571b789b1"
   },
   {
    "id": "INT08",
