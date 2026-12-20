@@ -70,7 +70,7 @@ SCENES.append(dict(padtop=60, beats=[
     "The natural log of nought point eight is negative, so dividing flips the inequality. n is above ten point three one, so n is eleven."],
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · how many trials</div>', None, ""),
-  (0, "pen", '<div class="pen huge">P(at least one) &gt; 0.9, p = 0.2</div>', "at least one success", ""),
+  (0, "pen", '<div class="pen huge">P(≥ 1) &gt; 0.9, p = 0.2</div>', "at least one success", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">1 − 0.8ⁿ &gt; 0.9</span></div>', "one minus nought point eight", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">0.8ⁿ &lt; 0.1</span></div>', "below nought point one", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">n ln 0.8 &lt; ln 0.1</span></div>', "natural log of both sides", ""),

@@ -45,7 +45,7 @@ SCENES.append(dict(padtop=60, beats=[
     "For X less than one, the integral is one minus a third, which is two thirds. Times three quarters, that's one half."],
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · find k</div>', None, ""),
-  (0, "pen", '<div class="pen huge">f(x) = kx(2 − x), 0 ≤ x ≤ 2</div>', "nought to two", ""),
+  (0, "pen", '<div class="pen huge">f(x) = kx(2 − x) on [0, 2]</div>', "nought to two", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">∫ = x² − x³/3</span></div>', "x squared, minus x cubed over three", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">4k/3 = 1, so k = ¾</span></div>', "k is three quarters", ""),
   (3, "up",  '<div class="res">' + TICK + '<span class="sm"><b>P(X &lt; 1) = ¾ × ⅔ = ½</b></span></div>', "one half", ""),]))
