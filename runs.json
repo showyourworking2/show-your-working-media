@@ -60,14 +60,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-15T14:10",
-   "text": "Script run: scripted 'Solving trig equations', 'Modelling with trig functions', 'The addition rule and mutually exclusive events', 'Conditional probability' (sympy + fresh review passed)"
-  },
-  {
-   "at": "2026-12-15T14:27",
-   "text": "Production run stopped: VoiceStudio narration worked, but the Show Your Working Audio folder isn't connected so the wav files can't be read. PRB02/PRB03 back to scripted."
-  },
-  {
    "at": "2026-12-15T14:36",
    "text": "Interactive run: TRG03 and its Short published (public)"
   },
@@ -302,6 +294,10 @@
   {
    "at": "2026-12-21T08:50",
    "text": "Interactive run: FIN08 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T09:55:15+10:00",
+   "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
   }
  ]
 }
