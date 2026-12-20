@@ -1,0 +1,435 @@
+1
+00:00:00,750 --> 00:00:05,531
+You invest five thousand dollars at four percent per year, simple interest.
+
+2
+00:00:05,531 --> 00:00:08,910
+How many years until it's worth ten thousand dollars?
+
+3
+00:00:10,340 --> 00:00:13,455
+Four percent sounds small, so it'll take a while.
+
+4
+00:00:13,455 --> 00:00:16,380
+But you can find exactly how long in one line.
+
+5
+00:00:17,900 --> 00:00:22,852
+By the end of this video you'll use I equals P r n for interest, the same idea for
+
+6
+00:00:22,852 --> 00:00:27,200
+straight line depreciation, and see why both make a straight line graph.
+
+7
+00:00:28,620 --> 00:00:33,420
+Simple interest is paid on the original amount only, called the principal, P.
+
+8
+00:00:34,850 --> 00:00:37,308
+The interest is I equals P r n.
+
+9
+00:00:37,308 --> 00:00:43,492
+P is the principal, r is the interest rate per year as a decimal, and n is the
+
+10
+00:00:43,492 --> 00:00:44,760
+number of years.
+
+11
+00:00:46,290 --> 00:00:50,267
+The total value is the principal plus the interest.
+
+12
+00:00:50,267 --> 00:00:51,670
+A equals P plus I.
+
+13
+00:00:53,160 --> 00:00:58,053
+Because the interest is the same every year, the value goes up by the same amount
+
+14
+00:00:58,053 --> 00:00:58,657
+each year.
+
+15
+00:00:58,657 --> 00:01:03,430
+That's linear growth, an arithmetic sequence, and its graph is a straight line.
+
+16
+00:01:04,850 --> 00:01:08,851
+Straight line depreciation is the same idea, going down.
+
+17
+00:01:08,851 --> 00:01:14,210
+Something like a car or a laptop loses the same amount of value every year.
+
+18
+00:01:15,710 --> 00:01:21,515
+If it's bought for V nought and loses D dollars each year, its value after n years
+
+19
+00:01:21,515 --> 00:01:23,710
+is V equals V nought minus D n.
+
+20
+00:01:25,190 --> 00:01:28,998
+D is sometimes given as a percentage of the purchase price.
+
+21
+00:01:28,998 --> 00:01:33,580
+That percentage is always of the original price, not the current value.
+
+22
+00:01:35,070 --> 00:01:38,859
+As a recurrence, the next value is the last value minus D.
+
+23
+00:01:38,859 --> 00:01:44,280
+So this is an arithmetic sequence too, and its graph is a straight line going down.
+
+24
+00:01:45,700 --> 00:01:46,441
+Example one.
+
+25
+00:01:46,441 --> 00:01:51,257
+Eight thousand dollars is invested at three point five percent per year simple
+
+26
+00:01:51,257 --> 00:01:52,924
+interest for thirty months.
+
+27
+00:01:52,924 --> 00:01:55,270
+Find the interest and the final value.
+
+28
+00:01:56,730 --> 00:01:58,219
+n has to be in years.
+
+29
+00:01:58,219 --> 00:02:02,970
+Thirty months is thirty over twelve, which is two point five years.
+
+30
+00:02:04,440 --> 00:02:10,394
+I equals eight thousand, times nought point nought three five, times two point five.
+
+31
+00:02:10,394 --> 00:02:12,450
+That's seven hundred dollars.
+
+32
+00:02:13,870 --> 00:02:17,480
+So the final value is eight thousand seven hundred dollars.
+
+33
+00:02:18,900 --> 00:02:19,685
+Example two.
+
+34
+00:02:19,685 --> 00:02:25,048
+Two thousand four hundred dollars earns three hundred and seventy eight dollars of
+
+35
+00:02:25,048 --> 00:02:27,796
+simple interest in three and a half years.
+
+36
+00:02:27,796 --> 00:02:29,300
+Find the interest rate.
+
+37
+00:02:30,670 --> 00:02:33,300
+Substitute into I equals P r n.
+
+38
+00:02:33,300 --> 00:02:40,086
+Three seventy eight equals two thousand four hundred, times r, times three point
+
+39
+00:02:40,086 --> 00:02:40,510
+five.
+
+40
+00:02:41,940 --> 00:02:46,940
+Two thousand four hundred times three point five is eight thousand four hundred.
+
+41
+00:02:46,940 --> 00:02:52,002
+So r equals three seventy eight over eight thousand four hundred, which is nought
+
+42
+00:02:52,002 --> 00:02:53,440
+point nought four five.
+
+43
+00:02:54,920 --> 00:02:58,450
+As a percentage, that's four point five percent per year.
+
+44
+00:02:59,807 --> 00:03:00,754
+Example three.
+
+45
+00:03:00,754 --> 00:03:04,000
+A ute is bought for thirty six thousand dollars.
+
+46
+00:03:04,000 --> 00:03:08,396
+It depreciates by twelve percent of its purchase price each year.
+
+47
+00:03:08,396 --> 00:03:14,077
+Find its value after five years, and when it first drops below ten thousand dollars.
+
+48
+00:03:15,527 --> 00:03:20,511
+Twelve percent of thirty six thousand is four thousand three hundred and twenty
+
+49
+00:03:20,511 --> 00:03:21,457
+dollars a year.
+
+50
+00:03:22,897 --> 00:03:27,995
+After five years, the value is thirty six thousand, minus four thousand three
+
+51
+00:03:27,995 --> 00:03:29,981
+hundred and twenty times five.
+
+52
+00:03:29,981 --> 00:03:33,027
+That's fourteen thousand four hundred dollars.
+
+53
+00:03:34,447 --> 00:03:39,977
+For below ten thousand, solve thirty six thousand minus four thousand three hundred
+
+54
+00:03:39,977 --> 00:03:42,442
+and twenty n, less than ten thousand.
+
+55
+00:03:42,442 --> 00:03:45,307
+n has to be more than six point nought one.
+
+56
+00:03:46,817 --> 00:03:50,693
+After six years it's still worth ten thousand and eighty dollars.
+
+57
+00:03:50,693 --> 00:03:54,330
+After seven years it's five thousand seven hundred and sixty.
+
+58
+00:03:54,330 --> 00:03:57,967
+So it first drops below ten thousand during the seventh year.
+
+59
+00:03:59,387 --> 00:04:01,595
+Now back to the opening question.
+
+60
+00:04:01,595 --> 00:04:05,209
+Five thousand dollars at four percent simple interest.
+
+61
+00:04:05,209 --> 00:04:07,217
+When is it worth ten thousand?
+
+62
+00:04:08,657 --> 00:04:12,199
+To double, the interest has to equal the principal.
+
+63
+00:04:12,199 --> 00:04:17,547
+So five thousand equals five thousand times nought point nought four times n.
+
+64
+00:04:18,937 --> 00:04:23,874
+Five thousand times nought point nought four is two hundred dollars a year.
+
+65
+00:04:23,874 --> 00:04:27,297
+Five thousand divided by two hundred is twenty five.
+
+66
+00:04:28,547 --> 00:04:29,705
+Twenty five years.
+
+67
+00:04:29,705 --> 00:04:34,017
+The line goes up by the same two hundred dollars every single year.
+
+68
+00:04:35,437 --> 00:04:37,697
+Now, the mistakes that cost marks.
+
+69
+00:04:39,097 --> 00:04:39,876
+Mistake one.
+
+70
+00:04:39,876 --> 00:04:42,539
+Putting months straight into the formula.
+
+71
+00:04:42,539 --> 00:04:47,476
+Eight thousand times nought point nought three five times thirty gives eight
+
+72
+00:04:47,476 --> 00:04:50,204
+thousand four hundred dollars of interest.
+
+73
+00:04:50,204 --> 00:04:52,152
+More than doubling your money?
+
+74
+00:04:52,152 --> 00:04:52,347
+No.
+
+75
+00:04:53,747 --> 00:04:54,777
+n is in years.
+
+76
+00:04:54,777 --> 00:05:00,737
+Thirty months is two point five years, and the interest is seven hundred dollars.
+
+77
+00:05:02,287 --> 00:05:03,038
+Mistake two.
+
+78
+00:05:03,038 --> 00:05:05,729
+Taking the percentage of the current value.
+
+79
+00:05:05,729 --> 00:05:10,985
+In year two of the ute, twelve percent of thirty one thousand six hundred and eighty
+
+80
+00:05:10,985 --> 00:05:12,237
+is the wrong amount.
+
+81
+00:05:13,637 --> 00:05:16,347
+Straight line means the same loss every year.
+
+82
+00:05:16,347 --> 00:05:21,224
+It's always twelve percent of the purchase price, four thousand three hundred and
+
+83
+00:05:21,224 --> 00:05:22,127
+twenty dollars.
+
+84
+00:05:23,491 --> 00:05:25,662
+To finish, an exam style question.
+
+85
+00:05:25,662 --> 00:05:29,302
+A laptop is bought for two thousand four hundred dollars.
+
+86
+00:05:29,302 --> 00:05:34,538
+It depreciates by three hundred and fifty dollars a year, straight line, down to a
+
+87
+00:05:34,538 --> 00:05:37,412
+scrap value of six hundred and fifty dollars.
+
+88
+00:05:37,412 --> 00:05:42,648
+Write a rule and a recurrence for its value, find its value after three years, and
+
+89
+00:05:42,648 --> 00:05:45,011
+find when it reaches its scrap value.
+
+90
+00:05:46,481 --> 00:05:48,481
+Pause the video and have a go first.
+
+91
+00:05:50,001 --> 00:05:50,922
+Welcome back.
+
+92
+00:05:50,922 --> 00:05:56,591
+The rule is V equals two thousand four hundred, minus three hundred and fifty n.
+
+93
+00:05:58,071 --> 00:06:03,933
+As a recurrence, V nought is two thousand four hundred, and each next value is the
+
+94
+00:06:03,933 --> 00:06:06,721
+last one minus three hundred and fifty.
+
+95
+00:06:08,201 --> 00:06:13,546
+After three years, V is two thousand four hundred, minus one thousand and fifty.
+
+96
+00:06:13,546 --> 00:06:17,021
+That's one thousand three hundred and fifty dollars.
+
+97
+00:06:18,481 --> 00:06:23,314
+It has to lose two thousand four hundred minus six hundred and fifty, which is one
+
+98
+00:06:23,314 --> 00:06:25,731
+thousand seven hundred and fifty dollars.
+
+99
+00:06:27,201 --> 00:06:31,675
+At three hundred and fifty a year, that's one thousand seven hundred and fifty over
+
+100
+00:06:31,675 --> 00:06:34,101
+three hundred and fifty, which is five years.
+
+101
+00:06:35,521 --> 00:06:41,293
+So, simple interest is I equals P r n, with r as a decimal and n in years.
+
+102
+00:06:41,293 --> 00:06:44,881
+The value grows by the same amount every year.
+
+103
+00:06:46,321 --> 00:06:50,420
+Straight line depreciation is V equals V nought minus D n.
+
+104
+00:06:50,420 --> 00:06:53,671
+The value drops by the same amount every year.
+
+105
+00:06:55,141 --> 00:06:59,041
+Both are arithmetic sequences, and both graph as straight lines.
+
+106
+00:07:00,561 --> 00:07:05,621
+Next in the playlist is compound interest, where the interest itself earns interest.
+
+107
+00:07:07,071 --> 00:07:11,150
+And if you want more practice questions like these, the Show Your Working study
+
+108
+00:07:11,150 --> 00:07:13,112
+guide for your course is linked below.
+
+109
+00:07:13,112 --> 00:07:14,351
+See you in the next one.
