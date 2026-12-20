@@ -1,0 +1,415 @@
+1
+00:00:00,750 --> 00:00:01,371
+Quick one.
+
+2
+00:00:01,371 --> 00:00:06,461
+Use the trapezium rule with four strips to estimate the integral of x squared from
+
+3
+00:00:06,461 --> 00:00:07,330
+nought to two.
+
+4
+00:00:08,850 --> 00:00:13,506
+Lots of students write the heights down, add them up, and multiply by a half.
+
+5
+00:00:13,506 --> 00:00:15,683
+They get one point eight seven five.
+
+6
+00:00:15,683 --> 00:00:16,591
+It looks right.
+
+7
+00:00:16,591 --> 00:00:19,070
+But the middle heights never got doubled.
+
+8
+00:00:20,560 --> 00:00:25,905
+The fix is the pattern first plus last, plus twice the middle, and then we'll handle
+
+9
+00:00:25,905 --> 00:00:28,450
+strip width and over and underestimates.
+
+10
+00:00:29,870 --> 00:00:33,310
+The trapezium rule replaces the curve with straight lines.
+
+11
+00:00:34,720 --> 00:00:36,756
+Each strip becomes a trapezium.
+
+12
+00:00:36,756 --> 00:00:42,010
+Its area is half the strip width, times the two parallel heights added together.
+
+13
+00:00:43,450 --> 00:00:44,855
+Add the trapeziums up.
+
+14
+00:00:44,855 --> 00:00:50,090
+Every middle height is used by two neighbours, so each middle height counts twice.
+
+15
+00:00:51,510 --> 00:00:53,750
+Here is the method for the trapezium rule.
+
+16
+00:00:55,090 --> 00:00:55,855
+Step one.
+
+17
+00:00:55,855 --> 00:00:57,640
+Find the strip width.
+
+18
+00:00:57,640 --> 00:01:02,910
+It's b minus a, divided by n, where n is the number of strips.
+
+19
+00:01:04,280 --> 00:01:05,030
+Step two.
+
+20
+00:01:05,030 --> 00:01:07,778
+List the heights at each x value.
+
+21
+00:01:07,778 --> 00:01:10,360
+Four strips means five heights.
+
+22
+00:01:11,730 --> 00:01:12,574
+Step three.
+
+23
+00:01:12,574 --> 00:01:18,636
+The area is h over two, times first plus last, plus twice the sum of the middle
+
+24
+00:01:18,636 --> 00:01:19,250
+heights.
+
+25
+00:01:20,670 --> 00:01:21,492
+Example one.
+
+26
+00:01:21,492 --> 00:01:27,249
+Use the trapezium rule with four strips to estimate the integral of one over x, from
+
+27
+00:01:27,249 --> 00:01:28,140
+one to three.
+
+28
+00:01:29,600 --> 00:01:32,937
+The width is two over four, which is a half.
+
+29
+00:01:32,937 --> 00:01:38,170
+The x values are one, one and a half, two, two and a half, and three.
+
+30
+00:01:39,650 --> 00:01:43,910
+The heights are one, two thirds, a half, two fifths and a third.
+
+31
+00:01:45,440 --> 00:01:47,452
+First plus last is four thirds.
+
+32
+00:01:47,452 --> 00:01:52,516
+The middle three add to forty seven thirtieths, and doubling gives forty seven
+
+33
+00:01:52,516 --> 00:01:53,230
+fifteenths.
+
+34
+00:01:54,660 --> 00:01:57,433
+Add them to get sixty seven fifteenths.
+
+35
+00:01:57,433 --> 00:02:03,050
+Times a quarter, the estimate is sixty seven sixtieths, about one point one one
+
+36
+00:02:03,050 --> 00:02:03,477
+seven.
+
+37
+00:02:03,477 --> 00:02:08,810
+The true value is the natural log of three, about one point zero nine nine.
+
+38
+00:02:10,230 --> 00:02:11,053
+Example two.
+
+39
+00:02:11,053 --> 00:02:16,469
+Use the trapezium rule with two strips to estimate the integral of sine x, from
+
+40
+00:02:16,469 --> 00:02:17,360
+nought to pi.
+
+41
+00:02:18,810 --> 00:02:20,760
+The width is pi over two.
+
+42
+00:02:20,760 --> 00:02:24,270
+The x values are nought, pi over two, and pi.
+
+43
+00:02:25,760 --> 00:02:28,000
+The heights are nought, one and nought.
+
+44
+00:02:29,410 --> 00:02:31,206
+First plus last is zero.
+
+45
+00:02:31,206 --> 00:02:33,001
+Twice the middle is two.
+
+46
+00:02:33,001 --> 00:02:37,640
+The estimate is pi over four, times two, which is pi over two.
+
+47
+00:02:39,150 --> 00:02:43,265
+That's about one point five seven, and the exact answer is two.
+
+48
+00:02:43,265 --> 00:02:47,380
+The rule underestimates here, because the curve bends downward.
+
+49
+00:02:48,773 --> 00:02:49,978
+Example three.
+
+50
+00:02:49,978 --> 00:02:55,228
+A table gives y at x equals nought, one, two, three and four.
+
+51
+00:02:55,228 --> 00:02:59,187
+The values are two, three, five, four and one.
+
+52
+00:02:59,187 --> 00:03:02,113
+Estimate the area under the graph.
+
+53
+00:03:03,523 --> 00:03:06,152
+The strips are one wide, so h is one.
+
+54
+00:03:06,152 --> 00:03:08,923
+There are four strips and five heights.
+
+55
+00:03:10,403 --> 00:03:13,653
+First plus last is two plus one, which is three.
+
+56
+00:03:15,193 --> 00:03:17,995
+The middle heights are three, five and four.
+
+57
+00:03:17,995 --> 00:03:21,243
+They add to twelve, and doubling gives twenty four.
+
+58
+00:03:22,693 --> 00:03:25,913
+Add three and twenty four to get twenty seven.
+
+59
+00:03:25,913 --> 00:03:29,133
+Times a half, the area is thirteen and a half.
+
+60
+00:03:30,553 --> 00:03:32,587
+Now back to the opening question.
+
+61
+00:03:32,587 --> 00:03:37,640
+Use the trapezium rule with four strips to estimate the integral of x squared from
+
+62
+00:03:37,640 --> 00:03:38,503
+nought to two.
+
+63
+00:03:40,003 --> 00:03:43,080
+The width is two over four, which is a half.
+
+64
+00:03:43,080 --> 00:03:48,815
+The heights at nought, a half, one, one and a half, and two are nought, a quarter,
+
+65
+00:03:48,815 --> 00:03:50,913
+one, nine over four, and four.
+
+66
+00:03:52,423 --> 00:03:53,984
+First plus last is four.
+
+67
+00:03:53,984 --> 00:03:58,343
+The middle three add to three and a half, and doubling gives seven.
+
+68
+00:03:59,793 --> 00:04:02,256
+Add four and seven to get eleven.
+
+69
+00:04:02,256 --> 00:04:06,286
+Times a quarter, the estimate is two point seven five.
+
+70
+00:04:06,286 --> 00:04:08,973
+It isn't one point eight seven five.
+
+71
+00:04:10,393 --> 00:04:12,853
+Now, the mistakes that cost marks.
+
+72
+00:04:14,303 --> 00:04:15,112
+Mistake one.
+
+73
+00:04:15,112 --> 00:04:17,270
+Not doubling the middle heights.
+
+74
+00:04:17,270 --> 00:04:19,833
+Only the first and last are used once.
+
+75
+00:04:21,233 --> 00:04:22,057
+Mistake two.
+
+76
+00:04:22,057 --> 00:04:24,939
+Counting strips and heights the wrong way.
+
+77
+00:04:24,939 --> 00:04:29,263
+Four strips means five heights, so there are three middle ones.
+
+78
+00:04:30,723 --> 00:04:33,153
+Write out the x values before you start.
+
+79
+00:04:34,573 --> 00:04:36,924
+To finish, an exam style question.
+
+80
+00:04:36,924 --> 00:04:42,457
+Use the trapezium rule with four strips to estimate the integral of x cubed from
+
+81
+00:04:42,457 --> 00:04:43,425
+nought to two.
+
+82
+00:04:43,425 --> 00:04:46,883
+Then say whether it's an over or an underestimate.
+
+83
+00:04:48,303 --> 00:04:50,553
+Pause the video and have a go first.
+
+84
+00:04:52,013 --> 00:04:53,023
+Welcome back.
+
+85
+00:04:53,023 --> 00:04:54,577
+The width is a half.
+
+86
+00:04:54,577 --> 00:04:59,393
+The x values are nought, a half, one, one and a half, and two.
+
+87
+00:05:00,923 --> 00:05:05,533
+The heights are nought, one eighth, one, twenty seven eighths, and eight.
+
+88
+00:05:06,983 --> 00:05:08,652
+First plus last is eight.
+
+89
+00:05:08,652 --> 00:05:12,993
+The middle three add to four and a half, and doubling gives nine.
+
+90
+00:05:14,443 --> 00:05:16,803
+Add eight and nine to get seventeen.
+
+91
+00:05:16,803 --> 00:05:20,213
+Times a quarter, the estimate is four and a quarter.
+
+92
+00:05:21,693 --> 00:05:23,288
+The exact value is four.
+
+93
+00:05:23,288 --> 00:05:27,208
+The curve bends upward, so the straight lines sit above it.
+
+94
+00:05:27,208 --> 00:05:28,603
+It's an overestimate.
+
+95
+00:05:30,023 --> 00:05:31,642
+So, the trapezium rule.
+
+96
+00:05:31,642 --> 00:05:37,344
+Find the strip width, list the heights, then half the width times first plus last
+
+97
+00:05:37,344 --> 00:05:38,893
+plus twice the middle.
+
+98
+00:05:40,373 --> 00:05:42,503
+Four strips means five heights.
+
+99
+00:05:42,503 --> 00:05:45,113
+Only the first and last are used once.
+
+100
+00:05:46,593 --> 00:05:50,126
+If the curve bends upward, the rule overestimates.
+
+101
+00:05:50,126 --> 00:05:52,953
+If it bends downward, it underestimates.
+
+102
+00:05:54,413 --> 00:05:58,649
+And if you want more practice questions like these, the Show Your Working study
+
+103
+00:05:58,649 --> 00:06:00,686
+guide for your course is linked below.
+
+104
+00:06:00,686 --> 00:06:01,973
+See you in the next one.

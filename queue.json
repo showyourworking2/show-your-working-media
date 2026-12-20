@@ -14596,11 +14596,25 @@
     }
    ],
    "order": 260,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "_KCCn7DLMgw",
+   "publish_at": "2026-12-21T03:55:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Trapezium rule on x² from 0 to 2: it isn't 1.875 #shorts",
+     "status": "live",
+     "yt_id": "JFUZwfecXKk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9e6d4be7d7f5dd29327581d9d7f607ecab3a488e/short0.mp4",
+     "ig_caption_file": "work/INT07/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "The Trapezium Rule: Estimating Integrals Step by Step",
+   "upload_sha": "9e6d4be7d7f5dd29327581d9d7f607ecab3a488e"
   },
   {
    "id": "PRB11",

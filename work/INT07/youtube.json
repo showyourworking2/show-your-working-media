@@ -1,0 +1,39 @@
+{
+ "title": "The Trapezium Rule: Estimating Integrals Step by Step",
+ "description": "How to use the trapezium rule to estimate a definite integral: the strip width, the first plus last plus twice the middle pattern, strips versus heights, and whether the answer is an over or underestimate. Worked examples with 1/x, sin x and a table of values, an exam-style x^3 question, plus the exam trap with x^2 from 0 to 2.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The trapezium rule trap\n0:29 Straight lines instead of a curve\n0:51 The three step method\n1:20 Example 1: 1/x\n2:09 Example 2: sin x\n2:48 Example 3: a table of values\n3:30 Back to the hook: x^2\n4:10 Common mistakes that cost marks\n4:34 Exam-style over or under\n5:29 Summary\n\nWhat's covered\n• The trapezium rule formula\n• Strip width h = (b - a)/n\n• Doubling the middle heights\n• Strips versus number of heights\n• Estimating from a table of values\n• Over and underestimates from the shape of the curve\n\nWho it's for\nSenior maths students in Australia: NSW Maths Advanced, QCE Maths Methods, VCE Maths Methods. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know definite integrals and function notation.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "trapezium rule",
+  "trapezoidal rule",
+  "estimate integral",
+  "numerical integration",
+  "overestimate underestimate trapezium",
+  "trapezium rule table of values",
+  "integration maths methods",
+  "approximating definite integrals",
+  "maths methods calculus",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "VCE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Use the trapezium rule with four strips to estimate the integral of x^2 from 0 to 2.",
+  "1:20 Use the trapezium rule with four strips to estimate the integral of 1/x from 1 to 3.",
+  "2:10 Use the trapezium rule with two strips to estimate the integral of sin x from 0 to pi.",
+  "2:48 Use a table of values y = 2, 3, 5, 4, 1 at x = 0 to 4 to estimate the area.",
+  "4:34 Use the trapezium rule with four strips to estimate the integral of x^3 from 0 to 2. Over or under?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

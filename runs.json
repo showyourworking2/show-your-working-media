@@ -59,7 +59,6 @@
     }
   ],
   "log": [
-    "Scripted 2 (sympy + fresh review passed): Cubic and quartic graphs, Solving cubic and quartic equations",
     {
       "at": "2026-12-14T11:52+10:00",
       "text": "Scripted 4 (sympy + fresh review passed): Functions and relations: notation, domain and range, Piecewise and absolute value functions, Circles and semicircles, Power functions and hyperbolas"
@@ -289,6 +288,10 @@
     {
       "at": "2026-12-21T03:44",
       "text": "Interactive run: INT06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T03:55",
+      "text": "Interactive run: INT07 and its Short published (public)"
     }
   ]
 }
