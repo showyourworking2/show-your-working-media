@@ -1,0 +1,41 @@
+{
+ "title": "The Bernoulli Distribution: Mean and Variance",
+ "description": "The Bernoulli distribution explained: a single trial with success probability p, its mean p, and its variance p(1 - p). Worked examples with a free throw, a die, finding p from the variance, an exam-style defective part question with a linear change, plus the exam trap of saying the variance is p.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The variance trap\n0:30 What a Bernoulli trial is\n0:58 Mean and variance rules\n1:26 Example 1: free throw\n1:58 Example 2: rolling a six\n2:23 Example 3: find p from the variance\n3:02 Back to the hook: p = 0.3\n3:21 Common mistakes that cost marks\n3:46 Exam-style question\n4:46 Summary\n\nWhat's covered\n• Bernoulli trial and the 0 or 1 coding\n• E(X) = p\n• Var(X) = p(1 - p)\n• Finding p from a given variance\n• Why the failure probability is 1 - p\n• Linear change of a Bernoulli variable\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Extension 1, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, WACE Maths Methods. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know variance and standard deviation of a random variable.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "bernoulli distribution",
+  "bernoulli trial",
+  "bernoulli variance p(1-p)",
+  "bernoulli mean",
+  "discrete random variable",
+  "probability distributions",
+  "probability maths methods",
+  "maths methods statistics",
+  "binomial distribution prerequisite",
+  "ACT Maths Methods maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 P(heads) = 0.3. X = 1 for heads. Find Var(X).",
+  "1:27 A free throw is made with probability 0.8. Find the mean, variance and SD.",
+  "1:58 X = 1 if a fair die shows a six. Find E(X) and Var(X).",
+  "2:24 X is Bernoulli with variance 0.24. Find the possible values of p.",
+  "3:46 P(defective) = 0.1, X = 1 if defective. Find E(X), SD(X), then E(Y) and SD(Y) for Y = 5X."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "NSW Maths Extension 1 Year 12",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
