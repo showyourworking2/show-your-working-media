@@ -4705,12 +4705,26 @@
     }
    ],
    "order": 111,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "0p6LcLvwYSE",
+   "publish_at": "2026-12-21T07:25:32+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "30% tax bracket? You don't pay 30% of everything #shorts",
+     "status": "live",
+     "yt_id": "bJu0V6ufVKk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1b365b7189e5abc8131252fe2504347906b693cc/short0.mp4",
+     "ig_caption_file": "work/FIN02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T20:41:11Z"
+   "claimed_at": "2026-12-20T20:41:11Z",
+   "yt_title": "Income Tax and PAYG: Work Out Your Refund in 4 Steps",
+   "upload_sha": "1b365b7189e5abc8131252fe2504347906b693cc"
   },
   {
    "id": "FIN03",
