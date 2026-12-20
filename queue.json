@@ -5488,7 +5488,7 @@
     }
    ],
    "order": 121,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -5566,7 +5566,7 @@
     }
    ],
    "order": 122,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -5623,7 +5623,7 @@
     }
    ],
    "order": 123,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -5680,7 +5680,7 @@
     }
    ],
    "order": 124,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
