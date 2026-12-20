@@ -10221,12 +10221,11 @@
     }
    ],
    "order": 190,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-20T15:22:04Z"
+   "notes": ""
   },
   {
    "id": "MAT03",
