@@ -296,8 +296,13 @@
       "text": "Interactive run: FIN06 and its Short published (public)"
     },
     {
+<<<<<<< HEAD
       "at": "2026-12-21T08:30",
       "text": "Script run: FIN09, FIN18, MEA02, MEA03 scripted (sympy check + fresh review passed)"
+=======
+      "at": "2026-12-21T08:11",
+      "text": "Interactive run: FIN07 and its Short published (public)"
+>>>>>>> 61f6513 (FIN07 live (long + Short))
     }
   ]
 }

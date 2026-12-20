@@ -4965,12 +4965,26 @@
     }
    ],
    "order": 115,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "06q47uMoL9w",
+   "publish_at": "2026-12-21T08:11:02+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The bigger dividend isn't the better share #shorts",
+     "status": "live",
+     "yt_id": "0sQfaF1WKL8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/a51d930022150d1f04f2ca278f69a778c16b29e5/short0.mp4",
+     "ig_caption_file": "work/FIN07/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T20:41:11Z"
+   "claimed_at": "2026-12-20T20:41:11Z",
+   "yt_title": "Dividend Yield and P/E Ratio: Why 90c Beats $2",
+   "upload_sha": "a51d930022150d1f04f2ca278f69a778c16b29e5"
   },
   {
    "id": "FIN08",
