@@ -15281,11 +15281,12 @@
     }
    ],
    "order": 273,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T13:43:49Z"
   },
   {
    "id": "MAT07",
