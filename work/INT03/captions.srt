@@ -1,0 +1,435 @@
+1
+00:00:00,750 --> 00:00:01,436
+Quick one.
+
+2
+00:00:01,436 --> 00:00:06,717
+Use four rectangles and right endpoints to estimate the area under y equals x
+
+3
+00:00:06,717 --> 00:00:08,500
+squared, from zero to two.
+
+4
+00:00:10,090 --> 00:00:15,371
+Lots of students write a half, times zero plus a quarter plus one plus two and a
+
+5
+00:00:15,371 --> 00:00:15,899
+quarter.
+
+6
+00:00:15,899 --> 00:00:18,011
+That gives one point seven five.
+
+7
+00:00:18,011 --> 00:00:19,001
+It looks right.
+
+8
+00:00:19,001 --> 00:00:20,585
+But look at the heights.
+
+9
+00:00:20,585 --> 00:00:21,906
+Those start at zero.
+
+10
+00:00:21,906 --> 00:00:24,810
+That's the left endpoint sum, not the right.
+
+11
+00:00:26,270 --> 00:00:31,417
+The fix is knowing exactly which heights to use, and then we'll check over and under
+
+12
+00:00:31,417 --> 00:00:32,030
+estimates.
+
+13
+00:00:33,450 --> 00:00:39,276
+To estimate the area under a curve, split it into n strips of equal width, and draw
+
+14
+00:00:39,276 --> 00:00:40,960
+a rectangle on each one.
+
+15
+00:00:42,420 --> 00:00:47,622
+The width of every strip is h, which is b minus a, divided by n.
+
+16
+00:00:47,622 --> 00:00:51,930
+Then the x values start at a and go up in steps of h.
+
+17
+00:00:53,400 --> 00:00:56,960
+Each rectangle's area is its width times its height.
+
+18
+00:00:56,960 --> 00:00:57,781
+Add them up.
+
+19
+00:00:57,781 --> 00:00:59,150
+That's the estimate.
+
+20
+00:01:00,570 --> 00:01:01,900
+Now the two sums.
+
+21
+00:01:03,490 --> 00:01:08,601
+For the left endpoint sum, each rectangle's height comes from its left side.
+
+22
+00:01:08,601 --> 00:01:12,770
+You use the first n heights, and the last x value is not used.
+
+23
+00:01:14,280 --> 00:01:18,385
+For the right endpoint sum, the height comes from the right side.
+
+24
+00:01:18,385 --> 00:01:22,300
+You use the last n heights, and the first x value is not used.
+
+25
+00:01:23,870 --> 00:01:29,361
+If the curve is increasing, the left sum is an underestimate and the right sum is an
+
+26
+00:01:29,361 --> 00:01:30,211
+overestimate.
+
+27
+00:01:30,211 --> 00:01:32,630
+If the curve is decreasing, it flips.
+
+28
+00:01:34,050 --> 00:01:34,951
+Example one.
+
+29
+00:01:34,951 --> 00:01:41,254
+Use four rectangles to find the left and right sums for y equals x squared plus one,
+
+30
+00:01:41,254 --> 00:01:42,530
+from zero to two.
+
+31
+00:01:44,050 --> 00:01:46,901
+The width is two minus zero, over four.
+
+32
+00:01:46,901 --> 00:01:47,924
+That's a half.
+
+33
+00:01:47,924 --> 00:01:52,310
+The x values are zero, a half, one, one and a half, and two.
+
+34
+00:01:53,860 --> 00:01:59,460
+The heights are one, one and a quarter, two, three and a quarter, and five.
+
+35
+00:02:00,880 --> 00:02:01,557
+Left sum.
+
+36
+00:02:01,557 --> 00:02:07,196
+A half, times one plus one and a quarter plus two plus three and a quarter.
+
+37
+00:02:07,196 --> 00:02:12,460
+That's a half times seven and a half, which is three point seven five.
+
+38
+00:02:14,030 --> 00:02:14,722
+Right sum.
+
+39
+00:02:14,722 --> 00:02:19,984
+A half, times one and a quarter plus two plus three and a quarter plus five.
+
+40
+00:02:19,984 --> 00:02:24,830
+That's a half times eleven and a half, which is five point seven five.
+
+41
+00:02:26,260 --> 00:02:31,683
+The curve is increasing, so the area is between three point seven five and five
+
+42
+00:02:31,683 --> 00:02:32,850
+point seven five.
+
+43
+00:02:34,270 --> 00:02:35,186
+Example two.
+
+44
+00:02:35,186 --> 00:02:40,838
+Estimate the area under y equals one over x, from one to three, using four
+
+45
+00:02:40,838 --> 00:02:41,678
+rectangles.
+
+46
+00:02:41,678 --> 00:02:45,420
+Say whether each sum is an over or underestimate.
+
+47
+00:02:46,900 --> 00:02:48,430
+The width is a half.
+
+48
+00:02:48,430 --> 00:02:53,710
+The x values are one, one and a half, two, two and a half, and three.
+
+49
+00:02:55,190 --> 00:03:00,050
+The heights are one, two thirds, a half, two fifths, and one third.
+
+50
+00:03:01,540 --> 00:03:02,232
+Left sum.
+
+51
+00:03:02,232 --> 00:03:07,002
+A half, times one plus two thirds plus a half plus two fifths.
+
+52
+00:03:07,002 --> 00:03:09,540
+That's about one point two eight.
+
+53
+00:03:11,000 --> 00:03:11,760
+Right sum.
+
+54
+00:03:11,760 --> 00:03:16,931
+A half, times two thirds plus a half plus two fifths plus one third.
+
+55
+00:03:16,931 --> 00:03:19,820
+That's exactly nought point nine five.
+
+56
+00:03:21,310 --> 00:03:26,590
+This curve is decreasing, so the left sum is an overestimate and the right sum is an
+
+57
+00:03:26,590 --> 00:03:27,470
+underestimate.
+
+58
+00:03:28,789 --> 00:03:31,261
+Now back to the opening question.
+
+59
+00:03:31,261 --> 00:03:36,579
+Right endpoints, four rectangles, y equals x squared, from zero to two.
+
+60
+00:03:38,059 --> 00:03:39,514
+The width is a half.
+
+61
+00:03:39,514 --> 00:03:43,880
+The x values are zero, a half, one, one and a half, and two.
+
+62
+00:03:43,880 --> 00:03:48,319
+For the right sum, skip the first one, and use the last four.
+
+63
+00:03:49,819 --> 00:03:53,529
+The heights are a quarter, one, two and a quarter, and four.
+
+64
+00:03:54,989 --> 00:03:59,381
+A half, times a quarter plus one plus two and a quarter plus four.
+
+65
+00:03:59,381 --> 00:04:04,039
+That's a half times seven and a half, which is three point seven five.
+
+66
+00:04:05,479 --> 00:04:08,407
+So three point seven five is the right sum.
+
+67
+00:04:08,407 --> 00:04:11,266
+The one point seven five was the left sum.
+
+68
+00:04:11,266 --> 00:04:15,079
+The true area is eight thirds, and it sits between them.
+
+69
+00:04:16,499 --> 00:04:18,699
+Now, the mistakes that cost marks.
+
+70
+00:04:20,139 --> 00:04:20,913
+Mistake one.
+
+71
+00:04:20,913 --> 00:04:23,236
+Forgetting to multiply by the width.
+
+72
+00:04:23,236 --> 00:04:26,849
+Students add up the heights, and write that as the area.
+
+73
+00:04:28,349 --> 00:04:31,269
+The area is the width times the sum of the heights.
+
+74
+00:04:32,719 --> 00:04:33,529
+Mistake two.
+
+75
+00:04:33,529 --> 00:04:36,904
+Assuming the left sum is always the underestimate.
+
+76
+00:04:36,904 --> 00:04:40,009
+That's only true when the curve is increasing.
+
+77
+00:04:41,459 --> 00:04:43,476
+On a decreasing curve it flips.
+
+78
+00:04:43,476 --> 00:04:46,339
+Always check which way the curve goes first.
+
+79
+00:04:47,759 --> 00:04:50,464
+To finish, an exam style question.
+
+80
+00:04:50,464 --> 00:04:55,316
+For y equals x cubed, from one to three, use four rectangles.
+
+81
+00:04:55,316 --> 00:05:00,169
+Find the left sum, the right sum, and the average of the two.
+
+82
+00:05:01,699 --> 00:05:03,949
+Pause the video and have a go first.
+
+83
+00:05:05,449 --> 00:05:06,399
+Welcome back.
+
+84
+00:05:06,399 --> 00:05:07,861
+The width is a half.
+
+85
+00:05:07,861 --> 00:05:12,904
+The x values are one, one and a half, two, two and a half, and three.
+
+86
+00:05:12,904 --> 00:05:18,678
+The heights are one, three point three seven five, eight, fifteen point six two
+
+87
+00:05:18,678 --> 00:05:20,359
+five, and twenty seven.
+
+88
+00:05:21,769 --> 00:05:22,448
+Left sum.
+
+89
+00:05:22,448 --> 00:05:28,563
+A half, times one plus three point three seven five plus eight plus fifteen point
+
+90
+00:05:28,563 --> 00:05:29,544
+six two five.
+
+91
+00:05:29,544 --> 00:05:33,469
+That's a half times twenty eight, which is fourteen.
+
+92
+00:05:34,869 --> 00:05:35,574
+Right sum.
+
+93
+00:05:35,574 --> 00:05:39,878
+A half, times the last four heights, which add to fifty four.
+
+94
+00:05:39,878 --> 00:05:41,289
+That's twenty seven.
+
+95
+00:05:42,749 --> 00:05:46,261
+The average is fourteen plus twenty seven, over two.
+
+96
+00:05:46,261 --> 00:05:47,949
+That's twenty point five.
+
+97
+00:05:49,379 --> 00:05:54,311
+So the left sum is fourteen, the right sum is twenty seven, and the average is
+
+98
+00:05:54,311 --> 00:05:55,449
+twenty point five.
+
+99
+00:05:56,869 --> 00:06:00,061
+So, estimating area with rectangles.
+
+100
+00:06:00,061 --> 00:06:02,809
+The width is b minus a, over n.
+
+101
+00:06:04,249 --> 00:06:06,704
+Left sums use the first n heights.
+
+102
+00:06:06,704 --> 00:06:09,159
+Right sums use the last n heights.
+
+103
+00:06:09,159 --> 00:06:12,119
+Multiply the sum of heights by the width.
+
+104
+00:06:13,719 --> 00:06:17,575
+On an increasing curve left is under and right is over.
+
+105
+00:06:17,575 --> 00:06:19,749
+On a decreasing curve it flips.
+
+106
+00:06:21,199 --> 00:06:25,169
+Next in the playlist is definite integrals and the fundamental theorem.
+
+107
+00:06:26,659 --> 00:06:31,024
+And if you want more practice questions like these, the Show Your Working study
+
+108
+00:06:31,024 --> 00:06:33,123
+guide for your course is linked below.
+
+109
+00:06:33,123 --> 00:06:34,449
+See you in the next one.

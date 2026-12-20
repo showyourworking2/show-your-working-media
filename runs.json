@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-13T22:50:00+10:00",
-      "text": "Made 'Index laws, negative and fractional indices' (+ Short): ready for today's upload"
-    },
-    {
       "at": "2026-12-13T23:05:00+10:00",
       "text": "Made 'Types of data and the statistical investigation process' (+ Short): ready for today's upload. gen.py: vertical header font shrinks for long topic titles."
     },
@@ -280,6 +276,10 @@
     {
       "at": "2026-12-21T00:13",
       "text": "Interactive run: INT01 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T00:20",
+      "text": "Interactive run: INT03 and its Short published (public)"
     }
   ]
 }

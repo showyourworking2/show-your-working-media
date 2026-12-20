@@ -9423,12 +9423,26 @@
     }
    ],
    "order": 178,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "jfJDQtKVnBg",
+   "publish_at": "2026-12-21T00:20:07+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Right endpoints for x²: why 1.75 is wrong #shorts",
+     "status": "live",
+     "yt_id": "XeLocZgaotE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/bb2a6adf9ec87a8e94d74556718aa1913f2d285f/short0.mp4",
+     "ig_caption_file": "work/INT03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T13:42:03Z"
+   "claimed_at": "2026-12-20T13:42:03Z",
+   "yt_title": "Estimating Area with Rectangles: Left and Right Sums",
+   "upload_sha": "bb2a6adf9ec87a8e94d74556718aa1913f2d285f"
   },
   {
    "id": "INT04",
