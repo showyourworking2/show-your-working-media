@@ -4699,11 +4699,12 @@
     }
    ],
    "order": 112,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T19:14:24Z"
   },
   {
    "id": "FIN04",
@@ -4763,11 +4764,12 @@
     }
    ],
    "order": 113,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T19:14:24Z"
   },
   {
    "id": "FIN06",
