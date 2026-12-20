@@ -1,0 +1,46 @@
+{
+ "title": "Variance and Standard Deviation of a Random Variable",
+ "description": "How to find the variance and standard deviation of a discrete random variable: E(X^2) minus the mean squared, and what happens to the mean and variance under a linear change aX + b. Worked examples with a probability table, a linear change, a symmetric distribution, an exam-style 4 - 2X question, plus the exam trap Var(3X + 2).\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The variance trap\n0:30 What variance measures\n0:49 The three step method\n1:14 Example 1: variance from a table\n2:06 Example 2: aX + b\n2:42 Example 3: a symmetric table\n3:22 Back to the hook: Var(3X + 2)\n3:48 Common mistakes that cost marks\n4:17 Exam-style question\n5:26 Summary\n\nWhat's covered\n• Variance as E(X^2) minus the mean squared\n• Standard deviation as the square root of the variance\n• E(aX + b) = aE(X) + b\n• Var(aX + b) = a^2 Var(X)\n• Why the shift b does not change the spread\n• Calculating from a probability table\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know expected value of a random variable.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "variance of a random variable",
+  "standard deviation random variable",
+  "Var(aX+b)",
+  "E(aX+b)",
+  "variance formula E(X^2)",
+  "linear transformation of random variable",
+  "discrete random variable variance",
+  "probability maths methods",
+  "maths methods statistics",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Var(X) = 4. Find Var(3X + 2).",
+  "1:14 Find the variance and SD of X for x = 0, 1, 2, 3 with P = 0.1, 0.4, 0.3, 0.2.",
+  "2:07 X has mean 5 and variance 4. Find the mean, variance and SD of 3X - 2.",
+  "2:42 X = 1, 2, 3 with P = 1/4, 1/2, 1/4. Find Var(X) and Var(2X - 1).",
+  "4:17 P = 0.3, 0.5, 0.2 on x = 1, 2, 3. Find SD(X), then the mean and SD of 4 - 2X."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -59,7 +59,6 @@
     }
   ],
   "log": [
-    "2026-12-14 12:40 Brisbane: FUN02, FUN03, FUN05, FUN11 narrated, rendered and published public (+ Shorts). studio.js playlist picker now searches before ticking.",
     {
       "at": "2026-12-14T13:33+10:00",
       "text": "Production run stopped: VoiceStudio is being controlled by another session (FUN06/07/14/13 run); FUN08, FUN10 left scripted for the next run"
@@ -292,6 +291,10 @@
     {
       "at": "2026-12-21T04:39",
       "text": "Interactive run: PRB06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T05:31",
+      "text": "Interactive run: PRB07 and its Short published (public)"
     }
   ]
 }

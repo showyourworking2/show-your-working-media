@@ -1,0 +1,411 @@
+1
+00:00:00,750 --> 00:00:01,527
+Quick one.
+
+2
+00:00:01,527 --> 00:00:03,547
+The variance of X is four.
+
+3
+00:00:03,547 --> 00:00:06,500
+Find the variance of three X plus two.
+
+4
+00:00:08,010 --> 00:00:12,546
+Lots of students write three times four, plus two, which is fourteen.
+
+5
+00:00:12,546 --> 00:00:13,532
+It looks right.
+
+6
+00:00:13,532 --> 00:00:18,791
+But variance works on squared distances, so the multiplier gets squared, and the
+
+7
+00:00:18,791 --> 00:00:20,040
+shift does nothing.
+
+8
+00:00:21,580 --> 00:00:27,015
+The fix is the rule variance of a X plus b equals a squared times variance, and then
+
+9
+00:00:27,015 --> 00:00:29,280
+we'll handle variance from a table.
+
+10
+00:00:30,700 --> 00:00:32,149
+Variance measures spread.
+
+11
+00:00:32,149 --> 00:00:34,930
+It's the average squared distance from the mean.
+
+12
+00:00:36,400 --> 00:00:41,590
+A quicker way to calculate it is E of X squared, minus E of X, all squared.
+
+13
+00:00:43,070 --> 00:00:46,725
+The standard deviation is the square root of the variance.
+
+14
+00:00:46,725 --> 00:00:48,490
+It's in the same units as X.
+
+15
+00:00:49,910 --> 00:00:51,780
+Here is the method for variance.
+
+16
+00:00:53,200 --> 00:00:54,167
+Step one.
+
+17
+00:00:54,167 --> 00:00:56,530
+Find E of X, the mean.
+
+18
+00:00:57,960 --> 00:00:58,754
+Step two.
+
+19
+00:00:58,754 --> 00:01:00,519
+Find E of X squared.
+
+20
+00:01:00,519 --> 00:01:05,460
+Square each value, multiply by its probability, and add.
+
+21
+00:01:06,810 --> 00:01:07,561
+Step three.
+
+22
+00:01:07,561 --> 00:01:09,336
+Subtract the mean squared.
+
+23
+00:01:09,336 --> 00:01:10,702
+That's the variance.
+
+24
+00:01:10,702 --> 00:01:13,570
+Square root it for the standard deviation.
+
+25
+00:01:14,990 --> 00:01:15,843
+Example one.
+
+26
+00:01:15,843 --> 00:01:21,742
+X takes the values nought, one, two and three, with probabilities nought point one,
+
+27
+00:01:21,742 --> 00:01:25,936
+nought point four, nought point three and nought point two.
+
+28
+00:01:25,936 --> 00:01:28,850
+Find the variance and standard deviation.
+
+29
+00:01:30,280 --> 00:01:35,859
+The mean is nought, plus nought point four, plus nought point six, plus nought point
+
+30
+00:01:35,859 --> 00:01:36,125
+six.
+
+31
+00:01:36,125 --> 00:01:37,520
+That's one point six.
+
+32
+00:01:38,940 --> 00:01:44,422
+For E of X squared, the products are zero, nought point four, one point two and one
+
+33
+00:01:44,422 --> 00:01:45,215
+point eight.
+
+34
+00:01:45,215 --> 00:01:47,130
+They add to three point four.
+
+35
+00:01:48,600 --> 00:01:52,756
+The variance is three point four, minus one point six squared.
+
+36
+00:01:52,756 --> 00:01:58,320
+That's three point four minus two point five six, which is nought point eight four.
+
+37
+00:01:59,800 --> 00:02:04,686
+The standard deviation is the square root of nought point eight four, about nought
+
+38
+00:02:04,686 --> 00:02:05,580
+point nine two.
+
+39
+00:02:07,000 --> 00:02:08,015
+Example two.
+
+40
+00:02:08,015 --> 00:02:10,890
+X has mean five and variance four.
+
+41
+00:02:10,890 --> 00:02:16,640
+Find the mean, variance and standard deviation of three X minus two.
+
+42
+00:02:18,150 --> 00:02:20,752
+The mean follows the rule exactly.
+
+43
+00:02:20,752 --> 00:02:23,890
+Three times five, minus two, is thirteen.
+
+44
+00:02:25,340 --> 00:02:28,373
+For the variance, the minus two does nothing.
+
+45
+00:02:28,373 --> 00:02:32,080
+Three squared is nine, times four, which is thirty six.
+
+46
+00:02:33,550 --> 00:02:37,624
+The standard deviation is the square root of thirty six, which is six.
+
+47
+00:02:37,624 --> 00:02:41,000
+That's three times the original standard deviation of two.
+
+48
+00:02:42,420 --> 00:02:43,538
+Example three.
+
+49
+00:02:43,538 --> 00:02:49,527
+X is one, two or three, with probabilities a quarter, a half and a quarter.
+
+50
+00:02:49,527 --> 00:02:53,680
+Find the variance of X, and then of two X minus one.
+
+51
+00:02:55,190 --> 00:02:58,800
+The mean is a quarter plus one plus three quarters, which is two.
+
+52
+00:03:00,320 --> 00:03:04,709
+E of X squared is a quarter, plus two, plus nine quarters.
+
+53
+00:03:04,709 --> 00:03:06,450
+That's four and a half.
+
+54
+00:03:07,930 --> 00:03:12,420
+The variance of X is four and a half, minus four, which is a half.
+
+55
+00:03:13,830 --> 00:03:15,421
+Now two X minus one.
+
+56
+00:03:15,421 --> 00:03:19,798
+The variance is two squared times a half, which is two.
+
+57
+00:03:19,798 --> 00:03:21,230
+The mean is three.
+
+58
+00:03:22,610 --> 00:03:25,070
+Now back to the opening question.
+
+59
+00:03:25,070 --> 00:03:27,008
+The variance of X is four.
+
+60
+00:03:27,008 --> 00:03:29,840
+Find the variance of three X plus two.
+
+61
+00:03:31,360 --> 00:03:34,305
+The multiplier is three, so square it.
+
+62
+00:03:34,305 --> 00:03:36,010
+Three squared is nine.
+
+63
+00:03:37,500 --> 00:03:42,578
+The plus two shifts every value the same amount, so it doesn't change the spread.
+
+64
+00:03:42,578 --> 00:03:45,901
+The variance is nine times four, which is thirty six.
+
+65
+00:03:45,901 --> 00:03:47,030
+It isn't fourteen.
+
+66
+00:03:48,450 --> 00:03:50,740
+Now, the mistakes that cost marks.
+
+67
+00:03:52,260 --> 00:03:53,251
+Mistake one.
+
+68
+00:03:53,251 --> 00:03:55,893
+Treating variance like the mean.
+
+69
+00:03:55,893 --> 00:04:00,351
+Variance of a X plus b is not a times variance plus b.
+
+70
+00:04:00,351 --> 00:04:02,910
+Square the a, and ignore the b.
+
+71
+00:04:04,390 --> 00:04:05,297
+Mistake two.
+
+72
+00:04:05,297 --> 00:04:07,339
+Stopping at E of X squared.
+
+73
+00:04:07,339 --> 00:04:09,154
+That isn't the variance.
+
+74
+00:04:09,154 --> 00:04:11,800
+You must subtract the mean squared.
+
+75
+00:04:13,250 --> 00:04:15,970
+Write the formula first, then substitute.
+
+76
+00:04:17,390 --> 00:04:19,974
+To finish, an exam style question.
+
+77
+00:04:19,974 --> 00:04:26,358
+X is one, two or three, with probabilities nought point three, nought point five and
+
+78
+00:04:26,358 --> 00:04:27,650
+nought point two.
+
+79
+00:04:27,650 --> 00:04:34,034
+Find the standard deviation of X, then the mean and standard deviation of four minus
+
+80
+00:04:34,034 --> 00:04:34,490
+two X.
+
+81
+00:04:35,970 --> 00:04:38,020
+Pause the video and have a go first.
+
+82
+00:04:39,480 --> 00:04:40,427
+Welcome back.
+
+83
+00:04:40,427 --> 00:04:46,476
+The mean is nought point three, plus one, plus nought point six, which is one point
+
+84
+00:04:46,476 --> 00:04:46,840
+nine.
+
+85
+00:04:48,400 --> 00:04:54,255
+E of X squared is nought point three, plus two, plus one point eight, which is four
+
+86
+00:04:54,255 --> 00:04:54,960
+point one.
+
+87
+00:04:56,480 --> 00:05:00,597
+The variance is four point one, minus one point nine squared.
+
+88
+00:05:00,597 --> 00:05:06,063
+That's four point one minus three point six one, which is nought point four nine.
+
+89
+00:05:06,063 --> 00:05:09,100
+The standard deviation is nought point seven.
+
+90
+00:05:10,610 --> 00:05:15,812
+For four minus two X, the mean is four minus three point eight, which is nought
+
+91
+00:05:15,812 --> 00:05:16,470
+point two.
+
+92
+00:05:18,000 --> 00:05:23,040
+The standard deviation is two times nought point seven, which is one point four.
+
+93
+00:05:23,040 --> 00:05:24,930
+The minus sign doesn't matter.
+
+94
+00:05:26,350 --> 00:05:29,400
+So, variance and standard deviation.
+
+95
+00:05:29,400 --> 00:05:33,720
+Variance is E of X squared, minus the mean squared.
+
+96
+00:05:35,180 --> 00:05:40,355
+For a linear change, the mean follows a X plus b, but the variance is a squared
+
+97
+00:05:40,355 --> 00:05:41,600
+times the variance.
+
+98
+00:05:43,130 --> 00:05:48,333
+The shift b never affects spread, and the standard deviation scales by the size of
+
+99
+00:05:48,333 --> 00:05:48,460
+a.
+
+100
+00:05:49,930 --> 00:05:52,660
+Next in the playlist is the Bernoulli distribution.
+
+101
+00:05:54,130 --> 00:05:58,371
+And if you want more practice questions like these, the Show Your Working study
+
+102
+00:05:58,371 --> 00:06:00,411
+guide for your course is linked below.
+
+103
+00:06:00,411 --> 00:06:01,700
+See you in the next one.
