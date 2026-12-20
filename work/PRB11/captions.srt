@@ -1,0 +1,339 @@
+1
+00:00:00,750 --> 00:00:01,576
+Quick one.
+
+2
+00:00:01,576 --> 00:00:08,512
+A probability density function is f of x equals k x, for x between nought and three.
+
+3
+00:00:08,512 --> 00:00:09,090
+Find k.
+
+4
+00:00:10,580 --> 00:00:14,711
+Lots of students say f of three equals one, so k is a third.
+
+5
+00:00:14,711 --> 00:00:15,743
+It looks right.
+
+6
+00:00:15,743 --> 00:00:21,320
+But the total probability is the area under the curve, not the height at the end.
+
+7
+00:00:22,800 --> 00:00:28,305
+The fix is to set the integral equal to one, and then we'll handle probabilities and
+
+8
+00:00:28,305 --> 00:00:28,960
+the C D F.
+
+9
+00:00:30,380 --> 00:00:34,673
+A continuous random variable can take any value in an interval.
+
+10
+00:00:34,673 --> 00:00:37,330
+Heights and waiting times are examples.
+
+11
+00:00:38,790 --> 00:00:42,470
+Its probabilities come from a density function f of x.
+
+12
+00:00:42,470 --> 00:00:46,490
+The probability of an interval is the area under the curve.
+
+13
+00:00:47,910 --> 00:00:51,512
+The probability of any single exact value is zero.
+
+14
+00:00:51,512 --> 00:00:57,060
+And f of x can be bigger than one, because it's a density, not a probability.
+
+15
+00:00:58,480 --> 00:01:01,200
+Here are the rules for a probability density function.
+
+16
+00:01:02,630 --> 00:01:05,320
+First, f of x is never negative.
+
+17
+00:01:06,710 --> 00:01:09,157
+Second, the total area is one.
+
+18
+00:01:09,157 --> 00:01:13,480
+So the integral of f over the whole range equals one.
+
+19
+00:01:15,020 --> 00:01:20,349
+Third, the cumulative distribution function F of x is the integral up to x.
+
+20
+00:01:20,349 --> 00:01:22,480
+It runs from nought up to one.
+
+21
+00:01:23,900 --> 00:01:24,978
+Example one.
+
+22
+00:01:24,978 --> 00:01:31,088
+f of x equals k times x times two minus x, for x from nought to two.
+
+23
+00:01:31,088 --> 00:01:35,760
+Find k, and the probability that X is less than one.
+
+24
+00:01:37,240 --> 00:01:43,310
+The integral of x times two minus x is x squared, minus x cubed over three.
+
+25
+00:01:44,850 --> 00:01:49,750
+From nought to two that's four minus eight thirds, which is four thirds.
+
+26
+00:01:49,750 --> 00:01:53,630
+So four k over three equals one, and k is three quarters.
+
+27
+00:01:55,050 --> 00:02:00,583
+For X less than one, the integral is one minus a third, which is two thirds.
+
+28
+00:02:00,583 --> 00:02:03,350
+Times three quarters, that's one half.
+
+29
+00:02:04,770 --> 00:02:05,611
+Example two.
+
+30
+00:02:05,611 --> 00:02:10,025
+f of x is three x squared over eight, for x from nought to two.
+
+31
+00:02:10,025 --> 00:02:15,140
+Check that it's valid, then find the probability that X is more than one.
+
+32
+00:02:16,640 --> 00:02:21,297
+The integral of three x squared over eight is x cubed over eight.
+
+33
+00:02:21,297 --> 00:02:24,522
+At two that's eight over eight, which is one.
+
+34
+00:02:24,522 --> 00:02:25,310
+It's valid.
+
+35
+00:02:26,780 --> 00:02:31,820
+For X more than one, the integral from one to two is one, minus one eighth.
+
+36
+00:02:33,310 --> 00:02:34,420
+That's seven eighths.
+
+37
+00:02:35,840 --> 00:02:36,920
+Example three.
+
+38
+00:02:36,920 --> 00:02:40,161
+f of x is two x, for x from nought to one.
+
+39
+00:02:40,161 --> 00:02:46,564
+Find the C D F, then the probability that X is between nought point five and nought
+
+40
+00:02:46,564 --> 00:02:47,490
+point eight.
+
+41
+00:02:48,970 --> 00:02:53,002
+The C D F is the integral of two t from nought to x.
+
+42
+00:02:53,002 --> 00:02:54,320
+That's x squared.
+
+43
+00:02:55,820 --> 00:03:00,123
+Between nought point five and nought point eight, we subtract.
+
+44
+00:03:00,123 --> 00:03:03,870
+F of nought point eight, minus F of nought point five.
+
+45
+00:03:05,350 --> 00:03:10,707
+Nought point eight squared is nought point six four, and nought point five squared
+
+46
+00:03:10,707 --> 00:03:12,340
+is nought point two five.
+
+47
+00:03:13,800 --> 00:03:16,540
+The probability is nought point three nine.
+
+48
+00:03:17,929 --> 00:03:20,318
+Now back to the opening question.
+
+49
+00:03:20,318 --> 00:03:23,649
+f of x equals k x, for x from nought to three.
+
+50
+00:03:25,119 --> 00:03:28,607
+The integral of k x is k x squared over two.
+
+51
+00:03:28,607 --> 00:03:32,649
+At three that's nine k over two, and it equals one.
+
+52
+00:03:34,069 --> 00:03:36,004
+So k is two over nine.
+
+53
+00:03:36,004 --> 00:03:37,499
+It isn't a third.
+
+54
+00:03:38,919 --> 00:03:41,199
+Now, the mistakes that cost marks.
+
+55
+00:03:42,619 --> 00:03:43,438
+Mistake one.
+
+56
+00:03:43,438 --> 00:03:46,372
+Setting the height at the end equal to one.
+
+57
+00:03:46,372 --> 00:03:48,419
+It's the area that equals one.
+
+58
+00:03:49,889 --> 00:03:50,731
+Mistake two.
+
+59
+00:03:50,731 --> 00:03:53,047
+Treating f of x as a probability.
+
+60
+00:03:53,047 --> 00:03:58,169
+It can be bigger than one, and the probability of an exact value is zero.
+
+61
+00:03:59,609 --> 00:04:02,699
+Always integrate, and then subtract the limits.
+
+62
+00:04:04,119 --> 00:04:06,768
+To finish, an exam style question.
+
+63
+00:04:06,768 --> 00:04:11,286
+f of x is k times four minus x, for x from nought to four.
+
+64
+00:04:11,286 --> 00:04:17,595
+Find k, then the probability that X is at most one, and the probability that X is
+
+65
+00:04:17,595 --> 00:04:19,309
+between one and three.
+
+66
+00:04:20,769 --> 00:04:22,879
+Pause the video and have a go first.
+
+67
+00:04:24,339 --> 00:04:25,226
+Welcome back.
+
+68
+00:04:25,226 --> 00:04:29,661
+The integral of four minus x is four x, minus x squared over two.
+
+69
+00:04:29,661 --> 00:04:33,959
+From nought to four that's sixteen minus eight, which is eight.
+
+70
+00:04:35,379 --> 00:04:39,299
+So eight k equals one, and k is one eighth.
+
+71
+00:04:40,769 --> 00:04:45,733
+For X at most one, the integral is four minus a half, which is three and a half.
+
+72
+00:04:45,733 --> 00:04:48,339
+Divided by eight, that's seven sixteenths.
+
+73
+00:04:49,819 --> 00:04:54,871
+For one to three, the integral is seven and a half, minus three and a half.
+
+74
+00:04:54,871 --> 00:04:55,679
+That's four.
+
+75
+00:04:57,139 --> 00:05:00,319
+Divided by eight, the probability is one half.
+
+76
+00:05:01,739 --> 00:05:05,302
+So, continuous random variables and P D Fs.
+
+77
+00:05:05,302 --> 00:05:09,279
+Probability is the area under the density curve.
+
+78
+00:05:10,749 --> 00:05:14,578
+The total area is one, which lets us find k.
+
+79
+00:05:14,578 --> 00:05:17,189
+The C D F is the area up to x.
+
+80
+00:05:18,649 --> 00:05:23,159
+A single value has probability zero, and f of x can exceed one.
+
+81
+00:05:24,709 --> 00:05:29,609
+Next in the playlist is the mean, variance and median of a continuous random
+
+82
+00:05:29,609 --> 00:05:30,189
+variable.
+
+83
+00:05:31,639 --> 00:05:35,908
+And if you want more practice questions like these, the Show Your Working study
+
+84
+00:05:35,908 --> 00:05:37,962
+guide for your course is linked below.
+
+85
+00:05:37,962 --> 00:05:39,259
+See you in the next one.

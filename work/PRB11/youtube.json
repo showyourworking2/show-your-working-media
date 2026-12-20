@@ -1,0 +1,40 @@
+{
+ "title": "Continuous Random Variables and PDFs (Finding k)",
+ "description": "Continuous random variables and PDFs: the rules for a valid density function, finding k by integrating to one, probabilities as area, and the cumulative distribution function. Worked examples, an exam-style question, plus the exam trap of setting the height equal to one.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The finding k trap\n0:30 What a continuous variable is\n0:58 Rules for a valid PDF\n1:23 Example 1: find k\n2:04 Example 2: check validity\n2:35 Example 3: the CDF\n3:17 Back to the hook: k = 2/9\n3:38 Common mistakes that cost marks\n4:03 Exam-style question\n5:01 Summary\n\nWhat's covered\n• Continuous random variables and density functions\n• Density never negative and the total area equals 1\n• Finding an unknown constant k by integration\n• Probability as area under the curve\n• The cumulative distribution function F(x)\n• Why P(X = a) = 0\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know definite integration and the binomial distribution.\n\nShow your working.\n\n#maths #probability #calculus",
+ "tags": [
+  "continuous random variable",
+  "probability density function",
+  "pdf maths methods",
+  "find k pdf",
+  "cumulative distribution function",
+  "cdf continuous random variable",
+  "probability as area under curve",
+  "probability maths methods",
+  "maths methods statistics",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 f(x) = kx on [0, 3]. Find k.",
+  "1:23 f(x) = kx(2 - x) on [0, 2]. Find k and P(X < 1).",
+  "2:04 f(x) = 3x^2/8 on [0, 2]. Check validity, then find P(X over 1).",
+  "2:35 f(x) = 2x on [0, 1]. Find the CDF and P(0.5 < X < 0.8).",
+  "4:04 f(x) = k(4 - x) on [0, 4]. Find k, P(X <= 1) and P(1 < X < 3)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4"
+ ]
+}

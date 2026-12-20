@@ -14783,12 +14783,26 @@
     }
    ],
    "order": 261,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "AszIL88kRPU",
+   "publish_at": "2026-12-21T06:43:32+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "PDF f(x) = kx on [0, 3]: k isn't 1/3 #shorts",
+     "status": "live",
+     "yt_id": "wTpQVULAqkM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/e50ebb5d0e78544a22b8eaa9c5d73a59c132f12d/short0.mp4",
+     "ig_caption_file": "work/PRB11/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T18:39:54Z"
+   "claimed_at": "2026-12-20T18:39:54Z",
+   "yt_title": "Continuous Random Variables and PDFs (Finding k)",
+   "upload_sha": "e50ebb5d0e78544a22b8eaa9c5d73a59c132f12d"
   },
   {
    "id": "PRB12",

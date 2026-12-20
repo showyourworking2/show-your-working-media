@@ -60,10 +60,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-15T11:45+10:00",
-      "text": "Script run: buffer full (6 scripted), no new scripts needed"
-    },
-    {
       "at": "2026-12-15T12:26+10:00",
       "text": "Reel posted: Don't add the overtime hours #shorts (FIN01)"
     },
@@ -298,6 +294,10 @@
     {
       "at": "2026-12-21T06:40",
       "text": "Interactive run: FIN04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-21T06:43",
+      "text": "Interactive run: PRB11 and its Short published (public)"
     }
   ]
 }
