@@ -4605,11 +4605,12 @@
     }
    ],
    "order": 110,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:39:54Z"
   },
   {
    "id": "FIN02",
@@ -14692,11 +14693,12 @@
     }
    ],
    "order": 261,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-20T18:39:54Z"
   },
   {
    "id": "PRB12",
