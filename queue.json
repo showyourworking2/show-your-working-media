@@ -4547,12 +4547,26 @@
     }
    ],
    "order": 109,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "k02oK2iT1cs",
+   "publish_at": "2026-12-21T06:08:59+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Binomial P(X = 2) with n = 4: it isn't 0.0625 #shorts",
+     "status": "live",
+     "yt_id": "6h3mnUuijpQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5ea4130958a3124018af2b9a5f3fad4f43af9dde/short0.mp4",
+     "ig_caption_file": "work/PRB09/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T18:21:46Z"
+   "claimed_at": "2026-12-20T18:21:46Z",
+   "yt_title": "The Binomial Distribution: Formula, Mean and Variance",
+   "upload_sha": "5ea4130958a3124018af2b9a5f3fad4f43af9dde"
   },
   {
    "id": "PRB10",

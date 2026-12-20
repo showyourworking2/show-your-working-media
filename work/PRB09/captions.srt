@@ -1,0 +1,335 @@
+1
+00:00:00,750 --> 00:00:01,528
+Quick one.
+
+2
+00:00:01,528 --> 00:00:05,965
+X is binomial, with four trials and probability one half.
+
+3
+00:00:05,965 --> 00:00:09,000
+Find the probability that X equals two.
+
+4
+00:00:10,470 --> 00:00:15,672
+Lots of students multiply nought point five squared by nought point five squared.
+
+5
+00:00:15,672 --> 00:00:18,369
+They get nought point nought six two five.
+
+6
+00:00:18,369 --> 00:00:19,333
+It looks right.
+
+7
+00:00:19,333 --> 00:00:23,700
+But that's only one way of getting two successes, and there are six.
+
+8
+00:00:25,240 --> 00:00:30,529
+The fix is the binomial formula with the combination in front, and then we'll handle
+
+9
+00:00:30,529 --> 00:00:32,670
+means, variances and at least one.
+
+10
+00:00:34,090 --> 00:00:39,596
+A binomial random variable counts the successes in n independent trials, each with
+
+11
+00:00:39,596 --> 00:00:41,140
+the same probability p.
+
+12
+00:00:42,690 --> 00:00:44,892
+We write X is binomial n, p.
+
+13
+00:00:44,892 --> 00:00:51,340
+The trials must be independent, with a fixed number n, and two outcomes each time.
+
+14
+00:00:52,850 --> 00:00:57,350
+It's n Bernoulli trials added together, which is why Bernoulli came first.
+
+15
+00:00:58,770 --> 00:01:01,270
+Here are the rules for the binomial distribution.
+
+16
+00:01:02,750 --> 00:01:09,757
+The probability of exactly k successes is n choose k, times p to the k, times one
+
+17
+00:01:09,757 --> 00:01:11,920
+minus p to the n minus k.
+
+18
+00:01:13,430 --> 00:01:15,600
+The mean is n times p.
+
+19
+00:01:17,030 --> 00:01:21,600
+The variance is n times p times one minus p.
+
+20
+00:01:23,020 --> 00:01:23,935
+Example one.
+
+21
+00:01:23,935 --> 00:01:29,045
+X is binomial, with five trials and probability nought point three.
+
+22
+00:01:29,045 --> 00:01:32,020
+Find the probability that X equals two.
+
+23
+00:01:33,470 --> 00:01:35,520
+Five choose two is ten.
+
+24
+00:01:37,010 --> 00:01:42,438
+Nought point three squared is nought point oh nine, and nought point seven cubed is
+
+25
+00:01:42,438 --> 00:01:44,400
+nought point three four three.
+
+26
+00:01:45,710 --> 00:01:46,398
+Multiply.
+
+27
+00:01:46,398 --> 00:01:52,665
+Ten times nought point oh nine times nought point three four three is nought point
+
+28
+00:01:52,665 --> 00:01:54,270
+three oh eight seven.
+
+29
+00:01:55,690 --> 00:01:56,627
+Example two.
+
+30
+00:01:56,627 --> 00:02:01,625
+X is binomial, with ten trials and probability nought point two.
+
+31
+00:02:01,625 --> 00:02:05,920
+Find the mean, the variance and the standard deviation.
+
+32
+00:02:07,380 --> 00:02:09,372
+The mean is n times p.
+
+33
+00:02:09,372 --> 00:02:12,450
+Ten times nought point two is two.
+
+34
+00:02:13,930 --> 00:02:19,271
+The variance is ten times nought point two times nought point eight, which is one
+
+35
+00:02:19,271 --> 00:02:19,930
+point six.
+
+36
+00:02:21,390 --> 00:02:26,658
+The standard deviation is the square root of one point six, which is about one point
+
+37
+00:02:26,658 --> 00:02:27,160
+two six.
+
+38
+00:02:28,580 --> 00:02:29,665
+Example three.
+
+39
+00:02:29,665 --> 00:02:32,223
+A fair die is rolled three times.
+
+40
+00:02:32,223 --> 00:02:35,400
+Find the probability of at least one six.
+
+41
+00:02:36,850 --> 00:02:38,659
+Let X count the sixes.
+
+42
+00:02:38,659 --> 00:02:43,510
+X is binomial, with three trials and probability one sixth.
+
+43
+00:02:44,980 --> 00:02:47,696
+At least one is the complement of none.
+
+44
+00:02:47,696 --> 00:02:50,900
+So it's one minus the probability of no sixes.
+
+45
+00:02:52,350 --> 00:02:57,240
+No sixes is five sixths cubed, which is one twenty five over two sixteen.
+
+46
+00:02:58,640 --> 00:03:04,556
+So the answer is one minus that, which is ninety one over two sixteen, about nought
+
+47
+00:03:04,556 --> 00:03:05,910
+point four two one.
+
+48
+00:03:07,330 --> 00:03:09,732
+Now back to the opening question.
+
+49
+00:03:09,732 --> 00:03:13,880
+X is binomial, with four trials and probability one half.
+
+50
+00:03:15,250 --> 00:03:16,919
+Four choose two is six.
+
+51
+00:03:16,919 --> 00:03:22,070
+Then nought point five to the four is nought point nought six two five.
+
+52
+00:03:23,510 --> 00:03:24,149
+Multiply.
+
+53
+00:03:24,149 --> 00:03:29,540
+Six times nought point nought six two five is nought point three seven five.
+
+54
+00:03:29,540 --> 00:03:32,520
+It isn't nought point nought six two five.
+
+55
+00:03:33,837 --> 00:03:36,107
+Now, the mistakes that cost marks.
+
+56
+00:03:37,497 --> 00:03:38,282
+Mistake one.
+
+57
+00:03:38,282 --> 00:03:40,049
+Forgetting the combination.
+
+58
+00:03:40,049 --> 00:03:44,367
+The probabilities multiply, but you must count the number of ways.
+
+59
+00:03:45,817 --> 00:03:46,667
+Mistake two.
+
+60
+00:03:46,667 --> 00:03:49,003
+Using p for the failures as well.
+
+61
+00:03:49,003 --> 00:03:52,827
+The failures use one minus p, raised to the n minus k.
+
+62
+00:03:54,287 --> 00:03:57,307
+Check that k and n minus k add up to n.
+
+63
+00:03:58,727 --> 00:04:01,243
+To finish, an exam style question.
+
+64
+00:04:01,243 --> 00:04:05,609
+X is binomial, with eight trials and probability a quarter.
+
+65
+00:04:05,609 --> 00:04:08,643
+Find the probability that X equals three.
+
+66
+00:04:08,643 --> 00:04:11,307
+Then find the mean and the variance.
+
+67
+00:04:12,717 --> 00:04:14,947
+Pause the video and have a go first.
+
+68
+00:04:16,387 --> 00:04:17,343
+Welcome back.
+
+69
+00:04:17,343 --> 00:04:19,697
+Eight choose three is fifty six.
+
+70
+00:04:21,137 --> 00:04:26,488
+A quarter cubed is one over sixty four, and three quarters to the five is two forty
+
+71
+00:04:26,488 --> 00:04:29,067
+three over one thousand and twenty four.
+
+72
+00:04:30,447 --> 00:04:31,200
+Multiply.
+
+73
+00:04:31,200 --> 00:04:35,467
+The probability is about nought point two oh eight.
+
+74
+00:04:36,947 --> 00:04:39,817
+The mean is eight times a quarter, which is two.
+
+75
+00:04:41,267 --> 00:04:46,267
+The variance is eight times a quarter times three quarters, which is one point five.
+
+76
+00:04:47,687 --> 00:04:49,817
+So, the binomial distribution.
+
+77
+00:04:49,817 --> 00:04:54,717
+Count the successes in n independent trials, each with probability p.
+
+78
+00:04:56,157 --> 00:05:03,126
+The probability of k successes is n choose k, times p to the k, times one minus p to
+
+79
+00:05:03,126 --> 00:05:04,287
+the n minus k.
+
+80
+00:05:05,777 --> 00:05:10,947
+The mean is n p, and the variance is n p times one minus p.
+
+81
+00:05:12,477 --> 00:05:17,737
+Next in the playlist is binomial mean, variance and how many trials problems.
+
+82
+00:05:19,217 --> 00:05:23,559
+And if you want more practice questions like these, the Show Your Working study
+
+83
+00:05:23,559 --> 00:05:25,648
+guide for your course is linked below.
+
+84
+00:05:25,648 --> 00:05:26,967
+See you in the next one.

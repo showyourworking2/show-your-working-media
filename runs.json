@@ -298,6 +298,10 @@
     {
       "at": "2026-12-21T05:54",
       "text": "Script run: FIN02, FIN06, FIN07, FIN08 scripted (sympy check + fresh review passed)"
+    },
+    {
+      "at": "2026-12-21T06:08",
+      "text": "Interactive run: PRB09 and its Short published (public)"
     }
   ]
 }

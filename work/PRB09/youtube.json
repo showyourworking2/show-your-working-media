@@ -1,0 +1,46 @@
+{
+ "title": "The Binomial Distribution: Formula, Mean and Variance",
+ "description": "The binomial distribution explained: the formula P(X = k) = nCk p^k (1 - p)^(n - k), the mean np and the variance np(1 - p). Worked examples with exactly k successes, mean and variance, at least one using the complement, an exam-style question, plus the exam trap of forgetting the combination.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The combination trap\n0:33 What makes a binomial\n0:58 The three rules\n1:22 Example 1: exactly k\n1:55 Example 2: mean and variance\n2:28 Example 3: at least one\n3:07 Back to the hook: B(4, 0.5)\n3:33 Common mistakes that cost marks\n3:58 Exam-style question\n4:47 Summary\n\nWhat's covered\n• Conditions for a binomial: fixed n, independent, same p\n• P(X = k) = nCk p^k (1 - p)^(n - k)\n• E(X) = np\n• Var(X) = np(1 - p)\n• At least one using the complement\n• Why the combination is needed\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Extension 1, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the Bernoulli distribution.\n\nShow your working.\n\n#maths #probability #statistics",
+ "tags": [
+  "binomial distribution",
+  "binomial probability",
+  "binomial formula nCk",
+  "binomial mean variance np",
+  "at least one binomial",
+  "discrete random variable",
+  "probability maths methods",
+  "maths methods statistics",
+  "bernoulli trials",
+  "ACT Maths Methods maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 X ~ B(4, 0.5). Find P(X = 2).",
+  "1:23 X ~ B(5, 0.3). Find P(X = 2).",
+  "1:55 X ~ B(10, 0.2). Find the mean, variance and SD.",
+  "2:28 A fair die is rolled 3 times. Find P(at least one six).",
+  "3:58 X ~ B(8, 1/4). Find P(X = 3), E(X) and Var(X)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "WACE Mathematics Methods ATAR Unit 3",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3",
+  "NSW Maths Extension 1 Year 12",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
