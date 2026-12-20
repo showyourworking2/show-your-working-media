@@ -7371,12 +7371,26 @@
     }
    ],
    "order": 150,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "WDGFm6-jbyo",
+   "publish_at": "2026-12-21T01:07:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "∫1/(3x−1) dx: why 'ln(3x−1)' is wrong #shorts",
+     "status": "live",
+     "yt_id": "XWSm35IJPqY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/16d8e139d86ecf8afc331e3d1c136f5841a2410f/short0.mp4",
+     "ig_caption_file": "work/INT02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-16T18:41:34Z"
+   "claimed_at": "2026-12-16T18:41:34Z",
+   "yt_title": "Integrals That Give Logs: 1/x, f'/f and Log Laws",
+   "upload_sha": "16d8e139d86ecf8afc331e3d1c136f5841a2410f"
   },
   {
    "id": "STA03",

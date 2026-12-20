@@ -1,0 +1,46 @@
+{
+ "title": "Integrals That Give Logs: 1/x, f'/f and Log Laws",
+ "description": "How to integrate to get natural logs: the integral of 1/x, 1/(ax + b), and f'(x)/f(x). Why the modulus is needed, why you divide by the coefficient of x, and how to tidy answers with log laws. Worked examples including 3/x + 4/(2x - 1), x/(x^2 + 4), an exact definite integral, and finding f(x) from f'(x), plus the exam trap with the integral of 1/(3x - 1).\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The 1/(3x - 1) trap\n0:29 Reverse the derivative of ln x\n0:58 f'/f and log laws\n1:30 Example 1: 1/x and 1/(ax + b)\n2:19 Example 2: x/(x^2 + 4)\n3:01 Example 3: exact answer with log laws\n3:45 Back to the hook: 1/(3x - 1)\n4:20 Common mistakes that cost marks\n5:09 Exam-style find f(x)\n6:13 Summary\n\nWhat's covered\n• The integral of 1/x\n• The integral of 1/(ax + b)\n• The f dash over f rule\n• Why the modulus is needed\n• Using log laws to simplify exact answers\n• Finding the constant from a given value\n• Checking by differentiating\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the derivative of ln x, the chain rule and basic antidifferentiation.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "integral of 1/x",
+  "integral of ln",
+  "integration giving logs",
+  "f dash over f integration",
+  "integral of 1/(ax+b)",
+  "log laws integration",
+  "modulus in ln integral",
+  "integration shortcut",
+  "maths methods calculus",
+  "exact integral ln",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "SACE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the integral of 1/(3x - 1).",
+  "1:30 Find the integral of 3/x + 4/(2x - 1).",
+  "2:19 Find the integral of x/(x^2 + 4).",
+  "3:02 Evaluate the integral from 0 to 2 of 6/(3x + 2). Give an exact answer.",
+  "5:09 Given f′(x) = 6/(2x + 1) + 2x/(x^2 + 1) and f(0) = 4, find f(x)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
