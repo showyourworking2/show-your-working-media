@@ -1,0 +1,439 @@
+1
+00:00:00,750 --> 00:00:04,520
+Bank A pays six percent a year, compounded monthly.
+
+2
+00:00:04,520 --> 00:00:09,326
+Bank B pays six point one percent a year, compounded once a year.
+
+3
+00:00:09,326 --> 00:00:11,470
+Where should your savings go?
+
+4
+00:00:12,950 --> 00:00:15,248
+Most people pick the bigger number.
+
+5
+00:00:15,248 --> 00:00:17,020
+That can be the wrong move.
+
+6
+00:00:18,540 --> 00:00:23,332
+By the end of this video you'll use the compound interest formula, and work out the
+
+7
+00:00:23,332 --> 00:00:26,450
+effective annual rate, the one number that settles it.
+
+8
+00:00:27,870 --> 00:00:31,540
+With compound interest, you earn interest on your interest.
+
+9
+00:00:33,000 --> 00:00:38,114
+Say you invest one thousand dollars at five percent a year, compounded yearly.
+
+10
+00:00:38,114 --> 00:00:41,720
+After one year you have one thousand and fifty dollars.
+
+11
+00:00:43,110 --> 00:00:48,405
+In year two, the five percent is on one thousand and fifty, so you get fifty two
+
+12
+00:00:48,405 --> 00:00:50,390
+dollars fifty, not just fifty.
+
+13
+00:00:50,390 --> 00:00:54,030
+That takes you to eleven hundred and two dollars fifty.
+
+14
+00:00:55,440 --> 00:00:58,861
+Each year you multiply by one point zero five.
+
+15
+00:00:58,861 --> 00:01:03,994
+So after n years, A equals P times one plus r, all to the power of n.
+
+16
+00:01:03,994 --> 00:01:09,200
+After ten years, that's about sixteen hundred and twenty nine dollars.
+
+17
+00:01:10,570 --> 00:01:12,561
+Inflation works the same way.
+
+18
+00:01:12,561 --> 00:01:18,123
+At three percent inflation, a four dollar fifty coffee costs four fifty times one
+
+19
+00:01:18,123 --> 00:01:23,478
+point zero three to the power of ten, about six dollars and five cents, in ten
+
+20
+00:01:23,478 --> 00:01:23,890
+years.
+
+21
+00:01:25,310 --> 00:01:28,062
+Interest isn't always added once a year.
+
+22
+00:01:28,062 --> 00:01:32,190
+It can be added half yearly, quarterly, monthly, even daily.
+
+23
+00:01:33,650 --> 00:01:39,634
+So in the formula, r is the rate per compounding period, and n is the number of
+
+24
+00:01:39,634 --> 00:01:40,240
+periods.
+
+25
+00:01:41,660 --> 00:01:46,561
+To get r, divide the yearly rate by the number of periods in a year.
+
+26
+00:01:46,561 --> 00:01:52,616
+Monthly at six percent is six percent divided by twelve, which is half a percent, or
+
+27
+00:01:52,616 --> 00:01:54,490
+zero point zero zero five.
+
+28
+00:01:55,920 --> 00:02:00,004
+To get n, multiply the years by the periods per year.
+
+29
+00:02:00,004 --> 00:02:03,780
+Five years, compounded monthly, is sixty periods.
+
+30
+00:02:05,200 --> 00:02:06,113
+Let's try one.
+
+31
+00:02:06,113 --> 00:02:11,395
+Eight thousand dollars is invested at four point eight percent a year, compounded
+
+32
+00:02:11,395 --> 00:02:12,960
+monthly, for five years.
+
+33
+00:02:12,960 --> 00:02:15,960
+Find the final amount and the interest earned.
+
+34
+00:02:17,390 --> 00:02:23,266
+The rate per month is four point eight percent divided by twelve, which is zero
+
+35
+00:02:23,266 --> 00:02:26,911
+point four percent, or zero point zero zero four.
+
+36
+00:02:26,911 --> 00:02:30,110
+And n is five times twelve, which is sixty.
+
+37
+00:02:31,540 --> 00:02:37,990
+So A equals eight thousand, times one point zero zero four, to the power of sixty.
+
+38
+00:02:39,460 --> 00:02:44,180
+That's ten thousand, one hundred and sixty five dollars, and thirteen cents.
+
+39
+00:02:45,650 --> 00:02:49,269
+The interest is the final amount minus what you put in.
+
+40
+00:02:49,269 --> 00:02:54,270
+That's two thousand, one hundred and sixty five dollars, and thirteen cents.
+
+41
+00:02:55,619 --> 00:02:56,824
+Now going backwards.
+
+42
+00:02:56,824 --> 00:03:01,404
+How much should you invest now, at three point six percent a year compounded
+
+43
+00:03:01,404 --> 00:03:04,839
+quarterly, to have twenty thousand dollars in four years?
+
+44
+00:03:06,309 --> 00:03:10,195
+This time A is twenty thousand, and P is the unknown.
+
+45
+00:03:10,195 --> 00:03:16,354
+The rate per quarter is three point six percent divided by four, which is zero point
+
+46
+00:03:16,354 --> 00:03:19,506
+nine percent, or zero point zero zero nine.
+
+47
+00:03:19,506 --> 00:03:22,659
+And n is four times four, which is sixteen.
+
+48
+00:03:24,019 --> 00:03:29,592
+So twenty thousand equals P, times one point zero zero nine, to the power of
+
+49
+00:03:29,592 --> 00:03:30,179
+sixteen.
+
+50
+00:03:31,569 --> 00:03:36,866
+Divide both sides by one point zero zero nine to the power of sixteen.
+
+51
+00:03:36,866 --> 00:03:42,694
+P equals twenty thousand, divided by one point zero zero nine to the power of
+
+52
+00:03:42,694 --> 00:03:43,299
+sixteen.
+
+53
+00:03:44,709 --> 00:03:50,018
+That's about seventeen thousand, three hundred and twenty eight dollars, and ninety
+
+54
+00:03:50,018 --> 00:03:50,658
+one cents.
+
+55
+00:03:50,658 --> 00:03:52,769
+This is called the present value.
+
+56
+00:03:54,189 --> 00:03:55,814
+Now back to the two banks.
+
+57
+00:03:55,814 --> 00:04:00,439
+To compare rates that compound differently, use the effective annual rate.
+
+58
+00:04:00,439 --> 00:04:05,439
+It's the rate you'd need, compounded once a year, to end up with the same money.
+
+59
+00:04:06,899 --> 00:04:08,411
+Work it out like this.
+
+60
+00:04:08,411 --> 00:04:14,184
+One plus the rate per period, to the power of the number of periods in a year, minus
+
+61
+00:04:14,184 --> 00:04:14,459
+one.
+
+62
+00:04:15,999 --> 00:04:18,677
+Bank A pays half a percent a month.
+
+63
+00:04:18,677 --> 00:04:23,879
+So it's one point zero zero five, to the power of twelve, minus one.
+
+64
+00:04:25,389 --> 00:04:30,459
+That's zero point zero six one seven, or about six point one seven percent a year.
+
+65
+00:04:31,909 --> 00:04:37,307
+Bank B compounds once a year, so its effective rate is just six point one percent.
+
+66
+00:04:37,307 --> 00:04:39,940
+Six point one seven beats six point one.
+
+67
+00:04:39,940 --> 00:04:44,022
+So Bank A, with the smaller headline rate, actually pays more.
+
+68
+00:04:44,022 --> 00:04:48,169
+Monthly compounding gives you interest on your interest sooner.
+
+69
+00:04:49,589 --> 00:04:51,729
+Now, the mistakes that cost marks.
+
+70
+00:04:53,049 --> 00:04:53,847
+Mistake one.
+
+71
+00:04:53,847 --> 00:04:56,707
+Using the yearly rate with monthly periods.
+
+72
+00:04:56,707 --> 00:05:02,095
+Eight thousand times one point zero four eight to the power of sixty gives over a
+
+73
+00:05:02,095 --> 00:05:04,489
+hundred and thirty thousand dollars.
+
+74
+00:05:05,949 --> 00:05:08,996
+That's sixty years of interest, not five.
+
+75
+00:05:08,996 --> 00:05:12,488
+If n counts months, r must be the monthly rate.
+
+76
+00:05:12,488 --> 00:05:16,129
+Zero point zero zero four, to the power of sixty.
+
+77
+00:05:17,489 --> 00:05:18,255
+Mistake two.
+
+78
+00:05:18,255 --> 00:05:22,849
+The question asks for the interest, and you write down the final amount.
+
+79
+00:05:24,269 --> 00:05:26,066
+Interest is only the extra.
+
+80
+00:05:26,066 --> 00:05:27,663
+Take away the principal.
+
+81
+00:05:27,663 --> 00:05:33,120
+Ten thousand one hundred and sixty five dollars thirteen, minus eight thousand, is
+
+82
+00:05:33,120 --> 00:05:37,579
+two thousand one hundred and sixty five dollars and thirteen cents.
+
+83
+00:05:38,937 --> 00:05:41,422
+Here's an exam style question to finish.
+
+84
+00:05:41,422 --> 00:05:46,207
+Sam invests five thousand dollars at seven percent a year, compounded yearly.
+
+85
+00:05:46,207 --> 00:05:50,991
+After how many whole years will the investment first be worth more than eight
+
+86
+00:05:50,991 --> 00:05:52,047
+thousand dollars?
+
+87
+00:05:53,487 --> 00:05:55,767
+Pause the video and have a go first.
+
+88
+00:05:57,187 --> 00:05:58,110
+Welcome back.
+
+89
+00:05:58,110 --> 00:05:59,600
+Write the rule first.
+
+90
+00:05:59,600 --> 00:06:04,567
+A equals five thousand, times one point zero seven, to the power of n.
+
+91
+00:06:06,067 --> 00:06:11,256
+You can solve this with your calculator's solver, or by trying values of n.
+
+92
+00:06:11,256 --> 00:06:12,225
+Let's try six.
+
+93
+00:06:12,225 --> 00:06:17,968
+Five thousand times one point zero seven to the sixth is about seven thousand, five
+
+94
+00:06:17,968 --> 00:06:20,528
+hundred and three dollars sixty five.
+
+95
+00:06:20,528 --> 00:06:21,497
+Not there yet.
+
+96
+00:06:22,937 --> 00:06:23,878
+Now try seven.
+
+97
+00:06:23,878 --> 00:06:29,453
+Five thousand times one point zero seven to the seventh is about eight thousand and
+
+98
+00:06:29,453 --> 00:06:31,603
+twenty eight dollars ninety one.
+
+99
+00:06:31,603 --> 00:06:33,417
+That's over eight thousand.
+
+100
+00:06:34,837 --> 00:06:38,623
+So it first passes eight thousand dollars after seven years.
+
+101
+00:06:38,623 --> 00:06:43,607
+If your solver gives n is about six point nine five, the answer is still seven,
+
+102
+00:06:43,607 --> 00:06:47,077
+because interest is only added at the end of each year.
+
+103
+00:06:48,497 --> 00:06:51,199
+So, compound interest in one line.
+
+104
+00:06:51,199 --> 00:06:57,556
+A equals P times one plus r, to the power of n, with r per period and n periods.
+
+105
+00:06:57,556 --> 00:07:01,927
+And to compare accounts, use the effective annual rate.
+
+106
+00:07:03,467 --> 00:07:07,812
+Next in the playlist is buying and running a car, where you'll put this money maths
+
+107
+00:07:07,812 --> 00:07:10,587
+to work on one of the biggest things you'll ever buy.
+
+108
+00:07:12,007 --> 00:07:16,232
+And if you want more practice questions like these, the Show Your Working study
+
+109
+00:07:16,232 --> 00:07:18,264
+guide for your course is linked below.
+
+110
+00:07:18,264 --> 00:07:19,547
+See you in the next one.
