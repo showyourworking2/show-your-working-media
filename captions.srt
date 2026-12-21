@@ -1,0 +1,331 @@
+1
+00:00:00,750 --> 00:00:04,474
+A regression line has a correlation of zero point nine eight.
+
+2
+00:00:04,474 --> 00:00:07,710
+Surely that means a straight line is the right model?
+
+3
+00:00:09,290 --> 00:00:10,270
+Not necessarily.
+
+4
+00:00:10,270 --> 00:00:15,230
+A line with a very high r can still be completely wrong for the data, and there's
+
+5
+00:00:15,230 --> 00:00:16,700
+one graph that shows it.
+
+6
+00:00:18,240 --> 00:00:23,096
+By the end of this video you'll calculate residuals, read a residual plot, and use
+
+7
+00:00:23,096 --> 00:00:25,050
+it to decide whether a line fits.
+
+8
+00:00:26,470 --> 00:00:30,030
+A residual is the actual value minus the predicted value.
+
+9
+00:00:30,030 --> 00:00:35,275
+A positive residual means the point is above the line, and a negative one means it's
+
+10
+00:00:35,275 --> 00:00:35,650
+below.
+
+11
+00:00:37,140 --> 00:00:41,040
+The residuals from a least squares line always add up to zero.
+
+12
+00:00:42,510 --> 00:00:47,650
+A residual plot graphs the residuals against x, with a horizontal line at zero.
+
+13
+00:00:49,140 --> 00:00:53,840
+If the dots look like random scatter around zero, a straight line is a good model.
+
+14
+00:00:55,350 --> 00:00:59,690
+If you see a curve, or a fan shape, a straight line is not a good model.
+
+15
+00:01:01,110 --> 00:01:06,689
+Take the line y hat equals nineteen point two five plus five point three five x,
+
+16
+00:01:06,689 --> 00:01:08,084
+from the last video.
+
+17
+00:01:08,084 --> 00:01:11,919
+A student studied for five hours and scored forty five.
+
+18
+00:01:11,919 --> 00:01:14,360
+Find the residual and interpret it.
+
+19
+00:01:15,830 --> 00:01:17,692
+First the predicted mark.
+
+20
+00:01:17,692 --> 00:01:23,280
+Nineteen point two five plus five point three five times five is forty six.
+
+21
+00:01:24,710 --> 00:01:29,587
+The residual is actual minus predicted, which is forty five minus forty six, so
+
+22
+00:01:29,587 --> 00:01:30,390
+negative one.
+
+23
+00:01:31,860 --> 00:01:35,451
+The student scored one mark below the line's prediction.
+
+24
+00:01:35,451 --> 00:01:36,990
+The line over-predicted.
+
+25
+00:01:38,410 --> 00:01:40,353
+Now do all five students.
+
+26
+00:01:40,353 --> 00:01:46,337
+The same line gives residuals of zero point zero five, zero point three five,
+
+27
+00:01:46,337 --> 00:01:51,700
+negative one, zero point six five, and negative zero point zero five.
+
+28
+00:01:53,150 --> 00:01:54,922
+Check they add to zero.
+
+29
+00:01:54,922 --> 00:02:00,083
+Zero point zero five plus zero point three five is zero point four.
+
+30
+00:02:00,083 --> 00:02:03,858
+Take off one, and that's negative zero point six.
+
+31
+00:02:03,858 --> 00:02:10,098
+Add zero point six five to get zero point zero five, and take off zero point zero
+
+32
+00:02:10,098 --> 00:02:11,870
+five to finish on zero.
+
+33
+00:02:13,200 --> 00:02:18,082
+Plotted against hours, the residuals bounce above and below zero with no pattern.
+
+34
+00:02:18,082 --> 00:02:21,880
+That's random scatter, so a straight line is a good model here.
+
+35
+00:02:23,300 --> 00:02:24,992
+A different data set.
+
+36
+00:02:24,992 --> 00:02:31,278
+For x equals one to six, y is two, five, ten, seventeen, twenty six and thirty
+
+37
+00:02:31,278 --> 00:02:31,761
+seven.
+
+38
+00:02:31,761 --> 00:02:38,047
+The least squares line has a gradient of seven, and r is about zero point nine
+
+39
+00:02:38,047 --> 00:02:38,530
+eight.
+
+40
+00:02:40,000 --> 00:02:44,852
+The residuals are about three point three, negative zero point seven, negative two
+
+41
+00:02:44,852 --> 00:02:49,645
+point seven, negative two point seven, negative zero point seven, and three point
+
+42
+00:02:49,645 --> 00:02:50,000
+three.
+
+43
+00:02:51,450 --> 00:02:52,287
+Plot them.
+
+44
+00:02:52,287 --> 00:02:56,054
+Positive, then negative, then positive again.
+
+45
+00:02:56,054 --> 00:02:58,230
+That's a U shape, a curve.
+
+46
+00:02:59,630 --> 00:03:04,268
+So a straight line is not a good model, even though r is nearly one.
+
+47
+00:03:04,268 --> 00:03:06,450
+These points follow a quadratic.
+
+48
+00:03:07,771 --> 00:03:08,851
+Back to the hook.
+
+49
+00:03:08,851 --> 00:03:12,281
+A correlation of zero point nine eight sounds perfect.
+
+50
+00:03:13,701 --> 00:03:17,229
+But r only measures how close the points are to a straight line.
+
+51
+00:03:17,229 --> 00:03:19,931
+It doesn't tell you the relationship is straight.
+
+52
+00:03:21,411 --> 00:03:23,297
+The residual plot is the check.
+
+53
+00:03:23,297 --> 00:03:28,041
+A high r and a curved residual plot means you should choose a different model.
+
+54
+00:03:29,461 --> 00:03:31,981
+Now, the mistakes that cost marks.
+
+55
+00:03:33,401 --> 00:03:34,241
+Mistake one.
+
+56
+00:03:34,241 --> 00:03:36,131
+Getting the sign backwards.
+
+57
+00:03:36,131 --> 00:03:40,471
+A residual is actual minus predicted, not the other way round.
+
+58
+00:03:40,471 --> 00:03:43,761
+A point above the line has a positive residual.
+
+59
+00:03:45,151 --> 00:03:45,972
+Mistake two.
+
+60
+00:03:45,972 --> 00:03:47,136
+Trusting r alone.
+
+61
+00:03:47,136 --> 00:03:49,805
+A high r does not prove a linear model.
+
+62
+00:03:49,805 --> 00:03:53,021
+Always look for a pattern in the residual plot.
+
+63
+00:03:54,441 --> 00:03:57,498
+Here's an exam style question to finish.
+
+64
+00:03:57,498 --> 00:04:01,397
+A regression line is y hat equals three plus two x.
+
+65
+00:04:01,397 --> 00:04:04,836
+At x equals five, the actual value is eleven.
+
+66
+00:04:04,836 --> 00:04:07,512
+Find the residual and interpret it.
+
+67
+00:04:07,512 --> 00:04:12,098
+A residual plot shows residuals that fan out as x increases.
+
+68
+00:04:12,098 --> 00:04:14,391
+Is a linear model appropriate?
+
+69
+00:04:15,791 --> 00:04:18,141
+Pause the video and have a go first.
+
+70
+00:04:19,601 --> 00:04:20,453
+Welcome back.
+
+71
+00:04:20,453 --> 00:04:24,911
+The predicted value is three plus two times five, which is thirteen.
+
+72
+00:04:26,341 --> 00:04:30,490
+The residual is eleven minus thirteen, which is negative two.
+
+73
+00:04:30,490 --> 00:04:33,551
+The actual value is two below the prediction.
+
+74
+00:04:35,101 --> 00:04:38,724
+A fan shape means the spread of the residuals isn't constant.
+
+75
+00:04:38,724 --> 00:04:41,991
+That's a pattern, so a linear model is not appropriate.
+
+76
+00:04:43,411 --> 00:04:46,630
+So, residual equals actual minus predicted.
+
+77
+00:04:46,630 --> 00:04:52,468
+The residuals add to zero, and a good residual plot looks like random scatter.
+
+78
+00:04:52,468 --> 00:04:56,211
+A curve or a fan means a line is not a good model.
+
+79
+00:04:57,681 --> 00:05:02,147
+Next in the playlist is predictions, extrapolation, and correlation versus
+
+80
+00:05:02,147 --> 00:05:02,751
+causation.
+
+81
+00:05:04,261 --> 00:05:08,519
+And if you want more practice questions like these, the Show Your Working study
+
+82
+00:05:08,519 --> 00:05:10,567
+guide for your course is linked below.
+
+83
+00:05:10,567 --> 00:05:11,861
+See you in the next one.
