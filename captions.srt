@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:03,987
+A survey asked households if they own a dog.
+
+2
+00:00:03,987 --> 00:00:06,415
+In the city, thirty six said yes.
+
+3
+00:00:06,415 --> 00:00:09,579
+In the country, only twenty seven said yes.
+
+4
+00:00:09,579 --> 00:00:13,110
+So are city households more likely to own a dog?
+
+5
+00:00:14,550 --> 00:00:18,184
+Thirty six beats twenty seven, so most people say yes.
+
+6
+00:00:18,184 --> 00:00:19,395
+And they're wrong.
+
+7
+00:00:19,395 --> 00:00:21,750
+It's actually the other way around.
+
+8
+00:00:23,230 --> 00:00:27,841
+By the end of this video you'll turn a two way table into percentages, spot an
+
+9
+00:00:27,841 --> 00:00:30,620
+association, and write the conclusion properly.
+
+10
+00:00:32,040 --> 00:00:33,393
+Here's the full table.
+
+11
+00:00:33,393 --> 00:00:38,374
+It shows two categorical variables, where the household is, and whether it owns a
+
+12
+00:00:38,374 --> 00:00:38,620
+dog.
+
+13
+00:00:40,160 --> 00:00:43,588
+First, decide which variable might explain the other.
+
+14
+00:00:43,588 --> 00:00:48,050
+Living in the city or the country could affect whether you own a dog.
+
+15
+00:00:48,050 --> 00:00:52,900
+So location is the explanatory variable, and dog ownership is the response.
+
+16
+00:00:54,360 --> 00:00:58,460
+I've put the explanatory variable across the top, so each group is a column.
+
+17
+00:00:59,960 --> 00:01:01,411
+Now look at the totals.
+
+18
+00:01:01,411 --> 00:01:05,826
+Ninety city households were asked, but only forty five in the country.
+
+19
+00:01:05,826 --> 00:01:09,800
+The groups are different sizes, so comparing counts isn't fair.
+
+20
+00:01:11,300 --> 00:01:13,354
+That's why we use percentages.
+
+21
+00:01:13,354 --> 00:01:18,694
+Work them out inside each explanatory group, so each group adds to one hundred
+
+22
+00:01:18,694 --> 00:01:19,242
+percent.
+
+23
+00:01:19,242 --> 00:01:21,364
+Then compare across the groups.
+
+24
+00:01:21,364 --> 00:01:26,430
+If the explanatory variable is down the side instead, use row percentages.
+
+25
+00:01:27,850 --> 00:01:28,654
+Example one.
+
+26
+00:01:28,654 --> 00:01:30,998
+Two hundred students were surveyed.
+
+27
+00:01:30,998 --> 00:01:36,490
+One hundred and twenty are juniors, and seventy eight of those juniors play sport.
+
+28
+00:01:36,490 --> 00:01:40,307
+Altogether, one hundred and eighteen students play sport.
+
+29
+00:01:40,307 --> 00:01:41,580
+Complete the table.
+
+30
+00:01:43,000 --> 00:01:44,015
+Use the totals.
+
+31
+00:01:44,015 --> 00:01:48,008
+Two hundred minus one hundred and twenty is eighty seniors.
+
+32
+00:01:48,008 --> 00:01:53,220
+One hundred and eighteen minus seventy eight is forty seniors who play sport.
+
+33
+00:01:54,670 --> 00:02:00,410
+For the no sport row, juniors are one hundred and twenty minus seventy eight, which
+
+34
+00:02:00,410 --> 00:02:01,309
+is forty two.
+
+35
+00:02:01,309 --> 00:02:04,560
+Seniors are eighty minus forty, which is forty.
+
+36
+00:02:05,950 --> 00:02:11,216
+Year group is the explanatory variable, so take percentages down each column.
+
+37
+00:02:11,216 --> 00:02:15,730
+Seventy eight out of one hundred and twenty is sixty five percent.
+
+38
+00:02:15,730 --> 00:02:18,260
+Forty out of eighty is fifty percent.
+
+39
+00:02:19,680 --> 00:02:24,168
+Sixty five percent and fifty percent are clearly different, so there is an
+
+40
+00:02:24,168 --> 00:02:27,140
+association between year group and playing sport.
+
+41
+00:02:28,560 --> 00:02:29,326
+Example two.
+
+42
+00:02:29,326 --> 00:02:32,389
+Is being left handed associated with eye colour?
+
+43
+00:02:32,389 --> 00:02:37,240
+Here are one hundred people with brown eyes, and forty eight with blue eyes.
+
+44
+00:02:38,690 --> 00:02:42,751
+Twelve out of one hundred brown eyed people are left handed.
+
+45
+00:02:42,751 --> 00:02:44,240
+That's twelve percent.
+
+46
+00:02:45,650 --> 00:02:49,060
+Six out of forty eight blue eyed people are left handed.
+
+47
+00:02:49,060 --> 00:02:51,070
+That's twelve point five percent.
+
+48
+00:02:52,550 --> 00:02:54,000
+Those are almost the same.
+
+49
+00:02:54,000 --> 00:02:58,463
+Knowing someone's eye colour tells you almost nothing about which hand they use.
+
+50
+00:02:58,463 --> 00:03:00,750
+So there's no evidence of an association.
+
+51
+00:03:02,230 --> 00:03:04,298
+There's no single magic cut-off.
+
+52
+00:03:04,298 --> 00:03:08,823
+Survey percentages always wobble a little, so a tiny gap isn't enough.
+
+53
+00:03:08,823 --> 00:03:12,120
+Look for a clear difference, and quote the numbers.
+
+54
+00:03:13,464 --> 00:03:15,934
+Example three has three categories.
+
+55
+00:03:15,934 --> 00:03:20,733
+How do people travel to work, in inner suburbs and in outer suburbs?
+
+56
+00:03:20,733 --> 00:03:25,814
+This table already has percentages, and each column adds to one hundred.
+
+57
+00:03:27,274 --> 00:03:30,462
+To write the conclusion, you need three things.
+
+58
+00:03:30,462 --> 00:03:36,024
+Say there is an association, name both variables, and back it up with percentages.
+
+59
+00:03:37,444 --> 00:03:39,645
+Pick one category and compare it.
+
+60
+00:03:39,645 --> 00:03:39,978
+Cars.
+
+61
+00:03:39,978 --> 00:03:45,514
+Thirty five percent of inner suburb workers drive, compared with seventy percent in
+
+62
+00:03:45,514 --> 00:03:46,714
+the outer suburbs.
+
+63
+00:03:48,164 --> 00:03:49,846
+So here's the full answer.
+
+64
+00:03:49,846 --> 00:03:53,858
+There is an association between suburb type and travel method.
+
+65
+00:03:53,858 --> 00:03:59,228
+The percentage who drive is higher in outer suburbs, seventy percent, than in inner
+
+66
+00:03:59,228 --> 00:04:01,104
+suburbs, thirty five percent.
+
+67
+00:04:02,594 --> 00:04:04,461
+You could use the bus as well.
+
+68
+00:04:04,461 --> 00:04:09,440
+Forty percent of inner suburb workers catch it, but only twenty percent of outer
+
+69
+00:04:09,440 --> 00:04:10,374
+suburb workers.
+
+70
+00:04:11,794 --> 00:04:12,914
+Back to the dogs.
+
+71
+00:04:12,914 --> 00:04:16,866
+Thirty six city households, twenty seven country households.
+
+72
+00:04:16,866 --> 00:04:20,094
+Turn each one into a percentage of its own group.
+
+73
+00:04:21,494 --> 00:04:21,877
+City.
+
+74
+00:04:21,877 --> 00:04:25,094
+Thirty six out of ninety is forty percent.
+
+75
+00:04:26,444 --> 00:04:27,027
+Country.
+
+76
+00:04:27,027 --> 00:04:30,524
+Twenty seven out of forty five is sixty percent.
+
+77
+00:04:31,974 --> 00:04:35,952
+So it's the country households that are more likely to own a dog.
+
+78
+00:04:35,952 --> 00:04:38,522
+Sixty percent compared with forty percent.
+
+79
+00:04:38,522 --> 00:04:43,234
+The city only looked bigger because twice as many city households were asked.
+
+80
+00:04:44,654 --> 00:04:47,014
+Now, the mistakes that cost marks.
+
+81
+00:04:48,504 --> 00:04:49,282
+Mistake one.
+
+82
+00:04:49,282 --> 00:04:51,549
+Backing up your answer with counts.
+
+83
+00:04:51,549 --> 00:04:56,798
+Students write, thirty six is more than twenty seven, so city households are more
+
+84
+00:04:56,798 --> 00:04:58,094
+likely to own a dog.
+
+85
+00:04:59,514 --> 00:05:02,503
+Counts depend on how many people were asked.
+
+86
+00:05:02,503 --> 00:05:03,861
+Use the percentages.
+
+87
+00:05:03,861 --> 00:05:06,714
+Forty percent compared with sixty percent.
+
+88
+00:05:08,104 --> 00:05:08,880
+Mistake two.
+
+89
+00:05:08,880 --> 00:05:10,303
+Using the wrong total.
+
+90
+00:05:10,303 --> 00:05:15,736
+There are sixty three dog owners altogether, so students write thirty six over sixty
+
+91
+00:05:15,736 --> 00:05:20,264
+three, and say about fifty seven percent of city households own a dog.
+
+92
+00:05:21,744 --> 00:05:26,492
+That's the percentage of dog owners who live in the city, which is a different
+
+93
+00:05:26,492 --> 00:05:27,039
+question.
+
+94
+00:05:27,039 --> 00:05:29,839
+For city households, divide by the city total.
+
+95
+00:05:29,839 --> 00:05:32,274
+Thirty six over ninety is forty percent.
+
+96
+00:05:33,631 --> 00:05:35,984
+Here's an exam style question to finish.
+
+97
+00:05:35,984 --> 00:05:40,750
+A gym recorded when its members train, and whether they renewed their membership.
+
+98
+00:05:40,750 --> 00:05:42,515
+Name the explanatory variable.
+
+99
+00:05:42,515 --> 00:05:47,221
+Then decide if there's an association, and support your answer with percentages.
+
+100
+00:05:48,621 --> 00:05:50,891
+Pause the video and have a go first.
+
+101
+00:05:52,321 --> 00:05:53,184
+Welcome back.
+
+102
+00:05:53,184 --> 00:05:56,572
+Training time might explain whether someone renews.
+
+103
+00:05:56,572 --> 00:05:59,561
+So the explanatory variable is training time.
+
+104
+00:06:00,971 --> 00:06:02,203
+Morning members.
+
+105
+00:06:02,203 --> 00:06:04,666
+Forty five out of sixty renewed.
+
+106
+00:06:04,666 --> 00:06:06,821
+That's seventy five percent.
+
+107
+00:06:08,111 --> 00:06:09,247
+Evening members.
+
+108
+00:06:09,247 --> 00:06:11,590
+Fifty four out of ninety renewed.
+
+109
+00:06:11,590 --> 00:06:13,081
+That's sixty percent.
+
+110
+00:06:14,551 --> 00:06:18,745
+So yes, there is an association between training time and renewing.
+
+111
+00:06:18,745 --> 00:06:23,690
+Seventy five percent of morning members renewed, compared with sixty percent of
+
+112
+00:06:23,690 --> 00:06:24,691
+evening members.
+
+113
+00:06:26,361 --> 00:06:27,060
+One warning.
+
+114
+00:06:27,060 --> 00:06:29,215
+An association doesn't prove a cause.
+
+115
+00:06:29,215 --> 00:06:33,291
+This doesn't show that switching to mornings would make someone renew.
+
+116
+00:06:34,711 --> 00:06:36,923
+Here's two way tables in one line.
+
+117
+00:06:36,923 --> 00:06:41,998
+Turn counts into percentages inside each explanatory group, compare across the
+
+118
+00:06:41,998 --> 00:06:43,950
+groups, and quote the numbers.
+
+119
+00:06:43,950 --> 00:06:46,553
+A clear difference means an association.
+
+120
+00:06:46,553 --> 00:06:49,741
+Nearly equal means no evidence of an association.
+
+121
+00:06:51,241 --> 00:06:55,934
+Next in the playlist is scatterplots, where both variables are numbers instead of
+
+122
+00:06:55,934 --> 00:06:56,571
+categories.
+
+123
+00:06:58,061 --> 00:07:02,386
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:02,386 --> 00:07:04,467
+guide for your course is linked below.
+
+125
+00:07:04,467 --> 00:07:05,781
+See you in the next one.
