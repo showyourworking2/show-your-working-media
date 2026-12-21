@@ -60,10 +60,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-15T15:11",
-   "text": "Interactive run: TRG04 and its Short published (public)"
-  },
-  {
    "at": "2026-12-15T15:12",
    "text": "Scheduled 'Conditional Probability: P(A | B) in 3 Examples' for 6:30pm (+ Short 6:35pm). Related video still pending for PRB02/PRB03 (new videos not yet in the picker)"
   },
@@ -298,6 +294,10 @@
   {
    "at": "2026-12-21T14:45:08+10:00",
    "text": "Made 'Seasonal Indices: When 54 Beats 105' (+ Short): ready for today's upload"
+  },
+  {
+   "at": "2026-12-21T15:53:20+10:00",
+   "text": "Script run: SEQ03, FIN10, EAR01, EAR02 scripted (sympy check + fresh review passed). SEQ01 left alone: still claimed by the 1:43pm run"
   }
  ]
 }
