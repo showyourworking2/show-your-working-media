@@ -1,0 +1,391 @@
+1
+00:00:00,750 --> 00:00:03,622
+A least squares line is fitted to five data points.
+
+2
+00:00:03,622 --> 00:00:07,170
+How many of the five points does the line have to pass through?
+
+3
+00:00:08,650 --> 00:00:11,530
+Most students say most of them, or at least two.
+
+4
+00:00:11,530 --> 00:00:16,330
+The surprising answer is that it can pass through none of them, and still be the
+
+5
+00:00:16,330 --> 00:00:16,930
+best line.
+
+6
+00:00:18,450 --> 00:00:23,215
+By the end of this video you'll find the equation of the regression line, interpret
+
+7
+00:00:23,215 --> 00:00:25,110
+it, and use it to predict safely.
+
+8
+00:00:26,530 --> 00:00:30,418
+A residual is the actual value minus the predicted value.
+
+9
+00:00:30,418 --> 00:00:36,080
+Points above the line have positive residuals, and points below have negative ones.
+
+10
+00:00:37,600 --> 00:00:41,875
+The least squares line is the one that makes the sum of the squared residuals as
+
+11
+00:00:41,875 --> 00:00:42,837
+small as possible.
+
+12
+00:00:42,837 --> 00:00:44,600
+That's where the name comes from.
+
+13
+00:00:46,090 --> 00:00:49,347
+Its equation is y hat equals a plus b x.
+
+14
+00:00:49,347 --> 00:00:54,070
+Here x is the explanatory variable, and y is the response.
+
+15
+00:00:55,530 --> 00:01:00,286
+The gradient is b, which equals r times s y over s x.
+
+16
+00:01:00,286 --> 00:01:05,580
+The intercept is a, which equals y bar minus b times x bar.
+
+17
+00:01:07,060 --> 00:01:08,040
+One more fact.
+
+18
+00:01:08,040 --> 00:01:12,240
+The line always passes through the mean point, x bar, y bar.
+
+19
+00:01:12,240 --> 00:01:15,040
+You can use that to check your equation.
+
+20
+00:01:16,460 --> 00:01:17,391
+Let's try one.
+
+21
+00:01:17,391 --> 00:01:22,844
+Students' study time has a mean of twelve hours and a standard deviation of three.
+
+22
+00:01:22,844 --> 00:01:27,233
+Their marks have a mean of fifty and a standard deviation of nine.
+
+23
+00:01:27,233 --> 00:01:29,627
+The correlation is zero point eight.
+
+24
+00:01:29,627 --> 00:01:31,290
+Find the regression line.
+
+25
+00:01:32,860 --> 00:01:35,580
+The gradient is r times s y over s x.
+
+26
+00:01:35,580 --> 00:01:40,800
+That's zero point eight times nine over three, which is two point four.
+
+27
+00:01:42,280 --> 00:01:45,075
+The intercept is y bar minus b x bar.
+
+28
+00:01:45,075 --> 00:01:49,910
+Fifty minus two point four times twelve is twenty one point two.
+
+29
+00:01:51,360 --> 00:01:56,400
+So the line is y hat equals twenty one point two plus two point four x.
+
+30
+00:01:57,820 --> 00:01:59,350
+Next, with raw data.
+
+31
+00:01:59,350 --> 00:02:05,624
+Five students studied for two, four, five, six and eight hours, and scored thirty,
+
+32
+00:02:05,624 --> 00:02:09,220
+forty one, forty five, fifty two and sixty two.
+
+33
+00:02:10,740 --> 00:02:15,460
+Enter the hours in one list and the marks in another, then choose linear regression
+
+34
+00:02:15,460 --> 00:02:16,540
+on your calculator.
+
+35
+00:02:17,990 --> 00:02:23,350
+It gives a equals nineteen point two five, and b equals five point three five.
+
+36
+00:02:24,810 --> 00:02:30,067
+So the line is y hat equals nineteen point two five plus five point three five x.
+
+37
+00:02:30,067 --> 00:02:34,090
+Notice that none of the five points sits exactly on this line.
+
+38
+00:02:35,458 --> 00:02:36,168
+Now use it.
+
+39
+00:02:36,168 --> 00:02:39,848
+What mark does the line predict for seven hours of study?
+
+40
+00:02:41,148 --> 00:02:42,358
+Substitute seven.
+
+41
+00:02:42,358 --> 00:02:47,056
+Five point three five times seven is thirty seven point four five.
+
+42
+00:02:47,056 --> 00:02:51,470
+Add nineteen point two five, and that's fifty six point seven.
+
+43
+00:02:51,470 --> 00:02:53,178
+About fifty seven marks.
+
+44
+00:02:54,588 --> 00:02:59,844
+Seven hours is inside the data, between two and eight, so this is a safe prediction.
+
+45
+00:02:59,844 --> 00:03:01,158
+That's interpolation.
+
+46
+00:03:02,648 --> 00:03:04,477
+Now interpret the numbers.
+
+47
+00:03:04,477 --> 00:03:10,316
+The gradient says that each extra hour of study is associated with about five point
+
+48
+00:03:10,316 --> 00:03:12,708
+three five more marks, on average.
+
+49
+00:03:14,148 --> 00:03:19,073
+The intercept, nineteen point two five, is the predicted mark for zero hours.
+
+50
+00:03:19,073 --> 00:03:22,015
+Zero is outside the data, so don't lean on it.
+
+51
+00:03:22,015 --> 00:03:27,388
+And at twenty hours the line gives over one hundred and twenty, which is impossible.
+
+52
+00:03:28,808 --> 00:03:29,771
+Back to the hook.
+
+53
+00:03:29,771 --> 00:03:33,228
+The line doesn't have to pass through any of the data points.
+
+54
+00:03:34,698 --> 00:03:37,361
+What it does pass through is the mean point.
+
+55
+00:03:37,361 --> 00:03:41,598
+The mean of the hours is five, and the mean of the marks is forty six.
+
+56
+00:03:42,918 --> 00:03:43,552
+Check it.
+
+57
+00:03:43,552 --> 00:03:48,831
+Nineteen point two five plus five point three five times five is forty six.
+
+58
+00:03:48,831 --> 00:03:54,673
+The line passes through five, forty six, even though no student scored exactly that
+
+59
+00:03:54,673 --> 00:03:55,518
+on the line.
+
+60
+00:03:56,938 --> 00:03:59,238
+Now, the mistakes that cost marks.
+
+61
+00:04:00,748 --> 00:04:01,438
+Mistake one.
+
+62
+00:04:01,438 --> 00:04:02,760
+Swapping the variables.
+
+63
+00:04:02,760 --> 00:04:07,533
+To predict hours from a mark, students rearrange the line, but that gives the wrong
+
+64
+00:04:07,533 --> 00:04:07,936
+answer.
+
+65
+00:04:07,936 --> 00:04:12,535
+The line was fitted to predict marks, so predicting hours needs a new regression
+
+66
+00:04:12,535 --> 00:04:14,088
+with the variables swapped.
+
+67
+00:04:15,498 --> 00:04:16,291
+Mistake two.
+
+68
+00:04:16,291 --> 00:04:18,406
+Predicting far outside the data.
+
+69
+00:04:18,406 --> 00:04:23,826
+Twenty hours of study gives one hundred and twenty six marks, which is impossible.
+
+70
+00:04:23,826 --> 00:04:27,858
+Only predict inside the range, or just beyond it, and say so.
+
+71
+00:04:29,278 --> 00:04:31,860
+Here's an exam style question to finish.
+
+72
+00:04:31,860 --> 00:04:36,960
+For used cars, the age has a mean of six years and a standard deviation of two.
+
+73
+00:04:36,960 --> 00:04:42,254
+The price has a mean of eighteen thousand dollars and a standard deviation of four
+
+74
+00:04:42,254 --> 00:04:42,835
+thousand.
+
+75
+00:04:42,835 --> 00:04:46,062
+The correlation is negative zero point eight five.
+
+76
+00:04:46,062 --> 00:04:51,485
+Find the regression line for price on age, predict the price of a four year old car,
+
+77
+00:04:51,485 --> 00:04:53,228
+and interpret the gradient.
+
+78
+00:04:54,668 --> 00:04:56,968
+Pause the video and have a go first.
+
+79
+00:04:58,428 --> 00:04:59,327
+Welcome back.
+
+80
+00:04:59,327 --> 00:05:04,580
+The gradient is negative zero point eight five times four over two, which is
+
+81
+00:05:04,580 --> 00:05:06,308
+negative one point seven.
+
+82
+00:05:07,728 --> 00:05:12,983
+The intercept is eighteen plus one point seven times six, which is twenty eight
+
+83
+00:05:12,983 --> 00:05:13,648
+point two.
+
+84
+00:05:13,648 --> 00:05:19,236
+So price equals twenty eight point two minus one point seven times age, in thousands
+
+85
+00:05:19,236 --> 00:05:19,968
+of dollars.
+
+86
+00:05:21,428 --> 00:05:26,742
+For age four, twenty eight point two minus six point eight is twenty one point four.
+
+87
+00:05:26,742 --> 00:05:30,158
+That's about twenty one thousand four hundred dollars.
+
+88
+00:05:31,588 --> 00:05:36,166
+And the gradient means that each extra year of age is associated with a drop of
+
+89
+00:05:36,166 --> 00:05:39,758
+about one thousand seven hundred dollars in price, on average.
+
+90
+00:05:41,064 --> 00:05:43,902
+So, the regression line in one line.
+
+91
+00:05:43,902 --> 00:05:50,208
+b equals r times s y over s x, a equals y bar minus b x bar, and the line always
+
+92
+00:05:50,208 --> 00:05:52,572
+passes through the mean point.
+
+93
+00:05:52,572 --> 00:05:54,464
+Predict inside the data.
+
+94
+00:05:55,954 --> 00:06:00,166
+Next in the playlist is residuals and residual plots, where we check whether a
+
+95
+00:06:00,166 --> 00:06:01,894
+straight line was a good choice.
+
+96
+00:06:03,374 --> 00:06:07,554
+And if you want more practice questions like these, the Show Your Working study
+
+97
+00:06:07,554 --> 00:06:09,564
+guide for your course is linked below.
+
+98
+00:06:09,564 --> 00:06:10,834
+See you in the next one.
