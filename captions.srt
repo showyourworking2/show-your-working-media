@@ -1,0 +1,443 @@
+1
+00:00:00,750 --> 00:00:01,792
+Quick question.
+
+2
+00:00:01,792 --> 00:00:06,310
+What's the gradient of the line two x plus three y equals twelve?
+
+3
+00:00:07,790 --> 00:00:12,409
+If you said two, you've just made one of the most common mistakes with straight
+
+4
+00:00:12,409 --> 00:00:12,760
+lines.
+
+5
+00:00:12,760 --> 00:00:15,800
+The number in front of x is not always the gradient.
+
+6
+00:00:17,280 --> 00:00:21,838
+By the end of this video you'll find a gradient from two points, from a graph or
+
+7
+00:00:21,838 --> 00:00:25,200
+from an equation, and sketch any line using its intercepts.
+
+8
+00:00:26,620 --> 00:00:31,730
+Every line that isn't vertical can be written as y equals m x plus c.
+
+9
+00:00:31,730 --> 00:00:34,100
+Two numbers tell you everything.
+
+10
+00:00:35,470 --> 00:00:36,856
+m is the gradient.
+
+11
+00:00:36,856 --> 00:00:41,397
+It tells you how much y changes each time x goes up by one.
+
+12
+00:00:41,397 --> 00:00:43,860
+We work it out as rise over run.
+
+13
+00:00:45,190 --> 00:00:46,703
+c is the y intercept.
+
+14
+00:00:46,703 --> 00:00:50,810
+That's where the line crosses the y axis, when x is zero.
+
+15
+00:00:52,240 --> 00:00:54,400
+Take y equals two x plus one.
+
+16
+00:00:54,400 --> 00:00:56,709
+It starts at one on the y axis.
+
+17
+00:00:56,709 --> 00:01:00,210
+Then for every one step across, it goes up two.
+
+18
+00:01:01,670 --> 00:01:06,007
+Some courses write the same thing as y equals a plus b x.
+
+19
+00:01:06,007 --> 00:01:09,584
+Then b is the gradient, and a is the intercept.
+
+20
+00:01:09,584 --> 00:01:14,910
+When y is on its own, the number multiplying x is always the gradient.
+
+21
+00:01:16,330 --> 00:01:19,970
+Before you calculate anything, look at which way the line goes.
+
+22
+00:01:21,450 --> 00:01:26,210
+Reading from left to right, if the line goes up, the gradient is positive.
+
+23
+00:01:27,680 --> 00:01:30,180
+If it goes down, the gradient is negative.
+
+24
+00:01:31,600 --> 00:01:36,140
+If it's flat, the rise is zero, so the gradient is zero.
+
+25
+00:01:37,660 --> 00:01:42,001
+And a vertical line, like x equals three, has a run of zero.
+
+26
+00:01:42,001 --> 00:01:45,980
+You can't divide by zero, so its gradient is undefined.
+
+27
+00:01:47,400 --> 00:01:48,292
+Example one.
+
+28
+00:01:48,292 --> 00:01:54,460
+Find the gradient of the line through negative two, seven, and four, negative five.
+
+29
+00:01:55,890 --> 00:02:00,270
+Gradient is the change in y over the change in x.
+
+30
+00:02:00,270 --> 00:02:04,650
+That's y two minus y one, over x two minus x one.
+
+31
+00:02:06,170 --> 00:02:09,980
+Put the numbers in, with brackets around the negatives.
+
+32
+00:02:09,980 --> 00:02:13,860
+Negative five minus seven, over four minus negative two.
+
+33
+00:02:15,340 --> 00:02:17,411
+The top is negative twelve.
+
+34
+00:02:17,411 --> 00:02:22,780
+On the bottom, four minus negative two is four plus two, which is six.
+
+35
+00:02:24,160 --> 00:02:26,709
+Negative twelve over six is negative two.
+
+36
+00:02:26,709 --> 00:02:31,310
+The line goes down two for every one across, and that matches the picture.
+
+37
+00:02:32,730 --> 00:02:33,502
+Example two.
+
+38
+00:02:33,502 --> 00:02:37,360
+This time you're given the graph, and you want its equation.
+
+39
+00:02:38,840 --> 00:02:41,889
+Start where the line crosses the y axis.
+
+40
+00:02:41,889 --> 00:02:45,090
+That's negative one, so c is negative one.
+
+41
+00:02:46,570 --> 00:02:49,633
+Now find another point you can read exactly.
+
+42
+00:02:49,633 --> 00:02:52,000
+This line goes through three, one.
+
+43
+00:02:53,450 --> 00:02:59,560
+From zero, negative one, to three, one, the run is three and the rise is two.
+
+44
+00:02:59,560 --> 00:03:01,940
+So the gradient is two thirds.
+
+45
+00:03:03,390 --> 00:03:04,895
+Put them together.
+
+46
+00:03:04,895 --> 00:03:07,570
+y equals two thirds x minus one.
+
+47
+00:03:09,020 --> 00:03:11,612
+Check it with the point three, one.
+
+48
+00:03:11,612 --> 00:03:14,944
+Two thirds of three is two, minus one is one.
+
+49
+00:03:14,944 --> 00:03:15,610
+It works.
+
+50
+00:03:16,961 --> 00:03:17,982
+Example three.
+
+51
+00:03:17,982 --> 00:03:21,412
+Sketch three x minus four y equals twenty four.
+
+52
+00:03:21,412 --> 00:03:26,081
+When a line looks like this, the intercepts are the fastest way.
+
+53
+00:03:27,591 --> 00:03:30,581
+For the y intercept, let x be zero.
+
+54
+00:03:30,581 --> 00:03:35,451
+Negative four y equals twenty four, so y is negative six.
+
+55
+00:03:36,861 --> 00:03:39,866
+For the x intercept, let y be zero.
+
+56
+00:03:39,866 --> 00:03:43,471
+Three x equals twenty four, so x is eight.
+
+57
+00:03:44,911 --> 00:03:49,210
+Mark both points, rule a straight line through them, and label them.
+
+58
+00:03:49,210 --> 00:03:50,411
+That's your sketch.
+
+59
+00:03:51,891 --> 00:03:56,294
+On a graphics calculator, you usually need y on its own first.
+
+60
+00:03:56,294 --> 00:04:00,413
+Subtract three x, then divide every term by negative four.
+
+61
+00:04:00,413 --> 00:04:03,467
+That's y equals three quarters x minus six.
+
+62
+00:04:03,467 --> 00:04:07,941
+Then set the window so you can see both negative six and eight.
+
+63
+00:04:09,361 --> 00:04:11,229
+Back to the opening question.
+
+64
+00:04:11,229 --> 00:04:13,354
+Two x plus three y equals twelve.
+
+65
+00:04:13,354 --> 00:04:16,961
+You can only read off the gradient when y is on its own.
+
+66
+00:04:18,391 --> 00:04:21,088
+Subtract two x from both sides.
+
+67
+00:04:21,088 --> 00:04:24,741
+Three y equals negative two x plus twelve.
+
+68
+00:04:26,191 --> 00:04:28,688
+Now divide every term by three.
+
+69
+00:04:28,688 --> 00:04:32,071
+y equals negative two thirds x, plus four.
+
+70
+00:04:33,561 --> 00:04:36,961
+So the gradient is negative two thirds, not two.
+
+71
+00:04:36,961 --> 00:04:39,583
+And you get the y intercept for free.
+
+72
+00:04:39,583 --> 00:04:40,291
+It's four.
+
+73
+00:04:41,711 --> 00:04:44,021
+Now, the mistakes that cost marks.
+
+74
+00:04:45,441 --> 00:04:46,305
+Mistake one.
+
+75
+00:04:46,305 --> 00:04:48,682
+Putting the gradient upside down.
+
+76
+00:04:48,682 --> 00:04:54,659
+For the points one, two, and three, eight, students write two over six, and get one
+
+77
+00:04:54,659 --> 00:04:55,091
+third.
+
+78
+00:04:56,591 --> 00:05:00,678
+It's rise over run, so the change in y goes on top.
+
+79
+00:05:00,678 --> 00:05:02,441
+Six over two is three.
+
+80
+00:05:03,771 --> 00:05:04,758
+Mistake two.
+
+81
+00:05:04,758 --> 00:05:06,814
+Mixing up the intercepts.
+
+82
+00:05:06,814 --> 00:05:12,981
+For y equals two x minus six, students say the x intercept is negative six.
+
+83
+00:05:14,371 --> 00:05:16,931
+Negative six is the y intercept.
+
+84
+00:05:16,931 --> 00:05:19,731
+For the x intercept, let y be zero.
+
+85
+00:05:19,731 --> 00:05:22,291
+Two x equals six, so x is three.
+
+86
+00:05:23,711 --> 00:05:26,531
+Here's an exam style question to finish.
+
+87
+00:05:26,531 --> 00:05:30,480
+A line passes through zero, six, and four, negative two.
+
+88
+00:05:30,480 --> 00:05:36,192
+Find its equation, find where it crosses the x axis, and decide whether the point
+
+89
+00:05:36,192 --> 00:05:38,871
+ten, negative fourteen is on the line.
+
+90
+00:05:40,341 --> 00:05:42,511
+Pause the video and have a go first.
+
+91
+00:05:44,011 --> 00:05:44,918
+Welcome back.
+
+92
+00:05:44,918 --> 00:05:45,964
+Gradient first.
+
+93
+00:05:45,964 --> 00:05:49,104
+Negative two minus six, over four minus zero.
+
+94
+00:05:49,104 --> 00:05:52,941
+That's negative eight over four, which is negative two.
+
+95
+00:05:54,461 --> 00:05:59,107
+The point zero, six is on the y axis, so c is six.
+
+96
+00:05:59,107 --> 00:06:03,661
+The equation is y equals negative two x plus six.
+
+97
+00:06:05,181 --> 00:06:08,290
+For the x intercept, let y be zero.
+
+98
+00:06:08,290 --> 00:06:11,132
+Two x equals six, so x is three.
+
+99
+00:06:11,132 --> 00:06:13,441
+It crosses at three, zero.
+
+100
+00:06:14,961 --> 00:06:18,256
+To test the last point, substitute x equals ten.
+
+101
+00:06:18,256 --> 00:06:21,414
+Negative twenty plus six is negative fourteen.
+
+102
+00:06:21,414 --> 00:06:24,641
+That matches, so yes, the point is on the line.
+
+103
+00:06:26,016 --> 00:06:28,657
+Here's the whole topic in one line.
+
+104
+00:06:28,657 --> 00:06:33,636
+Get y on its own, then m is the gradient and c is the y intercept.
+
+105
+00:06:33,636 --> 00:06:35,598
+Gradient is rise over run.
+
+106
+00:06:35,598 --> 00:06:39,446
+For the intercepts, let the other variable be zero.
+
+107
+00:06:40,996 --> 00:06:46,124
+Next in the playlist is linear models, where the gradient and the intercept start to
+
+108
+00:06:46,124 --> 00:06:49,786
+mean real things, like a cost per kilometre and a fixed fee.
+
+109
+00:06:51,236 --> 00:06:55,724
+And if you want more practice questions like these, the Show Your Working study
+
+110
+00:06:55,724 --> 00:06:57,883
+guide for your course is linked below.
+
+111
+00:06:57,883 --> 00:06:59,246
+See you in the next one.
