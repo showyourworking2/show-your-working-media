@@ -6356,12 +6356,26 @@
     }
    ],
    "order": 131,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "CHSecQEn7W0",
+   "publish_at": "2026-12-21T13:49:34+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Does the best-fit line pass through your data points? #shorts",
+     "status": "live",
+     "yt_id": "8nWkXeAXLvY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/beb3a9d1d60d125b8bad59ee697ed09419eeea37/short0.mp4",
+     "ig_caption_file": "work/STA11/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-21T02:43:48.613154+00:00"
+   "claimed_at": "2026-12-21T02:43:48.613154+00:00",
+   "yt_title": "Least-Squares Regression Line: Through No Points?",
+   "upload_sha": "beb3a9d1d60d125b8bad59ee697ed09419eeea37"
   },
   {
    "id": "STA12",

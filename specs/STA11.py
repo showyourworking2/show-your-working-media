@@ -38,7 +38,7 @@ SCENES.append(dict(padtop=120, beats=[
     "So the line is y hat equals twenty one point two plus two point four x."],
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · from summary statistics</div>', None, ""),
-  (0, "pen", '<div class="pen huge">x̄ = 12, s = 3 · ȳ = 50, s = 9 · r = 0.8</div>', "study time has a mean", ""),
+  (0, "pen", '<div class="pen huge">x̄ = 12, s = 3<br>ȳ = 50, s = 9 · r = 0.8</div>', "study time has a mean", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">b = 0.8 × 9 ÷ 3 = 2.4</span></div>', "The gradient is", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">a = 50 − 2.4 × 12 = 21.2</span></div>', "The intercept is", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + hl('ŷ = 21.2 + 2.4x') + '</span></div>', "So the line is", ""),]))
