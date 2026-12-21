@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:04,024
+Here's a scatterplot of study time and test marks.
+
+2
+00:00:04,024 --> 00:00:06,905
+The question says, describe the association.
+
+3
+00:00:06,905 --> 00:00:08,280
+What would you write?
+
+4
+00:00:09,700 --> 00:00:11,808
+Most students write, it goes up.
+
+5
+00:00:11,808 --> 00:00:14,114
+That's only one part of the answer.
+
+6
+00:00:14,114 --> 00:00:16,750
+The question is asking for three things.
+
+7
+00:00:18,250 --> 00:00:23,797
+By the end of this video you'll describe any scatterplot in one full sentence.
+
+8
+00:00:23,797 --> 00:00:27,210
+Direction, form and strength, plus any outliers.
+
+9
+00:00:28,630 --> 00:00:33,982
+A scatterplot shows two numerical variables, measured on the same people or things.
+
+10
+00:00:33,982 --> 00:00:35,530
+Each dot is one of them.
+
+11
+00:00:37,000 --> 00:00:40,327
+Before you draw it, decide which variable goes where.
+
+12
+00:00:40,327 --> 00:00:45,224
+The explanatory variable is the one you'd use to explain or predict the other.
+
+13
+00:00:45,224 --> 00:00:47,170
+It goes on the horizontal axis.
+
+14
+00:00:48,630 --> 00:00:51,763
+The response variable is the one that might respond.
+
+15
+00:00:51,763 --> 00:00:53,510
+It goes on the vertical axis.
+
+16
+00:00:54,930 --> 00:00:59,837
+For study time and test marks, study time might help explain the mark.
+
+17
+00:00:59,837 --> 00:01:02,360
+So hours go across, and marks go up.
+
+18
+00:01:03,840 --> 00:01:08,471
+You might also see them called the independent and dependent variables.
+
+19
+00:01:08,471 --> 00:01:09,710
+It's the same idea.
+
+20
+00:01:11,130 --> 00:01:12,750
+Part one is direction.
+
+21
+00:01:12,750 --> 00:01:15,180
+Read the plot from left to right.
+
+22
+00:01:16,600 --> 00:01:20,225
+If the dots drift upwards, the association is positive.
+
+23
+00:01:20,225 --> 00:01:23,850
+As one variable increases, the other tends to increase.
+
+24
+00:01:25,310 --> 00:01:27,852
+If they drift downwards, it's negative.
+
+25
+00:01:27,852 --> 00:01:30,850
+As one increases, the other tends to decrease.
+
+26
+00:01:32,300 --> 00:01:35,420
+And if there's no pattern at all, there's no association.
+
+27
+00:01:36,840 --> 00:01:38,715
+Notice the words, tends to.
+
+28
+00:01:38,715 --> 00:01:40,312
+It's a general pattern.
+
+29
+00:01:40,312 --> 00:01:42,950
+Not every single dot has to follow it.
+
+30
+00:01:44,370 --> 00:01:46,790
+Parts two and three are form and strength.
+
+31
+00:01:48,020 --> 00:01:49,384
+Form means the shape.
+
+32
+00:01:49,384 --> 00:01:52,503
+If the dots follow a straight line, it's linear.
+
+33
+00:01:52,503 --> 00:01:55,036
+Strength is how closely they follow it.
+
+34
+00:01:55,036 --> 00:01:57,830
+These dots hug the line, so this is strong.
+
+35
+00:01:59,270 --> 00:02:03,016
+These dots still drift upwards, but they're spread out a lot.
+
+36
+00:02:03,016 --> 00:02:05,105
+The form is linear, but it's weak.
+
+37
+00:02:05,105 --> 00:02:07,500
+Anything in between is called moderate.
+
+38
+00:02:09,030 --> 00:02:13,391
+And here the dots climb quickly, then level off, along a clear curve.
+
+39
+00:02:13,391 --> 00:02:16,551
+It's still positive, but it's not a straight line.
+
+40
+00:02:16,551 --> 00:02:18,004
+The form is non-linear.
+
+41
+00:02:18,004 --> 00:02:21,480
+It's still a strong association, just not a linear one.
+
+42
+00:02:22,950 --> 00:02:27,210
+An outlier is a dot that sits well away from the pattern of the others.
+
+43
+00:02:27,210 --> 00:02:28,890
+If there is one, mention it.
+
+44
+00:02:30,310 --> 00:02:31,198
+Example one.
+
+45
+00:02:31,198 --> 00:02:36,970
+A cafe records the temperature each day, and how many hot chocolates it sells.
+
+46
+00:02:36,970 --> 00:02:39,190
+Which variable is explanatory?
+
+47
+00:02:40,670 --> 00:02:42,876
+The temperature might explain the sales.
+
+48
+00:02:42,876 --> 00:02:45,358
+Hot chocolate sales can't change the weather.
+
+49
+00:02:45,358 --> 00:02:47,730
+So temperature goes on the horizontal axis.
+
+50
+00:02:49,120 --> 00:02:49,826
+Direction.
+
+51
+00:02:49,826 --> 00:02:53,640
+The dots go down from left to right, so it's negative.
+
+52
+00:02:54,950 --> 00:02:55,299
+Form.
+
+53
+00:02:55,299 --> 00:02:58,366
+They follow a straight line, so it's linear.
+
+54
+00:02:58,366 --> 00:02:58,994
+Strength.
+
+55
+00:02:58,994 --> 00:03:02,340
+They're very close to that line, so it's strong.
+
+56
+00:03:03,790 --> 00:03:05,289
+Now put it in context.
+
+57
+00:03:05,289 --> 00:03:10,399
+There is a strong, negative, linear association between temperature and hot
+
+58
+00:03:10,399 --> 00:03:11,489
+chocolate sales.
+
+59
+00:03:11,489 --> 00:03:15,100
+As the temperature increases, sales tend to decrease.
+
+60
+00:03:16,470 --> 00:03:17,347
+Example two.
+
+61
+00:03:17,347 --> 00:03:21,145
+This plot shows the age and price of nine used cars.
+
+62
+00:03:21,145 --> 00:03:25,090
+Describe the association, and comment on any outliers.
+
+63
+00:03:26,510 --> 00:03:29,471
+Eight of the cars follow a clear pattern.
+
+64
+00:03:29,471 --> 00:03:31,637
+Older cars tend to be cheaper.
+
+65
+00:03:31,637 --> 00:03:34,020
+It's strong, negative and linear.
+
+66
+00:03:35,570 --> 00:03:37,070
+But one dot doesn't fit.
+
+67
+00:03:37,070 --> 00:03:41,320
+It's a nine year old car, selling for twenty eight thousand dollars.
+
+68
+00:03:41,320 --> 00:03:44,320
+The pattern would put it at around ten thousand.
+
+69
+00:03:45,700 --> 00:03:46,722
+That's an outlier.
+
+70
+00:03:46,722 --> 00:03:51,038
+It might be a typing error, or it might be a real car that's special, like a
+
+71
+00:03:51,038 --> 00:03:52,060
+collector's model.
+
+72
+00:03:53,480 --> 00:03:54,237
+So check it.
+
+73
+00:03:54,237 --> 00:03:55,561
+Don't just delete it.
+
+74
+00:03:55,561 --> 00:04:00,670
+You only remove an outlier if you have a good reason, like a mistake in the data.
+
+75
+00:04:02,090 --> 00:04:05,580
+Back to the study plot, and that answer, it goes up.
+
+76
+00:04:05,580 --> 00:04:06,990
+Let's do it properly.
+
+77
+00:04:08,410 --> 00:04:09,178
+Direction.
+
+78
+00:04:09,178 --> 00:04:11,865
+Up from left to right, so positive.
+
+79
+00:04:11,865 --> 00:04:12,249
+Form.
+
+80
+00:04:12,249 --> 00:04:15,550
+The dots follow a straight line, so linear.
+
+81
+00:04:16,940 --> 00:04:17,614
+Strength.
+
+82
+00:04:17,614 --> 00:04:20,462
+They sit close to the line, so strong.
+
+83
+00:04:20,462 --> 00:04:22,410
+And there are no outliers.
+
+84
+00:04:23,820 --> 00:04:25,239
+Here's the sentence.
+
+85
+00:04:25,239 --> 00:04:30,988
+There is a strong, positive, linear association between study time and test mark.
+
+86
+00:04:30,988 --> 00:04:34,750
+As study time increases, test marks tend to increase.
+
+87
+00:04:36,160 --> 00:04:40,874
+Three describing words, both variables, and what it means.
+
+88
+00:04:40,874 --> 00:04:41,280
+Done!
+
+89
+00:04:42,700 --> 00:04:44,850
+Now, the mistakes that cost marks.
+
+90
+00:04:46,330 --> 00:04:47,163
+Mistake one.
+
+91
+00:04:47,163 --> 00:04:49,107
+Thinking strong means steep.
+
+92
+00:04:49,107 --> 00:04:52,440
+Students see a steep pattern and call it strong.
+
+93
+00:04:53,780 --> 00:04:57,034
+Strength is about how close the dots are to the pattern.
+
+94
+00:04:57,034 --> 00:05:00,230
+A gentle slope can be strong, if the dots hug the line.
+
+95
+00:05:01,560 --> 00:05:02,428
+Mistake two.
+
+96
+00:05:02,428 --> 00:05:03,658
+Claiming a cause.
+
+97
+00:05:03,658 --> 00:05:07,997
+On days with more ice cream sales, more people get sunburnt.
+
+98
+00:05:07,997 --> 00:05:11,180
+So students write, ice cream causes sunburn.
+
+99
+00:05:12,640 --> 00:05:15,797
+A scatterplot only shows an association.
+
+100
+00:05:15,797 --> 00:05:19,270
+Here, hot sunny weather drives both of them.
+
+101
+00:05:19,270 --> 00:05:21,480
+Write, tends to, not causes.
+
+102
+00:05:22,900 --> 00:05:25,444
+Here's an exam style question to finish.
+
+103
+00:05:25,444 --> 00:05:30,403
+The scatterplot shows eight beach town cafes, their distance from the beach in
+
+104
+00:05:30,403 --> 00:05:33,646
+kilometres, and their number of customers in a day.
+
+105
+00:05:33,646 --> 00:05:38,670
+Name the response variable, identify any outlier, and describe the association.
+
+106
+00:05:40,090 --> 00:05:42,300
+Pause the video and have a go first.
+
+107
+00:05:43,800 --> 00:05:44,692
+Welcome back.
+
+108
+00:05:44,692 --> 00:05:47,572
+Distance might explain how busy a cafe is.
+
+109
+00:05:47,572 --> 00:05:52,510
+So distance is explanatory, and the number of customers is the response.
+
+110
+00:05:54,030 --> 00:05:58,764
+The outlier is the cafe four kilometres away, with two hundred and seventy
+
+111
+00:05:58,764 --> 00:05:59,403
+customers.
+
+112
+00:05:59,403 --> 00:06:02,090
+That's far more than the pattern suggests.
+
+113
+00:06:03,560 --> 00:06:09,051
+The other seven go down from left to right, they follow a straight line, and they
+
+114
+00:06:09,051 --> 00:06:10,135
+sit close to it.
+
+115
+00:06:10,135 --> 00:06:11,830
+Strong, negative, linear.
+
+116
+00:06:13,290 --> 00:06:18,314
+In context, as the distance from the beach increases, the number of customers tends
+
+117
+00:06:18,314 --> 00:06:19,040
+to decrease.
+
+118
+00:06:20,460 --> 00:06:22,547
+Here's scatterplots in one line.
+
+119
+00:06:22,547 --> 00:06:27,700
+Direction, form and strength, then outliers, then say what it means in context.
+
+120
+00:06:29,200 --> 00:06:34,452
+Next in the playlist is the correlation coefficient, r, where strength stops being a
+
+121
+00:06:34,452 --> 00:06:36,390
+judgement and becomes a number.
+
+122
+00:06:37,830 --> 00:06:42,228
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:06:42,228 --> 00:06:44,344
+guide for your course is linked below.
+
+124
+00:06:44,344 --> 00:06:45,680
+See you in the next one.

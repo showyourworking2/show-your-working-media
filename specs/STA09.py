@@ -35,7 +35,7 @@ SCENES.append(dict(padtop=120, beats=[
   (1, "stamp", '<div class="tag">You need 3 things.</div>', "three things", ""),
   (2, "up",  '<div class="sm gap">' + hl('direction + form + strength') + '</div>', "Direction, form", ""),]))
 
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=180, beats=[
     "A scatterplot shows two numerical variables, measured on the same people or things. Each dot is one of them.",
     "Before you draw it, decide which variable goes where. The explanatory variable is the one you'd use to explain or predict the other. It goes on the horizontal axis.",
     "The response variable is the one that might respond. It goes on the vertical axis.",
