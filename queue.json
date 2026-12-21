@@ -5595,12 +5595,26 @@
     }
    ],
    "order": 122,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "vxstcKdrPSo",
+   "publish_at": "2026-12-21T11:02:58+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "72 000 litres in a fish tank? Check your units #shorts",
+     "status": "live",
+     "yt_id": "hIfxsUGHyJU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9a6e4edfcb9ef3d74ad35b34eb137d66ce9bafd1/short0.mp4",
+     "ig_caption_file": "work/MEA05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T23:57:01.500693+00:00"
+   "claimed_at": "2026-12-20T23:57:01.500693+00:00",
+   "yt_title": "Volume and Capacity: 5 Solids, 1 Conversion",
+   "upload_sha": "9a6e4edfcb9ef3d74ad35b34eb137d66ce9bafd1"
   },
   {
    "id": "MEA06",
