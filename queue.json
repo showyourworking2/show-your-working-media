@@ -5962,11 +5962,12 @@
     }
    ],
    "order": 127,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-21T02:18:52.791185+00:00"
   },
   {
    "id": "STA08",
