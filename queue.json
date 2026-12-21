@@ -6049,12 +6049,26 @@
     }
    ],
    "order": 128,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "84xA9MYCsWU",
+   "publish_at": "2026-12-21T12:58:21+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "36 dog owners vs 27: why the 27 wins #shorts",
+     "status": "live",
+     "yt_id": "Xv16EfI5GMI",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/df2e8f1607bfb3e63cdadb0c1d730159aabe51e6/short0.mp4",
+     "ig_caption_file": "work/STA08/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-21T02:26:15.932715+00:00"
+   "claimed_at": "2026-12-21T02:26:15.932715+00:00",
+   "yt_title": "Two-Way Tables: Why 27 Beats 36 (Association Explained)",
+   "upload_sha": "df2e8f1607bfb3e63cdadb0c1d730159aabe51e6"
   },
   {
    "id": "STA09",

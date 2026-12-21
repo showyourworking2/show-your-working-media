@@ -1,0 +1,40 @@
+{
+ "title": "Two-Way Tables: Why 27 Beats 36 (Association Explained)",
+ "description": "How to use a two-way table to decide if there's an association between two categorical variables: explanatory and response variables, column percentages, and how to write the conclusion. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Who's more likely to own a dog?\n0:31 The idea: compare percentages, not counts\n1:27 Example 1: completing a two-way table\n2:28 Example 2: when there's no association\n3:13 Example 3: writing the conclusion\n4:11 Back to the hook: dog owners\n4:44 Common mistakes that cost marks\n5:33 Exam-style question: gym members\n6:34 Summary\n\nWhat's covered\n• Completing a two-way (frequency) table\n• Choosing the explanatory and response variables\n• Calculating row or column percentages\n• Deciding whether there is an association\n• Writing a conclusion that quotes percentages\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths (UK and international syllabuses; check your own exam board's wording). It assumes you know percentages of a total.\n\nShow your working.\n\n#maths #statistics #twowaytables",
+ "tags": [
+  "two way tables",
+  "two-way frequency table",
+  "association categorical variables",
+  "column percentages",
+  "row percentages",
+  "explanatory and response variables",
+  "categorical data",
+  "bivariate data",
+  "general maths statistics",
+  "statistics",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "gcse maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 36 of 90 city households and 27 of 45 country households own a dog. Which are more likely to own a dog?",
+  "1:27 200 students: 120 juniors, 78 of whom play sport, and 118 play sport altogether. Complete the table and compare.",
+  "2:28 12 of 100 brown-eyed people and 6 of 48 blue-eyed people are left-handed. Is there an association?",
+  "5:33 45 of 60 morning members and 54 of 90 evening members renewed. Is there an association?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)"
+ ]
+}
