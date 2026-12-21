@@ -5804,12 +5804,26 @@
     }
    ],
    "order": 125,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "YgESF143nwA",
+   "publish_at": "2026-12-21T12:10:03+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "$300 bill with an $80 call-out: how many hours? #shorts",
+     "status": "live",
+     "yt_id": "tkzUM2sLGYc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/abd6fa3a9701aa2f82443a6ef5ef5d6a3ab536bc/short0.mp4",
+     "ig_caption_file": "work/ALG02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-21T01:42:46.194534+00:00"
+   "claimed_at": "2026-12-21T01:42:46.194534+00:00",
+   "yt_title": "Solving Linear Equations: Undo in Reverse Order",
+   "upload_sha": "abd6fa3a9701aa2f82443a6ef5ef5d6a3ab536bc"
   },
   {
    "id": "ALG03",
