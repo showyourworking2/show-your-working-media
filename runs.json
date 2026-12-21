@@ -64,14 +64,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-15T15:14",
-   "text": "Yushan asked: PRB02 and PRB03 (+ Shorts) made public now. Related video done for PRB02 Short; pending for PRB03 Short"
-  },
-  {
-   "at": "2026-12-15T15:21",
-   "text": "Interactive run: TRG07 and its Short published (public)"
-  },
-  {
    "at": "2026-12-15T16:41",
    "text": "Production run: no scripts ready (4 still being scripted)"
   },
@@ -306,6 +298,10 @@
   {
    "at": "2026-12-21T19:27:32+10:00",
    "text": "Reel posted: Find one term without expanding #shorts"
+  },
+  {
+   "at": "2026-12-22T05:44:53+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written. SEQ01 stale claim reset to queued; it is next."
   }
  ]
 }
