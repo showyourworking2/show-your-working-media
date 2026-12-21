@@ -129,7 +129,6 @@ SCENES.append(dict(padtop=40, beats=[
     "So the volume is eighty one times one hundred and twenty five over twenty seven. Eighty one over twenty seven is three, and three times one hundred and twenty five is three hundred and seventy five cubic centimetres."],
   label="Exam-style question", pause=1, els=[
   (0, "up",  '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">Two similar solids have surface areas 54 cm² and 150 cm². The smaller has volume 81 cm³. Find the volume of the larger.</span></div>', None, ""),
-  (2, "up",  '<div class="sm">area → k → volume</div>', "Go through the length scale factor", ""),
   (3, "pen", '<div class="wl s">' + num(1) + '<span class="pen">k² = ' + frac('150', '54') + ' = ' + frac('25', '9') + '</span></div>', "so k squared", ""),
   (4, "pen", '<div class="wl s">' + num(2) + '<span class="pen">k = ' + frac('5', '3') + '</span></div>', "k is five over three", ""),
   (5, "pen", '<div class="wl s">' + num(3) + '<span class="pen">k³ = ' + frac('125', '27') + '</span></div>', "Volumes scale by k cubed", ""),

@@ -1,0 +1,40 @@
+{
+ "title": "Similar Figures: Why 2× Taller Holds 8× More",
+ "description": "How to use the scale factor in similar figures and similar triangles: find missing lengths, then scale areas by k² and volumes by k³. Worked examples (shadows, areas to lengths) and an exam-style surface area to volume question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Twice as tall, how much more?\n0:31 The idea: similar figures and the scale factor\n1:12 Example 1: similar triangles with shadows\n2:04 Length k, area k², volume k³\n2:43 Example 2: from areas back to lengths\n3:20 Back to the hook: the jars\n3:48 Common mistakes that cost marks\n4:45 Exam-style question: area to volume\n5:53 Summary\n\nWhat's covered\n• What makes two figures similar, and similar triangles from two equal angles\n• The scale factor k = new length ÷ old length\n• Finding missing lengths with similar triangles\n• Areas scale by k² and volumes by k³\n• Working backwards from an area or volume ratio to k\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, SACE General Maths, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths (UK and international syllabuses; check your own exam board's wording). It assumes you know ratios, square roots and cube roots.\n\nShow your working.\n\n#maths #similarity #geometry",
+ "tags": [
+  "similar figures",
+  "scale factor",
+  "similar triangles",
+  "area scale factor",
+  "volume scale factor",
+  "k squared k cubed",
+  "similarity",
+  "shadow problems",
+  "general maths",
+  "measurement",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "VCE General Maths maths",
+  "gcse maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Two similar jars: the big one is twice as tall and the small one holds 250 mL. How much does the big one hold?",
+  "1:13 A 1.8 m person casts a 2.4 m shadow when a tree casts a 16 m shadow. How tall is the tree?",
+  "2:43 Similar triangles have areas 20 cm² and 45 cm². A side of the small one is 6 cm. Find the matching side.",
+  "4:45 Similar solids have surface areas 54 cm² and 150 cm². The smaller has volume 81 cm³. Find the larger volume."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+  "VCE General Maths Unit 2",
+  "WACE Mathematics Applications ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)"
+ ]
+}

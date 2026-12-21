@@ -5667,12 +5667,26 @@
     }
    ],
    "order": 123,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "YwP2oRz32rU",
+   "publish_at": "2026-12-21T11:22:49+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Twice as tall doesn't mean twice as much #shorts",
+     "status": "live",
+     "yt_id": "SpGNKMb-FBU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d94d1ded93167e598b98ef6bff5c5573413e66a7/short0.mp4",
+     "ig_caption_file": "work/MEA06/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T23:57:01.500693+00:00"
+   "claimed_at": "2026-12-20T23:57:01.500693+00:00",
+   "yt_title": "Similar Figures: Why 2× Taller Holds 8× More",
+   "upload_sha": "d94d1ded93167e598b98ef6bff5c5573413e66a7"
   },
   {
    "id": "MEA07",
