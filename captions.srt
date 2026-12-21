@@ -1,0 +1,423 @@
+1
+00:00:00,750 --> 00:00:03,150
+Two jars are exactly the same shape.
+
+2
+00:00:03,150 --> 00:00:05,083
+The big one is twice as tall.
+
+3
+00:00:05,083 --> 00:00:08,683
+The small one holds two hundred and fifty millilitres.
+
+4
+00:00:08,683 --> 00:00:10,750
+How much does the big one hold?
+
+5
+00:00:12,230 --> 00:00:15,548
+Most students say five hundred millilitres.
+
+6
+00:00:15,548 --> 00:00:17,787
+Twice as tall, twice as much.
+
+7
+00:00:17,787 --> 00:00:19,330
+It's not even close.
+
+8
+00:00:20,880 --> 00:00:25,859
+By the end of this video you'll use scale factors to find missing lengths, areas and
+
+9
+00:00:25,859 --> 00:00:30,600
+volumes in similar figures, and you'll know exactly how much that big jar holds.
+
+10
+00:00:32,020 --> 00:00:35,772
+Two figures are similar if one is an enlargement of the other.
+
+11
+00:00:35,772 --> 00:00:37,890
+Same shape, maybe a different size.
+
+12
+00:00:39,390 --> 00:00:44,603
+That means matching angles are equal, and every pair of matching sides is in the
+
+13
+00:00:44,603 --> 00:00:45,320
+same ratio.
+
+14
+00:00:46,810 --> 00:00:49,065
+That ratio is the scale factor, k.
+
+15
+00:00:49,065 --> 00:00:52,580
+It's a new length divided by the matching old length.
+
+16
+00:00:54,020 --> 00:00:57,087
+If k is bigger than one, it's an enlargement.
+
+17
+00:00:57,087 --> 00:01:00,290
+If k is between zero and one, it's a reduction.
+
+18
+00:01:01,840 --> 00:01:06,482
+For triangles, you only need two pairs of equal angles to know they're similar.
+
+19
+00:01:06,482 --> 00:01:11,300
+The third angle has to match too, because the angles add to one hundred and eighty
+
+20
+00:01:11,300 --> 00:01:11,770
+degrees.
+
+21
+00:01:13,190 --> 00:01:14,195
+Let's try one.
+
+22
+00:01:14,195 --> 00:01:19,866
+A person one point eight metres tall casts a shadow two point four metres long.
+
+23
+00:01:19,866 --> 00:01:24,173
+At the same time, a tree casts a shadow sixteen metres long.
+
+24
+00:01:24,173 --> 00:01:25,680
+How tall is the tree?
+
+25
+00:01:27,130 --> 00:01:32,097
+The sun's rays hit both at the same angle, and both stand at right angles to the
+
+26
+00:01:32,097 --> 00:01:32,532
+ground.
+
+27
+00:01:32,532 --> 00:01:35,450
+Two equal angles, so the triangles are similar.
+
+28
+00:01:36,920 --> 00:01:40,123
+Match height with height, and shadow with shadow.
+
+29
+00:01:40,123 --> 00:01:44,960
+The tree's height over one point eight equals sixteen over two point four.
+
+30
+00:01:46,310 --> 00:01:51,718
+Sixteen over two point four is the scale factor, about six point six seven.
+
+31
+00:01:51,718 --> 00:01:54,530
+Multiply both sides by one point eight.
+
+32
+00:01:55,920 --> 00:02:00,989
+h equals one point eight times sixteen, divided by two point four.
+
+33
+00:02:00,989 --> 00:02:03,370
+The tree is twelve metres tall.
+
+34
+00:02:04,790 --> 00:02:06,161
+Now the big idea.
+
+35
+00:02:06,161 --> 00:02:07,692
+Lengths scale by k.
+
+36
+00:02:07,692 --> 00:02:09,950
+But areas and volumes don't.
+
+37
+00:02:11,280 --> 00:02:15,651
+Picture a one centimetre cube, and double every length.
+
+38
+00:02:15,651 --> 00:02:20,579
+Now each face is two by two, so its area is four times as big.
+
+39
+00:02:20,579 --> 00:02:21,930
+That's k squared.
+
+40
+00:02:23,370 --> 00:02:27,831
+And the volume is two by two by two, which is eight times as big.
+
+41
+00:02:27,831 --> 00:02:28,860
+That's k cubed.
+
+42
+00:02:30,310 --> 00:02:35,988
+So if the length scale factor is k, areas multiply by k squared, and volumes
+
+43
+00:02:35,988 --> 00:02:37,482
+multiply by k cubed.
+
+44
+00:02:37,482 --> 00:02:41,890
+This works for any pair of similar figures, not just cubes.
+
+45
+00:02:43,310 --> 00:02:45,058
+Next one, going backwards.
+
+46
+00:02:45,058 --> 00:02:50,235
+Two similar triangles have areas of twenty and forty five square centimetres.
+
+47
+00:02:50,235 --> 00:02:53,125
+A side of the small one is six centimetres.
+
+48
+00:02:53,125 --> 00:02:55,680
+Find the matching side of the big one.
+
+49
+00:02:57,140 --> 00:02:59,108
+Areas scale by k squared.
+
+50
+00:02:59,108 --> 00:03:04,460
+So k squared is forty five over twenty, which is two point two five.
+
+51
+00:03:05,910 --> 00:03:08,746
+Take the square root to get back to lengths.
+
+52
+00:03:08,746 --> 00:03:13,130
+k is the square root of two point two five, which is one point five.
+
+53
+00:03:14,610 --> 00:03:16,214
+Now scale the length.
+
+54
+00:03:16,214 --> 00:03:19,650
+Six times one point five is nine centimetres.
+
+55
+00:03:20,981 --> 00:03:22,332
+Now back to the jars.
+
+56
+00:03:22,332 --> 00:03:26,451
+The big jar is twice as tall, so the length scale factor is two.
+
+57
+00:03:27,901 --> 00:03:31,807
+Capacity is a volume, so it scales by k cubed.
+
+58
+00:03:31,807 --> 00:03:33,421
+Two cubed is eight.
+
+59
+00:03:34,881 --> 00:03:39,401
+Two hundred and fifty millilitres times eight is two thousand millilitres.
+
+60
+00:03:39,401 --> 00:03:40,501
+That's two litres.
+
+61
+00:03:41,921 --> 00:03:45,917
+So the jar that's twice as tall holds eight times as much.
+
+62
+00:03:45,917 --> 00:03:46,674
+Not double.
+
+63
+00:03:46,674 --> 00:03:47,501
+Eight times.
+
+64
+00:03:48,921 --> 00:03:51,201
+Now, the mistakes that cost marks.
+
+65
+00:03:52,661 --> 00:03:53,459
+Mistake one.
+
+66
+00:03:53,459 --> 00:03:54,854
+Scaling an area by k.
+
+67
+00:03:54,854 --> 00:03:59,972
+A ten by fifteen centimetre photo has an area of one hundred and fifty square
+
+68
+00:03:59,972 --> 00:04:00,770
+centimetres.
+
+69
+00:04:00,770 --> 00:04:06,020
+Enlarge it by a scale factor of three, and students write one hundred and fifty
+
+70
+00:04:06,020 --> 00:04:09,011
+times three, which is four hundred and fifty.
+
+71
+00:04:10,451 --> 00:04:13,621
+Area scales by k squared, so multiply by nine.
+
+72
+00:04:13,621 --> 00:04:17,962
+That's one thousand three hundred and fifty square centimetres.
+
+73
+00:04:17,962 --> 00:04:23,061
+Check it: thirty times forty five is one thousand three hundred and fifty.
+
+74
+00:04:24,541 --> 00:04:25,407
+Mistake two.
+
+75
+00:04:25,407 --> 00:04:26,995
+Mismatching the sides.
+
+76
+00:04:26,995 --> 00:04:32,697
+For the tree, writing h over sixteen equals two point four over one point eight
+
+77
+00:04:32,697 --> 00:04:36,161
+gives about twenty one point three three metres.
+
+78
+00:04:37,701 --> 00:04:39,858
+That compares a height with a shadow.
+
+79
+00:04:39,858 --> 00:04:44,521
+Match height with height, and shadow with shadow, and the tree is twelve metres.
+
+80
+00:04:45,941 --> 00:04:48,576
+Here's an exam style question to finish.
+
+81
+00:04:48,576 --> 00:04:54,111
+Two similar solids have surface areas of fifty four and one hundred and fifty square
+
+82
+00:04:54,111 --> 00:04:54,902
+centimetres.
+
+83
+00:04:54,902 --> 00:04:58,921
+The smaller one has a volume of eighty one cubic centimetres.
+
+84
+00:04:58,921 --> 00:05:01,161
+Find the volume of the larger one.
+
+85
+00:05:02,621 --> 00:05:05,171
+Pause the video and have a go first.
+
+86
+00:05:06,671 --> 00:05:07,479
+Welcome back.
+
+87
+00:05:07,479 --> 00:05:10,091
+You can't go straight from area to volume.
+
+88
+00:05:10,091 --> 00:05:12,641
+Go through the length scale factor first.
+
+89
+00:05:14,131 --> 00:05:19,652
+Areas scale by k squared, so k squared is one hundred and fifty over fifty four.
+
+90
+00:05:19,652 --> 00:05:22,481
+That simplifies to twenty five over nine.
+
+91
+00:05:23,911 --> 00:05:25,356
+Square root both.
+
+92
+00:05:25,356 --> 00:05:27,141
+k is five over three.
+
+93
+00:05:28,781 --> 00:05:30,735
+Volumes scale by k cubed.
+
+94
+00:05:30,735 --> 00:05:36,441
+Five over three, cubed, is one hundred and twenty five over twenty seven.
+
+95
+00:05:37,861 --> 00:05:43,136
+So the volume is eighty one times one hundred and twenty five over twenty seven.
+
+96
+00:05:43,136 --> 00:05:48,542
+Eighty one over twenty seven is three, and three times one hundred and twenty five
+
+97
+00:05:48,542 --> 00:05:51,971
+is three hundred and seventy five cubic centimetres.
+
+98
+00:05:53,391 --> 00:05:55,896
+So, similar figures in one line.
+
+99
+00:05:55,896 --> 00:05:59,733
+Find the length scale factor k by matching sides.
+
+100
+00:05:59,733 --> 00:06:04,900
+Lengths multiply by k, areas by k squared, and volumes by k cubed.
+
+101
+00:06:04,900 --> 00:06:10,381
+Going backwards, take the square root or the cube root to get k first.
+
+102
+00:06:11,871 --> 00:06:16,788
+Next in the playlist is scale drawings, maps and building plans, where the scale
+
+103
+00:06:16,788 --> 00:06:18,571
+factor is written as a ratio.
+
+104
+00:06:20,031 --> 00:06:24,384
+And if you want more practice questions like these, the Show Your Working study
+
+105
+00:06:24,384 --> 00:06:26,478
+guide for your course is linked below.
+
+106
+00:06:26,478 --> 00:06:27,801
+See you in the next one.
