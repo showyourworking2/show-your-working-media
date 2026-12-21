@@ -1,0 +1,423 @@
+1
+00:00:00,750 --> 00:00:05,284
+A plumber charges eighty dollars to turn up, plus fifty five dollars per hour.
+
+2
+00:00:05,284 --> 00:00:07,610
+The final bill is three hundred dollars.
+
+3
+00:00:07,610 --> 00:00:09,470
+How many hours did the job take?
+
+4
+00:00:10,910 --> 00:00:16,626
+Most students divide three hundred by fifty five and get five point four five hours.
+
+5
+00:00:16,626 --> 00:00:19,620
+That ignores the eighty dollar call-out fee.
+
+6
+00:00:21,100 --> 00:00:25,520
+By the end of this video you'll solve equations with brackets, fractions and
+
+7
+00:00:25,520 --> 00:00:29,940
+unknowns on both sides, and turn word problems into equations you can solve.
+
+8
+00:00:31,360 --> 00:00:32,967
+An equation is a balance.
+
+9
+00:00:32,967 --> 00:00:38,110
+Both sides are equal, and whatever you do to one side, you must do to the other.
+
+10
+00:00:39,590 --> 00:00:42,983
+Your goal is to get the unknown, x, on its own.
+
+11
+00:00:42,983 --> 00:00:47,170
+To do that, undo what's been done to it, in reverse order.
+
+12
+00:00:48,670 --> 00:00:52,031
+Take three x plus five equals twenty three.
+
+13
+00:00:52,031 --> 00:00:56,252
+First, x was multiplied by three, then five was added.
+
+14
+00:00:56,252 --> 00:00:59,300
+So undo the five first, then the three.
+
+15
+00:01:00,730 --> 00:01:05,586
+Subtract five from both sides to get three x equals eighteen.
+
+16
+00:01:05,586 --> 00:01:08,850
+Divide both sides by three, and x is six.
+
+17
+00:01:10,270 --> 00:01:12,958
+Always check by substituting back.
+
+18
+00:01:12,958 --> 00:01:16,278
+Three times six plus five is twenty three.
+
+19
+00:01:16,278 --> 00:01:16,990
+It works.
+
+20
+00:01:18,410 --> 00:01:22,472
+Let's try one with brackets and unknowns on both sides.
+
+21
+00:01:22,472 --> 00:01:26,830
+Solve three times x minus four, all equals two x plus five.
+
+22
+00:01:28,290 --> 00:01:30,346
+Expand the bracket first.
+
+23
+00:01:30,346 --> 00:01:36,514
+Three times x is three x, and three times negative four is negative twelve.
+
+24
+00:01:36,514 --> 00:01:39,310
+Every term inside gets multiplied.
+
+25
+00:01:40,810 --> 00:01:43,746
+Now collect the x terms on one side.
+
+26
+00:01:43,746 --> 00:01:48,720
+Subtract two x from both sides, and three x minus two x is x.
+
+27
+00:01:50,200 --> 00:01:52,981
+That leaves x minus twelve equals five.
+
+28
+00:01:52,981 --> 00:01:56,190
+Add twelve to both sides, and x is seventeen.
+
+29
+00:01:57,560 --> 00:01:58,818
+Check both sides.
+
+30
+00:01:58,818 --> 00:02:04,667
+Three times seventeen minus four is three times thirteen, which is thirty nine.
+
+31
+00:02:04,667 --> 00:02:08,590
+And two times seventeen plus five is thirty nine too.
+
+32
+00:02:10,010 --> 00:02:11,132
+Now fractions.
+
+33
+00:02:11,132 --> 00:02:16,820
+Solve two x plus one, all over three, equals x plus four, all over two.
+
+34
+00:02:18,310 --> 00:02:22,749
+To clear the fractions, multiply both sides by a common multiple of the
+
+35
+00:02:22,749 --> 00:02:23,562
+denominators.
+
+36
+00:02:23,562 --> 00:02:25,500
+Three and two both go into six.
+
+37
+00:02:26,940 --> 00:02:30,790
+Six times the left side is two lots of two x plus one.
+
+38
+00:02:30,790 --> 00:02:34,640
+Six times the right side is three lots of x plus four.
+
+39
+00:02:36,130 --> 00:02:36,838
+Expand.
+
+40
+00:02:36,838 --> 00:02:41,190
+Four x plus two equals three x plus twelve.
+
+41
+00:02:42,560 --> 00:02:46,932
+Subtract three x from both sides, then subtract two.
+
+42
+00:02:46,932 --> 00:02:48,950
+That gives x equals ten.
+
+43
+00:02:50,320 --> 00:02:50,777
+Check.
+
+44
+00:02:50,777 --> 00:02:55,193
+Two times ten plus one is twenty one, over three is seven.
+
+45
+00:02:55,193 --> 00:02:59,000
+Ten plus four is fourteen, over two is also seven.
+
+46
+00:03:00,364 --> 00:03:01,597
+Now a word problem.
+
+47
+00:03:01,597 --> 00:03:06,141
+Sam has one hundred and twenty dollars and saves forty dollars a week.
+
+48
+00:03:06,141 --> 00:03:10,879
+Mia has two hundred and ten dollars and saves twenty five dollars a week.
+
+49
+00:03:10,879 --> 00:03:14,124
+After how many weeks do they have the same amount?
+
+50
+00:03:15,434 --> 00:03:18,464
+Start by letting w be the number of weeks.
+
+51
+00:03:18,464 --> 00:03:22,359
+Sam's savings are one hundred and twenty plus forty w.
+
+52
+00:03:22,359 --> 00:03:25,894
+Mia's are two hundred and ten plus twenty five w.
+
+53
+00:03:27,384 --> 00:03:33,057
+They're equal, so one hundred and twenty plus forty w equals two hundred and ten
+
+54
+00:03:33,057 --> 00:03:34,404
+plus twenty five w.
+
+55
+00:03:35,824 --> 00:03:40,888
+Subtract twenty five w and subtract one hundred and twenty.
+
+56
+00:03:40,888 --> 00:03:45,094
+That leaves fifteen w equals ninety, so w is six.
+
+57
+00:03:46,514 --> 00:03:48,046
+Always answer in words.
+
+58
+00:03:48,046 --> 00:03:52,244
+After six weeks they each have three hundred and sixty dollars.
+
+59
+00:03:53,664 --> 00:03:55,032
+Back to the plumber.
+
+60
+00:03:55,032 --> 00:03:56,332
+Let h be the hours.
+
+61
+00:03:56,332 --> 00:04:00,984
+The bill is eighty plus fifty five h, and that equals three hundred.
+
+62
+00:04:02,374 --> 00:04:08,344
+Subtract eighty from both sides, and fifty five h equals two hundred and twenty.
+
+63
+00:04:09,794 --> 00:04:11,972
+Now divide by fifty five.
+
+64
+00:04:11,972 --> 00:04:12,843
+h is four.
+
+65
+00:04:12,843 --> 00:04:14,934
+The job took four hours.
+
+66
+00:04:16,174 --> 00:04:16,752
+Check it.
+
+67
+00:04:16,752 --> 00:04:21,766
+Fifty five times four is two hundred and twenty, plus eighty is three hundred.
+
+68
+00:04:21,766 --> 00:04:25,044
+Dividing first would have skipped the call-out fee.
+
+69
+00:04:26,464 --> 00:04:28,694
+Now, the mistakes that cost marks.
+
+70
+00:04:30,164 --> 00:04:31,034
+Mistake one.
+
+71
+00:04:31,034 --> 00:04:34,079
+Not multiplying every term in the bracket.
+
+72
+00:04:34,079 --> 00:04:39,879
+For two times x plus five equals eighteen, students write two x plus five equals
+
+73
+00:04:39,879 --> 00:04:42,924
+eighteen, and get x equals six point five.
+
+74
+00:04:44,414 --> 00:04:47,422
+The two multiplies the five as well.
+
+75
+00:04:47,422 --> 00:04:52,854
+Two x plus ten equals eighteen, so two x is eight, and x is four.
+
+76
+00:04:54,274 --> 00:04:55,312
+Mistake two.
+
+77
+00:04:55,312 --> 00:04:58,338
+Changing a sign when moving a term.
+
+78
+00:04:58,338 --> 00:05:05,256
+For five x minus three equals two x plus nine, students write five x minus two x
+
+79
+00:05:05,256 --> 00:05:09,234
+equals nine minus three, and get x equals two.
+
+80
+00:05:10,754 --> 00:05:15,474
+Moving the negative three means adding three to both sides.
+
+81
+00:05:15,474 --> 00:05:18,354
+Three x equals twelve, so x is four.
+
+82
+00:05:19,774 --> 00:05:22,375
+Here's an exam style question to finish.
+
+83
+00:05:22,375 --> 00:05:27,381
+Car hire company A charges forty five dollars plus eighteen dollars per hour.
+
+84
+00:05:27,381 --> 00:05:31,803
+Company B charges thirty dollars plus twenty three dollars per hour.
+
+85
+00:05:31,803 --> 00:05:35,314
+For how many hours do the two companies cost the same?
+
+86
+00:05:35,314 --> 00:05:36,484
+What is that cost?
+
+87
+00:05:37,924 --> 00:05:40,194
+Pause the video and have a go first.
+
+88
+00:05:41,704 --> 00:05:42,810
+Welcome back.
+
+89
+00:05:42,810 --> 00:05:44,427
+Let h be the hours.
+
+90
+00:05:44,427 --> 00:05:48,085
+Company A costs forty five plus eighteen h.
+
+91
+00:05:48,085 --> 00:05:51,744
+Company B costs thirty plus twenty three h.
+
+92
+00:05:53,114 --> 00:05:54,334
+Set them equal.
+
+93
+00:05:54,334 --> 00:05:59,294
+Forty five plus eighteen h equals thirty plus twenty three h.
+
+94
+00:06:00,714 --> 00:06:03,972
+Subtract eighteen h and subtract thirty.
+
+95
+00:06:03,972 --> 00:06:07,964
+That leaves fifteen equals five h, so h is three.
+
+96
+00:06:09,464 --> 00:06:15,059
+The cost is forty five plus eighteen times three, which is ninety nine dollars.
+
+97
+00:06:15,059 --> 00:06:20,654
+Company B gives thirty plus twenty three times three, also ninety nine dollars.
+
+98
+00:06:22,019 --> 00:06:24,337
+So, solving equations in one line.
+
+99
+00:06:24,337 --> 00:06:29,790
+Expand brackets, clear fractions, collect the unknowns on one side, then undo in
+
+100
+00:06:29,790 --> 00:06:32,244
+reverse order and check your answer.
+
+101
+00:06:32,244 --> 00:06:36,879
+For a word problem, define the unknown and write the equation first.
+
+102
+00:06:38,359 --> 00:06:43,029
+Next in the playlist is straight line graphs, where each of these linear rules gets
+
+103
+00:06:43,029 --> 00:06:43,929
+drawn as a line.
+
+104
+00:06:45,409 --> 00:06:49,482
+And if you want more practice questions like these, the Show Your Working study
+
+105
+00:06:49,482 --> 00:06:51,442
+guide for your course is linked below.
+
+106
+00:06:51,442 --> 00:06:52,679
+See you in the next one.
