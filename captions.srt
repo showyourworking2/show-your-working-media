@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:04,975
+A tin can has radius four centimetres and height ten centimetres.
+
+2
+00:00:04,975 --> 00:00:08,940
+How much metal does it take to make, top and bottom included?
+
+3
+00:00:10,400 --> 00:00:13,343
+Most students find the curved side and stop.
+
+4
+00:00:13,343 --> 00:00:15,350
+That's the label, not the can.
+
+5
+00:00:16,860 --> 00:00:21,384
+By the end of this video you'll find the surface area of prisms, cylinders,
+
+6
+00:00:21,384 --> 00:00:26,150
+pyramids, cones, spheres and composite solids, and you won't miss a face again.
+
+7
+00:00:27,570 --> 00:00:31,899
+Surface area is the total area of every outside face of a solid.
+
+8
+00:00:31,899 --> 00:00:35,620
+It's measured in square units, like square centimetres.
+
+9
+00:00:37,040 --> 00:00:41,546
+The easiest way to see it is to unfold the solid into a flat net.
+
+10
+00:00:41,546 --> 00:00:45,220
+For a cylinder, that's two circles and one rectangle.
+
+11
+00:00:46,780 --> 00:00:52,796
+The rectangle wraps around the circle, so its length is the circumference, two pi r.
+
+12
+00:00:52,796 --> 00:00:54,730
+Its width is the height, h.
+
+13
+00:00:56,130 --> 00:01:02,197
+So a closed cylinder has surface area two pi r squared for the two ends, plus two pi
+
+14
+00:01:02,197 --> 00:01:03,930
+r h for the curved part.
+
+15
+00:01:05,350 --> 00:01:10,092
+For any prism, it's the two matching ends, plus the rectangles around the sides.
+
+16
+00:01:10,092 --> 00:01:14,420
+Those rectangles together are the perimeter of the end, times the length.
+
+17
+00:01:15,840 --> 00:01:18,286
+A pyramid is its base plus the triangles.
+
+18
+00:01:18,286 --> 00:01:23,239
+Each triangle's height is the slant height, measured up the middle of the face, not
+
+19
+00:01:23,239 --> 00:01:24,790
+the height of the pyramid.
+
+20
+00:01:26,290 --> 00:01:32,448
+A cone is the circle base, pi r squared, plus the curved part, pi r s, where s is
+
+21
+00:01:32,448 --> 00:01:33,740
+the slant height.
+
+22
+00:01:35,220 --> 00:01:37,449
+And a sphere is four pi r squared.
+
+23
+00:01:37,449 --> 00:01:42,826
+A ball of radius ten centimetres has four pi times one hundred, about one thousand
+
+24
+00:01:42,826 --> 00:01:46,760
+two hundred and fifty six point six four square centimetres.
+
+25
+00:01:48,180 --> 00:01:49,236
+Let's try one.
+
+26
+00:01:49,236 --> 00:01:55,418
+A triangular prism has a right angled triangle at each end, with sides three, four
+
+27
+00:01:55,418 --> 00:01:57,001
+and five centimetres.
+
+28
+00:01:57,001 --> 00:01:58,961
+It's ten centimetres long.
+
+29
+00:01:58,961 --> 00:02:00,620
+Find its surface area.
+
+30
+00:02:02,080 --> 00:02:03,636
+The two triangle ends.
+
+31
+00:02:03,636 --> 00:02:06,959
+Each is half of three times four, which is six.
+
+32
+00:02:06,959 --> 00:02:10,000
+Two of them make twelve square centimetres.
+
+33
+00:02:11,460 --> 00:02:12,948
+The three rectangles.
+
+34
+00:02:12,948 --> 00:02:18,760
+The perimeter of the triangle is three plus four plus five, which is twelve, times
+
+35
+00:02:18,760 --> 00:02:19,894
+the length, ten.
+
+36
+00:02:19,894 --> 00:02:22,020
+That's one hundred and twenty.
+
+37
+00:02:23,310 --> 00:02:28,546
+Total surface area, twelve plus one hundred and twenty, which is one hundred and
+
+38
+00:02:28,546 --> 00:02:30,510
+thirty two square centimetres.
+
+39
+00:02:31,844 --> 00:02:32,465
+Next one.
+
+40
+00:02:32,465 --> 00:02:37,915
+A square pyramid has a base ten centimetres wide, and a perpendicular height of
+
+41
+00:02:37,915 --> 00:02:39,226
+twelve centimetres.
+
+42
+00:02:39,226 --> 00:02:40,744
+Find its surface area.
+
+43
+00:02:42,294 --> 00:02:44,968
+We need the slant height of each triangle first.
+
+44
+00:02:44,968 --> 00:02:49,314
+It goes from the top, down the middle of a face, to the middle of a base edge.
+
+45
+00:02:50,804 --> 00:02:56,281
+That makes a right angled triangle with the height, twelve, and half the base, five.
+
+46
+00:02:56,281 --> 00:03:01,497
+By Pythagoras, the slant height is the square root of one hundred and forty four
+
+47
+00:03:01,497 --> 00:03:03,844
+plus twenty five, which is thirteen.
+
+48
+00:03:05,254 --> 00:03:07,932
+The base is ten times ten, one hundred.
+
+49
+00:03:07,932 --> 00:03:13,699
+Each triangle is half of ten times thirteen, which is sixty five, and there are four
+
+50
+00:03:13,699 --> 00:03:16,034
+of them, so two hundred and sixty.
+
+51
+00:03:17,604 --> 00:03:21,034
+Total, three hundred and sixty square centimetres.
+
+52
+00:03:22,454 --> 00:03:23,947
+Now a composite solid.
+
+53
+00:03:23,947 --> 00:03:29,442
+A grain silo is a cylinder of radius three metres and height eight metres, with a
+
+54
+00:03:29,442 --> 00:03:30,528
+hemisphere roof.
+
+55
+00:03:30,528 --> 00:03:32,021
+It sits on the ground.
+
+56
+00:03:32,021 --> 00:03:34,124
+Find the outside area to paint.
+
+57
+00:03:35,584 --> 00:03:38,202
+Ask which faces are actually on the outside.
+
+58
+00:03:38,202 --> 00:03:41,177
+The floor sits on the ground, so it isn't painted.
+
+59
+00:03:41,177 --> 00:03:45,878
+And the circle where the roof joins the cylinder is inside, so it doesn't count
+
+60
+00:03:45,878 --> 00:03:46,294
+either.
+
+61
+00:03:47,764 --> 00:03:50,308
+The curved wall is two pi r h.
+
+62
+00:03:50,308 --> 00:03:54,464
+Two pi times three times eight is forty eight pi.
+
+63
+00:03:55,934 --> 00:04:00,109
+The hemisphere is half a sphere, so half of four pi r squared.
+
+64
+00:04:00,109 --> 00:04:03,274
+That's two pi times nine, which is eighteen pi.
+
+65
+00:04:04,744 --> 00:04:10,544
+Total, sixty six pi, about two hundred and seven point three five square metres.
+
+66
+00:04:11,964 --> 00:04:13,563
+Now back to the tin can.
+
+67
+00:04:13,563 --> 00:04:18,294
+Radius four, height ten, and it's closed, so it has a top and a bottom.
+
+68
+00:04:19,784 --> 00:04:22,428
+The two ends are two pi r squared.
+
+69
+00:04:22,428 --> 00:04:25,384
+Two pi times sixteen is thirty two pi.
+
+70
+00:04:26,914 --> 00:04:29,079
+The curved side is two pi r h.
+
+71
+00:04:29,079 --> 00:04:32,038
+Two pi times four times ten is eighty pi.
+
+72
+00:04:32,038 --> 00:04:37,378
+That's the label, about two hundred and fifty one point three three square
+
+73
+00:04:37,378 --> 00:04:38,244
+centimetres.
+
+74
+00:04:39,624 --> 00:04:40,178
+Add them.
+
+75
+00:04:40,178 --> 00:04:45,223
+Thirty two pi plus eighty pi is one hundred and twelve pi, about three hundred and
+
+76
+00:04:45,223 --> 00:04:47,992
+fifty one point eight six square centimetres.
+
+77
+00:04:47,992 --> 00:04:52,484
+Stopping at the label misses about a hundred square centimetres of metal.
+
+78
+00:04:53,904 --> 00:04:56,444
+Now, the mistakes that cost marks.
+
+79
+00:04:57,894 --> 00:04:58,709
+Mistake one.
+
+80
+00:04:58,709 --> 00:05:02,920
+Using the perpendicular height for the triangles on a pyramid.
+
+81
+00:05:02,920 --> 00:05:08,422
+For our pyramid, that gives one hundred plus four times half of ten times twelve,
+
+82
+00:05:08,422 --> 00:05:10,664
+which is three hundred and forty.
+
+83
+00:05:12,244 --> 00:05:16,700
+The triangles lean over, so their height is the slant height, thirteen.
+
+84
+00:05:16,700 --> 00:05:20,654
+The right answer is three hundred and sixty square centimetres.
+
+85
+00:05:22,144 --> 00:05:22,929
+Mistake two.
+
+86
+00:05:22,929 --> 00:05:25,547
+Adding faces that aren't on the outside.
+
+87
+00:05:25,547 --> 00:05:31,043
+For the silo, adding the circle where the roof meets the wall gives seventy five pi,
+
+88
+00:05:31,043 --> 00:05:34,184
+about two hundred and thirty five point six two.
+
+89
+00:05:35,794 --> 00:05:38,250
+That circle is hidden inside the solid.
+
+90
+00:05:38,250 --> 00:05:41,398
+Only count what you could actually touch or paint.
+
+91
+00:05:41,398 --> 00:05:46,373
+The answer is sixty six pi, about two hundred and seven point three five square
+
+92
+00:05:46,373 --> 00:05:46,814
+metres.
+
+93
+00:05:48,146 --> 00:05:50,888
+Here's an exam style question to finish.
+
+94
+00:05:50,888 --> 00:05:53,288
+A party hat is a cone with no base.
+
+95
+00:05:53,288 --> 00:05:58,430
+Its diameter is sixteen centimetres and its perpendicular height is fifteen
+
+96
+00:05:58,430 --> 00:05:59,253
+centimetres.
+
+97
+00:05:59,253 --> 00:06:04,806
+How much card is needed for twenty hats, in square metres, to two decimal places?
+
+98
+00:06:06,236 --> 00:06:08,566
+Pause the video and have a go first.
+
+99
+00:06:10,046 --> 00:06:10,933
+Welcome back.
+
+100
+00:06:10,933 --> 00:06:14,210
+The diameter is sixteen, so the radius is eight.
+
+101
+00:06:14,210 --> 00:06:17,486
+For the curved surface we need the slant height.
+
+102
+00:06:18,986 --> 00:06:23,727
+By Pythagoras, the slant height is the square root of eight squared plus fifteen
+
+103
+00:06:23,727 --> 00:06:24,201
+squared.
+
+104
+00:06:24,201 --> 00:06:28,586
+That's the square root of two hundred and eighty nine, which is seventeen.
+
+105
+00:06:29,996 --> 00:06:33,649
+There's no base, so it's just the curved part, pi r s.
+
+106
+00:06:33,649 --> 00:06:39,263
+Pi times eight times seventeen is one hundred and thirty six pi, about four hundred
+
+107
+00:06:39,263 --> 00:06:43,186
+and twenty seven point two six square centimetres per hat.
+
+108
+00:06:44,466 --> 00:06:49,568
+Twenty hats is two thousand seven hundred and twenty pi, about eight thousand five
+
+109
+00:06:49,568 --> 00:06:53,176
+hundred and forty five point one three square centimetres.
+
+110
+00:06:54,636 --> 00:07:00,160
+One square metre is ten thousand square centimetres, so divide by ten thousand.
+
+111
+00:07:00,160 --> 00:07:04,146
+That's about zero point eight five square metres of card.
+
+112
+00:07:05,566 --> 00:07:07,587
+So, surface area in one line.
+
+113
+00:07:07,587 --> 00:07:12,534
+Unfold the solid, find the area of every outside face, and add them up.
+
+114
+00:07:12,534 --> 00:07:18,248
+Use the slant height for pyramids and cones, and leave out any face that's open or
+
+115
+00:07:18,248 --> 00:07:18,736
+hidden.
+
+116
+00:07:20,216 --> 00:07:24,834
+Next in the playlist is volume and capacity, where we fill these same solids up
+
+117
+00:07:24,834 --> 00:07:26,296
+instead of wrapping them.
+
+118
+00:07:27,816 --> 00:07:32,147
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:07:32,147 --> 00:07:34,230
+guide for your course is linked below.
+
+120
+00:07:34,230 --> 00:07:35,546
+See you in the next one.
