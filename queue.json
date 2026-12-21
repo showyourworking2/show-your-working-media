@@ -6188,11 +6188,12 @@
     }
    ],
    "order": 130,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-21T01:49:42.591003+00:00"
   },
   {
    "id": "STA11",
