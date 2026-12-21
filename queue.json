@@ -5905,12 +5905,26 @@
     }
    ],
    "order": 126,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "7fBjSS6uRcE",
+   "publish_at": "2026-12-21T12:42:17+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The gradient of 2x + 3y = 12 is NOT 2 #shorts",
+     "status": "live",
+     "yt_id": "OKrwJqBCTbI",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f335ceaaa74ff9e9b13b9e46897b8fb9d5f19229/short0.mp4",
+     "ig_caption_file": "work/ALG03/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-21T02:13:02.609638+00:00"
+   "claimed_at": "2026-12-21T02:13:02.609638+00:00",
+   "yt_title": "Straight-Line Graphs: Find the Gradient 3 Ways (y = mx + c)",
+   "upload_sha": "f335ceaaa74ff9e9b13b9e46897b8fb9d5f19229"
   },
   {
    "id": "ALG04",
