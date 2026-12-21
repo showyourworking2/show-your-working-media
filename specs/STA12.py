@@ -27,7 +27,7 @@ SCENES.append(dict(padtop=120, beats=[
   (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">residual = actual − predicted</span></div>', "A residual is", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">the residuals add up to 0</span></div>', "add up to zero", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">residual plot: residuals against x</span></div>', "residual plot", ""),
-  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">random scatter → ' + hl('linear is a good model') + '</span></div>', "random scatter", ""),
+  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">random scatter → ' + hl('linear fits') + '</span></div>', "random scatter", ""),
   (4, "pen", '<div class="wl">' + num(5) + '<span class="pen">curve or fan → not linear</span></div>', "a curve, or a fan shape", ""),]))
 
 SCENES.append(dict(padtop=120, beats=[
@@ -37,7 +37,7 @@ SCENES.append(dict(padtop=120, beats=[
     "The student scored one mark below the line's prediction. The line over-predicted."],
   label="Example 1", els=[
   (0, "up",  '<div class="mono">Example 1 · one residual</div>', None, ""),
-  (0, "pen", '<div class="pen huge">ŷ = 19.25 + 5.35x<br>x = 5 hours, actual mark 45</div>', "Take the line", ""),
+  (0, "pen", '<div class="pen huge">ŷ = 19.25 + 5.35x<br>5 hours · actual 45</div>', "Take the line", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">predicted = 19.25 + 5.35 × 5 = 46</span></div>', "First the predicted mark", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">residual = 45 − 46 = ' + hl('−1') + '</span></div>', "actual minus predicted", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">actual is 1 mark below the line</span></div>', "one mark below", ""),]))

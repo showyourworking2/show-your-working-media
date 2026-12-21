@@ -6428,12 +6428,26 @@
     }
    ],
    "order": 132,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "eDD25tVXylQ",
+   "publish_at": "2026-12-21T13:55:08+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "A correlation of 0.98 can still be the wrong model #shorts",
+     "status": "live",
+     "yt_id": "QpFuQKhoLz8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/6c7bbf40a0a3913ad767cd28e510053e08c268c5/short0.mp4",
+     "ig_caption_file": "work/STA12/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-21T03:05:45.929994+00:00"
+   "claimed_at": "2026-12-21T03:05:45.929994+00:00",
+   "yt_title": "Residuals and Residual Plots: When r = 0.98 Is Wrong",
+   "upload_sha": "6c7bbf40a0a3913ad767cd28e510053e08c268c5"
   },
   {
    "id": "STA13",
