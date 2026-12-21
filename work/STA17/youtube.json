@@ -1,0 +1,38 @@
+{
+ "title": "Seasonal Indices: When 54 Beats 105",
+ "description": "How to find seasonal indices with the average percentage method, deseasonalise data, and forecast with a trend line. Seasonal index formula: deseasonalised = actual ÷ seasonal index. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Winter 105, spring 54: which is better?\n0:26 What a seasonal index means\n1:11 Example 1: yearly averages and percentages\n2:12 Example 1: the seasonal indices\n3:00 How to deseasonalise\n3:49 Example 2: forecasting with a trend line\n5:08 Common mistakes that cost marks\n5:39 Exam-style question: gift shop sales\n7:13 Summary\n\nWhat's covered\n• What a seasonal index means, as a percentage above or below average\n• Finding seasonal indices with the average percentage method\n• Checking that quarterly indices add to 4\n• Deseasonalising: divide by the seasonal index\n• Forecasting with a trend line, then reseasonalising: multiply by the index\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know time series plots and least squares lines.\n\nShow your working.\n\n#maths #timeseries #statistics",
+ "tags": [
+  "seasonal index",
+  "seasonal indices",
+  "deseasonalising",
+  "deseasonalised data",
+  "average percentage method",
+  "reseasonalise",
+  "time series forecasting",
+  "time series",
+  "general maths",
+  "trend line",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:11 Find the seasonal indices for bookings of 20, 45, 90, 45 (year 1) and 30, 51, 105, 54 (year 2).",
+  "3:00 Deseasonalise 105 winter bookings (index 1.775) and 54 spring bookings (index 0.9). Which quarter was better?",
+  "3:49 Deseasonalised bookings = 45 + 2.2t. Forecast the actual bookings for Q3 of year 3 (index 1.775).",
+  "5:39 Indices are 1.3, 0.8 and 0.7 for Q1 to Q3. Find the Q4 index, deseasonalise $56 000, and forecast Q4 of year 3."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 4",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 4"
+ ]
+}

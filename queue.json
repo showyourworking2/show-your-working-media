@@ -6681,11 +6681,12 @@
     }
    ],
    "order": 136,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "bfdacce1d59b6a6034877806ed2c4f90bd17a77f"
   },
   {
    "id": "SEQ01",
