@@ -1,0 +1,47 @@
+{
+ "title": "Correlation Coefficient r and r²: Not 90%!",
+ "description": "How to find and interpret the correlation coefficient r and the coefficient of determination r²: calculating r with technology, describing strength and direction, converting between r and r², and writing the explained-variation sentence. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 What does r = 0.9 explain?\n0:29 The idea: what r and r² measure\n1:27 Example 1: finding r with technology\n2:10 Example 2: interpreting r and r²\n2:51 Example 3: from r² back to r\n3:27 Back to the hook: 81%\n3:48 Common mistakes that cost marks\n4:27 Exam-style question: iced coffee and temperature\n5:25 Summary\n\nWhat's covered\n• What the correlation coefficient r measures, and its range\n• Describing strength and direction from r\n• Finding r and r² with technology\n• Interpreting r² as the percentage of variation explained\n• Converting between r and r², and choosing the sign from the scatterplot\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know scatterplots and basic calculator use.\n\nShow your working.\n\n#maths #statistics #correlation",
+ "tags": [
+  "correlation coefficient",
+  "r squared",
+  "coefficient of determination",
+  "bivariate data",
+  "scatterplot",
+  "strength of correlation",
+  "interpret r",
+  "explained variation",
+  "general maths",
+  "statistics",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 r = 0.9 between study hours and marks. What percentage of the variation in marks is explained?",
+  "1:27 Find r and r² for hours 1–7 and marks 48, 55, 53, 62, 60, 71, 70.",
+  "2:10 r = −0.82 between screen time and sleep. Describe and interpret.",
+  "2:51 r² = 0.49 and the scatterplot slopes downward. Find r.",
+  "4:28 r = 0.87 between temperature and iced coffees sold. Describe, find r² as a percentage, interpret."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard 2 Year 12",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 2 (SA & NT)",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

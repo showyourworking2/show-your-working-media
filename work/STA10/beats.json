@@ -1,0 +1,192 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene00.wav",
+  "duration": 29.57,
+  "beats": [
+   [
+    0.22,
+    10.84
+   ],
+   [
+    12.3,
+    18.66
+   ],
+   [
+    20.18,
+    28.18
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene01.wav",
+  "duration": 59.08,
+  "beats": [
+   [
+    1.39,
+    7.7
+   ],
+   [
+    9.21,
+    18.44
+   ],
+   [
+    19.9,
+    26.96
+   ],
+   [
+    28.37,
+    43.75
+   ],
+   [
+    45.15,
+    57.73
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene02.wav",
+  "duration": 44.42,
+  "beats": [
+   [
+    1.39,
+    14.37
+   ],
+   [
+    15.84,
+    24.48
+   ],
+   [
+    25.92,
+    32.77
+   ],
+   [
+    34.26,
+    43.04
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene03.wav",
+  "duration": 40.908,
+  "beats": [
+   [
+    1.38,
+    9.89
+   ],
+   [
+    11.38,
+    20.4
+   ],
+   [
+    21.8,
+    28.9
+   ],
+   [
+    30.35,
+    40.85
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene04.wav",
+  "duration": 36.27,
+  "beats": [
+   [
+    0.25,
+    9.09
+   ],
+   [
+    10.57,
+    15.89
+   ],
+   [
+    17.39,
+    25.17
+   ],
+   [
+    26.72,
+    34.89
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene05.wav",
+  "duration": 21.92,
+  "beats": [
+   [
+    1.4,
+    10.39
+   ],
+   [
+    11.85,
+    20.53
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene06.wav",
+  "duration": 41.08,
+  "beats": [
+   [
+    1.39,
+    3.54
+   ],
+   [
+    4.98,
+    17.27
+   ],
+   [
+    18.7,
+    30.76
+   ],
+   [
+    32.23,
+    39.69
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene07.wav",
+  "duration": 58.67,
+  "beats": [
+   [
+    1.39,
+    18.87
+   ],
+   [
+    20.31,
+    22.49
+   ],
+   [
+    23.96,
+    34.28
+   ],
+   [
+    35.62,
+    44.21
+   ],
+   [
+    45.69,
+    57.35
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/STA10/vs/scene08.wav",
+  "duration": 29.57475,
+  "beats": [
+   [
+    1.32,
+    13.17
+   ],
+   [
+    14.63,
+    20.69
+   ],
+   [
+    22.15,
+    29.49
+   ]
+  ]
+ }
+]
