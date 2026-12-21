@@ -60,10 +60,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-15T14:40",
-   "text": "Made 'The addition rule and mutually exclusive events' (+ Short): ready for today's upload"
-  },
-  {
    "at": "2026-12-15T14:55",
    "text": "Interactive run: TRG05 and its Short published (public)"
   },
@@ -298,6 +294,10 @@
   {
    "at": "2026-12-21T10:21:00+10:00",
    "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
+  },
+  {
+   "at": "2026-12-21T11:52:12+10:00",
+   "text": "Script run: ALG03, ALG04, STA08, STA09 scripted (sympy check + fresh review passed)"
   }
  ]
 }
