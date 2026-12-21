@@ -54,7 +54,7 @@ SCENES.append(dict(padtop=100, beats=[
     "Check. Two times ten plus one is twenty one, over three is seven. Ten plus four is fourteen, over two is also seven."],
   label="Example 2", els=[
   (0, "up",  '<div class="mono">Example 2 · fractions</div>', None, ""),
-  (0, "pen", '<div class="wl s">' + frac('2x + 1', '3') + ' = ' + frac('x + 4', '2') + '</div>', "Solve two x plus one", ""),
+  (0, "pen", '<div class="wl"><span class="pen">' + frac('2x + 1', '3') + ' = ' + frac('x + 4', '2') + '</span></div>', "Solve two x plus one", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">× 6 (3 and 2 both go into 6)</span></div>', "multiply both sides by a common multiple", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">2(2x + 1) = 3(x + 4)</span></div>', "Six times the left side", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">4x + 2 = 3x + 12</span></div>', "Expand.", ""),
@@ -69,7 +69,7 @@ SCENES.append(dict(padtop=100, beats=[
     "Always answer in words. After six weeks they each have three hundred and sixty dollars."],
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · words to equation</div>', None, ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">w = weeks · Sam 120 + 40w · Mia 210 + 25w</span></div>', "letting w be", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">Sam 120 + 40w · Mia 210 + 25w</span></div>', "letting w be", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">120 + 40w = 210 + 25w</span></div>', "They're equal", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">15w = 90 → w = 6</span></div>', "That leaves", ""),
   (4, "stamp", '<div class="answer">' + hl('6 weeks · $360 each') + '</div>', "After six weeks", ""),]))
