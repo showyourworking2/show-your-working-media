@@ -1,0 +1,42 @@
+{
+ "title": "Correlation vs Causation: Do Ice Creams Cause Sharks?",
+ "description": "How to make predictions from a regression line and know when to trust them: interpolation vs extrapolation, why correlation does not prove causation, and how to spot a lurking variable. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Ice cream and shark attacks\n0:26 The idea: interpolation, extrapolation and causation\n1:00 Example 1: interpolation or extrapolation?\n1:41 Example 2: when extrapolation fails\n2:21 Example 3: find the lurking variable\n2:52 Back to the hook: temperature drives both\n3:13 Common mistakes that cost marks\n3:37 Exam-style question: predictions and TV\n4:42 Summary\n\nWhat's covered\n• Interpolation vs extrapolation and how reliable each is\n• Why a strong correlation does not prove causation\n• Lurking (confounding) variables and coincidence\n• Writing exam answers that comment on reliability and cause\n• Common mistakes to avoid\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know the regression line and correlation coefficient.\n\nShow your working.\n\n#maths #statistics #causation",
+ "tags": [
+  "extrapolation",
+  "interpolation",
+  "correlation vs causation",
+  "lurking variable",
+  "confounding variable",
+  "association",
+  "regression predictions",
+  "bivariate data",
+  "general maths",
+  "statistics",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Ice cream sales and shark attacks are strongly correlated. Does one cause the other?",
+  "1:00 ŷ = 19.25 + 5.35x for x from 2 to 8. Predict at x = 6 and x = 12 and comment.",
+  "1:41 h = 75 + 6a for ages 5 to 12. Predict at 10 and at 30 and comment.",
+  "2:21 Fire trucks and damage cost are strongly correlated. Do more trucks cause more damage?",
+  "3:37 ŷ = 40 + 2.5x for x from 10 to 30. Predict at 20 and 50, and comment on a TV and weight study with r = 0.9."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard 2 Year 12",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 2 (SA & NT)",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3"
+ ]
+}

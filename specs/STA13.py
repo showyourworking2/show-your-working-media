@@ -24,8 +24,8 @@ SCENES.append(dict(padtop=120, beats=[
     "Other times it's pure coincidence."],
   label="The idea", els=[
   (0, "up",  '<div class="mono">Two ideas</div>', None, ""),
-  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">inside the data → ' + hl('interpolation') + ' → reliable</span></div>', "interpolation", ""),
-  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">outside the data → ' + hl('extrapolation') + ' → risky</span></div>', "extrapolation", ""),
+  (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">inside → ' + hl('interpolation') + ' → reliable</span></div>', "interpolation", ""),
+  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">outside → ' + hl('extrapolation') + ' → risky</span></div>', "extrapolation", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">association does not prove causation</span></div>', "does not prove", ""),
   (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">a lurking variable affects both</span></div>', "lurking variable", ""),
   (4, "pen", '<div class="wl">' + num(5) + '<span class="pen">or it is just coincidence</span></div>', "pure coincidence", ""),]))
@@ -56,9 +56,9 @@ SCENES.append(dict(padtop=120, beats=[
     "So the correct statement is that there is an association between trucks and damage, but we cannot conclude that one causes the other."],
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · find the lurking variable</div>', None, ""),
-  (0, "pen", '<div class="pen huge">fire trucks ↔ damage cost<br>strong positive correlation</div>', "number of fire trucks", ""),
+  (0, "pen", '<div class="pen huge">fire trucks ↔ damage cost</div>', "number of fire trucks", ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">lurking variable: ' + hl('size of the fire') + '</span></div>', "lurking variable", ""),
-  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">bigger fire → more trucks and more damage</span></div>', "A bigger fire needs more trucks", ""),
+  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">bigger fire → both go up</span></div>', "A bigger fire needs more trucks", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">association, not causation</span></div>', "an association between", ""),]))
 
 SCENES.append(dict(padtop=120, beats=[
@@ -68,7 +68,7 @@ SCENES.append(dict(padtop=120, beats=[
   label="Back to the hook", els=[
   (0, "up",  '<div class="mono">Back to the hook · the lurking variable</div>', None, ""),
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">hot weather → more ice cream</span></div>', "hot weather", ""),
-  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">hot weather → more swimmers → more shark encounters</span></div>', "more people swim", ""),
+  (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">hot weather → more swimmers → more sharks</span></div>', "more people swim", ""),
   (2, "stamp", '<div class="answer">' + hl('temperature drives both') + '</div>', "driven by the temperature", ""),]))
 
 SCENES.append(dict(padtop=120, beats=[
@@ -102,8 +102,8 @@ SCENES.append(dict(padtop=170, beats=[
     "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('association ≠ causation') + '</div>', None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">✓</span><span class="sm">inside the data, interpolation, reliable</span></div>', "interpolation", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">✗</span><span class="sm">outside the data, extrapolation, risky</span></div>', "extrapolation", ""),
+  (0, "up",  '<div class="srow"><span class="eq">✓</span><span class="sm">inside: interpolation, reliable</span></div>', "interpolation", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn">✗</span><span class="sm">outside: extrapolation, risky</span></div>', "extrapolation", ""),
   (1, "stamp", '<div class="tag gap">Next up: Time series →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------
