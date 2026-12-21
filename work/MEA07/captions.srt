@@ -1,0 +1,487 @@
+1
+00:00:00,750 --> 00:00:05,982
+On a building plan with a scale of one to one hundred, a bedroom measures four point
+
+2
+00:00:05,982 --> 00:00:08,972
+five centimetres by three point two centimetres.
+
+3
+00:00:08,972 --> 00:00:12,149
+Flooring costs sixty five dollars per square metre.
+
+4
+00:00:12,149 --> 00:00:13,270
+What will it cost?
+
+5
+00:00:14,760 --> 00:00:19,818
+Most students multiply the plan measurements first and then scale the area by one
+
+6
+00:00:19,818 --> 00:00:20,318
+hundred.
+
+7
+00:00:20,318 --> 00:00:23,190
+That answer is out by a factor of one hundred.
+
+8
+00:00:24,780 --> 00:00:29,829
+By the end of this video you'll read scales on maps and plans, turn drawing lengths
+
+9
+00:00:29,829 --> 00:00:33,600
+into real lengths and areas, and estimate materials and costs.
+
+10
+00:00:35,020 --> 00:00:40,573
+A scale of one to n means one unit on the drawing stands for n of the same unit in
+
+11
+00:00:40,573 --> 00:00:41,250
+real life.
+
+12
+00:00:42,660 --> 00:00:48,200
+So one to one hundred means one centimetre on the plan is one hundred centimetres,
+
+13
+00:00:48,200 --> 00:00:50,430
+which is one metre, in real life.
+
+14
+00:00:51,910 --> 00:00:55,572
+To go from the drawing to real life, multiply by n.
+
+15
+00:00:55,572 --> 00:00:59,090
+To go from real life to the drawing, divide by n.
+
+16
+00:01:00,610 --> 00:01:05,821
+The ratio has no units, so keep both measurements in the same unit, then convert to
+
+17
+00:01:05,821 --> 00:01:07,830
+metres or kilometres at the end.
+
+18
+00:01:09,220 --> 00:01:14,196
+Some maps write it in words, like one centimetre represents two kilometres.
+
+19
+00:01:14,196 --> 00:01:19,503
+Two kilometres is two hundred thousand centimetres, so that's one to two hundred
+
+20
+00:01:19,503 --> 00:01:20,100
+thousand.
+
+21
+00:01:21,520 --> 00:01:22,493
+Let's try one.
+
+22
+00:01:22,493 --> 00:01:28,195
+On a map with a scale of one to twenty five thousand, two towns are six point four
+
+23
+00:01:28,195 --> 00:01:29,447
+centimetres apart.
+
+24
+00:01:29,447 --> 00:01:31,950
+How far apart are they in real life?
+
+25
+00:01:33,310 --> 00:01:37,170
+Drawing to real life, so multiply by twenty five thousand.
+
+26
+00:01:37,170 --> 00:01:42,161
+Six point four times twenty five thousand is one hundred and sixty thousand
+
+27
+00:01:42,161 --> 00:01:42,960
+centimetres.
+
+28
+00:01:44,390 --> 00:01:45,215
+Now convert.
+
+29
+00:01:45,215 --> 00:01:47,689
+Divide by one hundred to get metres.
+
+30
+00:01:47,689 --> 00:01:50,370
+That's one thousand six hundred metres.
+
+31
+00:01:51,810 --> 00:01:55,156
+Then divide by one thousand to get kilometres.
+
+32
+00:01:55,156 --> 00:01:58,430
+The towns are one point six kilometres apart.
+
+33
+00:01:59,850 --> 00:02:01,263
+Next, finding the scale.
+
+34
+00:02:01,263 --> 00:02:05,559
+A wall that's twelve metres long is drawn as eight centimetres on a plan.
+
+35
+00:02:05,559 --> 00:02:06,560
+What's the scale?
+
+36
+00:02:07,920 --> 00:02:09,614
+Put both in the same unit.
+
+37
+00:02:09,614 --> 00:02:13,132
+Twelve metres is one thousand two hundred centimetres.
+
+38
+00:02:13,132 --> 00:02:16,390
+So the ratio is eight to one thousand two hundred.
+
+39
+00:02:17,870 --> 00:02:21,097
+Divide both sides by eight to get one on the left.
+
+40
+00:02:21,097 --> 00:02:25,680
+Eight to one thousand two hundred becomes one to one hundred and fifty.
+
+41
+00:02:27,150 --> 00:02:28,504
+Now go the other way.
+
+42
+00:02:28,504 --> 00:02:32,632
+A door that's zero point nine metres wide is ninety centimetres.
+
+43
+00:02:32,632 --> 00:02:37,986
+On this plan, it's ninety divided by one hundred and fifty, which is zero point six
+
+44
+00:02:37,986 --> 00:02:38,760
+centimetres.
+
+45
+00:02:40,180 --> 00:02:42,635
+Building plans have their own language.
+
+46
+00:02:42,635 --> 00:02:47,609
+In Australia, the lengths written on a plan are usually in millimetres, so four
+
+47
+00:02:47,609 --> 00:02:50,820
+thousand five hundred means four point five metres.
+
+48
+00:02:52,330 --> 00:02:57,153
+A door is drawn as a gap in the wall, with a line for the door and a quarter circle
+
+49
+00:02:57,153 --> 00:02:58,780
+showing which way it swings.
+
+50
+00:03:00,240 --> 00:03:03,300
+A window is drawn as thin lines inside the wall.
+
+51
+00:03:04,680 --> 00:03:10,056
+Plans also show a north arrow and the scale, often as a scale bar you can measure
+
+52
+00:03:10,056 --> 00:03:10,587
+against.
+
+53
+00:03:10,587 --> 00:03:14,570
+Always check which units the plan uses before you calculate.
+
+54
+00:03:15,924 --> 00:03:17,599
+Now estimating materials.
+
+55
+00:03:17,599 --> 00:03:22,490
+On a plan with a scale of one to two hundred, a rectangular deck is three
+
+56
+00:03:22,490 --> 00:03:25,304
+centimetres by two point four centimetres.
+
+57
+00:03:25,304 --> 00:03:30,464
+It's being covered with square tiles, sixty centimetres by sixty centimetres.
+
+58
+00:03:30,464 --> 00:03:35,154
+How many tiles are needed, plus ten percent for cutting and breakages?
+
+59
+00:03:36,504 --> 00:03:38,037
+Scale the lengths first.
+
+60
+00:03:38,037 --> 00:03:42,637
+Three times two hundred is six hundred centimetres, which is six metres.
+
+61
+00:03:42,637 --> 00:03:47,811
+Two point four times two hundred is four hundred and eighty centimetres, which is
+
+62
+00:03:47,811 --> 00:03:49,344
+four point eight metres.
+
+63
+00:03:50,804 --> 00:03:55,468
+The deck's area is six times four point eight, which is twenty eight point eight
+
+64
+00:03:55,468 --> 00:03:56,284
+square metres.
+
+65
+00:03:57,784 --> 00:04:03,976
+Each tile is zero point six by zero point six, which is zero point three six square
+
+66
+00:04:03,976 --> 00:04:04,498
+metres.
+
+67
+00:04:04,498 --> 00:04:09,944
+Twenty eight point eight divided by zero point three six is eighty tiles.
+
+68
+00:04:11,404 --> 00:04:12,605
+Add ten percent.
+
+69
+00:04:12,605 --> 00:04:16,284
+Eighty times one point one is eighty eight tiles.
+
+70
+00:04:17,704 --> 00:04:19,326
+Now back to the bedroom.
+
+71
+00:04:19,326 --> 00:04:23,584
+The plan is one to one hundred, so one centimetre is one metre.
+
+72
+00:04:24,884 --> 00:04:26,529
+Scale the lengths first.
+
+73
+00:04:26,529 --> 00:04:31,600
+Four point five centimetres is four point five metres, and three point two
+
+74
+00:04:31,600 --> 00:04:34,204
+centimetres is three point two metres.
+
+75
+00:04:35,674 --> 00:04:41,623
+The real area is four point five times three point two, which is fourteen point four
+
+76
+00:04:41,623 --> 00:04:42,614
+square metres.
+
+77
+00:04:44,104 --> 00:04:49,839
+At sixty five dollars per square metre, fourteen point four times sixty five is nine
+
+78
+00:04:49,839 --> 00:04:51,956
+hundred and thirty six dollars.
+
+79
+00:04:51,956 --> 00:04:54,414
+Lengths first, then area, then cost.
+
+80
+00:04:55,834 --> 00:04:58,184
+Now, the mistakes that cost marks.
+
+81
+00:04:59,614 --> 00:05:00,498
+Mistake one.
+
+82
+00:05:00,498 --> 00:05:02,045
+Scaling an area by n.
+
+83
+00:05:02,045 --> 00:05:06,906
+The bedroom on the plan is fourteen point four square centimetres.
+
+84
+00:05:06,906 --> 00:05:12,872
+Times one hundred is one thousand four hundred and forty square centimetres, only
+
+85
+00:05:12,872 --> 00:05:15,744
+zero point one four four square metres.
+
+86
+00:05:17,184 --> 00:05:22,507
+Every length was multiplied by one hundred, so the area is multiplied by one hundred
+
+87
+00:05:22,507 --> 00:05:23,901
+squared, ten thousand.
+
+88
+00:05:23,901 --> 00:05:28,970
+That's one hundred and forty four thousand square centimetres, which is fourteen
+
+89
+00:05:28,970 --> 00:05:30,554
+point four square metres.
+
+90
+00:05:31,884 --> 00:05:32,706
+Mistake two.
+
+91
+00:05:32,706 --> 00:05:36,473
+Converting centimetres to kilometres in one wrong step.
+
+92
+00:05:36,473 --> 00:05:42,226
+One hundred and sixty thousand centimetres divided by one thousand gives one hundred
+
+93
+00:05:42,226 --> 00:05:43,664
+and sixty kilometres.
+
+94
+00:05:45,134 --> 00:05:48,779
+There are one hundred thousand centimetres in a kilometre.
+
+95
+00:05:48,779 --> 00:05:53,744
+Divide by one hundred, then by one thousand, and it's one point six kilometres.
+
+96
+00:05:55,103 --> 00:05:57,725
+Here's an exam style question to finish.
+
+97
+00:05:57,725 --> 00:06:03,035
+On a map with a scale of one to fifty thousand, a rectangular park measures three
+
+98
+00:06:03,035 --> 00:06:06,444
+point six centimetres by two point five centimetres.
+
+99
+00:06:06,444 --> 00:06:10,640
+Find the real perimeter in kilometres, and the area in hectares.
+
+100
+00:06:10,640 --> 00:06:13,393
+One hectare is ten thousand square metres.
+
+101
+00:06:14,873 --> 00:06:17,173
+Pause the video and have a go first.
+
+102
+00:06:18,533 --> 00:06:19,325
+Welcome back.
+
+103
+00:06:19,325 --> 00:06:20,788
+Scale the lengths first.
+
+104
+00:06:20,788 --> 00:06:25,909
+Three point six times fifty thousand is one hundred and eighty thousand centimetres,
+
+105
+00:06:25,909 --> 00:06:28,103
+which is one point eight kilometres.
+
+106
+00:06:29,583 --> 00:06:34,390
+Two point five times fifty thousand is one hundred and twenty five thousand
+
+107
+00:06:34,390 --> 00:06:37,723
+centimetres, which is one point two five kilometres.
+
+108
+00:06:39,183 --> 00:06:43,733
+The perimeter is two lots of one point eight plus one point two five.
+
+109
+00:06:43,733 --> 00:06:48,613
+That's two times three point zero five, which is six point one kilometres.
+
+110
+00:06:50,183 --> 00:06:52,158
+For the area, work in metres.
+
+111
+00:06:52,158 --> 00:06:57,809
+One thousand eight hundred times one thousand two hundred and fifty is two million,
+
+112
+00:06:57,809 --> 00:07:00,873
+two hundred and fifty thousand square metres.
+
+113
+00:07:02,253 --> 00:07:04,917
+Divide by ten thousand to get hectares.
+
+114
+00:07:04,917 --> 00:07:08,263
+The park is two hundred and twenty five hectares.
+
+115
+00:07:09,683 --> 00:07:11,960
+So, scale drawings in one line.
+
+116
+00:07:11,960 --> 00:07:17,543
+A scale of one to n means multiply drawing lengths by n to get real lengths.
+
+117
+00:07:17,543 --> 00:07:23,493
+Scale the lengths first, then find areas and costs, and convert units at the end.
+
+118
+00:07:25,033 --> 00:07:29,807
+Next in the playlist is latitude, longitude and distances on Earth, where we measure
+
+119
+00:07:29,807 --> 00:07:32,023
+much bigger distances across the globe.
+
+120
+00:07:33,543 --> 00:07:37,678
+And if you want more practice questions like these, the Show Your Working study
+
+121
+00:07:37,678 --> 00:07:39,667
+guide for your course is linked below.
+
+122
+00:07:39,667 --> 00:07:40,923
+See you in the next one.

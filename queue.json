@@ -5739,12 +5739,26 @@
     }
    ],
    "order": 124,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "WJ86CZ4RGR4",
+   "publish_at": "2026-12-21T11:40:08+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Plan to price: the 1:100 flooring trap #shorts",
+     "status": "live",
+     "yt_id": "yVUha1XNxOM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c4c18f1bedb3f194c5be2dbc881fc6ab0fe73f2e/short0.mp4",
+     "ig_caption_file": "work/MEA07/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T23:57:01.500693+00:00"
+   "claimed_at": "2026-12-20T23:57:01.500693+00:00",
+   "yt_title": "Scale Drawings: 1 Plan, 1 Price, 3 Steps",
+   "upload_sha": "c4c18f1bedb3f194c5be2dbc881fc6ab0fe73f2e"
   },
   {
    "id": "ALG02",
