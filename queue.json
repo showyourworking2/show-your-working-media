@@ -5502,12 +5502,26 @@
     }
    ],
    "order": 121,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "jqw99uG6b10",
+   "publish_at": "2026-12-21T10:41:54+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Surface area of a can: don't stop at the label #shorts",
+     "status": "live",
+     "yt_id": "1NW-d54y99I",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b635bf394678f2b45eecffa9d68ceb52a817b43b/short0.mp4",
+     "ig_caption_file": "work/MEA04/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-20T23:57:01.500693+00:00"
+   "claimed_at": "2026-12-20T23:57:01.500693+00:00",
+   "yt_title": "Surface Area: 5 Solids, 1 Method (Unfold It)",
+   "upload_sha": "b635bf394678f2b45eecffa9d68ceb52a817b43b"
   },
   {
    "id": "MEA05",

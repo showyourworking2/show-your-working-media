@@ -1,0 +1,46 @@
+{
+ "title": "Surface Area: 5 Solids, 1 Method (Unfold It)",
+ "description": "How to find the surface area of a cylinder, prism, pyramid, cone and sphere, plus composite and open solids: SA = 2πr² + 2πrh, cone πr² + πrs, sphere 4πr². Worked examples with slant height and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How much metal in a tin can?\n0:27 The idea: unfold the solid into a net\n1:05 Surface area formulas: prism, pyramid, cone, sphere\n1:47 Example 1: triangular prism\n2:31 Example 2: square pyramid with slant height\n3:22 Example 3: composite solid (silo)\n4:11 Back to the hook: the tin can\n4:53 Common mistakes that cost marks\n5:47 Exam-style question: party hats\n7:05 Summary\n\nWhat's covered\n• Surface area as the total area of a net\n• Closed cylinder SA = 2πr² + 2πrh\n• Prisms, pyramids (slant height), cones (πr² + πrs) and spheres (4πr²)\n• Composite and open solids: leave out hidden and missing faces\n• Converting cm² to m²\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know area of circles, triangles and rectangles, and Pythagoras' theorem.\n\nShow your working.\n\n#maths #surfacearea #geometry",
+ "tags": [
+  "surface area",
+  "surface area of a cylinder",
+  "surface area of a cone",
+  "surface area of a pyramid",
+  "surface area of a sphere",
+  "surface area of a prism",
+  "slant height",
+  "composite solids",
+  "general maths",
+  "measurement",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Find the total surface area of a closed cylinder with radius 4 cm and height 10 cm.",
+  "1:48 Find the surface area of a triangular prism with a 3-4-5 cm right triangle end and length 10 cm.",
+  "2:31 Find the surface area of a square pyramid with base 10 cm and perpendicular height 12 cm.",
+  "3:22 A silo is a cylinder (r = 3 m, h = 8 m) with a hemisphere roof and no floor. Find the area to paint.",
+  "5:48 A party hat is a cone with no base, diameter 16 cm, height 15 cm. Find the card for 20 hats in m²."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+  "VCE General Maths Unit 2",
+  "NSW Maths Standard Year 11",
+  "WACE Mathematics Applications ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
