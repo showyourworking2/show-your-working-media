@@ -130,3 +130,43 @@ def unit_circle(gid, w, h, theta=None, pt_lab="", th_lab="θ", proj=True, quads=
             out.append(f'<text x="{tx:.1f}" y="{ty:.1f}" class="glab pop" text-anchor="{"start" if math.cos(theta) >= 0 else "end"}">{pt_lab}</text>')
     out.append("</svg>")
     return "".join(out)
+
+def plot(gid, w, h, xr, yr, points=(), lines=(), xt=(), yt=(), xlab="", ylab="", band=None, tags=(), out_pts=(), card=False):
+    """Data plot with a labelled, numbered pair of axes (scatterplots, linear models). Axes sit at the left and bottom.
+    points / out_pts: [(x, y)] dots (out_pts in blue, for outliers). lines: [(fn, "ink"|"blue"|"maroon", x0, x1)].
+    xt / yt: tick values (number, or (number, "label")). band: (x0, x1) highlighted x range. tags: [(x, y, text, anchor)]
+    text placed at data coordinates. card=True: no tick numbers' room, for the three-card layout."""
+    (a, b), (c, d) = xr, yr
+    L, B, T_, R_ = (56, 52, 20, 20) if card else (104, 92, 30, 34)
+    X = lambda x: L + (x - a) / (b - a) * (w - L - R_)
+    Y = lambda y: h - B - (y - c) / (d - c) * (h - B - T_)
+    out = [f'<svg id="{gid}" class="graph" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="18" class="gbox"/>']
+    if band:
+        out.append(f'<rect x="{X(band[0]):.1f}" y="{T_}" width="{X(band[1]) - X(band[0]):.1f}" height="{h - B - T_}" fill="#F6D96B" fill-opacity=".45"/>')
+    out.append(f'<line x1="{L}" y1="{h-B}" x2="{w-R_}" y2="{h-B}" class="axis"/>')
+    out.append(f'<line x1="{L}" y1="{h-B}" x2="{L}" y2="{T_}" class="axis"/>')
+    for t in xt:
+        v, s = t if isinstance(t, tuple) else (t, f"{t:g}")
+        out.append(f'<line x1="{X(v):.1f}" y1="{h-B}" x2="{X(v):.1f}" y2="{h-B+8}" class="axis"/>')
+        out.append(f'<text x="{X(v):.1f}" y="{h-B+34}" class="glab" text-anchor="middle">{s}</text>')
+    for t in yt:
+        v, s = t if isinstance(t, tuple) else (t, f"{t:g}")
+        out.append(f'<line x1="{L-8}" y1="{Y(v):.1f}" x2="{L}" y2="{Y(v):.1f}" class="axis"/>')
+        out.append(f'<text x="{L-14}" y="{Y(v)+8:.1f}" class="glab" text-anchor="end">{s}</text>')
+    if xlab:
+        out.append(f'<text x="{(L+w-R_)/2:.1f}" y="{h-16}" class="glab" text-anchor="middle">{xlab}</text>')
+    if ylab:
+        yy = (h - B + T_) / 2
+        out.append(f'<text x="30" y="{yy:.1f}" class="glab" text-anchor="middle" transform="rotate(-90 30 {yy:.1f})">{ylab}</text>')
+    for fn, cls, x0, x1 in lines:
+        p = " L".join(f"{X(x0+(x1-x0)*i/60):.1f},{Y(fn(x0+(x1-x0)*i/60)):.1f}" for i in range(61))
+        out.append(f'<path d="M{p}" class="curve {cls} draw" pathLength="1"/>')
+    for (px, py) in points:
+        out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="{9 if card else 11}" class="pt pop"/>')
+    for (px, py) in out_pts:
+        out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="13" class="pt pop" style="fill:#1F3A7A"/>')
+    for (tx, ty, s, anc) in tags:
+        out.append(f'<text x="{X(tx):.1f}" y="{Y(ty):.1f}" class="glab pop" text-anchor="{anc}">{s}</text>')
+    out.append("</svg>")
+    return "".join(out)
