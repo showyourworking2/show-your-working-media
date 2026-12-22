@@ -1,0 +1,563 @@
+1
+00:00:00,750 --> 00:00:03,619
+A theatre has twenty seats in the front row.
+
+2
+00:00:03,619 --> 00:00:07,792
+Every row after that has three more seats than the one in front.
+
+3
+00:00:07,792 --> 00:00:10,270
+How many seats are in row twenty five?
+
+4
+00:00:11,710 --> 00:00:16,264
+Most people do twenty, plus twenty five lots of three.
+
+5
+00:00:16,264 --> 00:00:17,276
+Ninety five.
+
+6
+00:00:17,276 --> 00:00:18,710
+And that's wrong!
+
+7
+00:00:20,110 --> 00:00:21,763
+It's out by one whole jump.
+
+8
+00:00:21,763 --> 00:00:23,660
+Let's see where that jump goes.
+
+9
+00:00:25,080 --> 00:00:29,848
+In an arithmetic sequence, you add the same number every time.
+
+10
+00:00:29,848 --> 00:00:32,770
+Take seven, eleven, fifteen, nineteen.
+
+11
+00:00:34,230 --> 00:00:37,880
+That number is called the common difference, d.
+
+12
+00:00:37,880 --> 00:00:41,762
+To find it, take any term minus the one before it.
+
+13
+00:00:41,762 --> 00:00:43,859
+Eleven minus seven is four.
+
+14
+00:00:43,859 --> 00:00:46,111
+Fifteen minus eleven is four.
+
+15
+00:00:46,111 --> 00:00:47,120
+So d is four.
+
+16
+00:00:48,610 --> 00:00:50,902
+There are two ways to write the rule.
+
+17
+00:00:50,902 --> 00:00:54,805
+The recursive rule says how to get the next term from this one.
+
+18
+00:00:54,805 --> 00:00:59,080
+The first term is seven, and each new term is the last one plus four.
+
+19
+00:01:00,560 --> 00:01:04,147
+The explicit rule jumps straight to any term.
+
+20
+00:01:04,147 --> 00:01:10,762
+Start with the first term, a, which some courses call t one, and add d, n minus one
+
+21
+00:01:10,762 --> 00:01:11,240
+times.
+
+22
+00:01:12,730 --> 00:01:13,949
+Why n minus one?
+
+23
+00:01:13,949 --> 00:01:16,996
+Because the first term is already there.
+
+24
+00:01:16,996 --> 00:01:20,348
+To reach term four you only add three jumps.
+
+25
+00:01:20,348 --> 00:01:23,700
+Seven, plus three lots of four, is nineteen.
+
+26
+00:01:25,070 --> 00:01:27,503
+Expand it and you get a neat rule.
+
+27
+00:01:27,503 --> 00:01:32,440
+Seven plus four lots of n minus one simplifies to four n, plus three.
+
+28
+00:01:33,860 --> 00:01:35,872
+Let's try one going down.
+
+29
+00:01:35,872 --> 00:01:39,412
+Fifty, forty three, thirty six, twenty nine.
+
+30
+00:01:39,412 --> 00:01:42,550
+Find the rule, then the twentieth term.
+
+31
+00:01:43,990 --> 00:01:44,610
+Find d.
+
+32
+00:01:44,610 --> 00:01:48,329
+Forty three minus fifty is negative seven.
+
+33
+00:01:48,329 --> 00:01:51,960
+When a sequence goes down, d is negative.
+
+34
+00:01:53,350 --> 00:01:54,566
+Write the rule.
+
+35
+00:01:54,566 --> 00:01:57,403
+a is fifty and d is negative seven.
+
+36
+00:01:57,403 --> 00:02:03,970
+Fifty, minus seven lots of n minus one, simplifies to fifty seven, minus seven n.
+
+37
+00:02:05,410 --> 00:02:08,091
+For the twentieth term, n is twenty.
+
+38
+00:02:08,091 --> 00:02:13,080
+Fifty seven, minus one hundred and forty, is negative eighty three.
+
+39
+00:02:14,530 --> 00:02:17,122
+Which term is the first negative one?
+
+40
+00:02:17,122 --> 00:02:17,893
+Try values.
+
+41
+00:02:17,893 --> 00:02:21,816
+Term eight is fifty seven minus fifty six, which is one.
+
+42
+00:02:21,816 --> 00:02:26,440
+Term nine is fifty seven minus sixty three, which is negative six.
+
+43
+00:02:27,900 --> 00:02:30,820
+So the ninth term is the first negative term.
+
+44
+00:02:32,240 --> 00:02:34,929
+Put the terms in a table, then plot them.
+
+45
+00:02:34,929 --> 00:02:38,340
+The term number n goes across, and the term goes up.
+
+46
+00:02:39,770 --> 00:02:43,462
+Every step across, the dots go up by the same amount, four.
+
+47
+00:02:43,462 --> 00:02:45,653
+So the dots sit on a straight line.
+
+48
+00:02:45,653 --> 00:02:49,220
+That's why arithmetic sequences are called linear growth.
+
+49
+00:02:50,650 --> 00:02:52,995
+The gradient of that line is d.
+
+50
+00:02:52,995 --> 00:02:57,534
+And in four n plus three, the number in front of n is d too.
+
+51
+00:02:57,534 --> 00:03:00,787
+If d is negative, the dots go down instead.
+
+52
+00:03:00,787 --> 00:03:02,300
+That's linear decay.
+
+53
+00:03:03,800 --> 00:03:06,215
+Plot separate dots, not a joined line.
+
+54
+00:03:06,215 --> 00:03:08,630
+There's no term number two and a half.
+
+55
+00:03:09,998 --> 00:03:12,474
+Sometimes you're not given the start.
+
+56
+00:03:12,474 --> 00:03:17,826
+The fourth term of an arithmetic sequence is seventeen, and the eleventh term is
+
+57
+00:03:17,826 --> 00:03:18,495
+fifty two.
+
+58
+00:03:18,495 --> 00:03:21,038
+Find the rule, and the thirtieth term.
+
+59
+00:03:22,488 --> 00:03:26,118
+From term four to term eleven is seven jumps.
+
+60
+00:03:26,118 --> 00:03:31,119
+So seven d is fifty two minus seventeen, which is thirty five.
+
+61
+00:03:31,119 --> 00:03:32,168
+So d is five.
+
+62
+00:03:33,658 --> 00:03:35,643
+Now go back to the start.
+
+63
+00:03:35,643 --> 00:03:38,184
+Term four is a plus three jumps.
+
+64
+00:03:38,184 --> 00:03:41,758
+So a plus fifteen is seventeen, and a is two.
+
+65
+00:03:43,288 --> 00:03:47,306
+The rule is two, plus five lots of n minus one.
+
+66
+00:03:47,306 --> 00:03:50,639
+That simplifies to five n, minus three.
+
+67
+00:03:50,639 --> 00:03:55,341
+Check term eleven: fifty five minus three is fifty two.
+
+68
+00:03:55,341 --> 00:03:55,768
+Tick.
+
+69
+00:03:57,188 --> 00:04:01,104
+The thirtieth term is one hundred and fifty, minus three.
+
+70
+00:04:01,104 --> 00:04:03,028
+One hundred and forty seven.
+
+71
+00:04:04,448 --> 00:04:05,987
+Back to the theatre.
+
+72
+00:04:05,987 --> 00:04:09,604
+The front row has twenty seats, so a is twenty.
+
+73
+00:04:09,604 --> 00:04:12,298
+Each row adds three, so d is three.
+
+74
+00:04:13,808 --> 00:04:16,281
+Row twenty five is term twenty five.
+
+75
+00:04:16,281 --> 00:04:21,777
+But row one already has its twenty seats, so there are only twenty four jumps of
+
+76
+00:04:21,777 --> 00:04:22,189
+three.
+
+77
+00:04:22,189 --> 00:04:23,288
+Not twenty five.
+
+78
+00:04:24,758 --> 00:04:27,723
+Twenty four lots of three is seventy two.
+
+79
+00:04:27,723 --> 00:04:30,038
+Plus twenty is ninety two seats.
+
+80
+00:04:31,498 --> 00:04:32,558
+And ninety five?
+
+81
+00:04:32,558 --> 00:04:35,208
+That's what you'd get in row twenty six.
+
+82
+00:04:36,628 --> 00:04:38,824
+Here's linear decay in real life.
+
+83
+00:04:38,824 --> 00:04:44,349
+A water tank holds one thousand, eight hundred litres at the start of week one, and
+
+84
+00:04:44,349 --> 00:04:46,678
+loses forty five litres every week.
+
+85
+00:04:48,208 --> 00:04:53,576
+As a recursive rule, the first term is one thousand, eight hundred, and each week's
+
+86
+00:04:53,576 --> 00:04:56,098
+volume is last week's minus forty five.
+
+87
+00:04:57,578 --> 00:05:03,459
+As an explicit rule, it's one thousand, eight hundred, minus forty five lots of n
+
+88
+00:05:03,459 --> 00:05:04,185
+minus one.
+
+89
+00:05:04,185 --> 00:05:10,138
+That simplifies to one thousand, eight hundred and forty five, minus forty five n.
+
+90
+00:05:11,658 --> 00:05:16,904
+At the start of week ten, that's one thousand, eight hundred and forty five, minus
+
+91
+00:05:16,904 --> 00:05:18,375
+four hundred and fifty.
+
+92
+00:05:18,375 --> 00:05:21,638
+One thousand, three hundred and ninety five litres.
+
+93
+00:05:23,128 --> 00:05:26,334
+When is it first below one thousand litres?
+
+94
+00:05:26,334 --> 00:05:27,154
+Try values.
+
+95
+00:05:27,154 --> 00:05:30,807
+Week eighteen gives one thousand and thirty five.
+
+96
+00:05:30,807 --> 00:05:34,088
+Week nineteen gives nine hundred and ninety.
+
+97
+00:05:35,518 --> 00:05:40,018
+So it first drops below one thousand litres at the start of week nineteen.
+
+98
+00:05:41,438 --> 00:05:43,758
+Now, the mistakes that cost marks.
+
+99
+00:05:45,178 --> 00:05:46,167
+Mistake one.
+
+100
+00:05:46,167 --> 00:05:51,028
+For fifty, forty three, thirty six, writing d equals seven.
+
+101
+00:05:52,518 --> 00:05:55,931
+The terms are going down, so d must be negative.
+
+102
+00:05:55,931 --> 00:05:59,272
+Always do the later term minus the earlier one.
+
+103
+00:05:59,272 --> 00:06:02,258
+Forty three minus fifty is negative seven.
+
+104
+00:06:03,698 --> 00:06:04,680
+Mistake two.
+
+105
+00:06:04,680 --> 00:06:11,558
+For two, seven, twelve, seventeen, writing the recursive rule as just, the next term
+
+106
+00:06:11,558 --> 00:06:13,768
+is the last term plus five.
+
+107
+00:06:15,198 --> 00:06:18,755
+That rule fits every sequence that goes up in fives!
+
+108
+00:06:18,755 --> 00:06:21,901
+A recursive rule must give the first term too.
+
+109
+00:06:21,901 --> 00:06:26,278
+Here t one is two, and the next term is the last term plus five.
+
+110
+00:06:27,595 --> 00:06:30,686
+Here's an exam style question to finish.
+
+111
+00:06:30,686 --> 00:06:36,944
+A sequence has t one equals sixty four, and each term is the one before it, minus
+
+112
+00:06:36,944 --> 00:06:37,253
+six.
+
+113
+00:06:37,253 --> 00:06:39,648
+Part a, find the explicit rule.
+
+114
+00:06:39,648 --> 00:06:42,121
+Part b, find the fifteenth term.
+
+115
+00:06:42,121 --> 00:06:46,525
+Part c, are negative fifty and one terms of the sequence?
+
+116
+00:06:47,915 --> 00:06:50,225
+Pause the video and have a go first.
+
+117
+00:06:51,695 --> 00:06:52,787
+Welcome back.
+
+118
+00:06:52,787 --> 00:06:53,374
+Part a.
+
+119
+00:06:53,374 --> 00:06:56,565
+a is sixty four and d is negative six.
+
+120
+00:06:56,565 --> 00:07:03,115
+Sixty four, minus six lots of n minus one, simplifies to seventy, minus six n.
+
+121
+00:07:04,575 --> 00:07:05,282
+Part b.
+
+122
+00:07:05,282 --> 00:07:11,139
+Seventy, minus six times fifteen, is seventy minus ninety.
+
+123
+00:07:11,139 --> 00:07:12,755
+Negative twenty.
+
+124
+00:07:14,145 --> 00:07:14,700
+Part c.
+
+125
+00:07:14,700 --> 00:07:17,633
+Set the rule equal to negative fifty.
+
+126
+00:07:17,633 --> 00:07:24,293
+Seventy minus six n equals negative fifty, so six n is one hundred and twenty, and n
+
+127
+00:07:24,293 --> 00:07:25,085
+is twenty.
+
+128
+00:07:25,085 --> 00:07:29,525
+A whole number, so negative fifty is the twentieth term.
+
+129
+00:07:31,025 --> 00:07:32,732
+Now set it equal to one.
+
+130
+00:07:32,732 --> 00:07:36,076
+Six n is sixty nine, so n is eleven and a half.
+
+131
+00:07:36,076 --> 00:07:40,059
+There's no term eleven and a half, so one is not a term.
+
+132
+00:07:40,059 --> 00:07:40,415
+Done!
+
+133
+00:07:41,835 --> 00:07:46,341
+So, arithmetic means add the same difference every time.
+
+134
+00:07:46,341 --> 00:07:51,170
+The recursive rule adds d to the last term, starting from a.
+
+135
+00:07:51,170 --> 00:07:54,791
+Take any term minus the one before to find d.
+
+136
+00:07:54,791 --> 00:07:58,895
+And the n-th term is a, plus n minus one lots of d.
+
+137
+00:08:00,335 --> 00:08:05,637
+Next in the playlist is geometric sequences, where you multiply by the same number
+
+138
+00:08:05,637 --> 00:08:06,865
+every time instead.
+
+139
+00:08:08,345 --> 00:08:12,760
+And if you want more practice questions like these, the Show Your Working study
+
+140
+00:08:12,760 --> 00:08:14,884
+guide for your course is linked below.
+
+141
+00:08:14,884 --> 00:08:16,225
+See you in the next one.

@@ -1,0 +1,50 @@
+{
+ "title": "Arithmetic Sequences: The 1 Jump That Costs Marks",
+ "description": "How to find the nth term of an arithmetic sequence with the formula a + (n − 1)d, the common difference and a recursive rule. Worked examples on linear growth and decay, tables and graphs, plus an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Seats in row 25\n0:24 Common difference, recursive and explicit rules\n1:33 Example 1: a decreasing sequence\n2:31 Tables and graphs: linear growth\n3:09 Example 2: the rule from two terms\n4:04 Row 25: why it's 24 jumps\n4:36 Linear decay: a water tank\n5:41 Common mistakes that cost marks\n6:27 Exam-style question: is it a term?\n7:41 Summary\n\nWhat's covered\n• Finding the common difference of an arithmetic sequence\n• The recursive rule (next term = this term + d) and the explicit rule for the nth term\n• Why there are n − 1 jumps, not n\n• Tables and graphs: why the dots lie on a straight line with gradient d\n• Finding d and the first term from two given terms\n• Linear decay in context, and deciding whether a number is a term\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, ACT Maths Methods, NSW Maths Advanced, QCE General Maths, SACE Maths, TASC General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications, WACE Maths Methods. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know substituting into a formula and solving linear equations.\n\nShow your working.\n\n#maths #arithmeticsequences #sequences",
+ "tags": [
+  "arithmetic sequence",
+  "arithmetic sequences",
+  "common difference",
+  "nth term of an arithmetic sequence",
+  "arithmetic progression",
+  "recursive rule",
+  "explicit rule",
+  "linear growth and decay",
+  "a + (n-1)d",
+  "ACT Maths Applications maths",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE General Maths maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "1:33 For 50, 43, 36, 29, … find the rule, the 20th term and the first negative term.",
+  "3:09 An arithmetic sequence has fourth term 17 and eleventh term 52. Find the rule and the 30th term.",
+  "4:04 Row 1 of a theatre has 20 seats and each row has 3 more. How many seats are in row 25?",
+  "4:36 A tank holds 1800 L and loses 45 L a week. How much at the start of week 10, and when is it first below 1000 L?",
+  "6:27 t1 = 64 and each term is 6 less than the one before. Find the explicit rule and t15. Are −50 and 1 terms?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Unit 1",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "VCE Specialist Maths Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
