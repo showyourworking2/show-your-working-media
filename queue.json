@@ -8689,11 +8689,12 @@
     }
    ],
    "order": 158,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T00:27:08+10:00"
   },
   {
    "id": "ALG08",
@@ -8732,11 +8733,12 @@
     }
    ],
    "order": 159,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T00:27:08+10:00"
   },
   {
    "id": "MAT01",
@@ -8817,11 +8819,12 @@
     }
    ],
    "order": 160,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T00:27:08+10:00"
   },
   {
    "id": "MAT02",
@@ -8923,11 +8926,12 @@
     }
    ],
    "order": 161,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T00:27:08+10:00"
   },
   {
    "id": "MAT04",
