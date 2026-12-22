@@ -1,0 +1,303 @@
+1
+00:00:00,750 --> 00:00:02,491
+Bar chart or histogram?
+
+2
+00:00:02,491 --> 00:00:04,460
+They look almost the same.
+
+3
+00:00:05,950 --> 00:00:10,970
+But use the wrong one in an assignment or exam, and you've thrown away an easy mark.
+
+4
+00:00:12,400 --> 00:00:17,034
+Here's how to pick the right graph every time, starting with one question about your
+
+5
+00:00:17,034 --> 00:00:17,310
+data.
+
+6
+00:00:18,730 --> 00:00:20,935
+Data comes in two main kinds.
+
+7
+00:00:20,935 --> 00:00:26,410
+Categorical data is names or groups, like eye colour or favourite sport.
+
+8
+00:00:27,920 --> 00:00:31,325
+Numerical data is numbers you can do maths with.
+
+9
+00:00:31,325 --> 00:00:32,460
+It splits again.
+
+10
+00:00:33,940 --> 00:00:37,495
+Discrete data is counted, like the number of siblings.
+
+11
+00:00:37,495 --> 00:00:40,720
+Continuous data is measured, like height or time.
+
+12
+00:00:42,140 --> 00:00:44,664
+A bar chart is for categorical data.
+
+13
+00:00:44,664 --> 00:00:49,150
+Each category gets its own bar, and there are gaps between them.
+
+14
+00:00:50,610 --> 00:00:52,868
+The gaps say these are separate groups.
+
+15
+00:00:52,868 --> 00:00:55,010
+You could even swap the order around.
+
+16
+00:00:56,480 --> 00:01:01,420
+A histogram is for numerical data grouped into intervals, especially measurements.
+
+17
+00:01:02,860 --> 00:01:06,868
+Its bars touch, because one interval runs straight into the next.
+
+18
+00:01:06,868 --> 00:01:08,780
+And the order can never change.
+
+19
+00:01:10,200 --> 00:01:11,154
+Let's build one.
+
+20
+00:01:11,154 --> 00:01:15,150
+Twenty students wrote down their travel time to school, in minutes.
+
+21
+00:01:16,590 --> 00:01:21,326
+Group the times into equal intervals, and count how many land in each.
+
+22
+00:01:21,326 --> 00:01:23,220
+That's your frequency table.
+
+23
+00:01:24,560 --> 00:01:26,596
+Zero to under ten has two.
+
+24
+00:01:26,596 --> 00:01:28,866
+Ten to under twenty has five.
+
+25
+00:01:28,866 --> 00:01:31,450
+Twenty to under thirty has seven.
+
+26
+00:01:32,910 --> 00:01:34,903
+Then three, two and one.
+
+27
+00:01:34,903 --> 00:01:36,980
+Check they add to twenty.
+
+28
+00:01:38,450 --> 00:01:40,739
+The tallest bar is the modal class.
+
+29
+00:01:40,739 --> 00:01:43,420
+Here it's twenty to under thirty minutes.
+
+30
+00:01:44,840 --> 00:01:49,650
+A stem and leaf plot does a similar job, but it keeps every actual value.
+
+31
+00:01:51,100 --> 00:01:55,267
+The stem is the tens digit and the leaf is the units digit.
+
+32
+00:01:55,267 --> 00:01:57,880
+So two, then a one, means twenty one.
+
+33
+00:01:59,340 --> 00:02:02,740
+Write the leaves in order, and always include a key.
+
+34
+00:02:04,220 --> 00:02:08,594
+Turn your head sideways and you'll see the same shape as the histogram we just
+
+35
+00:02:08,594 --> 00:02:08,930
+built.
+
+36
+00:02:10,340 --> 00:02:14,123
+And for small sets of counted data, use a dot plot.
+
+37
+00:02:14,123 --> 00:02:15,459
+One dot per value.
+
+38
+00:02:15,459 --> 00:02:19,910
+Here, the mode is two siblings, and six sits out on its own.
+
+39
+00:02:21,330 --> 00:02:23,650
+Once it's drawn, describe the shape.
+
+40
+00:02:24,950 --> 00:02:27,790
+Symmetrical means both sides look about the same.
+
+41
+00:02:29,200 --> 00:02:34,185
+Positively skewed means there's a long tail to the right, towards the bigger values.
+
+42
+00:02:34,185 --> 00:02:36,500
+Our travel times are positively skewed.
+
+43
+00:02:37,950 --> 00:02:41,010
+Negatively skewed means the long tail points left.
+
+44
+00:02:42,450 --> 00:02:45,234
+And if there are two clear peaks, it's bimodal.
+
+45
+00:02:45,234 --> 00:02:48,610
+That often means two different groups are mixed together.
+
+46
+00:02:50,030 --> 00:02:51,910
+Now the mistakes that cost marks.
+
+47
+00:02:53,380 --> 00:02:54,108
+Mistake one.
+
+48
+00:02:54,108 --> 00:02:56,900
+Naming the skew after where the tall bars are.
+
+49
+00:02:58,310 --> 00:03:00,150
+Skew is named after the tail.
+
+50
+00:03:00,150 --> 00:03:04,210
+Tall bars on the left with a tail to the right is positive skew.
+
+51
+00:03:05,680 --> 00:03:06,530
+Mistake two.
+
+52
+00:03:06,530 --> 00:03:09,010
+Drawing a histogram for eye colour.
+
+53
+00:03:10,510 --> 00:03:14,110
+Eye colour is categorical, so it needs a bar chart with gaps.
+
+54
+00:03:15,411 --> 00:03:17,684
+Here's an exam style question to finish.
+
+55
+00:03:17,684 --> 00:03:20,581
+The histogram shows the heights of twenty students.
+
+56
+00:03:21,901 --> 00:03:24,178
+Part a, state the modal class.
+
+57
+00:03:24,178 --> 00:03:30,022
+Part b, what percentage are at least one hundred and eighty centimetres tall?
+
+58
+00:03:30,022 --> 00:03:32,071
+Part c, describe the shape.
+
+59
+00:03:33,551 --> 00:03:35,971
+Pause the video and have a go first.
+
+60
+00:03:37,411 --> 00:03:38,313
+Welcome back.
+
+61
+00:03:38,313 --> 00:03:38,798
+Part a.
+
+62
+00:03:38,798 --> 00:03:43,931
+The tallest bar is one hundred and eighty to under one hundred and ninety.
+
+63
+00:03:45,451 --> 00:03:46,064
+Part b.
+
+64
+00:03:46,064 --> 00:03:48,777
+Eight plus two is ten students.
+
+65
+00:03:48,777 --> 00:03:51,841
+Ten out of twenty is fifty percent.
+
+66
+00:03:53,291 --> 00:03:53,777
+Part c.
+
+67
+00:03:53,777 --> 00:03:58,981
+The long tail points to the left, so the distribution is negatively skewed.
+
+68
+00:04:00,401 --> 00:04:02,700
+So, start with the type of data.
+
+69
+00:04:02,700 --> 00:04:04,640
+Categories get a bar chart.
+
+70
+00:04:04,640 --> 00:04:07,298
+Grouped measurements get a histogram.
+
+71
+00:04:07,298 --> 00:04:10,531
+Small data sets suit a dot plot or stem plot.
+
+72
+00:04:11,981 --> 00:04:16,672
+Next in the playlist is summary statistics, where we put numbers on the centre and
+
+73
+00:04:16,672 --> 00:04:17,301
+the spread.
+
+74
+00:04:18,781 --> 00:04:22,933
+And if you want more practice questions like these, the Show Your Working study
+
+75
+00:04:22,933 --> 00:04:24,930
+guide for your course is linked below.
+
+76
+00:04:24,930 --> 00:04:26,191
+See you in the next one.
