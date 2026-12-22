@@ -35,7 +35,7 @@ SCENES.append(dict(padtop=70, beats=[
   (0, "up",  '<div class="mid">Translations: slide, same shape</div>', None, ""),
   (1, "card", '<div class="card"><div class="eq">y = ' + X2 + ' + 2</div>' + graph("g1", 470, 330, (-3.5, 3.5), (-1, 8), [(lambda x: x * x, "ink"), (lambda x: x * x + 2, "blue")]) + '<div class="pen sm2">up 2</div></div>', None, ""),
   (2, "card", '<div class="card"><div class="eq">y = (x − 2)<sup>2</sup></div>' + graph("g2", 470, 330, (-3, 5), (-1, 8), [(lambda x: x * x, "ink"), (lambda x: (x - 2) ** 2, "blue")], points=[(2, 0)]) + '<div class="pen sm2">right 2, not left</div></div>', None, ""),
-  (3, "card", '<div class="card"><div class="eq pn">x − 2 = 0 ⇒ x = 2</div><div class="pen sm2">vertex (0, 0) → (2, 0)</div></div>', None, ""),]))
+  (3, "card", '<div class="pen">x − 2 = 0 ⇒ x = 2 · vertex (0, 0) → (2, 0)</div>', None, ""),]))
 
 SCENES.append(dict(padtop=70, beats=[
     "Next, dilations and reflections. We'll use y equals root x, because it isn't symmetrical, so you can see every change.",
@@ -46,7 +46,7 @@ SCENES.append(dict(padtop=70, beats=[
   (0, "up",  '<div class="mid">Dilations and reflections of y = √x</div>', None, ""),
   (1, "card", '<div class="card"><div class="eq">y = 2√x</div>' + graph("g3", 470, 330, (-1, 9), (-1, 6.5), [(rt, "ink"), (lambda x: 2 * rt(x), "blue")]) + '<div class="pen sm2">× 2 from the x-axis</div></div>', None, ""),
   (2, "card", '<div class="card"><div class="eq pn">y = ' + SQ('x/2') + '</div>' + graph("g4", 470, 330, (-1, 9), (-1, 3.5), [(rt, "ink"), (lambda x: rt(x / 2), "blue")]) + '<div class="pen sm2">× 2 from the y-axis</div></div>', None, ""),
-  (3, "card", '<div class="card"><div class="eq mr">y = −√x · y = ' + SQ('−x') + '</div>' + graph("g5", 470, 330, (-9, 9), (-3.5, 3.5), [(rt, "ink"), (lambda x: -rt(x), "maroon"), (lambda x: rt(-x), "blue")]) + '<div class="pen sm2 mr">flips</div></div>', None, ""),]))
+  (3, "card", '<div class="pen mr">' + 'y = −√x flips in the x-axis · y = ' + SQ('−x') + ' flips in the y-axis</div>', None, ""),]))
 
 SCENES.append(dict(padtop=70, beats=[
     "When there's more than one move, use mapping notation. It follows a single point, x, y, to its image, x dash, y dash.",
