@@ -1,0 +1,303 @@
+1
+00:00:00,750 --> 00:00:02,403
+Here are eleven values.
+
+2
+00:00:02,403 --> 00:00:04,560
+The biggest one is forty five.
+
+3
+00:00:06,030 --> 00:00:09,940
+So the right whisker of the box plot goes out to forty five, doesn't it?
+
+4
+00:00:11,410 --> 00:00:12,412
+Not this time.
+
+5
+00:00:12,412 --> 00:00:16,778
+It stops at twenty six, and forty five gets a dot of its own.
+
+6
+00:00:16,778 --> 00:00:17,780
+Let's see why.
+
+7
+00:00:19,200 --> 00:00:21,720
+A box plot draws the five number summary.
+
+8
+00:00:23,210 --> 00:00:28,380
+The minimum, the lower quartile, the median, the upper quartile and the maximum.
+
+9
+00:00:29,850 --> 00:00:34,296
+The box runs from the lower quartile to the upper quartile, with a line at the
+
+10
+00:00:34,296 --> 00:00:34,695
+median.
+
+11
+00:00:34,695 --> 00:00:37,260
+So the box holds the middle half of the data.
+
+12
+00:00:38,730 --> 00:00:41,990
+Each of the four sections holds about a quarter of the values.
+
+13
+00:00:43,410 --> 00:00:44,880
+Let's build one.
+
+14
+00:00:44,880 --> 00:00:52,140
+Three, five, seven, eight, nine, eleven, thirteen, fourteen, sixteen, eighteen.
+
+15
+00:00:53,540 --> 00:00:58,056
+Ten values, so the median is halfway between nine and eleven.
+
+16
+00:00:58,056 --> 00:00:58,870
+That's ten.
+
+17
+00:01:00,370 --> 00:01:04,832
+The lower half is the first five values, and its middle is seven.
+
+18
+00:01:04,832 --> 00:01:08,950
+The upper half is the last five, and its middle is fourteen.
+
+19
+00:01:10,340 --> 00:01:12,734
+Minimum three, maximum eighteen.
+
+20
+00:01:12,734 --> 00:01:18,120
+Draw the box from seven to fourteen, the line at ten, then the whiskers.
+
+21
+00:01:19,540 --> 00:01:22,454
+Is a value unusual enough to be an outlier?
+
+22
+00:01:22,454 --> 00:01:23,470
+There's a rule.
+
+23
+00:01:24,960 --> 00:01:29,440
+Work out the interquartile range, then multiply it by one and a half.
+
+24
+00:01:30,880 --> 00:01:34,591
+The lower fence is the lower quartile minus that amount.
+
+25
+00:01:34,591 --> 00:01:37,640
+The upper fence is the upper quartile plus it.
+
+26
+00:01:39,150 --> 00:01:41,985
+Anything outside the fences is an outlier.
+
+27
+00:01:41,985 --> 00:01:44,820
+A value sitting exactly on a fence is not.
+
+28
+00:01:46,240 --> 00:01:48,125
+Back to our eleven values.
+
+29
+00:01:48,125 --> 00:01:50,880
+The median is the sixth one, nineteen.
+
+30
+00:01:52,210 --> 00:01:54,015
+Leave it out of both halves.
+
+31
+00:01:54,015 --> 00:01:58,400
+The lower quartile is fifteen and the upper quartile is twenty four.
+
+32
+00:01:59,900 --> 00:02:05,331
+The interquartile range is nine, and one and a half times nine is thirteen point
+
+33
+00:02:05,331 --> 00:02:05,670
+five.
+
+34
+00:02:07,050 --> 00:02:12,373
+So the upper fence is twenty four plus thirteen point five, which is thirty seven
+
+35
+00:02:12,373 --> 00:02:13,096
+point five.
+
+36
+00:02:13,096 --> 00:02:18,486
+The lower fence is fifteen minus thirteen point five, which is one point five, and
+
+37
+00:02:18,486 --> 00:02:19,800
+nothing is below it.
+
+38
+00:02:21,280 --> 00:02:24,491
+Forty five is above the fence, so it's an outlier.
+
+39
+00:02:24,491 --> 00:02:26,160
+Plot it as a separate dot.
+
+40
+00:02:27,610 --> 00:02:32,100
+And the whisker stops at twenty six, the largest value that is not an outlier.
+
+41
+00:02:33,520 --> 00:02:34,662
+Now reading one.
+
+42
+00:02:34,662 --> 00:02:40,230
+This box plot runs from twenty to sixty, with a box from thirty to fifty and a
+
+43
+00:02:40,230 --> 00:02:41,800
+median of thirty five.
+
+44
+00:02:43,270 --> 00:02:45,470
+The interquartile range is twenty.
+
+45
+00:02:46,880 --> 00:02:51,790
+Half the values lie between thirty and fifty, and a quarter are above fifty.
+
+46
+00:02:53,260 --> 00:02:58,212
+The part of the box above the median is much longer than the part below, so the data
+
+47
+00:02:58,212 --> 00:02:59,450
+is positively skewed.
+
+48
+00:03:00,806 --> 00:03:02,566
+Now the mistakes that cost marks.
+
+49
+00:03:04,086 --> 00:03:04,919
+Mistake one.
+
+50
+00:03:04,919 --> 00:03:07,836
+Thinking a longer section holds more data.
+
+51
+00:03:09,366 --> 00:03:11,523
+Each section holds about a quarter.
+
+52
+00:03:11,523 --> 00:03:15,036
+A longer one just means those values are more spread out.
+
+53
+00:03:16,456 --> 00:03:17,249
+Mistake two.
+
+54
+00:03:17,249 --> 00:03:19,696
+Drawing the whisker out to the fence.
+
+55
+00:03:21,136 --> 00:03:22,846
+The fence is only a test.
+
+56
+00:03:22,846 --> 00:03:27,566
+The whisker ends at a real data value, the last one inside the fence.
+
+57
+00:03:28,986 --> 00:03:32,248
+Here's an exam style question to finish.
+
+58
+00:03:32,248 --> 00:03:38,852
+The data is two, eleven, twelve, fourteen, fifteen, sixteen, seventeen, nineteen,
+
+59
+00:03:38,852 --> 00:03:41,706
+twenty, twenty two and thirty five.
+
+60
+00:03:43,146 --> 00:03:46,456
+Find any outliers, then state where the whiskers end.
+
+61
+00:03:47,906 --> 00:03:50,046
+Pause the video and have a go first.
+
+62
+00:03:51,516 --> 00:03:52,401
+Welcome back.
+
+63
+00:03:52,401 --> 00:03:57,640
+The median is sixteen, the lower quartile is twelve and the upper quartile is
+
+64
+00:03:57,640 --> 00:03:58,116
+twenty.
+
+65
+00:03:59,626 --> 00:04:04,499
+The interquartile range is eight, so one and a half times that is twelve.
+
+66
+00:04:04,499 --> 00:04:06,836
+The fences are zero and thirty two.
+
+67
+00:04:08,316 --> 00:04:11,794
+Thirty five is above thirty two, so it's an outlier.
+
+68
+00:04:11,794 --> 00:04:14,336
+Two is inside the fences, so it isn't.
+
+69
+00:04:15,786 --> 00:04:18,176
+The whiskers run from two to twenty two.
+
+70
+00:04:19,596 --> 00:04:24,688
+So, find the five number summary, test the fences, then draw the whiskers to the
+
+71
+00:04:24,688 --> 00:04:26,216
+last values inside them.
+
+72
+00:04:27,676 --> 00:04:32,631
+Next in the playlist is comparing groups, with parallel box plots and back to back
+
+73
+00:04:32,631 --> 00:04:33,296
+stem plots.
+
+74
+00:04:34,756 --> 00:04:39,199
+And if you want more practice questions like these, the Show Your Working study
+
+75
+00:04:39,199 --> 00:04:41,336
+guide for your course is linked below.
+
+76
+00:04:41,336 --> 00:04:42,686
+See you in the next one.

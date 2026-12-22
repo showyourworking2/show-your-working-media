@@ -151,5 +151,5 @@ YT = dict(
     hashtags=["maths", "statistics", "boxplots"],
 )
 THUMB = dict(title_a="BOX ", title_b="PLOTS", pen="Q₃ + 1.5 × IQR",
-             head="WHERE DOES THE <span class=\"hlwrap\">WHISKER<b></b></span> END?", stamp_big="45?", stamp_small="outlier")
+             head="WHERE DOES IT <span class=\"hlwrap\">END?<b></b></span>", stamp_big="45?", stamp_small="outlier")
 SHORTS = [dict(title="The whisker does NOT go to the biggest value", scenes=[0, 4], caption_hook="Your whisker is probably wrong.")]
