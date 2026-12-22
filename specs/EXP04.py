@@ -30,7 +30,7 @@ SCENES.append(dict(padtop=130, beats=[
   (1, "pen", E('2⁵ = 32 ⇔ log₂32 = 5'), "Two to the power", ""),
   (2, "up",  '<div class="big gap">' + hl('aˣ = b ⇔ x = logₐb') + '</div>', "In general", ""),
   (3, "pen", '<div class="pen mr">logₐ(x) needs x &gt; 0</div>', "only take the log", ""),]))
-SCENES.append(dict(padtop=110, beats=[
+SCENES.append(dict(padtop=60, beats=[
     "First type. The unknown is in the power. Solve three to the x equals twenty.",
     "Three squared is nine and three cubed is twenty seven, so we expect an answer between two and three.",
     "Take log base ten of both sides. The power law brings the x out the front.",

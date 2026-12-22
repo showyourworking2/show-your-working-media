@@ -1,0 +1,47 @@
+{
+ "title": "Log Equations: Why x = −2 Gets Rejected",
+ "description": "How to solve exponential equations and log equations: taking logs of both sides, converting to power form, using log laws, and checking for invalid solutions.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 One answer or two?\n0:24 What a logarithm means\n0:57 Unknown in the power\n1:30 A harder power\n2:06 Unknown inside the log\n2:34 Back to the hook: reject x = −2\n3:27 Common mistakes that cost marks\n4:04 Exam-style hidden quadratic\n5:01 Summary\n\nWhat's covered\n• Solving aˣ = b using logarithms\n• Converting log equations into power form\n• Using log laws to combine logs\n• Rejecting solutions that give the log of a non-positive number\n• Solving a hidden quadratic in 2ˣ\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know index laws and the log laws.\n\nShow your working.\n\n#maths #logarithms #exponentials",
+ "tags": [
+  "logarithms",
+  "solving log equations",
+  "solving exponential equations",
+  "log laws",
+  "invalid solutions logs",
+  "exponential equations with logs",
+  "hidden quadratic",
+  "change of base",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:58 Solve 3ˣ = 20.",
+  "1:31 Solve 5²ˣ⁻¹ = 40.",
+  "2:06 Solve log₃(2x + 1) = 2.",
+  "2:34 Solve log₂x + log₂(x − 2) = 3.",
+  "4:04 Solve 4ˣ − 6 · 2ˣ + 8 = 0."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
