@@ -1,0 +1,379 @@
+1
+00:00:00,750 --> 00:00:01,607
+Solve this.
+
+2
+00:00:01,607 --> 00:00:06,750
+Log base two of x, plus log base two of x minus two, equals three.
+
+3
+00:00:08,190 --> 00:00:14,634
+Lots of students write down two answers, x equals four and x equals negative two,
+
+4
+00:00:14,634 --> 00:00:15,588
+and move on.
+
+5
+00:00:15,588 --> 00:00:17,020
+That costs a mark.
+
+6
+00:00:18,400 --> 00:00:19,892
+Only one of those works.
+
+7
+00:00:19,892 --> 00:00:23,870
+By the end of this video you'll know which one, and exactly why.
+
+8
+00:00:25,290 --> 00:00:27,802
+A logarithm answers one question.
+
+9
+00:00:27,802 --> 00:00:29,400
+What power do I need?
+
+10
+00:00:30,910 --> 00:00:33,934
+Two to the power of five is thirty two.
+
+11
+00:00:33,934 --> 00:00:36,881
+So log base two of thirty two is five.
+
+12
+00:00:36,881 --> 00:00:39,750
+It's the same fact, written two ways.
+
+13
+00:00:41,210 --> 00:00:47,160
+In general, a to the x equals b means x equals log base a of b.
+
+14
+00:00:48,660 --> 00:00:50,713
+And here's the catch that matters.
+
+15
+00:00:50,713 --> 00:00:53,611
+A positive base to any power is always positive.
+
+16
+00:00:53,611 --> 00:00:56,630
+So you can only take the log of a positive number.
+
+17
+00:00:58,050 --> 00:00:58,896
+First type.
+
+18
+00:00:58,896 --> 00:01:01,049
+The unknown is in the power.
+
+19
+00:01:01,049 --> 00:01:03,740
+Solve three to the x equals twenty.
+
+20
+00:01:05,170 --> 00:01:10,179
+Three squared is nine and three cubed is twenty seven, so we expect an answer
+
+21
+00:01:10,179 --> 00:01:11,610
+between two and three.
+
+22
+00:01:13,080 --> 00:01:15,272
+Take log base ten of both sides.
+
+23
+00:01:15,272 --> 00:01:18,080
+The power law brings the x out the front.
+
+24
+00:01:19,460 --> 00:01:23,340
+So x equals log twenty, divided by log three.
+
+25
+00:01:24,810 --> 00:01:28,314
+On the calculator that's about two point seven two seven.
+
+26
+00:01:28,314 --> 00:01:29,790
+Right where we expected.
+
+27
+00:01:31,210 --> 00:01:32,778
+A slightly harder one.
+
+28
+00:01:32,778 --> 00:01:35,700
+Five to the two x minus one equals forty.
+
+29
+00:01:37,200 --> 00:01:41,530
+Take logs of both sides, and bring the whole power down, in brackets.
+
+30
+00:01:42,920 --> 00:01:44,431
+Divide by log five.
+
+31
+00:01:44,431 --> 00:01:51,112
+So two x minus one equals log forty over log five, which is about two point two nine
+
+32
+00:01:51,112 --> 00:01:51,430
+two.
+
+33
+00:01:52,910 --> 00:01:55,200
+Add one, then divide by two.
+
+34
+00:01:55,200 --> 00:01:57,980
+x is about one point six four six.
+
+35
+00:01:59,370 --> 00:02:04,785
+Keep the full calculator value until the very last step, or your third decimal place
+
+36
+00:02:04,785 --> 00:02:05,430
+can drift.
+
+37
+00:02:06,850 --> 00:02:07,814
+Second type.
+
+38
+00:02:07,814 --> 00:02:10,225
+The unknown is inside the log.
+
+39
+00:02:10,225 --> 00:02:13,760
+Log base three of two x plus one equals two.
+
+40
+00:02:15,250 --> 00:02:17,070
+Flip it into power form.
+
+41
+00:02:17,070 --> 00:02:19,800
+Three squared equals two x plus one.
+
+42
+00:02:21,230 --> 00:02:25,520
+So nine equals two x plus one, and x equals four.
+
+43
+00:02:27,020 --> 00:02:27,889
+Always check.
+
+44
+00:02:27,889 --> 00:02:31,299
+Two times four plus one is nine, which is positive.
+
+45
+00:02:31,299 --> 00:02:32,970
+So the answer is allowed.
+
+46
+00:02:34,390 --> 00:02:36,644
+Back to the question from the start.
+
+47
+00:02:36,644 --> 00:02:39,400
+Two logs added together, with the same base.
+
+48
+00:02:40,920 --> 00:02:45,768
+The log law says adding logs means multiplying what's inside.
+
+49
+00:02:45,768 --> 00:02:49,980
+So log base two of x times x minus two, equals three.
+
+50
+00:02:51,460 --> 00:02:53,221
+Now flip to power form.
+
+51
+00:02:53,221 --> 00:02:57,280
+x times x minus two equals two cubed, which is eight.
+
+52
+00:02:58,830 --> 00:02:59,689
+Rearrange.
+
+53
+00:02:59,689 --> 00:03:03,900
+x squared, minus two x, minus eight, equals zero.
+
+54
+00:03:05,330 --> 00:03:06,293
+Factorise.
+
+55
+00:03:06,293 --> 00:03:09,279
+x minus four, times x plus two.
+
+56
+00:03:09,279 --> 00:03:13,420
+So x equals four, or x equals negative two.
+
+57
+00:03:14,840 --> 00:03:16,846
+Now check the original logs.
+
+58
+00:03:16,846 --> 00:03:21,645
+If x is negative two, you'd be taking the log of a negative number.
+
+59
+00:03:21,645 --> 00:03:24,153
+That's impossible, so we reject it.
+
+60
+00:03:24,153 --> 00:03:26,660
+The only solution is x equals four.
+
+61
+00:03:28,012 --> 00:03:29,852
+Now the mistakes that cost marks.
+
+62
+00:03:31,282 --> 00:03:32,316
+Mistake one.
+
+63
+00:03:32,316 --> 00:03:38,002
+Writing log x, plus log of x minus two, as log of two x minus two.
+
+64
+00:03:39,472 --> 00:03:41,914
+Adding logs multiplies the insides.
+
+65
+00:03:41,914 --> 00:03:43,240
+It never adds them.
+
+66
+00:03:43,240 --> 00:03:45,962
+So it's the log of x times x minus two.
+
+67
+00:03:47,432 --> 00:03:48,352
+Mistake two.
+
+68
+00:03:48,352 --> 00:03:53,642
+Two times three to the x equals fifty four, turned into six to the x.
+
+69
+00:03:55,122 --> 00:03:57,848
+The power only belongs to the three.
+
+70
+00:03:57,848 --> 00:03:59,363
+Divide by two first.
+
+71
+00:03:59,363 --> 00:04:03,452
+Three to the x equals twenty seven, so x equals three.
+
+72
+00:04:04,872 --> 00:04:07,776
+Here's an exam style question to finish.
+
+73
+00:04:07,776 --> 00:04:13,222
+Solve four to the x, minus six times two to the x, plus eight, equals zero.
+
+74
+00:04:14,702 --> 00:04:16,872
+Pause the video and have a go first.
+
+75
+00:04:18,322 --> 00:04:19,267
+Welcome back.
+
+76
+00:04:19,267 --> 00:04:23,267
+Four to the x is the same as two to the x, all squared.
+
+77
+00:04:23,267 --> 00:04:25,812
+So this is a quadratic in disguise.
+
+78
+00:04:27,342 --> 00:04:29,573
+Let u equal two to the x.
+
+79
+00:04:29,573 --> 00:04:34,302
+Then u squared, minus six u, plus eight, equals zero.
+
+80
+00:04:35,752 --> 00:04:36,815
+Factorise.
+
+81
+00:04:36,815 --> 00:04:40,218
+u minus two, times u minus four.
+
+82
+00:04:40,218 --> 00:04:42,982
+So u is two, or u is four.
+
+83
+00:04:44,392 --> 00:04:45,850
+Now go back to x.
+
+84
+00:04:45,850 --> 00:04:49,538
+Two to the x equals two gives x equals one.
+
+85
+00:04:49,538 --> 00:04:53,312
+Two to the x equals four gives x equals two.
+
+86
+00:04:54,772 --> 00:04:55,432
+Both work.
+
+87
+00:04:55,432 --> 00:05:00,382
+There's no log of a negative here, because two to the x is always positive.
+
+88
+00:05:01,802 --> 00:05:03,091
+So here's the plan.
+
+89
+00:05:03,091 --> 00:05:05,262
+Unknown in the power, take logs.
+
+90
+00:05:05,262 --> 00:05:08,044
+Unknown inside a log, flip to power form.
+
+91
+00:05:08,044 --> 00:05:12,182
+And always check that every log has a positive number inside.
+
+92
+00:05:13,642 --> 00:05:17,062
+Next in the playlist is exponential functions and their graphs.
+
+93
+00:05:18,532 --> 00:05:22,852
+And if you want more practice questions like these, the Show Your Working study
+
+94
+00:05:22,852 --> 00:05:24,930
+guide for your course is linked below.
+
+95
+00:05:24,930 --> 00:05:26,242
+See you in the next one.
