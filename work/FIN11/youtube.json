@@ -1,0 +1,35 @@
+{
+ "title": "Interest and Depreciation with Recurrence Relations",
+ "description": "How to write recurrence relations for simple interest, compound interest and depreciation, and use them to find values over time.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Worth $11 000 after 3 years?\n0:22 Two kinds of rule\n0:48 Simple vs compound interest\n1:21 Back to the hook: reducing balance\n1:54 Monthly compounding\n2:22 How long to reach a target?\n3:08 Common mistakes that cost marks\n3:37 Exam-style question\n4:26 Summary\n\nWhat's covered\n• Recurrence relations for simple and compound interest\n• Reducing balance depreciation\n• Monthly compounding\n• Finding when a value passes a target\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know percentages.\n\nShow your working.\n\n#maths #finance #interest",
+ "tags": [
+  "recurrence relations",
+  "compound interest",
+  "simple interest",
+  "depreciation",
+  "reducing balance",
+  "financial maths",
+  "monthly compounding",
+  "general maths",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:48 Compare $5000 at 6% simple and compound interest.",
+  "3:37 Find when an $8000 machine is first worth less than $3000."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 4",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 4"
+ ]
+}

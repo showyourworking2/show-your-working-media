@@ -8517,12 +8517,26 @@
     }
    ],
    "order": 156,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "t0r3jUoaK4E",
+   "publish_at": "2026-12-23T00:15:17+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "15% a year for 3 years is not 45% #shorts",
+     "status": "live",
+     "yt_id": "g4MBvtG8cfc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5293c87602e5463e4ece273b4d26185fdc21715d/short0.mp4",
+     "ig_caption_file": "work/FIN11/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T22:57:16+10:00"
+   "claimed_at": "2026-12-22T22:57:16+10:00",
+   "yt_title": "Interest and Depreciation with Recurrence Relations",
+   "upload_sha": "5293c87602e5463e4ece273b4d26185fdc21715d"
   },
   {
    "id": "ALG13",
