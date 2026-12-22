@@ -1,0 +1,46 @@
+{
+ "title": "Simultaneous Equations: 3 Methods and When to Use Each",
+ "description": "How to solve simultaneous linear equations by graphing, substitution and elimination, and how to set up two equations from a word problem. Worked examples, common mistakes and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The ticket question\n0:27 The idea: where two lines cross\n1:25 Example 1: substitution\n2:26 Example 2: elimination\n3:35 Back to the tickets: multiply then eliminate\n4:42 Common mistakes that cost marks\n5:30 Exam-style word problem\n7:09 Summary\n\nWhat's covered\n• What solving two equations simultaneously means, and the graphical method\n• The substitution method\n• The elimination method, including multiplying first\n• Setting up a pair of equations from a word problem\n• The multiplying and bracket mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, VCE General Maths, VCE Maths Methods, WACE Maths Applications. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know solving linear equations.\n\nShow your working.\n\n#maths #simultaneousequations #algebra",
+ "tags": [
+  "simultaneous equations",
+  "simultaneous linear equations",
+  "substitution method",
+  "elimination method",
+  "solving simultaneous equations",
+  "simultaneous equations word problems",
+  "graphical method",
+  "linear equations",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "1:26 Solve y = 2x − 3 and 3x + 2y = 22.",
+  "2:27 Solve 2x + 3y = 13 and 5x − 3y = 22.",
+  "3:36 Three adult and two child tickets cost $64; two adult and five child tickets cost $72. Find each price.",
+  "5:30 Coffees cost $4.50 and muffins $3.50. A café sold 120 items for $494. How many coffees did it sell?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+  "VCE General Maths Unit 1",
+  "VCE Maths Methods Unit 1",
+  "NSW Maths Standard 2 Year 12",
+  "WACE Mathematics Applications ATAR Unit 2",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "SACE General Maths Stage 2 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 2",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

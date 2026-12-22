@@ -65,7 +65,7 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. A 
   (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">c = number of coffees, m = number of muffins</span></div>', "Let c", ""),
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">c + m = 120 · 4.5c + 3.5m = 494</span></div>', "Items", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">4.5c + 3.5(120 − c) = 494</span></div>', "Substitute", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">4.5c + 420 − 3.5c = 494 ⇒ c + 420 = 494 ⇒</span><span class="pen ans">' + hl('c = 74') + '</span></div>', "Expand", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">c + 420 = 494 ⇒</span> <span class="pen ans">' + hl('c = 74') + '</span></div>', "Expand", ""),
   (6, "up",  '<div class="res s">' + TICK + '<span class="sm">m = 120 − 74 = 46 · 74 coffees · $333 + $161 = $494</span></div>', "Check", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, simultaneous equations in one line: two equations, and one point that works for both. Graph it to see it, substitute when y is already the subject, and eliminate when the terms line up.", "Next up is ratios, rates and the unitary method.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[

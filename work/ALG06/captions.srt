@@ -1,0 +1,459 @@
+1
+00:00:00,750 --> 00:00:04,960
+Three adult tickets and two child tickets cost sixty four dollars.
+
+2
+00:00:04,960 --> 00:00:09,170
+Two adult tickets and five child tickets cost seventy two dollars.
+
+3
+00:00:10,540 --> 00:00:12,124
+How much is each ticket?
+
+4
+00:00:12,124 --> 00:00:14,895
+Most students start guessing and checking.
+
+5
+00:00:14,895 --> 00:00:17,600
+It's slow, and it rarely gets full marks.
+
+6
+00:00:19,020 --> 00:00:20,831
+Two unknowns, two equations.
+
+7
+00:00:20,831 --> 00:00:26,071
+By the end of this video you'll solve it properly, and know which method to reach
+
+8
+00:00:26,071 --> 00:00:26,330
+for.
+
+9
+00:00:27,750 --> 00:00:31,894
+One equation with two unknowns has endless solutions.
+
+10
+00:00:31,894 --> 00:00:37,290
+x plus y equals five could be one and four, two and three, and so on.
+
+11
+00:00:38,820 --> 00:00:43,191
+But add a second equation, and usually only one pair works for both.
+
+12
+00:00:43,191 --> 00:00:46,470
+Finding that pair is called solving simultaneously.
+
+13
+00:00:48,050 --> 00:00:49,901
+Method one: graphing.
+
+14
+00:00:49,901 --> 00:00:55,191
+Take y equals x plus one, and y equals negative x plus five.
+
+15
+00:00:55,191 --> 00:00:58,100
+Each equation is a straight line.
+
+16
+00:00:59,580 --> 00:01:03,970
+The solution is where the lines cross: the point two, three.
+
+17
+00:01:03,970 --> 00:01:09,018
+Check it: two plus one is three, and negative two plus five is three.
+
+18
+00:01:09,018 --> 00:01:09,750
+Both work.
+
+19
+00:01:11,240 --> 00:01:12,926
+That's the graphical method.
+
+20
+00:01:12,926 --> 00:01:17,925
+It shows you the answer, but it's only exact when the lines cross at a clean point.
+
+21
+00:01:17,925 --> 00:01:22,200
+And if the lines are parallel, they never meet, so there's no solution.
+
+22
+00:01:22,200 --> 00:01:24,850
+If they're the same line, every point works.
+
+23
+00:01:26,270 --> 00:01:28,403
+Method two: substitution.
+
+24
+00:01:28,403 --> 00:01:33,265
+Use it when one equation already says y equals something.
+
+25
+00:01:33,265 --> 00:01:40,260
+Example one: y equals two x minus three, and three x plus two y equals twenty two.
+
+26
+00:01:41,740 --> 00:01:47,193
+The first equation tells you what y is, so swap it into the second.
+
+27
+00:01:47,193 --> 00:01:52,240
+Three x, plus two, times two x minus three, equals twenty two.
+
+28
+00:01:53,650 --> 00:01:55,360
+Expand the bracket.
+
+29
+00:01:55,360 --> 00:01:59,950
+Three x, plus four x, minus six, equals twenty two.
+
+30
+00:01:59,950 --> 00:02:03,460
+So seven x minus six equals twenty two.
+
+31
+00:02:04,920 --> 00:02:09,500
+Add six: seven x equals twenty eight, so x equals four.
+
+32
+00:02:10,980 --> 00:02:12,597
+Now back-substitute.
+
+33
+00:02:12,597 --> 00:02:16,800
+y equals two times four, minus three, which is five.
+
+34
+00:02:18,260 --> 00:02:23,522
+Check in the other equation: three times four, plus two times five, is twelve plus
+
+35
+00:02:23,522 --> 00:02:25,127
+ten, which is twenty two.
+
+36
+00:02:25,127 --> 00:02:25,640
+Correct.
+
+37
+00:02:27,060 --> 00:02:29,329
+Method three: elimination.
+
+38
+00:02:29,329 --> 00:02:34,478
+Use it when both equations look like a x plus b y equals c.
+
+39
+00:02:34,478 --> 00:02:41,460
+Example two: two x plus three y equals thirteen, and five x minus three y equals
+
+40
+00:02:41,460 --> 00:02:42,420
+twenty two.
+
+41
+00:02:43,820 --> 00:02:47,969
+Look at the y terms: plus three y and minus three y.
+
+42
+00:02:47,969 --> 00:02:51,640
+Add the equations, and the y terms cancel out.
+
+43
+00:02:53,130 --> 00:02:55,824
+Two x plus five x is seven x.
+
+44
+00:02:55,824 --> 00:02:59,539
+Thirteen plus twenty two is thirty five.
+
+45
+00:02:59,539 --> 00:03:04,090
+So seven x equals thirty five, and x equals five.
+
+46
+00:03:05,460 --> 00:03:08,032
+Substitute into the first equation.
+
+47
+00:03:08,032 --> 00:03:11,413
+Two times five, plus three y, equals thirteen.
+
+48
+00:03:11,413 --> 00:03:14,500
+So three y equals three, and y equals one.
+
+49
+00:03:15,860 --> 00:03:21,767
+Check in the second: five times five, minus three times one, is twenty five minus
+
+50
+00:03:21,767 --> 00:03:23,737
+three, which is twenty two.
+
+51
+00:03:23,737 --> 00:03:24,320
+Correct.
+
+52
+00:03:25,750 --> 00:03:29,484
+If the matching terms have the same sign, subtract instead.
+
+53
+00:03:29,484 --> 00:03:31,889
+And if no terms match, multiply first.
+
+54
+00:03:31,889 --> 00:03:34,800
+That's exactly what the ticket question needs.
+
+55
+00:03:36,154 --> 00:03:37,525
+Back to the tickets.
+
+56
+00:03:37,525 --> 00:03:42,736
+Let a be the price of an adult ticket, and c the price of a child ticket, in
+
+57
+00:03:42,736 --> 00:03:43,284
+dollars.
+
+58
+00:03:44,734 --> 00:03:47,954
+Three a plus two c equals sixty four.
+
+59
+00:03:47,954 --> 00:03:51,174
+Two a plus five c equals seventy two.
+
+60
+00:03:52,594 --> 00:03:55,271
+No terms match, so multiply first.
+
+61
+00:03:55,271 --> 00:04:01,571
+Times the first equation by two: six a plus four c equals one hundred and twenty
+
+62
+00:04:01,571 --> 00:04:02,043
+eight.
+
+63
+00:04:02,043 --> 00:04:08,264
+Times the second by three: six a plus fifteen c equals two hundred and sixteen.
+
+64
+00:04:09,684 --> 00:04:11,197
+Now both have six a.
+
+65
+00:04:11,197 --> 00:04:17,554
+Subtract the first from the second: eleven c equals eighty eight, so c equals eight.
+
+66
+00:04:19,014 --> 00:04:25,585
+Back-substitute: three a, plus two times eight, equals sixty four, so three a equals
+
+67
+00:04:25,585 --> 00:04:28,244
+forty eight, and a equals sixteen.
+
+68
+00:04:29,684 --> 00:04:34,526
+Adult tickets are sixteen dollars, and child tickets are eight dollars.
+
+69
+00:04:34,526 --> 00:04:40,186
+Check: two times sixteen, plus five times eight, is thirty two plus forty, which is
+
+70
+00:04:40,186 --> 00:04:41,004
+seventy two.
+
+71
+00:04:42,424 --> 00:04:44,834
+Now, the mistakes that cost marks.
+
+72
+00:04:46,234 --> 00:04:47,187
+Mistake one.
+
+73
+00:04:47,187 --> 00:04:50,126
+Multiplying only part of an equation.
+
+74
+00:04:50,126 --> 00:04:56,638
+To multiply three a plus two c equals sixty four by two, students write six a plus
+
+75
+00:04:56,638 --> 00:04:58,624
+four c equals sixty four.
+
+76
+00:05:00,124 --> 00:05:03,487
+Whatever you do to one side, you do to the other.
+
+77
+00:05:03,487 --> 00:05:09,182
+Every term gets multiplied, so it's six a plus four c equals one hundred and twenty
+
+78
+00:05:09,182 --> 00:05:09,594
+eight.
+
+79
+00:05:11,014 --> 00:05:12,038
+Mistake two.
+
+80
+00:05:12,038 --> 00:05:15,282
+Expanding the bracket in substitution.
+
+81
+00:05:15,282 --> 00:05:20,404
+Two, times two x minus three, written as four x minus three.
+
+82
+00:05:21,914 --> 00:05:24,162
+The two multiplies both terms.
+
+83
+00:05:24,162 --> 00:05:29,184
+Two times negative three is negative six, so it's four x minus six.
+
+84
+00:05:30,604 --> 00:05:33,243
+Here's an exam style question to finish.
+
+85
+00:05:33,243 --> 00:05:38,588
+A café sells coffees for four dollars fifty, and muffins for three dollars fifty.
+
+86
+00:05:38,588 --> 00:05:43,933
+One morning it sold one hundred and twenty items and took four hundred and ninety
+
+87
+00:05:43,933 --> 00:05:44,790
+four dollars.
+
+88
+00:05:44,790 --> 00:05:46,704
+How many coffees did it sell?
+
+89
+00:05:48,194 --> 00:05:50,384
+Pause the video and have a go first.
+
+90
+00:05:51,964 --> 00:05:52,861
+Welcome back.
+
+91
+00:05:52,861 --> 00:05:54,793
+Define your variables first.
+
+92
+00:05:54,793 --> 00:05:58,934
+Let c be the number of coffees, and m the number of muffins.
+
+93
+00:06:00,354 --> 00:06:04,163
+Items: c plus m equals one hundred and twenty.
+
+94
+00:06:04,163 --> 00:06:10,870
+Money: four point five c, plus three point five m, equals four hundred and ninety
+
+95
+00:06:10,870 --> 00:06:11,284
+four.
+
+96
+00:06:12,774 --> 00:06:17,591
+The first equation gives m equals one hundred and twenty minus c.
+
+97
+00:06:17,591 --> 00:06:23,669
+Substitute: four point five c, plus three point five, times one hundred and twenty
+
+98
+00:06:23,669 --> 00:06:27,004
+minus c, equals four hundred and ninety four.
+
+99
+00:06:28,434 --> 00:06:34,462
+Expand: four point five c, plus four hundred and twenty, minus three point five c,
+
+100
+00:06:34,462 --> 00:06:37,109
+equals four hundred and ninety four.
+
+101
+00:06:37,109 --> 00:06:43,211
+So c plus four hundred and twenty equals four hundred and ninety four, and c equals
+
+102
+00:06:43,211 --> 00:06:44,167
+seventy four.
+
+103
+00:06:44,167 --> 00:06:49,754
+Then m equals one hundred and twenty minus seventy four, which is forty six.
+
+104
+00:06:51,244 --> 00:06:55,191
+So the café sold seventy four coffees, and forty six muffins.
+
+105
+00:06:55,191 --> 00:07:00,625
+Check: seventy four coffees at four fifty is three hundred and thirty three dollars,
+
+106
+00:07:00,625 --> 00:07:05,413
+and forty six muffins at three fifty is one hundred and sixty one dollars.
+
+107
+00:07:05,413 --> 00:07:08,454
+Together, four hundred and ninety four dollars.
+
+108
+00:07:09,853 --> 00:07:15,748
+So, simultaneous equations in one line: two equations, and one point that works for
+
+109
+00:07:15,748 --> 00:07:16,103
+both.
+
+110
+00:07:16,103 --> 00:07:22,069
+Graph it to see it, substitute when y is already the subject, and eliminate when the
+
+111
+00:07:22,069 --> 00:07:23,063
+terms line up.
+
+112
+00:07:24,543 --> 00:07:27,893
+Next up is ratios, rates and the unitary method.
+
+113
+00:07:29,383 --> 00:07:34,213
+And if you want more practice questions like these, the Show Your Working study
+
+114
+00:07:34,213 --> 00:07:36,536
+guide for your course is linked below.
+
+115
+00:07:36,536 --> 00:07:38,003
+See you in the next one.

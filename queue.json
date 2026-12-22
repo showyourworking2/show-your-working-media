@@ -7535,12 +7535,26 @@
     }
    ],
    "order": 145,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "3nvBkblDLDg",
+   "publish_at": "2026-12-22T18:37:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Stop guessing: solve this in 5 lines #shorts",
+     "status": "live",
+     "yt_id": "ILsrtgu5Scs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/78107ed7c8ffc285413106178976729bb6ce0ce4/short0.mp4",
+     "ig_caption_file": "work/ALG06/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T06:41:30Z"
+   "claimed_at": "2026-12-22T06:41:30Z",
+   "yt_title": "Simultaneous Equations: 3 Methods and When to Use Each",
+   "upload_sha": "78107ed7c8ffc285413106178976729bb6ce0ce4"
   },
   {
    "id": "CAL18",
