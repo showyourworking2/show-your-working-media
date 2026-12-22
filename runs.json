@@ -68,14 +68,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-16T17:03+10:00",
-      "text": "Made 'Independent Events: The One-Line Test (+ 3 Examples)' (+ Short): ready for today's upload"
-    },
-    {
-      "at": "2026-12-16T18:09:29+10:00",
-      "text": "PRB05 live: https://youtu.be/28A6-CJ9JTI, Short gjZC4-pZDcQ"
-    },
-    {
       "at": "2026-12-16T18:16",
       "text": "Interactive run: EXP06 and its Short published (public)"
     },
@@ -310,6 +302,10 @@
     {
       "at": "2026-12-22T19:30:00+10:00",
       "text": "Reel posted: The absolute value answer everyone misses (FUN07)"
+    },
+    {
+      "at": "2026-12-23T05:53:17+10:00",
+      "text": "Scripted 'Inverse Matrix: Find It in 3 Steps (2x2)' (MAT04) and 'Dominance Matrices: Rank a Tournament in 3 Steps' (MAT05): sympy check + fresh review passed"
     }
   ]
 }
