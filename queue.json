@@ -8387,11 +8387,12 @@
     }
    ],
    "order": 154,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-22T22:57:16+10:00"
   },
   {
    "id": "SEQ05",
@@ -8444,11 +8445,12 @@
     }
    ],
    "order": 155,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-22T22:57:16+10:00"
   },
   {
    "id": "FIN11",
@@ -8501,11 +8503,12 @@
     }
    ],
    "order": 156,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-22T22:57:16+10:00"
   },
   {
    "id": "ALG13",
@@ -8544,11 +8547,12 @@
     }
    ],
    "order": 157,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-22T22:57:16+10:00"
   },
   {
    "id": "ALG07",
