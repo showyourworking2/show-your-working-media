@@ -1,0 +1,579 @@
+1
+00:00:00,750 --> 00:00:02,774
+Four quarters of sales.
+
+2
+00:00:02,774 --> 00:00:06,559
+Eighty four, fifty two, forty, seventy two.
+
+3
+00:00:06,559 --> 00:00:08,760
+The average is sixty two.
+
+4
+00:00:08,760 --> 00:00:10,520
+Looks simple, right?
+
+5
+00:00:11,990 --> 00:00:13,681
+But where do you plot it?
+
+6
+00:00:13,681 --> 00:00:14,493
+Quarter two?
+
+7
+00:00:14,493 --> 00:00:15,440
+Quarter three?
+
+8
+00:00:16,910 --> 00:00:17,466
+Neither!
+
+9
+00:00:17,466 --> 00:00:19,205
+It lands in between them.
+
+10
+00:00:19,205 --> 00:00:24,630
+This is the exact spot where people drop marks, and the fix is one extra step.
+
+11
+00:00:26,050 --> 00:00:27,697
+Real data jumps around.
+
+12
+00:00:27,697 --> 00:00:31,349
+Seasons and random fluctuations can hide the trend.
+
+13
+00:00:31,349 --> 00:00:33,640
+Smoothing takes those bumps out.
+
+14
+00:00:35,190 --> 00:00:38,738
+A moving average, or moving mean, does it like this.
+
+15
+00:00:38,738 --> 00:00:42,149
+Take a few values in a row and find their average.
+
+16
+00:00:42,149 --> 00:00:44,537
+Plot it at the middle of the group.
+
+17
+00:00:44,537 --> 00:00:47,130
+Then slide along one, and do it again.
+
+18
+00:00:48,700 --> 00:00:50,812
+How many values should you use?
+
+19
+00:00:50,812 --> 00:00:53,673
+If the data is seasonal, match the season.
+
+20
+00:00:53,673 --> 00:00:59,395
+Four for quarterly data, twelve for monthly data, seven for daily data with a weekly
+
+21
+00:00:59,395 --> 00:00:59,940
+pattern.
+
+22
+00:01:01,400 --> 00:01:06,751
+That way, every average includes each season exactly once, so the seasonal ups and
+
+23
+00:01:06,751 --> 00:01:07,860
+downs cancel out.
+
+24
+00:01:09,280 --> 00:01:10,098
+Example one.
+
+25
+00:01:10,098 --> 00:01:13,166
+An odd number of points is the friendly case.
+
+26
+00:01:13,166 --> 00:01:16,848
+Here are a cafe's customers per hour, over seven days.
+
+27
+00:01:16,848 --> 00:01:19,370
+Find the three point moving averages.
+
+28
+00:01:20,780 --> 00:01:23,248
+Take days one, two and three.
+
+29
+00:01:23,248 --> 00:01:27,502
+Fourteen, plus twenty, plus eleven, is forty five.
+
+30
+00:01:27,502 --> 00:01:28,864
+Divide by three.
+
+31
+00:01:28,864 --> 00:01:30,140
+That's fifteen.
+
+32
+00:01:31,610 --> 00:01:34,303
+The middle of those three days is day two.
+
+33
+00:01:34,303 --> 00:01:36,740
+So fifteen goes in the day two column.
+
+34
+00:01:38,270 --> 00:01:39,975
+Now slide along one.
+
+35
+00:01:39,975 --> 00:01:42,106
+Days two, three and four.
+
+36
+00:01:42,106 --> 00:01:46,538
+Twenty, plus eleven, plus seventeen, is forty eight.
+
+37
+00:01:46,538 --> 00:01:47,902
+Divide by three.
+
+38
+00:01:47,902 --> 00:01:50,800
+Sixteen, and it goes on day three.
+
+39
+00:01:52,180 --> 00:01:53,085
+Keep sliding.
+
+40
+00:01:53,085 --> 00:01:57,892
+Day four is seventeen, day five is eighteen, and day six is nineteen.
+
+41
+00:01:57,892 --> 00:02:02,210
+The bumps are gone, and you can see a steady increasing trend.
+
+42
+00:02:03,700 --> 00:02:06,526
+Notice day one and day seven stay blank.
+
+43
+00:02:06,526 --> 00:02:09,211
+They don't have a value on both sides.
+
+44
+00:02:09,211 --> 00:02:10,200
+That's normal.
+
+45
+00:02:11,620 --> 00:02:13,223
+Now the tricky case.
+
+46
+00:02:13,223 --> 00:02:15,226
+An even number of points.
+
+47
+00:02:15,226 --> 00:02:17,310
+Back to our four quarters.
+
+48
+00:02:18,630 --> 00:02:20,883
+Quarters one to four average sixty two.
+
+49
+00:02:20,883 --> 00:02:25,563
+But the middle of four quarters is halfway between quarter two and quarter three.
+
+50
+00:02:25,563 --> 00:02:26,950
+There's no such quarter!
+
+51
+00:02:28,350 --> 00:02:31,680
+So slide along one, and find the next average.
+
+52
+00:02:31,680 --> 00:02:34,721
+Fifty two, forty, seventy two, and eighty.
+
+53
+00:02:34,721 --> 00:02:38,414
+That's two hundred and forty four, divided by four.
+
+54
+00:02:38,414 --> 00:02:39,138
+Sixty one.
+
+55
+00:02:39,138 --> 00:02:43,120
+It sits halfway between quarter three and quarter four.
+
+56
+00:02:44,570 --> 00:02:46,190
+Here's the extra step.
+
+57
+00:02:46,190 --> 00:02:48,031
+Average the two averages.
+
+58
+00:02:48,031 --> 00:02:52,890
+Sixty two plus sixty one, divided by two, is sixty one point five.
+
+59
+00:02:54,370 --> 00:02:57,146
+And what's halfway between those two spots?
+
+60
+00:02:57,146 --> 00:02:58,567
+Exactly quarter three.
+
+61
+00:02:58,567 --> 00:02:59,535
+A real quarter.
+
+62
+00:02:59,535 --> 00:03:01,020
+That's called centring.
+
+63
+00:03:02,406 --> 00:03:05,823
+Do that for all twelve quarters, and look what happens.
+
+64
+00:03:05,823 --> 00:03:07,936
+The big seasonal swings disappear.
+
+65
+00:03:09,416 --> 00:03:14,561
+The smoothed values go from sixty one point five, down to fifty four point five.
+
+66
+00:03:14,561 --> 00:03:16,876
+Now the decreasing trend is obvious.
+
+67
+00:03:18,206 --> 00:03:22,999
+Centring with four points costs you two values at the start, and two at the end.
+
+68
+00:03:22,999 --> 00:03:25,516
+So twelve values give eight smoothed ones.
+
+69
+00:03:26,856 --> 00:03:28,807
+Want to do it in one line?
+
+70
+00:03:28,807 --> 00:03:34,434
+Take the five values, eighty four to eighty, but halve the two on the ends.
+
+71
+00:03:34,434 --> 00:03:36,910
+Half of eighty four is forty two.
+
+72
+00:03:36,910 --> 00:03:38,711
+Half of eighty is forty.
+
+73
+00:03:38,711 --> 00:03:44,714
+Then forty two, plus fifty two, plus forty, plus seventy two, plus forty, is two
+
+74
+00:03:44,714 --> 00:03:46,365
+hundred and forty six.
+
+75
+00:03:46,365 --> 00:03:47,490
+Divide by four.
+
+76
+00:03:47,490 --> 00:03:49,516
+Sixty one point five again.
+
+77
+00:03:50,936 --> 00:03:55,759
+Some courses also use median smoothing, and you can do it straight from the graph.
+
+78
+00:03:55,759 --> 00:03:57,111
+No adding, no dividing.
+
+79
+00:03:57,111 --> 00:03:59,346
+The blue dots are where we're heading.
+
+80
+00:04:00,816 --> 00:04:02,635
+Take three points in a row.
+
+81
+00:04:02,635 --> 00:04:04,522
+Go across to the middle one.
+
+82
+00:04:04,522 --> 00:04:06,678
+Then go up to the middle height.
+
+83
+00:04:06,678 --> 00:04:07,756
+Put a dot there.
+
+84
+00:04:09,146 --> 00:04:11,596
+Try weeks three, four and five.
+
+85
+00:04:11,596 --> 00:04:14,520
+The heights are four, twelve and six.
+
+86
+00:04:14,520 --> 00:04:16,496
+The middle height is six.
+
+87
+00:04:16,496 --> 00:04:19,736
+So the dot goes at week four, height six.
+
+88
+00:04:21,136 --> 00:04:23,148
+See what happened to that twelve?
+
+89
+00:04:23,148 --> 00:04:26,564
+It was an unusual spike, and the median just ignored it.
+
+90
+00:04:26,564 --> 00:04:28,576
+A mean would have been pulled up.
+
+91
+00:04:29,996 --> 00:04:35,926
+Slide along, and the smoothed values are four, five, six, seven, seven.
+
+92
+00:04:37,346 --> 00:04:40,030
+For a long list, let a spreadsheet do it.
+
+93
+00:04:40,030 --> 00:04:45,006
+Say your first data value is in cell B two, and the rest go down the column.
+
+94
+00:04:46,556 --> 00:04:51,501
+For three points, click on C three, next to the second value.
+
+95
+00:04:51,501 --> 00:04:56,040
+Type equals average, open bracket, B two, colon, B four.
+
+96
+00:04:56,040 --> 00:04:57,256
+Then fill down.
+
+97
+00:04:58,826 --> 00:05:04,550
+For four points, centred, start in C four, next to the third value.
+
+98
+00:05:04,550 --> 00:05:07,369
+It's the average of two averages.
+
+99
+00:05:07,369 --> 00:05:10,616
+B two to B five, and B three to B six.
+
+100
+00:05:12,066 --> 00:05:15,546
+Stop filling when the formula would run past the end of your data.
+
+101
+00:05:16,966 --> 00:05:19,306
+Now, the mistakes that cost marks.
+
+102
+00:05:20,776 --> 00:05:21,531
+Mistake one.
+
+103
+00:05:21,531 --> 00:05:24,865
+Putting a four point average straight onto a quarter.
+
+104
+00:05:24,865 --> 00:05:26,626
+It doesn't belong there yet.
+
+105
+00:05:28,096 --> 00:05:31,111
+With an even number of points, centre it first.
+
+106
+00:05:31,111 --> 00:05:33,036
+Average two averages in a row.
+
+107
+00:05:34,536 --> 00:05:35,345
+Mistake two.
+
+108
+00:05:35,345 --> 00:05:38,986
+Making up values for the ends, just to fill the table.
+
+109
+00:05:40,506 --> 00:05:43,609
+The first and last spots don't have enough neighbours.
+
+110
+00:05:43,609 --> 00:05:44,586
+Leave them blank.
+
+111
+00:05:45,888 --> 00:05:48,768
+Here's an exam style question to finish.
+
+112
+00:05:48,768 --> 00:05:53,375
+A ski hire shop records its bookings for five quarters in a row.
+
+113
+00:05:53,375 --> 00:05:57,047
+Thirty, forty six, sixty two, forty two, and forty.
+
+114
+00:05:57,047 --> 00:06:01,439
+Part a, find the five point moving average for quarter three.
+
+115
+00:06:01,439 --> 00:06:06,406
+Part b, find the four point centred moving average for quarter three.
+
+116
+00:06:06,406 --> 00:06:10,078
+Part c, which one is better for this data, and why?
+
+117
+00:06:11,548 --> 00:06:13,648
+Pause the video and have a go first.
+
+118
+00:06:15,158 --> 00:06:16,198
+Welcome back.
+
+119
+00:06:16,198 --> 00:06:16,758
+Part a.
+
+120
+00:06:16,758 --> 00:06:20,518
+Quarter three is the middle of all five values.
+
+121
+00:06:20,518 --> 00:06:23,318
+They add to two hundred and twenty.
+
+122
+00:06:23,318 --> 00:06:24,518
+Divide by five.
+
+123
+00:06:24,518 --> 00:06:25,398
+Forty four.
+
+124
+00:06:26,858 --> 00:06:27,473
+Part b.
+
+125
+00:06:27,473 --> 00:06:32,043
+The first four values add to one hundred and eighty.
+
+126
+00:06:32,043 --> 00:06:33,361
+Divide by four.
+
+127
+00:06:33,361 --> 00:06:34,328
+Forty five.
+
+128
+00:06:35,758 --> 00:06:39,074
+The last four add to one hundred and ninety.
+
+129
+00:06:39,074 --> 00:06:40,205
+Divide by four.
+
+130
+00:06:40,205 --> 00:06:41,938
+Forty seven point five.
+
+131
+00:06:43,368 --> 00:06:44,213
+Now centre.
+
+132
+00:06:44,213 --> 00:06:50,668
+Forty five plus forty seven point five, divided by two, is forty six point two five.
+
+133
+00:06:52,088 --> 00:06:52,649
+Part c.
+
+134
+00:06:52,649 --> 00:06:54,332
+Four points, centred.
+
+135
+00:06:54,332 --> 00:06:59,302
+The data is quarterly, so four points cover every season once.
+
+136
+00:06:59,302 --> 00:07:02,348
+Five points counted quarter one twice.
+
+137
+00:07:03,768 --> 00:07:08,091
+So, average a few values, plot it in the middle, and slide along.
+
+138
+00:07:08,091 --> 00:07:10,884
+With an odd number of points, you're done.
+
+139
+00:07:10,884 --> 00:07:14,675
+With an even number, centre it by averaging two averages.
+
+140
+00:07:14,675 --> 00:07:16,338
+And leave the ends blank.
+
+141
+00:07:17,858 --> 00:07:21,390
+Next in the playlist is seasonal indices and deseasonalising.
+
+142
+00:07:21,390 --> 00:07:25,558
+That's how you measure the seasons, instead of just smoothing them away.
+
+143
+00:07:27,058 --> 00:07:31,204
+And if you want more practice questions like these, the Show Your Working study
+
+144
+00:07:31,204 --> 00:07:33,198
+guide for your course is linked below.
+
+145
+00:07:33,198 --> 00:07:34,458
+See you in the next one.
