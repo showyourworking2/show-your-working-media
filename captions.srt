@@ -1,0 +1,295 @@
+1
+00:00:00,750 --> 00:00:05,697
+A car costs twenty thousand dollars and loses fifteen percent of its value each
+
+2
+00:00:05,697 --> 00:00:06,010
+year.
+
+3
+00:00:07,480 --> 00:00:12,432
+After three years it has lost forty five percent, so it's worth eleven thousand
+
+4
+00:00:12,432 --> 00:00:12,934
+dollars.
+
+5
+00:00:12,934 --> 00:00:13,310
+Right?
+
+6
+00:00:14,730 --> 00:00:14,934
+No.
+
+7
+00:00:14,934 --> 00:00:17,452
+It's worth more than twelve thousand.
+
+8
+00:00:17,452 --> 00:00:21,740
+The reason is the difference between flat and reducing balance.
+
+9
+00:00:23,160 --> 00:00:28,732
+In these problems, V is the value, n counts the time periods, and R is the
+
+10
+00:00:28,732 --> 00:00:29,560
+multiplier.
+
+11
+00:00:31,030 --> 00:00:35,750
+Every recurrence needs a starting value, and a rule that takes you one period
+
+12
+00:00:35,750 --> 00:00:36,240
+forward.
+
+13
+00:00:37,680 --> 00:00:41,940
+If the same amount is added or removed each time, you add or subtract.
+
+14
+00:00:43,400 --> 00:00:47,570
+If the same percentage is added or removed each time, you multiply.
+
+15
+00:00:48,990 --> 00:00:52,420
+Say you invest five thousand dollars at six percent a year.
+
+16
+00:00:53,920 --> 00:00:58,857
+With simple interest you earn six percent of the original amount every year.
+
+17
+00:00:58,857 --> 00:01:02,820
+That's three hundred dollars, so add three hundred each time.
+
+18
+00:01:04,300 --> 00:01:09,743
+With compound interest you earn six percent of the current amount, so multiply by
+
+19
+00:01:09,743 --> 00:01:11,020
+one point zero six.
+
+20
+00:01:12,490 --> 00:01:16,729
+After two years, simple interest gives five thousand six hundred.
+
+21
+00:01:16,729 --> 00:01:20,250
+Compound gives five thousand six hundred and eighteen.
+
+22
+00:01:21,670 --> 00:01:22,642
+Back to the car.
+
+23
+00:01:22,642 --> 00:01:27,440
+It loses fifteen percent of its current value, so it keeps eighty five percent.
+
+24
+00:01:28,890 --> 00:01:31,220
+Year one is seventeen thousand dollars.
+
+25
+00:01:32,740 --> 00:01:37,680
+Year two takes fifteen percent of seventeen thousand, not of twenty thousand.
+
+26
+00:01:37,680 --> 00:01:41,080
+That leaves fourteen thousand four hundred and fifty.
+
+27
+00:01:42,550 --> 00:01:46,900
+Year three leaves twelve thousand two hundred and eighty two dollars fifty.
+
+28
+00:01:48,380 --> 00:01:50,943
+Each year's loss is smaller than the last.
+
+29
+00:01:50,943 --> 00:01:53,200
+That's reducing balance depreciation.
+
+30
+00:01:54,620 --> 00:01:56,457
+Watch the compounding period.
+
+31
+00:01:56,457 --> 00:02:01,523
+Suppose four thousand eight hundred dollars earns six percent a year, compounded
+
+32
+00:02:01,523 --> 00:02:02,030
+monthly.
+
+33
+00:02:03,460 --> 00:02:05,615
+Divide the yearly rate by twelve.
+
+34
+00:02:05,615 --> 00:02:07,770
+That's half a percent each month.
+
+35
+00:02:09,160 --> 00:02:15,280
+So the rule multiplies by one point zero zero five, and n counts months, not years.
+
+36
+00:02:16,760 --> 00:02:20,890
+After one month you have four thousand eight hundred and twenty four dollars.
+
+37
+00:02:22,310 --> 00:02:26,080
+Recurrence relations also tell you how long something takes.
+
+38
+00:02:27,530 --> 00:02:32,848
+When does five thousand dollars at six percent a year, compounded annually, first
+
+39
+00:02:32,848 --> 00:02:34,030
+pass six thousand?
+
+40
+00:02:35,410 --> 00:02:38,239
+Keep multiplying by one point zero six.
+
+41
+00:02:38,239 --> 00:02:44,187
+Year one is five thousand three hundred, and year two is five thousand six hundred
+
+42
+00:02:44,187 --> 00:02:45,130
+and eighteen.
+
+43
+00:02:46,570 --> 00:02:52,063
+Year three is five thousand nine hundred and fifty five dollars eight cents.
+
+44
+00:02:52,063 --> 00:02:53,870
+Close, but not there yet.
+
+45
+00:02:55,290 --> 00:02:58,952
+Year four is about six thousand three hundred and twelve.
+
+46
+00:02:58,952 --> 00:03:00,430
+So it takes four years.
+
+47
+00:03:01,930 --> 00:03:07,350
+On a calculator, enter five thousand first, then count each multiplication.
+
+48
+00:03:08,770 --> 00:03:10,720
+Now the mistakes that cost marks.
+
+49
+00:03:12,130 --> 00:03:13,025
+Mistake one.
+
+50
+00:03:13,025 --> 00:03:17,650
+Multiplying by zero point one five for a fifteen percent loss.
+
+51
+00:03:19,120 --> 00:03:21,330
+That gives only the amount lost.
+
+52
+00:03:21,330 --> 00:03:25,750
+Multiply by zero point eight five to get the value that remains.
+
+53
+00:03:27,170 --> 00:03:27,991
+Mistake two.
+
+54
+00:03:27,991 --> 00:03:31,140
+Using the yearly rate for monthly compounding.
+
+55
+00:03:32,630 --> 00:03:36,460
+Divide the rate by twelve first, and count n in months.
+
+56
+00:03:37,880 --> 00:03:39,860
+Here's an exam style question.
+
+57
+00:03:39,860 --> 00:03:45,072
+A machine costs eight thousand dollars and depreciates at twenty five percent a
+
+58
+00:03:45,072 --> 00:03:46,590
+year, reducing balance.
+
+59
+00:03:48,050 --> 00:03:52,470
+Write the recurrence relation, and find the first year in which it's worth less than
+
+60
+00:03:52,470 --> 00:03:53,680
+three thousand dollars.
+
+61
+00:03:55,110 --> 00:03:57,270
+Pause the video and have a go first.
+
+62
+00:03:58,720 --> 00:03:59,630
+Welcome back.
+
+63
+00:03:59,630 --> 00:04:05,090
+It keeps seventy five percent each year, so multiply by zero point seven five,
+
+64
+00:04:05,090 --> 00:04:07,120
+starting from eight thousand.
+
+65
+00:04:08,570 --> 00:04:14,164
+The values are six thousand, four thousand five hundred, then three thousand three
+
+66
+00:04:14,164 --> 00:04:15,870
+hundred and seventy five.
+
+67
+00:04:17,240 --> 00:04:22,278
+Year four gives two thousand five hundred and thirty one dollars twenty five.
+
+68
+00:04:22,278 --> 00:04:25,680
+So it first drops below three thousand in year four.
+
+69
+00:04:27,100 --> 00:04:32,557
+So, add or subtract for a fixed amount, multiply for a fixed percentage, and match
+
+70
+00:04:32,557 --> 00:04:34,420
+the rate to the time period.
+
+71
+00:04:36,000 --> 00:04:40,920
+Next up, we look at loans, where interest is added and a repayment comes off.
+
+72
+00:04:42,390 --> 00:04:46,783
+And if you want more practice questions like these, the Show Your Working study
+
+73
+00:04:46,783 --> 00:04:48,896
+guide for your course is linked below.
+
+74
+00:04:48,896 --> 00:04:50,230
+See you in the next one.
