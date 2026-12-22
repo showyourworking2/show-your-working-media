@@ -49,7 +49,7 @@ SCENES.append(dict(padtop=110, beats=["Now sums and products. f plus g, of x, is
   (2, "pen", '<div class="wl">' + num(1) + '<span class="pen">f(x) = √(x + 1): x ≥ −1</span></div>', "Example two", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">g(x) = √(3 − x): x ≤ 3</span></div>', "at most three", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">dom (f + g) = dom (fg) = ' + hl('[−1, 3]') + '</span></div>', "Both work", ""),
-  (4, "pen", '<div class="wl">' + num(4) + '<span class="pen">(f + g)(3) = 2 + 0 = 2 &nbsp;·&nbsp; (fg)(1) = √2 × √2 = 2</span></div>', "quick values", ""),]))
+  (4, "pen", '<div class="wl s">' + num(4) + '<span class="pen">(f+g)(3) = 2 · (fg)(1) = √2·√2 = 2</span></div>', "quick values", ""),]))
 SCENES.append(dict(padtop=110, beats=["To graph a sum, add the heights. At each x, go up by f, then go up by g. This is called addition of ordinates.", "Take the two square root graphs from example two. At x equals negative one, f is zero and g is two, so the sum is two.", "At x equals three, it's the other way round. f is two and g is zero, so the sum is two again.", "In the middle, at x equals one, both are root two. So the sum is two root two, which is about two point eight three. That's the highest point.", "Join them up and you get a smooth hump from negative one to three. And the sum only exists where both of the original graphs exist."],
   label="Graphing a sum", right=graph("g1", 640, 560, (-1.6, 3.6), (-0.4, 3.3), [(lambda x: sq(x + 1), "ink"), (lambda x: sq(3 - x), "maroon"), (lambda x: sq(x + 1) + sq(3 - x), "blue")], points=[(-1, 2), (3, 2), (1, 2 * sq(2))]), right_beat=1, right_at="Take the two", els=[
   (0, "up",  '<div class="mono">Graphing a sum · addition of ordinates</div>', None, ""),
@@ -65,7 +65,7 @@ SCENES.append(dict(padtop=110, beats=["Now back to the opening question. f of x 
   (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">ran g = [−9, ∞)</span></div>', "The range of g", ""),
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">[−9, ∞) ⊄ [0, ∞) ⇒ no f ∘ g</span></div>', "doesn't fit", ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">x² − 9 ≥ 0 ⇒ x ≤ −3 or x ≥ 3</span></div>', "less than or equal to negative three", ""),
-  (4, "stamp", '<div class="answer">' + hl('f(g(x)) = √(x² − 9), x ∈ (−∞, −3] ∪ [3, ∞)') + '</div>', "now it exists", ""),]))
+  (4, "stamp", '<div class="answer">' + hl('f(g(x)) = √(x² − 9)') + '<br><span style="font-size:.7em">' + hl('x ≤ −3 or x ≥ 3') + '</span></div>', "now it exists", ""),]))
 SCENES.append(dict(padtop=120, beats=["Now, the mistakes that cost marks.", "Mistake one. Doing the functions in the wrong order. With f of x equals two x plus one, and g of x equals x squared, writing f of g of x as two x plus one, all squared.", "That's g of f. For f of g, g goes first: square x, then double it and add one. That's two x squared, plus one.", "Mistake two. Reading the domain off the final formula. In example one, f of g of x was root x plus two, so students write x greater than or equal to negative two.", "But the composite can only use x values that g accepts. Its domain is the domain of g, negative one to four."],
   label="Mistakes that cost marks", layout="mistakes", els=[
   (0, "up",  '<div class="mid mr">Mistakes that cost marks</div>', None, ""),
