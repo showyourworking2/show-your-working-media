@@ -7915,12 +7915,12 @@
     }
    ],
    "order": 149,
-   "status": "scripting",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-22T10:06:52Z"
+   "claimed_at": "2026-12-22T10:10:38Z"
   },
   {
    "id": "INT02",
@@ -8094,12 +8094,11 @@
     }
    ],
    "order": 151,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-22T10:06:52Z"
+   "notes": ""
   },
   {
    "id": "STA04",
@@ -8194,12 +8193,11 @@
     }
    ],
    "order": 152,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-22T10:06:52Z"
+   "notes": ""
   },
   {
    "id": "STA05",
@@ -8287,12 +8285,11 @@
     }
    ],
    "order": 153,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-22T10:06:52Z"
+   "notes": ""
   },
   {
    "id": "STA06",
