@@ -1,0 +1,45 @@
+{
+ "title": "Permutations and Combinations: The 1 Question to Ask",
+ "description": "How to count with the multiplication principle, permutations (nPr) and combinations (nCr): arrangements, selections, the glue-them-together trick and counting to find probabilities.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:28 The multiplication and addition principles\n1:03 Three tools: n!, nPr and nCr\n2:13 Example 1: arrangements with a restriction\n3:11 Example 2: selections and probability\n4:03 Back to the hook: together in a row\n4:57 Common mistakes that cost marks\n5:45 Exam-style question: NUMBERS\n6:49 Summary\n\nWhat's covered\n• The multiplication principle (stages multiply) and the addition principle (either/or cases add)\n• Arranging all n objects: n factorial\n• Permutations nPr when order matters, combinations nCr when it doesn't\n• Restrictions: fill restricted places first, glue items that must be together\n• Using counting to find probabilities\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Maths Methods, VCE Maths Methods, VCE Specialist Maths, WACE Maths Specialist. Also fits GCSE Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know basic probability.\n\nShow your working.\n\n#maths #permutations #combinations",
+ "tags": [
+  "permutations and combinations",
+  "permutations",
+  "combinations",
+  "nPr",
+  "nCr",
+  "multiplication principle",
+  "counting techniques",
+  "arrangements",
+  "selections",
+  "combinatorics",
+  "factorial",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths Methods maths",
+  "gcse maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:14 How many 4-digit numbers can be made from the digits 1 to 9 with no repeats? How many are even?",
+  "3:12 A committee of 4 is chosen from 6 boys and 5 girls. How many committees? How many with exactly 2 girls? Find the probability of exactly 2 girls.",
+  "4:03 Eight friends line up and two must stand together. How many line-ups?",
+  "5:45 The letters of NUMBERS are arranged in a row. How many begin and end with a vowel? Find the probability."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE Maths Methods Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+  "VCE Specialist Maths Unit 1",
+  "NSW Maths Extension 1 Year 11",
+  "WACE Mathematics Specialist ATAR Unit 1",
+  "ACT BSSS Specialist Mathematics Unit 1",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

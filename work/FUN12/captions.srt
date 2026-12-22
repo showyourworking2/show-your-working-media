@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:02,947
+Eight friends line up for a photo.
+
+2
+00:00:02,947 --> 00:00:06,565
+Two of them, Alice and Ben, insist on standing together.
+
+3
+00:00:06,565 --> 00:00:09,020
+How many different line-ups are there?
+
+4
+00:00:10,520 --> 00:00:15,836
+Most students write eight factorial and get forty thousand, three hundred and
+
+5
+00:00:15,836 --> 00:00:16,319
+twenty.
+
+6
+00:00:16,319 --> 00:00:17,700
+That's way too many.
+
+7
+00:00:19,200 --> 00:00:21,914
+There's a trick that makes this a ten second question.
+
+8
+00:00:21,914 --> 00:00:25,835
+And by the end of this video, you'll count arrangements and selections without
+
+9
+00:00:25,835 --> 00:00:26,890
+listing a single one.
+
+10
+00:00:28,310 --> 00:00:32,800
+Everything in counting starts with one rule: the multiplication principle.
+
+11
+00:00:34,300 --> 00:00:39,542
+If you have three shirts and four pairs of pants, every shirt goes with every pair
+
+12
+00:00:39,542 --> 00:00:40,118
+of pants.
+
+13
+00:00:40,118 --> 00:00:43,250
+That's three times four, which is twelve outfits.
+
+14
+00:00:44,770 --> 00:00:50,216
+In general, if a task happens in stages, multiply the number of choices at each
+
+15
+00:00:50,216 --> 00:00:50,630
+stage.
+
+16
+00:00:52,130 --> 00:00:53,834
+There's a partner rule too.
+
+17
+00:00:53,834 --> 00:00:57,872
+If you do one thing or another, and they can't both happen, add.
+
+18
+00:00:57,872 --> 00:01:02,730
+Three buses or two trains gives three plus two, which is five ways to travel.
+
+19
+00:01:04,150 --> 00:01:06,670
+From that one rule we get three tools.
+
+20
+00:01:07,980 --> 00:01:11,103
+Tool one: arrange all n objects in a row.
+
+21
+00:01:11,103 --> 00:01:17,198
+There are n choices for the first spot, then n minus one, and so on down to one.
+
+22
+00:01:17,198 --> 00:01:18,645
+That's n factorial.
+
+23
+00:01:18,645 --> 00:01:24,740
+Five books on a shelf can go five factorial ways, which is a hundred and twenty.
+
+24
+00:01:26,170 --> 00:01:30,230
+Tool two: arrange just r of them, where order matters.
+
+25
+00:01:30,230 --> 00:01:31,208
+That's n P r.
+
+26
+00:01:31,208 --> 00:01:37,373
+A captain, vice captain and secretary from ten people: ten times nine times eight,
+
+27
+00:01:37,373 --> 00:01:39,929
+which is seven hundred and twenty.
+
+28
+00:01:39,929 --> 00:01:44,290
+As a formula, that's n factorial over n minus r factorial.
+
+29
+00:01:45,670 --> 00:01:50,063
+Tool three: choose r of them, where order doesn't matter.
+
+30
+00:01:50,063 --> 00:01:52,376
+That's n C r, said n choose r.
+
+31
+00:01:52,376 --> 00:01:57,925
+Every group of three got counted three factorial, or six, times in those
+
+32
+00:01:57,925 --> 00:01:59,775
+arrangements, so divide.
+
+33
+00:01:59,775 --> 00:02:04,400
+Seven hundred and twenty over six is one hundred and twenty.
+
+34
+00:02:04,400 --> 00:02:07,560
+So n C r is n P r divided by r factorial.
+
+35
+00:02:09,000 --> 00:02:12,830
+So the one question to ask every time is: does order matter?
+
+36
+00:02:14,250 --> 00:02:15,035
+Example one.
+
+37
+00:02:15,035 --> 00:02:20,464
+How many four digit numbers can you make from the digits one to nine, with no digit
+
+38
+00:02:20,464 --> 00:02:21,052
+repeated?
+
+39
+00:02:21,052 --> 00:02:23,080
+And how many of those are even?
+
+40
+00:02:24,490 --> 00:02:25,697
+Order matters here.
+
+41
+00:02:25,697 --> 00:02:29,698
+One two three four is a different number to four three two one.
+
+42
+00:02:29,698 --> 00:02:31,730
+So fill the four places in turn.
+
+43
+00:02:33,230 --> 00:02:38,806
+Nine choices for the first digit, then eight left, then seven, then six.
+
+44
+00:02:38,806 --> 00:02:44,459
+Nine times eight times seven times six is three thousand and twenty four.
+
+45
+00:02:44,459 --> 00:02:45,930
+That's nine P four.
+
+46
+00:02:47,490 --> 00:02:48,862
+Now the even ones.
+
+47
+00:02:48,862 --> 00:02:52,599
+Here's the rule: fill the restricted place first.
+
+48
+00:02:52,599 --> 00:02:56,335
+The last digit has to be two, four, six or eight.
+
+49
+00:02:56,335 --> 00:02:57,860
+That's four choices.
+
+50
+00:02:59,360 --> 00:03:04,169
+Then the other three places use the eight digits that are left: eight times seven
+
+51
+00:03:04,169 --> 00:03:04,763
+times six.
+
+52
+00:03:04,763 --> 00:03:09,334
+So it's four times three hundred and thirty six, which is one thousand, three
+
+53
+00:03:09,334 --> 00:03:10,700
+hundred and forty four.
+
+54
+00:03:12,088 --> 00:03:13,908
+Example two is a selection.
+
+55
+00:03:13,908 --> 00:03:17,884
+A committee of four is chosen from six boys and five girls.
+
+56
+00:03:17,884 --> 00:03:20,108
+How many committees are possible?
+
+57
+00:03:21,608 --> 00:03:23,559
+A committee is just a group.
+
+58
+00:03:23,559 --> 00:03:26,624
+Nobody has a title, so order doesn't matter.
+
+59
+00:03:26,624 --> 00:03:31,988
+Eleven people, choose four: eleven C four, which is three hundred and thirty.
+
+60
+00:03:33,528 --> 00:03:36,908
+How many committees have exactly two girls?
+
+61
+00:03:36,908 --> 00:03:38,323
+That's two stages.
+
+62
+00:03:38,323 --> 00:03:41,545
+Choose the girls: five choose two is ten.
+
+63
+00:03:41,545 --> 00:03:45,318
+Then choose the boys: six choose two is fifteen.
+
+64
+00:03:46,688 --> 00:03:50,978
+Stages multiply, so ten times fifteen is one hundred and fifty.
+
+65
+00:03:52,468 --> 00:03:57,130
+And if the committee is picked at random, the probability of exactly two girls is
+
+66
+00:03:57,130 --> 00:04:01,562
+one hundred and fifty over three hundred and thirty, which simplifies to five
+
+67
+00:04:01,562 --> 00:04:02,138
+elevenths.
+
+68
+00:04:03,558 --> 00:04:04,865
+Now back to the photo.
+
+69
+00:04:04,865 --> 00:04:08,548
+Eight friends in a row, and Alice and Ben must stand together.
+
+70
+00:04:10,018 --> 00:04:11,159
+Here's the trick.
+
+71
+00:04:11,159 --> 00:04:13,440
+Glue Alice and Ben into one block.
+
+72
+00:04:13,440 --> 00:04:18,138
+Now you're arranging seven things: the block and the six other people.
+
+73
+00:04:19,508 --> 00:04:24,358
+Seven things in a row is seven factorial, which is five thousand and forty.
+
+74
+00:04:25,878 --> 00:04:30,451
+But inside the block, they can stand Alice then Ben, or Ben then Alice.
+
+75
+00:04:30,451 --> 00:04:33,028
+That's two factorial, which is two ways.
+
+76
+00:04:34,468 --> 00:04:39,735
+So the answer is seven factorial times two factorial, which is ten thousand and
+
+77
+00:04:39,735 --> 00:04:40,201
+eighty.
+
+78
+00:04:40,201 --> 00:04:41,468
+Not forty thousand.
+
+79
+00:04:42,858 --> 00:04:48,101
+Bonus: if they refuse to stand together, take the together cases away from the
+
+80
+00:04:48,101 --> 00:04:48,505
+total.
+
+81
+00:04:48,505 --> 00:04:54,017
+Forty thousand, three hundred and twenty, minus ten thousand and eighty, is thirty
+
+82
+00:04:54,017 --> 00:04:56,168
+thousand, two hundred and forty.
+
+83
+00:04:57,588 --> 00:04:59,688
+Now, the mistakes that cost marks.
+
+84
+00:05:01,168 --> 00:05:02,036
+Mistake one.
+
+85
+00:05:02,036 --> 00:05:08,115
+Choosing a captain and a vice captain from ten players, and writing ten C two, which
+
+86
+00:05:08,115 --> 00:05:09,128
+is forty five.
+
+87
+00:05:10,548 --> 00:05:13,643
+Captain and vice captain are different jobs.
+
+88
+00:05:13,643 --> 00:05:19,199
+Anna as captain with Ben as vice is not the same as Ben as captain with Anna as
+
+89
+00:05:19,199 --> 00:05:19,551
+vice.
+
+90
+00:05:19,551 --> 00:05:23,068
+Order matters, so it's ten P two, which is ninety.
+
+91
+00:05:24,488 --> 00:05:25,371
+Mistake two.
+
+92
+00:05:25,371 --> 00:05:31,404
+For a committee with exactly two girls and two boys, adding: five C two plus six C
+
+93
+00:05:31,404 --> 00:05:33,538
+two, which gives twenty five.
+
+94
+00:05:34,988 --> 00:05:38,399
+You need the girls and the boys at the same time.
+
+95
+00:05:38,399 --> 00:05:41,114
+That's two stages, and stages multiply.
+
+96
+00:05:41,114 --> 00:05:44,108
+Ten times fifteen is one hundred and fifty.
+
+97
+00:05:45,471 --> 00:05:47,900
+Here's an exam style question to finish.
+
+98
+00:05:47,900 --> 00:05:51,543
+The seven letters of the word NUMBERS are arranged in a row.
+
+99
+00:05:51,543 --> 00:05:54,518
+How many arrangements begin and end with a vowel?
+
+100
+00:05:54,518 --> 00:05:59,011
+And what's the probability of that, if the letters are arranged at random?
+
+101
+00:06:00,471 --> 00:06:02,651
+Pause the video and have a go first.
+
+102
+00:06:04,161 --> 00:06:04,918
+Welcome back.
+
+103
+00:06:04,918 --> 00:06:09,400
+All seven letters are different, so the total number of arrangements is seven
+
+104
+00:06:09,400 --> 00:06:11,961
+factorial, which is five thousand and forty.
+
+105
+00:06:13,461 --> 00:06:15,074
+The vowels are U and E.
+
+106
+00:06:15,074 --> 00:06:16,406
+There are only two.
+
+107
+00:06:16,406 --> 00:06:22,295
+Restricted places first: the two ends must be the two vowels, and they can go either
+
+108
+00:06:22,295 --> 00:06:22,996
+way round.
+
+109
+00:06:22,996 --> 00:06:25,801
+That's two factorial, which is two ways.
+
+110
+00:06:27,331 --> 00:06:32,040
+The other five letters fill the five middle places in five factorial ways, which is
+
+111
+00:06:32,040 --> 00:06:33,231
+a hundred and twenty.
+
+112
+00:06:34,651 --> 00:06:39,271
+So two times a hundred and twenty is two hundred and forty arrangements.
+
+113
+00:06:40,721 --> 00:06:45,863
+The probability is two hundred and forty over five thousand and forty, which
+
+114
+00:06:45,863 --> 00:06:47,961
+simplifies to one twenty first.
+
+115
+00:06:49,381 --> 00:06:51,610
+So, counting in one line.
+
+116
+00:06:51,610 --> 00:06:53,037
+Stages multiply.
+
+117
+00:06:53,037 --> 00:06:55,801
+Arranging all n is n factorial.
+
+118
+00:06:55,801 --> 00:06:58,298
+If order matters, use n P r.
+
+119
+00:06:58,298 --> 00:07:00,527
+If it doesn't, use n C r.
+
+120
+00:07:00,527 --> 00:07:04,451
+And always fill the restricted places first.
+
+121
+00:07:05,921 --> 00:07:09,361
+Next up is composite, sum and product functions.
+
+122
+00:07:10,831 --> 00:07:15,089
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:07:15,089 --> 00:07:17,137
+guide for your course is linked below.
+
+124
+00:07:17,137 --> 00:07:18,431
+See you in the next one.

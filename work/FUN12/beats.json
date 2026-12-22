@@ -1,0 +1,228 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene00.wav",
+  "duration": 27.77,
+  "beats": [
+   [
+    0.24,
+    8.51
+   ],
+   [
+    10.01,
+    17.19
+   ],
+   [
+    18.69,
+    26.38
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene01.wav",
+  "duration": 37.22,
+  "beats": [
+   [
+    1.41,
+    5.9
+   ],
+   [
+    7.4,
+    16.35
+   ],
+   [
+    17.87,
+    23.73
+   ],
+   [
+    25.23,
+    35.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene02.wav",
+  "duration": 71.43,
+  "beats": [
+   [
+    1.39,
+    3.91
+   ],
+   [
+    5.22,
+    21.98
+   ],
+   [
+    23.41,
+    41.53
+   ],
+   [
+    42.91,
+    64.8
+   ],
+   [
+    66.24,
+    70.07
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene03.wav",
+  "duration": 57.91795833333333,
+  "beats": [
+   [
+    1.38,
+    10.21
+   ],
+   [
+    11.62,
+    18.86
+   ],
+   [
+    20.36,
+    33.06
+   ],
+   [
+    34.62,
+    44.99
+   ],
+   [
+    46.49,
+    57.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene04.wav",
+  "duration": 51.67,
+  "beats": [
+   [
+    0.19,
+    8.21
+   ],
+   [
+    9.71,
+    20.09
+   ],
+   [
+    21.63,
+    33.42
+   ],
+   [
+    34.79,
+    39.08
+   ],
+   [
+    40.57,
+    50.24
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene05.wav",
+  "duration": 55.44,
+  "beats": [
+   [
+    1.44,
+    6.43
+   ],
+   [
+    7.9,
+    16.02
+   ],
+   [
+    17.39,
+    22.24
+   ],
+   [
+    23.76,
+    30.91
+   ],
+   [
+    32.35,
+    39.35
+   ],
+   [
+    40.74,
+    54.05
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene06.wav",
+  "duration": 47.982625,
+  "beats": [
+   [
+    1.4,
+    3.5
+   ],
+   [
+    4.98,
+    12.94
+   ],
+   [
+    14.36,
+    26.88
+   ],
+   [
+    28.3,
+    37.35
+   ],
+   [
+    38.8,
+    47.92
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene07.wav",
+  "duration": 64.05,
+  "beats": [
+   [
+    0.21,
+    13.75
+   ],
+   [
+    15.21,
+    17.39
+   ],
+   [
+    18.9,
+    26.7
+   ],
+   [
+    28.2,
+    40.54
+   ],
+   [
+    42.07,
+    47.97
+   ],
+   [
+    49.39,
+    54.01
+   ],
+   [
+    55.46,
+    62.7
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FUN12/vs/scene08.wav",
+  "duration": 30.497583333333335,
+  "beats": [
+   [
+    1.36,
+    16.43
+   ],
+   [
+    17.9,
+    21.34
+   ],
+   [
+    22.81,
+    30.41
+   ]
+  ]
+ }
+]
