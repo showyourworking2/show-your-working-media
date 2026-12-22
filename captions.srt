@@ -1,0 +1,559 @@
+1
+00:00:00,750 --> 00:00:04,939
+Adelaide and Canberra are both at about thirty five degrees south.
+
+2
+00:00:04,939 --> 00:00:07,414
+They're ten degrees of longitude apart.
+
+3
+00:00:07,414 --> 00:00:10,080
+How far is it along that line of latitude?
+
+4
+00:00:11,510 --> 00:00:15,823
+One degree on the Earth is about one hundred and eleven kilometres.
+
+5
+00:00:15,823 --> 00:00:18,783
+So ten degrees is about eleven hundred, right?
+
+6
+00:00:18,783 --> 00:00:19,170
+Wrong!
+
+7
+00:00:19,170 --> 00:00:21,680
+You'd be out by two hundred kilometres.
+
+8
+00:00:23,100 --> 00:00:25,995
+That shortcut works going north to south.
+
+9
+00:00:25,995 --> 00:00:29,102
+Going east to west, you need one extra step.
+
+10
+00:00:29,102 --> 00:00:30,090
+Let's find it.
+
+11
+00:00:31,510 --> 00:00:34,286
+First, how do you say where a place is?
+
+12
+00:00:34,286 --> 00:00:37,845
+Latitude is how far north or south of the equator.
+
+13
+00:00:37,845 --> 00:00:42,400
+It runs from zero at the equator to ninety degrees at the poles.
+
+14
+00:00:43,880 --> 00:00:49,284
+Longitude is how far east or west of the prime meridian, the line through Greenwich
+
+15
+00:00:49,284 --> 00:00:49,935
+in London.
+
+16
+00:00:49,935 --> 00:00:53,320
+It runs from zero to one hundred and eighty degrees.
+
+17
+00:00:54,710 --> 00:00:56,622
+Latitude always goes first.
+
+18
+00:00:56,622 --> 00:01:02,216
+Townsville is about nineteen degrees south, one hundred and forty seven degrees
+
+19
+00:01:02,216 --> 00:01:02,570
+east.
+
+20
+00:01:04,060 --> 00:01:08,618
+Now, a great circle is the biggest circle you can draw on the Earth.
+
+21
+00:01:08,618 --> 00:01:11,165
+Its centre is the centre of the Earth.
+
+22
+00:01:11,165 --> 00:01:12,439
+The equator is one.
+
+23
+00:01:12,439 --> 00:01:16,930
+And every meridian, the lines running pole to pole, is half of one.
+
+24
+00:01:18,420 --> 00:01:21,103
+The other lines of latitude are smaller circles.
+
+25
+00:01:21,103 --> 00:01:23,507
+They shrink as you get closer to the poles.
+
+26
+00:01:23,507 --> 00:01:24,960
+That's what caught us out.
+
+27
+00:01:26,380 --> 00:01:29,844
+Start with north to south, because that's a great circle.
+
+28
+00:01:29,844 --> 00:01:34,402
+Take the radius of the Earth as six thousand, three hundred and seventy one
+
+29
+00:01:34,402 --> 00:01:35,070
+kilometres.
+
+30
+00:01:36,610 --> 00:01:39,653
+The distance around is two pi times the radius.
+
+31
+00:01:39,653 --> 00:01:44,897
+There are three hundred and sixty degrees, so one degree is that divided by three
+
+32
+00:01:44,897 --> 00:01:46,063
+hundred and sixty.
+
+33
+00:01:46,063 --> 00:01:49,300
+About one hundred and eleven point two kilometres.
+
+34
+00:01:50,770 --> 00:01:52,143
+So here's the rule.
+
+35
+00:01:52,143 --> 00:01:57,997
+Distance equals one hundred and eleven point two, times the angle between the two
+
+36
+00:01:57,997 --> 00:01:58,503
+places.
+
+37
+00:01:58,503 --> 00:02:00,960
+We call that the angular distance.
+
+38
+00:02:02,440 --> 00:02:07,852
+If your exam gives you a different radius, like six thousand four hundred, use the
+
+39
+00:02:07,852 --> 00:02:08,974
+one it gives you.
+
+40
+00:02:08,974 --> 00:02:12,340
+Angle over three hundred and sixty, times two pi r.
+
+41
+00:02:13,760 --> 00:02:14,604
+Let's use it.
+
+42
+00:02:14,604 --> 00:02:20,057
+Townsville is at nineteen degrees south, and Hobart is at forty three degrees south.
+
+43
+00:02:20,057 --> 00:02:24,407
+They're both on longitude one hundred and forty seven degrees east.
+
+44
+00:02:24,407 --> 00:02:25,900
+How far apart are they?
+
+45
+00:02:27,360 --> 00:02:30,400
+Same longitude, so they're on the same meridian.
+
+46
+00:02:30,400 --> 00:02:33,440
+That's a great circle, so the simple rule works.
+
+47
+00:02:34,930 --> 00:02:38,324
+Both are south, on the same side of the equator.
+
+48
+00:02:38,324 --> 00:02:39,172
+So subtract.
+
+49
+00:02:39,172 --> 00:02:42,990
+Forty three take away nineteen is twenty four degrees.
+
+50
+00:02:44,480 --> 00:02:50,250
+One hundred and eleven point two, times twenty four, is two thousand, six hundred
+
+51
+00:02:50,250 --> 00:02:52,245
+and sixty eight point eight.
+
+52
+00:02:52,245 --> 00:02:56,590
+So about two thousand, six hundred and sixty nine kilometres.
+
+53
+00:02:57,944 --> 00:02:59,655
+Now go over the equator.
+
+54
+00:02:59,655 --> 00:03:02,080
+Darwin is at twelve degrees south.
+
+55
+00:03:02,080 --> 00:03:05,858
+Yamaguchi, in Japan, is at thirty four degrees north.
+
+56
+00:03:05,858 --> 00:03:09,994
+Both are on about one hundred and thirty one degrees east.
+
+57
+00:03:11,494 --> 00:03:13,634
+One is south and one is north.
+
+58
+00:03:13,634 --> 00:03:19,128
+So you go twelve degrees up to the equator, then another thirty four past it.
+
+59
+00:03:19,128 --> 00:03:19,770
+Add them.
+
+60
+00:03:19,770 --> 00:03:21,054
+Forty six degrees.
+
+61
+00:03:22,544 --> 00:03:28,602
+One hundred and eleven point two, times forty six, is five thousand, one hundred and
+
+62
+00:03:28,602 --> 00:03:30,694
+fifteen point two kilometres.
+
+63
+00:03:32,084 --> 00:03:33,604
+So here's the pattern.
+
+64
+00:03:33,604 --> 00:03:36,023
+Same side of the equator, subtract.
+
+65
+00:03:36,023 --> 00:03:37,405
+Opposite sides, add.
+
+66
+00:03:37,405 --> 00:03:40,584
+East and west work the same way for longitude.
+
+67
+00:03:42,174 --> 00:03:43,710
+One catch with longitude.
+
+68
+00:03:43,710 --> 00:03:48,685
+If adding gives more than one hundred and eighty degrees, the short way is around
+
+69
+00:03:48,685 --> 00:03:49,607
+the other side.
+
+70
+00:03:49,607 --> 00:03:52,064
+So take it from three hundred and sixty.
+
+71
+00:03:53,484 --> 00:03:55,483
+Back to Adelaide and Canberra.
+
+72
+00:03:55,483 --> 00:03:58,682
+Same latitude, so we're moving along a parallel.
+
+73
+00:03:58,682 --> 00:04:01,614
+And that circle is smaller than the equator.
+
+74
+00:04:03,134 --> 00:04:04,327
+How much smaller?
+
+75
+00:04:04,327 --> 00:04:08,046
+Go straight across from Adelaide to the Earth's axis.
+
+76
+00:04:08,046 --> 00:04:09,731
+That's the small radius.
+
+77
+00:04:09,731 --> 00:04:14,854
+By right-angled trig, it's the Earth's radius, times cos of the latitude.
+
+78
+00:04:14,854 --> 00:04:18,924
+So each degree gets multiplied by cos of the latitude too.
+
+79
+00:04:20,394 --> 00:04:21,794
+That's the extra step.
+
+80
+00:04:21,794 --> 00:04:27,012
+Distance equals one hundred and eleven point two, times cos of the latitude, times
+
+81
+00:04:27,012 --> 00:04:28,794
+the difference in longitude.
+
+82
+00:04:30,284 --> 00:04:36,195
+The difference in longitude is one hundred and forty nine take away one hundred and
+
+83
+00:04:36,195 --> 00:04:37,049
+thirty nine.
+
+84
+00:04:37,049 --> 00:04:37,904
+Ten degrees.
+
+85
+00:04:39,324 --> 00:04:44,843
+So it's one hundred and eleven point two, times cos thirty five degrees, times ten.
+
+86
+00:04:44,843 --> 00:04:48,034
+That's about nine hundred and eleven kilometres.
+
+87
+00:04:49,454 --> 00:04:50,682
+Not eleven hundred!
+
+88
+00:04:50,682 --> 00:04:55,464
+And on the equator, cos of zero is one, so you're back to the simple rule.
+
+89
+00:04:56,884 --> 00:04:59,184
+Now, the mistakes that cost marks.
+
+90
+00:05:00,584 --> 00:05:01,352
+Mistake one.
+
+91
+00:05:01,352 --> 00:05:05,512
+Subtracting when the places are on opposite sides of the equator.
+
+92
+00:05:05,512 --> 00:05:08,264
+Thirty four take away twelve is twenty two.
+
+93
+00:05:09,724 --> 00:05:11,162
+Check the letters.
+
+94
+00:05:11,162 --> 00:05:14,198
+South and north are different, so add.
+
+95
+00:05:14,198 --> 00:05:15,636
+Forty six degrees.
+
+96
+00:05:15,636 --> 00:05:17,474
+Same letters, subtract.
+
+97
+00:05:18,854 --> 00:05:19,701
+Mistake two.
+
+98
+00:05:19,701 --> 00:05:21,817
+Your calculator is in radians.
+
+99
+00:05:21,817 --> 00:05:26,544
+Then cos thirty five comes out negative, and so does your distance.
+
+100
+00:05:28,004 --> 00:05:29,972
+A distance can't be negative.
+
+101
+00:05:29,972 --> 00:05:32,347
+Switch to degrees before you start.
+
+102
+00:05:32,347 --> 00:05:36,554
+Cos of thirty five degrees is about zero point eight one nine.
+
+103
+00:05:37,894 --> 00:05:40,642
+Here's an exam style question to finish.
+
+104
+00:05:40,642 --> 00:05:45,931
+A is at twenty eight degrees south, one hundred and fifty three degrees east.
+
+105
+00:05:45,931 --> 00:05:51,014
+B is at twenty eight degrees south, one hundred and fourteen degrees east.
+
+106
+00:05:51,014 --> 00:05:54,929
+Part a, find the distance from A to B along the parallel.
+
+107
+00:05:54,929 --> 00:06:00,424
+Part b, a plane flies due north from A for four thousand, four hundred and forty
+
+108
+00:06:00,424 --> 00:06:01,592
+eight kilometres.
+
+109
+00:06:01,592 --> 00:06:03,034
+Where does it end up?
+
+110
+00:06:04,504 --> 00:06:06,934
+Pause the video and have a go first.
+
+111
+00:06:08,444 --> 00:06:09,399
+Welcome back.
+
+112
+00:06:09,399 --> 00:06:09,913
+Part a.
+
+113
+00:06:09,913 --> 00:06:13,513
+Same latitude, so use the cos rule for parallels.
+
+114
+00:06:13,513 --> 00:06:19,684
+The difference in longitude is one hundred and fifty three take away one hundred and
+
+115
+00:06:19,684 --> 00:06:20,345
+fourteen.
+
+116
+00:06:20,345 --> 00:06:21,814
+Thirty nine degrees.
+
+117
+00:06:23,254 --> 00:06:28,621
+One hundred and eleven point two, times cos twenty eight degrees, times thirty nine.
+
+118
+00:06:28,621 --> 00:06:33,094
+That's about three thousand, eight hundred and twenty nine kilometres.
+
+119
+00:06:34,384 --> 00:06:34,867
+Part b.
+
+120
+00:06:34,867 --> 00:06:38,590
+Due north means along a meridian, so no cos this time.
+
+121
+00:06:38,590 --> 00:06:39,625
+Work backwards.
+
+122
+00:06:39,625 --> 00:06:43,486
+Divide the distance by one hundred and eleven point two.
+
+123
+00:06:43,486 --> 00:06:44,934
+That's forty degrees.
+
+124
+00:06:46,314 --> 00:06:50,383
+Start at twenty eight degrees south, and go forty degrees north.
+
+125
+00:06:50,383 --> 00:06:53,308
+The first twenty eight get you to the equator.
+
+126
+00:06:53,308 --> 00:06:54,834
+That leaves twelve more.
+
+127
+00:06:56,224 --> 00:06:58,383
+So it's at twelve degrees north.
+
+128
+00:06:58,383 --> 00:07:00,610
+And the longitude hasn't changed.
+
+129
+00:07:00,610 --> 00:07:03,377
+One hundred and fifty three degrees east.
+
+130
+00:07:03,377 --> 00:07:03,714
+Done!
+
+131
+00:07:05,134 --> 00:07:10,088
+So, one degree on a great circle is about one hundred and eleven point two
+
+132
+00:07:10,088 --> 00:07:10,824
+kilometres.
+
+133
+00:07:10,824 --> 00:07:13,837
+Along a meridian, just multiply by the angle.
+
+134
+00:07:13,837 --> 00:07:17,719
+Along a parallel, multiply by cos of the latitude as well.
+
+135
+00:07:17,719 --> 00:07:22,874
+If you're given a radius instead, put the same cos into the two pi r version.
+
+136
+00:07:24,344 --> 00:07:29,050
+Next in the playlist is time zones, where longitude tells you what time it is on the
+
+137
+00:07:29,050 --> 00:07:30,394
+other side of the world.
+
+138
+00:07:31,884 --> 00:07:36,153
+And if you want more practice questions like these, the Show Your Working study
+
+139
+00:07:36,153 --> 00:07:38,207
+guide for your course is linked below.
+
+140
+00:07:38,207 --> 00:07:39,504
+See you in the next one.
