@@ -64,14 +64,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-16T06:15",
-   "text": "Script run: Independent events, Tree diagrams and the law of total probability, Euler's number e and the natural log, Differentiating exponentials scripted (sympy checks + fresh review)"
-  },
-  {
-   "at": "2026-12-16T07:51+10:00",
-   "text": "Script run: 'Differentiating logarithms' and 'Differentiating sin, cos and tan' scripted (sympy checks + fresh review). Buffer full: 6 scripted."
-  },
-  {
    "at": "2026-12-16T12:26+10:00",
    "text": "Reel posted: Index laws, negative and fractional indices"
   },
@@ -306,6 +298,10 @@
   {
    "at": "2026-12-22T12:27:00+10:00",
    "text": "Reel posted: Functions and relations: notation, domain and range (FUN06)"
+  },
+  {
+   "at": "2026-12-22T14:00+10:00",
+   "text": "Script run: wrote and checked 4 scripts (Inverse functions, Polynomial division/remainder & factor theorems, Simultaneous linear equations, Bisection and Newton's method): sympy + fresh review passed, all scripted"
   }
  ]
 }
