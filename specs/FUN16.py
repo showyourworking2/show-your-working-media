@@ -58,7 +58,7 @@ SCENES.append(dict(padtop=40, beats=["Now back to the exam question. f of x equa
   (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">Range of f: y ≥ 1</span></div>', None, ""),
   (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">x = (y − 2)² + 1 ⇒ (y − 2)² = x − 1</span></div>', "Swap x and y", ""),
   (4, "pen", '<div class="wl">' + num(4) + '<span class="pen">y − 2 = ±√(x − 1)</span></div>', None, ""),
-  (5, "pen", '<div class="wl">' + num(5) + '<span class="pen">Range of f⁻¹ = domain of f: y ≥ 2 ⇒ take +</span></div>', "Take the positive root", ""),
+  (5, "pen", '<div class="wl">' + num(5) + '<span class="pen">Range of f⁻¹ = dom f: y ≥ 2 ⇒ take +</span></div>', "Take the positive root", ""),
   (6, "stamp", '<div class="answer">' + hl('f⁻¹(x) = 2 + √(x − 1), x ≥ 1') + '</div>', None, ""),]))
 SCENES.append(dict(padtop=120, beats=["Now, the mistakes that cost marks.", "Mistake one. Thinking f inverse means one over f. For f of x equals two x plus one, students write one over, two x plus one.", "That's the reciprocal, not the inverse. The negative one is notation, not a power. The inverse undoes f: f inverse of x equals x minus one, over two.", "Mistake two. Leaving the plus or minus in. Writing f inverse of x equals two, plus or minus the square root of, x minus one.", "That gives two y values for one x, so it isn't a function. Use the range of the inverse to pick one sign. Here it's plus: two, plus the square root of, x minus one."],
   label="Mistakes that cost marks", layout="mistakes", els=[
@@ -75,7 +75,7 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. f 
   (2, "pen", '<div class="wl s">' + num(1) + '<span class="pen">One-to-one ✓ · x = (3y + 1)/(y − 2)</span></div>', "Swap x and y", ""),
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">xy − 2x = 3y + 1</span></div>', "x y minus two x", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">xy − 3y = 2x + 1</span></div>', "x y minus three y", ""),
-  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">y(x − 3) = 2x + 1 ⇒</span><span class="pen ans">' + hl('f⁻¹(x) = (2x + 1)/(x − 3)') + '</span></div>', "So f inverse", ""),
+  (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">y(x − 3) = 2x + 1</span><br><span class="pen ans">' + hl('f⁻¹(x) = (2x + 1)/(x − 3)') + '</span></div>', "So f inverse", ""),
   (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">Domain x ≠ 3 (f(x) = 3 + 7/(x − 2) ≠ 3)</span></div>', "The domain", ""),
   (7, "up",  '<div class="res s">' + TICK + '<span class="sm">f(3) = 10 and f⁻¹(10) = 21/7 = 3</span></div>', "Quick check", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, inverse functions in one line. Check it's one to one, restricting the domain if you need to. Then swap x and y, make y the subject, and give the domain, which is the range of f.", "Next up is polynomial division, with the remainder and factor theorems: the fastest way to find the factors of a cubic.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
