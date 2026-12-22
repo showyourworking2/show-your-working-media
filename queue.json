@@ -6647,12 +6647,26 @@
     }
    ],
    "order": 135,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "3sfNSH4dsGo",
+   "publish_at": "2026-12-22T13:17:31+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Where do you plot a 4-point average? #shorts",
+     "status": "live",
+     "yt_id": "dyIEDNZ4xyE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1cee0502d84cead0a49d2672fda526b960233ef6/short0.mp4",
+     "ig_caption_file": "work/STA16/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T01:32:50Z"
+   "claimed_at": "2026-12-22T01:32:50Z",
+   "yt_title": "Moving Averages: Why 4 Points Need Centring",
+   "upload_sha": "1cee0502d84cead0a49d2672fda526b960233ef6"
   },
   {
    "id": "STA17",

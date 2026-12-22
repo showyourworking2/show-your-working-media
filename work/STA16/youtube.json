@@ -1,0 +1,38 @@
+{
+ "title": "Moving Averages: Why 4 Points Need Centring",
+ "description": "How to smooth a time series with moving averages: three-point and five-point moving means, four-point centred moving averages, median smoothing from a graph, and the spreadsheet formulas. Worked examples and an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Where do you plot a four-point average?\n0:25 What smoothing does\n1:08 Example 1: three-point moving average\n2:11 Four points: how to centre it\n3:02 Smoothing three years of sales\n3:50 Example 2: median smoothing from a graph\n4:37 Moving averages in a spreadsheet\n5:16 Common mistakes that cost marks\n5:45 Exam-style question: ski hire bookings\n7:03 Summary\n\nWhat's covered\n• What a moving average (moving mean) does and how many points to use\n• Odd-number smoothing: three-point and five-point\n• Even-number smoothing: centring a four-point moving average\n• Three-point median smoothing straight from a graph\n• Spreadsheet formulas for smoothing\n• Why the first and last values are left blank\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know finding a mean and a median, and reading a time series plot.\n\nShow your working.\n\n#maths #timeseries #statistics",
+ "tags": [
+  "moving average",
+  "moving averages",
+  "centred moving average",
+  "four point moving average",
+  "smoothing time series",
+  "median smoothing",
+  "moving mean",
+  "time series",
+  "general maths",
+  "data analysis",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:09 Find the three-point moving averages of 14, 20, 11, 17, 23, 14, 20.",
+  "2:11 Quarterly sales are 84, 52, 40, 72, 80 ($000). Find the four-point centred moving average for Q3.",
+  "3:50 Use three-point median smoothing on 3, 5, 4, 12, 6, 7, 9.",
+  "5:45 Bookings are 30, 46, 62, 42, 40 for Q1 to Q1. Find the five-point and the four-point centred moving averages for Q3."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 4",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 4"
+ ]
+}
