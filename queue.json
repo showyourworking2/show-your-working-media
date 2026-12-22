@@ -8487,12 +8487,26 @@
     }
    ],
    "order": 155,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "bMrW4ukkuX8",
+   "publish_at": "2026-12-23T00:26:54+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Add 100 fish a year. Why does it stop growing? #shorts",
+     "status": "live",
+     "yt_id": "2fXBoW2zdLs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/38ac890f14321f24db62bd68a415d25fae007ca9/short0.mp4",
+     "ig_caption_file": "work/SEQ05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T22:57:16+10:00"
+   "claimed_at": "2026-12-22T22:57:16+10:00",
+   "yt_title": "Recurrence Relations: Where Does the Pond Level Off?",
+   "upload_sha": "38ac890f14321f24db62bd68a415d25fae007ca9"
   },
   {
    "id": "FIN11",
@@ -8603,12 +8617,26 @@
     }
    ],
    "order": 157,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "MjvHvxAbjzI",
+   "publish_at": "2026-12-23T00:26:54+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "3 : 5 does not mean three fifths #shorts",
+     "status": "live",
+     "yt_id": "2Ikopytk6bU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b74d723f9c0f9bc1c4b6bd9bbcbc127b03dbd999/short0.mp4",
+     "ig_caption_file": "work/ALG13/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T22:57:16+10:00"
+   "claimed_at": "2026-12-22T22:57:16+10:00",
+   "yt_title": "Ratios and Rates: The 3 : 5 Trap",
+   "upload_sha": "b74d723f9c0f9bc1c4b6bd9bbcbc127b03dbd999"
   },
   {
    "id": "ALG07",

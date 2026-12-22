@@ -1,0 +1,279 @@
+1
+00:00:00,750 --> 00:00:05,290
+Split one hundred and twenty dollars between two people in the ratio three to five.
+
+2
+00:00:06,770 --> 00:00:11,150
+So the first person gets three fifths of the money, which is seventy two dollars?
+
+3
+00:00:12,620 --> 00:00:13,559
+That's the trap.
+
+4
+00:00:13,559 --> 00:00:16,610
+There aren't five parts altogether, there are eight.
+
+5
+00:00:18,030 --> 00:00:20,750
+A ratio compares amounts of the same kind.
+
+6
+00:00:22,140 --> 00:00:26,813
+Simplify it like a fraction, by dividing both sides by the same number.
+
+7
+00:00:26,813 --> 00:00:29,840
+Eighteen to twenty four becomes three to four.
+
+8
+00:00:31,360 --> 00:00:33,257
+The units must match first.
+
+9
+00:00:33,257 --> 00:00:37,190
+Forty centimetres to two metres is forty to two hundred.
+
+10
+00:00:38,610 --> 00:00:40,790
+That simplifies to one to five.
+
+11
+00:00:42,210 --> 00:00:43,371
+Back to the money.
+
+12
+00:00:43,371 --> 00:00:47,820
+Three to five means three parts and five parts, eight parts in total.
+
+13
+00:00:49,350 --> 00:00:54,870
+One hundred and twenty divided by eight is fifteen, so each part is fifteen dollars.
+
+14
+00:00:56,350 --> 00:01:00,890
+Three parts is forty five dollars, and five parts is seventy five.
+
+15
+00:01:02,340 --> 00:01:05,228
+Check that they add to one hundred and twenty.
+
+16
+00:01:05,228 --> 00:01:05,730
+They do.
+
+17
+00:01:07,150 --> 00:01:10,820
+The unitary method means find one first, then scale up.
+
+18
+00:01:12,290 --> 00:01:17,010
+If five pens cost eight dollars fifty, one pen costs a dollar seventy.
+
+19
+00:01:18,430 --> 00:01:21,130
+So eight pens cost thirteen dollars sixty.
+
+20
+00:01:22,610 --> 00:01:24,378
+It also settles best buys.
+
+21
+00:01:24,378 --> 00:01:29,820
+Seven hundred and fifty grams for six dollars is eighty cents per hundred grams.
+
+22
+00:01:31,310 --> 00:01:36,121
+One point two kilograms for nine dollars is seventy five cents per hundred grams.
+
+23
+00:01:36,121 --> 00:01:38,200
+So the bigger pack is better value.
+
+24
+00:01:39,620 --> 00:01:44,310
+A rate compares two different kinds of quantity, like kilometres and hours.
+
+25
+00:01:45,850 --> 00:01:51,185
+To change ninety kilometres per hour into metres per second, change the units one at
+
+26
+00:01:51,185 --> 00:01:51,630
+a time.
+
+27
+00:01:53,200 --> 00:01:56,014
+Ninety kilometres is ninety thousand metres.
+
+28
+00:01:56,014 --> 00:01:59,020
+One hour is three thousand six hundred seconds.
+
+29
+00:02:00,390 --> 00:02:03,270
+Divide, and you get twenty five metres per second.
+
+30
+00:02:04,690 --> 00:02:06,337
+Ratios even count fish.
+
+31
+00:02:06,337 --> 00:02:08,700
+This is called capture recapture.
+
+32
+00:02:10,110 --> 00:02:13,420
+Catch forty fish, tag them, and let them go.
+
+33
+00:02:13,420 --> 00:02:17,030
+Later, catch fifty, and eight of them have tags.
+
+34
+00:02:18,530 --> 00:02:22,894
+Assume the tagged fraction in your sample matches the tagged fraction in the whole
+
+35
+00:02:22,894 --> 00:02:23,160
+lake.
+
+36
+00:02:24,590 --> 00:02:27,597
+So eight out of fifty equals forty out of N.
+
+37
+00:02:27,597 --> 00:02:31,630
+That gives an estimate of about two hundred and fifty fish.
+
+38
+00:02:33,050 --> 00:02:35,760
+Ratios also scale recipes and maps.
+
+39
+00:02:37,220 --> 00:02:41,428
+A recipe for six people uses four hundred and fifty grams of flour.
+
+40
+00:02:41,428 --> 00:02:43,250
+How much do you need for ten?
+
+41
+00:02:44,720 --> 00:02:49,869
+One person needs seventy five grams, so ten people need seven hundred and fifty
+
+42
+00:02:49,869 --> 00:02:50,260
+grams.
+
+43
+00:02:51,780 --> 00:02:56,433
+On a map with a scale of one to fifty thousand, one centimetre stands for fifty
+
+44
+00:02:56,433 --> 00:02:57,670
+thousand centimetres.
+
+45
+00:02:59,130 --> 00:03:00,675
+That's half a kilometre.
+
+46
+00:03:00,675 --> 00:03:04,730
+So four centimetres on the map is two kilometres on the ground.
+
+47
+00:03:06,150 --> 00:03:08,100
+Now the mistakes that cost marks.
+
+48
+00:03:09,540 --> 00:03:10,370
+Mistake one.
+
+49
+00:03:10,370 --> 00:03:13,000
+Using the ratio numbers as a fraction.
+
+50
+00:03:14,450 --> 00:03:19,396
+Three to five means three eighths and five eighths, because you divide by the total
+
+51
+00:03:19,396 --> 00:03:20,350
+number of parts.
+
+52
+00:03:21,760 --> 00:03:22,654
+Mistake two.
+
+53
+00:03:22,654 --> 00:03:25,260
+Simplifying before the units match.
+
+54
+00:03:26,680 --> 00:03:29,590
+Convert to the same unit first, then simplify.
+
+55
+00:03:31,010 --> 00:03:33,050
+Here's an exam style question.
+
+56
+00:03:33,050 --> 00:03:38,490
+Concrete is mixed from cement, sand and gravel in the ratio one to two to three.
+
+57
+00:03:39,950 --> 00:03:42,894
+How much of each is in thirty kilograms of mix?
+
+58
+00:03:42,894 --> 00:03:47,090
+And with eight kilograms of cement, how much concrete can you make?
+
+59
+00:03:48,500 --> 00:03:50,820
+Pause the video and have a go first.
+
+60
+00:03:52,250 --> 00:03:53,171
+Welcome back.
+
+61
+00:03:53,171 --> 00:03:58,270
+There are six parts, so in thirty kilograms each part is five kilograms.
+
+62
+00:03:59,730 --> 00:04:03,750
+That's five kilograms of cement, ten of sand and fifteen of gravel.
+
+63
+00:04:05,250 --> 00:04:08,520
+For the second part, one part is eight kilograms.
+
+64
+00:04:08,520 --> 00:04:11,790
+Six parts make forty eight kilograms of concrete.
+
+65
+00:04:13,210 --> 00:04:18,837
+So, match the units, count the total number of parts, and find one before you scale
+
+66
+00:04:18,837 --> 00:04:19,040
+up.
+
+67
+00:04:20,490 --> 00:04:25,850
+Next up in the playlist is break even analysis, with cost, revenue and profit.
+
+68
+00:04:27,260 --> 00:04:31,395
+And if you want more practice questions like these, the Show Your Working study
+
+69
+00:04:31,395 --> 00:04:33,384
+guide for your course is linked below.
+
+70
+00:04:33,384 --> 00:04:34,640
+See you in the next one.

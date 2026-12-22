@@ -1,0 +1,35 @@
+{
+ "title": "Recurrence Relations: Where Does the Pond Level Off?",
+ "description": "How first-order linear recurrence relations work: generating terms, finding the steady state and modelling real situations.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Grows forever?\n0:22 What is a recurrence relation?\n0:48 Generate terms\n1:23 Back to the hook: steady state\n1:58 Long-term behaviour\n2:23 A savings account\n3:01 Common mistakes that cost marks\n3:30 Exam-style question\n4:19 Summary\n\nWhat's covered\n• Writing a first-order linear recurrence relation\n• Generating terms\n• Finding the steady state\n• Long-term behaviour\n• Modelling with percentages\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, TASC General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications. It assumes you know percentages and basic algebra.\n\nShow your working.\n\n#maths #sequences #recurrence",
+ "tags": [
+  "recurrence relations",
+  "first order linear recurrence",
+  "steady state",
+  "sequences",
+  "difference equations",
+  "long term behaviour",
+  "modelling with sequences",
+  "general maths",
+  "ACT Maths Applications maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "VCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:49 Find u1, u2, u3 for u(n+1) = 0.8u(n) + 100 with u0 = 200.",
+  "3:30 Model a daily 50 mg dose with 40% removed between doses."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "VCE Specialist Maths Unit 1"
+ ]
+}
