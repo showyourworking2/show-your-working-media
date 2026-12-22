@@ -1,0 +1,307 @@
+1
+00:00:00,750 --> 00:00:02,887
+Two classes sit the same test.
+
+2
+00:00:02,887 --> 00:00:07,020
+Class B has the top mark, ninety six, and a higher median.
+
+3
+00:00:08,510 --> 00:00:10,890
+So Class B did better, end of story?
+
+4
+00:00:12,360 --> 00:00:13,011
+Not quite.
+
+5
+00:00:13,011 --> 00:00:18,220
+A good comparison looks at more than one thing, and Class B is hiding a problem.
+
+6
+00:00:19,640 --> 00:00:23,250
+Parallel box plots put two or more groups on the same scale.
+
+7
+00:00:24,530 --> 00:00:30,144
+Class A runs from fifty two to eighty, with a box from sixty to seventy five and a
+
+8
+00:00:30,144 --> 00:00:31,650
+median of sixty eight.
+
+9
+00:00:33,070 --> 00:00:38,811
+Class B runs from forty to ninety six, with a box from fifty five to eighty five and
+
+10
+00:00:38,811 --> 00:00:40,520
+a median of seventy four.
+
+11
+00:00:42,000 --> 00:00:45,570
+Because the scale is shared, you can compare them at a glance.
+
+12
+00:00:46,990 --> 00:00:48,260
+Start with centre.
+
+13
+00:00:48,260 --> 00:00:49,672
+Compare the medians.
+
+14
+00:00:49,672 --> 00:00:53,200
+Seventy four is six marks higher than sixty eight.
+
+15
+00:00:54,710 --> 00:00:55,591
+Then spread.
+
+16
+00:00:55,591 --> 00:00:58,967
+Class A has an interquartile range of fifteen.
+
+17
+00:00:58,967 --> 00:01:01,610
+Class B has thirty, which is double.
+
+18
+00:01:03,070 --> 00:01:03,781
+Then shape.
+
+19
+00:01:03,781 --> 00:01:09,150
+In Class A the median sits near the middle of the box, so it's roughly symmetrical.
+
+20
+00:01:10,610 --> 00:01:15,040
+In Class B the part below the median is longer, so it's negatively skewed.
+
+21
+00:01:16,500 --> 00:01:18,012
+Finally, outliers.
+
+22
+00:01:18,012 --> 00:01:19,860
+Neither class has any.
+
+23
+00:01:21,280 --> 00:01:22,765
+Now write it properly.
+
+24
+00:01:22,765 --> 00:01:25,870
+Every sentence needs a number and the context.
+
+25
+00:01:27,280 --> 00:01:32,235
+Class B typically scored higher, with a median of seventy four marks compared with
+
+26
+00:01:32,235 --> 00:01:32,960
+sixty eight.
+
+27
+00:01:34,410 --> 00:01:39,219
+But Class A was more consistent, with an interquartile range of fifteen marks
+
+28
+00:01:39,219 --> 00:01:40,530
+compared with thirty.
+
+29
+00:01:42,000 --> 00:01:44,488
+That was the problem hiding in Class B.
+
+30
+00:01:44,488 --> 00:01:48,380
+Its results are far more spread out, down to a mark of forty.
+
+31
+00:01:49,800 --> 00:01:53,030
+For small data sets you can use a back to back stem plot.
+
+32
+00:01:54,530 --> 00:01:56,166
+The stems go down the middle.
+
+33
+00:01:56,166 --> 00:01:59,890
+One group's leaves go right, and the other group's leaves go left.
+
+34
+00:02:01,320 --> 00:02:05,951
+On the left side, read outwards from the stem, so the smallest leaf is closest to
+
+35
+00:02:05,951 --> 00:02:06,580
+the middle.
+
+36
+00:02:08,090 --> 00:02:10,550
+Group X has a median of thirty three.
+
+37
+00:02:10,550 --> 00:02:13,010
+Group Y has a median of twenty eight.
+
+38
+00:02:14,460 --> 00:02:17,350
+So Group X typically takes five minutes longer.
+
+39
+00:02:18,770 --> 00:02:19,911
+Try another pair.
+
+40
+00:02:19,911 --> 00:02:24,610
+Two phone batteries are tested, and their lives are measured in hours.
+
+41
+00:02:26,180 --> 00:02:32,750
+Brand P has a five number summary of ten, twelve, thirteen, fourteen and seventeen.
+
+42
+00:02:34,160 --> 00:02:39,270
+Brand Q has nine, thirteen, fifteen, sixteen and seventeen.
+
+43
+00:02:40,720 --> 00:02:45,638
+Brand Q typically lasts longer, with a median of fifteen hours compared with
+
+44
+00:02:45,638 --> 00:02:46,220
+thirteen.
+
+45
+00:02:47,680 --> 00:02:50,131
+Brand P is a little more consistent.
+
+46
+00:02:50,131 --> 00:02:54,080
+Its interquartile range is two hours, compared with three.
+
+47
+00:02:55,580 --> 00:02:56,982
+And the shapes differ.
+
+48
+00:02:56,982 --> 00:03:01,890
+P's upper whisker is slightly longer, while Q's lower whisker is much longer.
+
+49
+00:03:03,310 --> 00:03:05,290
+Now the mistakes that cost marks.
+
+50
+00:03:06,730 --> 00:03:07,643
+Mistake one.
+
+51
+00:03:07,643 --> 00:03:10,230
+Comparing only the biggest values.
+
+52
+00:03:11,680 --> 00:03:15,241
+One extreme value says very little about the whole group.
+
+53
+00:03:15,241 --> 00:03:16,740
+Compare medians instead.
+
+54
+00:03:18,180 --> 00:03:19,026
+Mistake two.
+
+55
+00:03:19,026 --> 00:03:22,760
+Saying one group is more spread out, with no figures.
+
+56
+00:03:24,170 --> 00:03:28,799
+Quote both interquartile ranges, and say what they mean in the context of the
+
+57
+00:03:28,799 --> 00:03:29,340
+question.
+
+58
+00:03:30,760 --> 00:03:32,434
+Here's an exam style question.
+
+59
+00:03:32,434 --> 00:03:35,000
+Two bus routes record their delays in minutes.
+
+60
+00:03:36,490 --> 00:03:42,268
+Route one has a five number summary of one, three, five, eight and twelve.
+
+61
+00:03:42,268 --> 00:03:46,250
+Route two has nought, two, four, twelve and twenty.
+
+62
+00:03:47,700 --> 00:03:50,878
+Which route would you choose if you need to be on time?
+
+63
+00:03:50,878 --> 00:03:52,380
+Compare centre and spread.
+
+64
+00:03:53,850 --> 00:03:56,180
+Pause the video and have a go first.
+
+65
+00:03:57,620 --> 00:03:58,534
+Welcome back.
+
+66
+00:03:58,534 --> 00:04:04,443
+The median delay is five minutes on route one and four on route two, so route two is
+
+67
+00:04:04,443 --> 00:04:05,850
+only slightly lower.
+
+68
+00:04:07,370 --> 00:04:12,430
+The interquartile range is five minutes on route one and ten on route two.
+
+69
+00:04:13,900 --> 00:04:19,376
+Route one is far more predictable, and its longest delay is twelve minutes, not
+
+70
+00:04:19,376 --> 00:04:19,862
+twenty.
+
+71
+00:04:19,862 --> 00:04:21,040
+Choose route one.
+
+72
+00:04:22,460 --> 00:04:29,379
+So, compare centre, spread, shape and outliers, and put numbers and context in every
+
+73
+00:04:29,379 --> 00:04:30,120
+sentence.
+
+74
+00:04:31,590 --> 00:04:36,090
+Next up in the statistics playlist, we look at how two variables are connected.
+
+75
+00:04:37,620 --> 00:04:41,789
+And if you want more practice questions like these, the Show Your Working study
+
+76
+00:04:41,789 --> 00:04:43,794
+guide for your course is linked below.
+
+77
+00:04:43,794 --> 00:04:45,060
+See you in the next one.
