@@ -62,7 +62,7 @@ SCENES.append(dict(padtop=130, beats=[
   (1, "up",  '<div class="srow"><span class="eq pn">numerical</span><span class="sm">numbers you can calculate with</span></div>', "Numerical data", ""),
   (2, "up",  '<div class="srow"><span class="eq mr">discrete</span><span class="sm">counted: siblings</span></div>', "Discrete data", ""),
   (2, "up",  '<div class="srow"><span class="eq mr">continuous</span><span class="sm">measured: height, time</span></div>', "Continuous data", ""),]))
-SCENES.append(dict(padtop=120, beats=[
+SCENES.append(dict(padtop=80, beats=[
     "A bar chart is for categorical data. Each category gets its own bar, and there are gaps between them.",
     "The gaps say these are separate groups. You could even swap the order around.",
     "A histogram is for numerical data grouped into intervals, especially measurements.",
@@ -72,14 +72,14 @@ SCENES.append(dict(padtop=120, beats=[
   (0, "up",  bars("b1", 900, 300, [8, 5, 7], ["netball", "tennis", "soccer"], gap=80), "gets its own bar", ""),
   (2, "up",  M('Histogram · frequency vs travel time (min)'), "A histogram", ""),
   (3, "up",  bars("b2", 900, 300, TFREQ, ["0", "10", "20", "30", "40", "50", "60"]), "bars touch", ""),]))
-SCENES.append(dict(padtop=80, beats=[
+SCENES.append(dict(padtop=30, beats=[
     "Let's build one. Twenty students wrote down their travel time to school, in minutes.",
     "Group the times into equal intervals, and count how many land in each. That's your frequency table.",
     "Zero to under ten has two. Ten to under twenty has five. Twenty to under thirty has seven.",
     "Then three, two and one. Check they add to twenty.",
     "The tallest bar is the modal class. Here it's twenty to under thirty minutes."],
   label="Frequency table to histogram", right=bars("b3", 700, 560, TFREQ, ["0", "10", "20", "30", "40", "50", "60"]), right_beat=4, right_at="tallest bar", els=[
-  (0, "up",  M('Example 1 · 20 travel times · histogram: frequency vs minutes'), None, ""),
+  (0, "up",  M('Example 1 · frequency vs minutes'), None, ""),
   (1, "up",  table([["Time (min)", "Frequency"], ["0 to &lt;10", "2"], ["10 to &lt;20", "5"], ["20 to &lt;30", "7"], ["30 to &lt;40", "3"], ["40 to &lt;50", "2"], ["50 to &lt;60", "1"]]), "frequency table", ""),
   (3, "up",  '<div class="res s">' + TICK + '<span class="sm">total = 20</span></div>', "add to twenty", ""),
   (4, "up",  '<div class="sm">Modal class: ' + hl('20 to &lt;30') + '</div>', "modal class", ""),]))
@@ -139,8 +139,8 @@ SCENES.append(dict(padtop=170, beats=[
     "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="srow"><span class="eq">categories</span><span class="sm">bar chart</span></div>', "Categories get", ""),
-  (0, "up",  '<div class="srow"><span class="eq pn">grouped measurements</span><span class="sm">histogram</span></div>', "Grouped measurements", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">small data set</span><span class="sm">dot plot or stem plot</span></div>', "Small data sets", ""),
+  (0, "up",  '<div class="srow"><span class="eq pn">grouped</span><span class="sm">histogram</span></div>', "Grouped measurements", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr">small set</span><span class="sm">dot plot or stem plot</span></div>', "Small data sets", ""),
   (1, "stamp", '<div class="tag gap">Next up: Summary statistics →</div>', None, ""),]))
 
 YT = dict(

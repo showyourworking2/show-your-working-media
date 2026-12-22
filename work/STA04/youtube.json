@@ -1,0 +1,45 @@
+{
+ "title": "Mean vs Median: The $100 000 Salary Trick",
+ "description": "How to find the mean, median, mode, range, IQR and standard deviation, when to use the median instead of the mean, and how outliers change them.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The average salary trick\n0:19 Mean, median and mode\n0:47 Range and IQR\n1:26 Standard deviation\n2:06 Back to the salaries\n2:47 Which measure to use\n3:10 Common mistakes that cost marks\n3:40 Exam-style question\n4:35 Summary\n\nWhat's covered\n• Mean, median and mode\n• Range, quartiles and interquartile range\n• Population and sample standard deviation\n• The effect of outliers\n• Choosing mean or median and justifying it\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, SACE Maths Methods, VCE General Maths, WACE Maths Applications. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know basic arithmetic.\n\nShow your working.\n\n#maths #statistics #mean",
+ "tags": [
+  "mean median mode",
+  "summary statistics",
+  "standard deviation",
+  "interquartile range",
+  "median vs mean",
+  "outliers",
+  "quartiles",
+  "univariate data",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "0:47 Find the range and IQR of 3, 5, 6, 8, 10, 12, 15, 21.",
+  "1:26 Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",
+  "3:41 Find the median, IQR and mean of 12, 15, 15, 18, 20, 22, 24, 26, 70."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard Year 11",
+  "WACE Mathematics Applications ATAR Unit 2",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 2",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -86,7 +86,7 @@ SCENES.append(dict(padtop=170, beats=[
   label="Which measure?", layout="center", els=[
   (0, "up",  '<div class="mid">Which one?</div>', None, ""),
   (1, "up",  '<div class="srow"><span class="eq">symmetric</span><span class="sm">mean + standard deviation</span></div>', "roughly symmetrical", ""),
-  (2, "up",  '<div class="srow"><span class="eq mr">skewed or outliers</span><span class="sm">median + IQR</span></div>', "skewed or has", ""),
+  (2, "up",  '<div class="srow"><span class="eq mr">skewed</span><span class="sm">or outliers: median + IQR</span></div>', "skewed or has", ""),
   (3, "stamp", '<div class="tag gap">Always say why</div>', "say why", ""),]))
 SCENES.append(dict(padtop=120, beats=[
     "Now the mistakes that cost marks.",

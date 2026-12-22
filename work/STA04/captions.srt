@@ -1,0 +1,323 @@
+1
+00:00:00,750 --> 00:00:05,140
+A company says its average salary is one hundred thousand dollars.
+
+2
+00:00:06,600 --> 00:00:10,477
+But four of its five workers earn sixty thousand or less.
+
+3
+00:00:10,477 --> 00:00:12,110
+So is the company lying?
+
+4
+00:00:13,620 --> 00:00:13,816
+No.
+
+5
+00:00:13,816 --> 00:00:16,496
+It just picked the average that suits it.
+
+6
+00:00:16,496 --> 00:00:18,130
+Here's how to catch that.
+
+7
+00:00:19,550 --> 00:00:21,180
+There are three measures of centre.
+
+8
+00:00:22,660 --> 00:00:25,720
+The mean is the total divided by how many there are.
+
+9
+00:00:27,190 --> 00:00:30,960
+The median is the middle value, once the data is in order.
+
+10
+00:00:32,420 --> 00:00:34,860
+The mode is the value that appears most often.
+
+11
+00:00:36,310 --> 00:00:42,309
+For the set four, seven, seven, nine, thirteen, the mean is forty over five, which
+
+12
+00:00:42,309 --> 00:00:42,967
+is eight.
+
+13
+00:00:42,967 --> 00:00:46,040
+The median is seven and the mode is seven.
+
+14
+00:00:47,460 --> 00:00:48,201
+Now spread.
+
+15
+00:00:48,201 --> 00:00:52,510
+The simplest is the range, the biggest value minus the smallest.
+
+16
+00:00:53,980 --> 00:00:59,568
+Take three, five, six, eight, ten, twelve, fifteen, twenty one.
+
+17
+00:00:59,568 --> 00:01:01,520
+The range is eighteen.
+
+18
+00:01:02,950 --> 00:01:07,261
+With eight values, the median is halfway between the fourth and fifth.
+
+19
+00:01:07,261 --> 00:01:08,000
+That's nine.
+
+20
+00:01:09,500 --> 00:01:14,067
+The lower quartile is the median of the bottom half, five point five.
+
+21
+00:01:14,067 --> 00:01:18,700
+The upper quartile is the median of the top half, thirteen point five.
+
+22
+00:01:20,130 --> 00:01:22,907
+The interquartile range is the difference, eight.
+
+23
+00:01:22,907 --> 00:01:25,570
+It's the spread of the middle half of the data.
+
+24
+00:01:26,990 --> 00:01:30,970
+The standard deviation measures the typical distance of the values from the mean.
+
+25
+00:01:32,420 --> 00:01:37,484
+Take two, four, four, four, five, five, seven, nine.
+
+26
+00:01:37,484 --> 00:01:39,140
+The mean is five.
+
+27
+00:01:40,460 --> 00:01:44,858
+Subtract five from each value, square the results, and add them.
+
+28
+00:01:44,858 --> 00:01:46,370
+That gives thirty two.
+
+29
+00:01:47,850 --> 00:01:52,113
+Divide by the eight values to get four, and take the square root.
+
+30
+00:01:52,113 --> 00:01:54,080
+The standard deviation is two.
+
+31
+00:01:55,530 --> 00:01:57,560
+That's the population version.
+
+32
+00:01:57,560 --> 00:02:00,942
+If your data is a sample, divide by seven instead.
+
+33
+00:02:00,942 --> 00:02:05,340
+Your calculator shows both, so check which one your course wants.
+
+34
+00:02:06,760 --> 00:02:08,639
+Back to those salaries.
+
+35
+00:02:08,639 --> 00:02:14,850
+Fifty two, fifty five, fifty eight, sixty, and two hundred and seventy five.
+
+36
+00:02:16,320 --> 00:02:19,738
+The total is five hundred, so the mean is one hundred.
+
+37
+00:02:19,738 --> 00:02:21,510
+That's the company's number.
+
+38
+00:02:23,000 --> 00:02:26,185
+The median is the middle value, fifty eight thousand.
+
+39
+00:02:26,185 --> 00:02:29,250
+That's much closer to what a worker actually earns.
+
+40
+00:02:30,680 --> 00:02:36,463
+Take out the two hundred and seventy five, and the mean crashes to fifty six point
+
+41
+00:02:36,463 --> 00:02:37,097
+two five.
+
+42
+00:02:37,097 --> 00:02:38,790
+The median barely moves.
+
+43
+00:02:40,250 --> 00:02:42,673
+That one extreme value is an outlier.
+
+44
+00:02:42,673 --> 00:02:46,340
+It drags the mean towards it, but the median resists it.
+
+45
+00:02:47,760 --> 00:02:49,270
+So which should you use?
+
+46
+00:02:50,740 --> 00:02:55,827
+If the data is roughly symmetrical, with no outliers, use the mean and the standard
+
+47
+00:02:55,827 --> 00:02:56,440
+deviation.
+
+48
+00:02:57,860 --> 00:03:02,880
+If it's skewed or has outliers, use the median and the interquartile range.
+
+49
+00:03:04,380 --> 00:03:07,053
+In an exam, name your choice and say why.
+
+50
+00:03:07,053 --> 00:03:09,660
+The reason is usually where the mark is.
+
+51
+00:03:11,024 --> 00:03:13,014
+Now the mistakes that cost marks.
+
+52
+00:03:14,434 --> 00:03:15,247
+Mistake one.
+
+53
+00:03:15,247 --> 00:03:20,394
+For nine, three, seven, calling three the median because it's in the middle.
+
+54
+00:03:21,884 --> 00:03:23,767
+Order the data first.
+
+55
+00:03:23,767 --> 00:03:25,471
+Three, seven, nine.
+
+56
+00:03:25,471 --> 00:03:27,264
+The median is seven.
+
+57
+00:03:28,694 --> 00:03:29,577
+Mistake two.
+
+58
+00:03:29,577 --> 00:03:32,594
+Writing the range as three to twenty one.
+
+59
+00:03:34,094 --> 00:03:36,721
+In statistics the range is one number.
+
+60
+00:03:36,721 --> 00:03:39,624
+Twenty one minus three, which is eighteen.
+
+61
+00:03:41,044 --> 00:03:44,062
+Here's an exam style question to finish.
+
+62
+00:03:44,062 --> 00:03:50,099
+The data is twelve, fifteen, fifteen, eighteen, twenty, twenty two, twenty four,
+
+63
+00:03:50,099 --> 00:03:51,834
+twenty six and seventy.
+
+64
+00:03:53,314 --> 00:03:58,743
+Find the median, the interquartile range and the mean, then say which measure of
+
+65
+00:03:58,743 --> 00:04:00,304
+centre suits this data.
+
+66
+00:04:01,764 --> 00:04:04,094
+Pause the video and have a go first.
+
+67
+00:04:05,524 --> 00:04:06,400
+Welcome back.
+
+68
+00:04:06,400 --> 00:04:10,914
+There are nine values, so the median is the fifth, which is twenty.
+
+69
+00:04:12,514 --> 00:04:15,031
+Leave the median out of both halves.
+
+70
+00:04:15,031 --> 00:04:19,786
+The lower quartile is fifteen and the upper quartile is twenty five.
+
+71
+00:04:19,786 --> 00:04:22,164
+So the interquartile range is ten.
+
+72
+00:04:23,704 --> 00:04:28,119
+The total is two hundred and twenty two, so the mean is about twenty four point
+
+73
+00:04:28,119 --> 00:04:28,454
+seven.
+
+74
+00:04:29,904 --> 00:04:34,194
+Seventy is pulling the mean up, so the median is the better measure of centre.
+
+75
+00:04:35,614 --> 00:04:38,517
+So, centre is the mean, median or mode.
+
+76
+00:04:38,517 --> 00:04:43,207
+Spread is the range, interquartile range or standard deviation.
+
+77
+00:04:43,207 --> 00:04:46,184
+And outliers decide which pair to trust.
+
+78
+00:04:47,684 --> 00:04:52,404
+Next in the playlist is box plots, the five number summary and outliers.
+
+79
+00:04:53,894 --> 00:04:58,107
+And if you want more practice questions like these, the Show Your Working study
+
+80
+00:04:58,107 --> 00:05:00,134
+guide for your course is linked below.
+
+81
+00:05:00,134 --> 00:05:01,414
+See you in the next one.
