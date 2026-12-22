@@ -1,0 +1,491 @@
+1
+00:00:00,750 --> 00:00:05,350
+Solve x cubed, plus x, minus three, equals zero.
+
+2
+00:00:06,830 --> 00:00:08,120
+Try to factorise it.
+
+3
+00:00:08,120 --> 00:00:10,700
+Nothing works, and there's no nice root.
+
+4
+00:00:12,170 --> 00:00:16,612
+But there's a method that gets the answer to five decimal places in just a few
+
+5
+00:00:16,612 --> 00:00:16,953
+steps.
+
+6
+00:00:16,953 --> 00:00:21,680
+It's called Newton's method, and by the end of this video you'll be able to use it.
+
+7
+00:00:23,100 --> 00:00:27,734
+A root of f of x is where the graph crosses the x axis.
+
+8
+00:00:27,734 --> 00:00:31,610
+Let f of x equal x cubed, plus x, minus three.
+
+9
+00:00:33,110 --> 00:00:38,190
+f of one is one, plus one, minus three, which is negative one.
+
+10
+00:00:38,190 --> 00:00:42,860
+f of two is eight, plus two, minus three, which is seven.
+
+11
+00:00:44,310 --> 00:00:47,503
+One value is negative and the other is positive.
+
+12
+00:00:47,503 --> 00:00:52,958
+The graph is continuous, with no gaps, so it must cross zero somewhere between one
+
+13
+00:00:52,958 --> 00:00:53,490
+and two.
+
+14
+00:00:54,990 --> 00:00:57,267
+That sign change is the starting point.
+
+15
+00:00:57,267 --> 00:00:59,310
+Now we just need to narrow it down.
+
+16
+00:01:00,730 --> 00:01:02,286
+Method one: bisection.
+
+17
+00:01:02,286 --> 00:01:06,600
+Halve the interval, and keep the half where the sign changes.
+
+18
+00:01:08,020 --> 00:01:11,197
+The midpoint of one and two is one point five.
+
+19
+00:01:11,197 --> 00:01:15,410
+f of one point five is positive, about one point eight eight.
+
+20
+00:01:15,410 --> 00:01:19,070
+So the sign change is between one and one point five.
+
+21
+00:01:20,450 --> 00:01:23,093
+Halve again: one point two five.
+
+22
+00:01:23,093 --> 00:01:27,801
+f of one point two five is about positive zero point two.
+
+23
+00:01:27,801 --> 00:01:31,930
+So the root is between one and one point two five.
+
+24
+00:01:33,370 --> 00:01:35,661
+Again: one point one two five.
+
+25
+00:01:35,661 --> 00:01:40,320
+f is about negative zero point four five, negative this time.
+
+26
+00:01:40,320 --> 00:01:45,590
+So the root is between one point one two five and one point two five.
+
+27
+00:01:47,080 --> 00:01:48,964
+Each step halves the interval.
+
+28
+00:01:48,964 --> 00:01:52,670
+Once you have a sign change it always works, but it's slow.
+
+29
+00:01:52,670 --> 00:01:56,250
+After three steps, the interval is still one eighth wide.
+
+30
+00:01:57,670 --> 00:01:59,855
+Method two: Newton's method.
+
+31
+00:01:59,855 --> 00:02:03,210
+Instead of halving, it follows the tangent.
+
+32
+00:02:04,630 --> 00:02:06,437
+Start with a guess, x zero.
+
+33
+00:02:06,437 --> 00:02:11,123
+Draw the tangent to the curve there, and see where it hits the x axis.
+
+34
+00:02:11,123 --> 00:02:15,140
+That's your next guess, x one, and it's usually much closer.
+
+35
+00:02:16,600 --> 00:02:21,468
+The tangent at x zero has gradient f dashed of x zero.
+
+36
+00:02:21,468 --> 00:02:29,040
+Its equation is y minus f of x zero equals f dashed of x zero, times x minus x zero.
+
+37
+00:02:30,400 --> 00:02:33,381
+Set y equal to zero and solve for x.
+
+38
+00:02:33,381 --> 00:02:40,172
+That gives Newton's formula: x one equals x zero, minus f of x zero, over f dashed
+
+39
+00:02:40,172 --> 00:02:41,000
+of x zero.
+
+40
+00:02:42,480 --> 00:02:43,607
+Then repeat.
+
+41
+00:02:43,607 --> 00:02:51,118
+Each new guess comes from the last one: x n plus one equals x n, minus f of x n,
+
+42
+00:02:51,118 --> 00:02:53,090
+over f dashed of x n.
+
+43
+00:02:54,469 --> 00:02:59,177
+Back to x cubed, plus x, minus three, equals zero.
+
+44
+00:02:59,177 --> 00:03:03,227
+f dashed of x is three x squared, plus one.
+
+45
+00:03:03,227 --> 00:03:05,769
+Start at x zero equals one.
+
+46
+00:03:07,249 --> 00:03:12,529
+x one is one, minus negative one over four, which is one point two five.
+
+47
+00:03:13,989 --> 00:03:19,865
+Next, f of one point two five is zero point two zero three one two five, and f
+
+48
+00:03:19,865 --> 00:03:23,029
+dashed is five point six eight seven five.
+
+49
+00:03:23,029 --> 00:03:26,569
+So x two is about one point two one four three.
+
+50
+00:03:28,069 --> 00:03:31,373
+One more, keeping the full value of x two.
+
+51
+00:03:31,373 --> 00:03:37,589
+f of x two is about zero point zero zero four seven, and f dashed is about five
+
+52
+00:03:37,589 --> 00:03:38,769
+point four two.
+
+53
+00:03:38,769 --> 00:03:42,939
+So x three is about one point two one three four one.
+
+54
+00:03:44,489 --> 00:03:48,286
+To be sure of five decimal places, do one more step.
+
+55
+00:03:48,286 --> 00:03:53,688
+x four also rounds to one point two one three four one, so it has settled.
+
+56
+00:03:53,688 --> 00:03:58,799
+The root is x approximately equal to one point two one three four one.
+
+57
+00:04:00,219 --> 00:04:03,043
+Newton's method is fast, but it can fail.
+
+58
+00:04:03,043 --> 00:04:04,559
+Here are the two ways.
+
+59
+00:04:06,039 --> 00:04:10,115
+One: if f dashed of x n is zero, you'd divide by zero.
+
+60
+00:04:10,115 --> 00:04:14,341
+The tangent is horizontal, so it never meets the x axis.
+
+61
+00:04:14,341 --> 00:04:18,719
+That happens if you start at, or land on, a turning point.
+
+62
+00:04:20,199 --> 00:04:24,380
+Two: a bad starting value can send you the wrong way.
+
+63
+00:04:24,380 --> 00:04:28,639
+Take x cubed, minus two x, plus two, starting at zero.
+
+64
+00:04:30,109 --> 00:04:34,442
+f of zero is two, and f dashed of zero is negative two.
+
+65
+00:04:34,442 --> 00:04:39,169
+So x one is zero, minus two over negative two, which is one.
+
+66
+00:04:40,679 --> 00:04:44,329
+Then f of one is one, and f dashed of one is one.
+
+67
+00:04:44,329 --> 00:04:48,127
+So x two is one, minus one over one, which is zero.
+
+68
+00:04:48,127 --> 00:04:49,766
+Back where we started!
+
+69
+00:04:49,766 --> 00:04:55,948
+It bounces between zero and one forever, and never finds the root near negative one
+
+70
+00:04:55,948 --> 00:04:57,289
+point seven seven.
+
+71
+00:04:58,729 --> 00:05:03,009
+The fix: sketch the graph first, and start close to the root you want.
+
+72
+00:05:04,429 --> 00:05:09,579
+Some courses, like VCE Methods, ask for Newton's method as pseudocode.
+
+73
+00:05:11,069 --> 00:05:16,665
+Define a function that takes f, its derivative, a starting value, and the number of
+
+74
+00:05:16,665 --> 00:05:17,069
+steps.
+
+75
+00:05:18,429 --> 00:05:20,793
+Set x to the starting value.
+
+76
+00:05:20,793 --> 00:05:27,379
+Then loop: each time round, replace x with x, minus f of x over f dashed of x.
+
+77
+00:05:28,949 --> 00:05:31,149
+When the loop finishes, return x.
+
+78
+00:05:31,149 --> 00:05:36,482
+You can also loop until f of x is close enough to zero, instead of using a fixed
+
+79
+00:05:36,482 --> 00:05:37,549
+number of steps.
+
+80
+00:05:38,969 --> 00:05:41,189
+Now, the mistakes that cost marks.
+
+81
+00:05:42,599 --> 00:05:43,503
+Mistake one.
+
+82
+00:05:43,503 --> 00:05:45,764
+Adding instead of subtracting.
+
+83
+00:05:45,764 --> 00:05:51,791
+From x zero equals one, students write one, plus negative one over four, and get
+
+84
+00:05:51,791 --> 00:05:53,449
+zero point seven five.
+
+85
+00:05:54,989 --> 00:05:58,713
+The formula always subtracts f over f dashed.
+
+86
+00:05:58,713 --> 00:06:03,429
+One, minus negative one over four, is one point two five.
+
+87
+00:06:04,899 --> 00:06:05,803
+Mistake two.
+
+88
+00:06:05,803 --> 00:06:07,233
+Rounding too early.
+
+89
+00:06:07,233 --> 00:06:13,333
+Round x two to one point two one, and the next step gives one point two one three
+
+90
+00:06:13,333 --> 00:06:14,011
+four two.
+
+91
+00:06:14,011 --> 00:06:18,529
+That's wrong in the fifth decimal place, and we wanted five.
+
+92
+00:06:20,059 --> 00:06:24,855
+Keep the full calculator value at every step, using the Ans button on your
+
+93
+00:06:24,855 --> 00:06:27,317
+calculator, and only round at the end.
+
+94
+00:06:27,317 --> 00:06:30,169
+That gives one point two one three four one.
+
+95
+00:06:31,536 --> 00:06:34,527
+Here's an exam style question to finish.
+
+96
+00:06:34,527 --> 00:06:40,808
+Use Newton's method with f of x equals x squared, minus five, and x zero equals two,
+
+97
+00:06:40,808 --> 00:06:41,855
+to find x two.
+
+98
+00:06:41,855 --> 00:06:44,846
+Give your answer to four decimal places.
+
+99
+00:06:46,226 --> 00:06:48,486
+Pause the video and have a go first.
+
+100
+00:06:50,006 --> 00:06:51,151
+Welcome back.
+
+101
+00:06:51,151 --> 00:06:53,176
+f dashed of x is two x.
+
+102
+00:06:54,736 --> 00:06:59,006
+x one equals two, minus f of two over f dashed of two.
+
+103
+00:06:59,006 --> 00:07:05,332
+f of two is four minus five, which is negative one, and f dashed of two is four.
+
+104
+00:07:05,332 --> 00:07:10,076
+So x one is two plus a quarter, which is two point two five.
+
+105
+00:07:11,526 --> 00:07:18,385
+x two equals two point two five, minus f of two point two five, over f dashed of two
+
+106
+00:07:18,385 --> 00:07:19,610
+point two five.
+
+107
+00:07:19,610 --> 00:07:26,388
+f of two point two five is zero point zero six two five, and f dashed is four point
+
+108
+00:07:26,388 --> 00:07:26,796
+five.
+
+109
+00:07:28,246 --> 00:07:34,103
+So x two is two point two five, minus zero point zero six two five over four point
+
+110
+00:07:34,103 --> 00:07:34,460
+five.
+
+111
+00:07:34,460 --> 00:07:40,316
+That's two point two three six one one and so on, which is two point two three six
+
+112
+00:07:40,316 --> 00:07:42,316
+one, to four decimal places.
+
+113
+00:07:43,776 --> 00:07:49,411
+And the exact root of x squared minus five is the square root of five, which is also
+
+114
+00:07:49,411 --> 00:07:52,900
+two point two three six one, to four decimal places.
+
+115
+00:07:52,900 --> 00:07:55,516
+Two steps, four correct decimal places.
+
+116
+00:07:56,936 --> 00:07:59,523
+So, numerical methods in one line.
+
+117
+00:07:59,523 --> 00:08:00,968
+Find a sign change.
+
+118
+00:08:00,968 --> 00:08:04,392
+Bisection halves the interval: slow but sure.
+
+119
+00:08:04,392 --> 00:08:09,946
+Newton's method follows the tangent: fast, but check your starting value.
+
+120
+00:08:11,466 --> 00:08:15,196
+Next up is differentiating polynomials with the power rule.
+
+121
+00:08:16,656 --> 00:08:20,959
+And if you want more practice questions like these, the Show Your Working study
+
+122
+00:08:20,959 --> 00:08:23,029
+guide for your course is linked below.
+
+123
+00:08:23,029 --> 00:08:24,336
+See you in the next one.
