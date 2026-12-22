@@ -68,10 +68,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-16T13:40:00+10:00",
-   "text": "Production run stopped: VoiceStudio script box would not accept typed text (write not confirmed) and a retry was blocked; PRB04 back to scripted"
-  },
-  {
    "at": "2026-12-16T17:03+10:00",
    "text": "Made 'Independent Events: The One-Line Test (+ 3 Examples)' (+ Short): ready for today's upload"
   },
@@ -129,7 +125,7 @@
   },
   {
    "at": "2026-12-19T12:31",
-   "text": "Reel posted: Prove n\u00b2 even means n even, the easy way"
+   "text": "Reel posted: Prove n² even means n even, the easy way"
   },
   {
    "at": "2026-12-19T19:27",
@@ -249,11 +245,11 @@
   },
   {
    "at": "2026-12-21T09:55:15+10:00",
-   "text": "Script run: wrote and checked MEA04\u2013MEA07 (sympy + fresh review passed) \u2192 scripted"
+   "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
   },
   {
    "at": "2026-12-21T10:21:00+10:00",
-   "text": "Production run: no scripts ready (MEA04\u2013MEA07 already claimed narrating at 09:57 by another run), nothing made"
+   "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
   },
   {
    "at": "2026-12-21T11:52:12+10:00",
@@ -306,6 +302,10 @@
   {
    "at": "2026-12-22T14:35:00+10:00",
    "text": "Production run: VoiceStudio still doesn't accept typing (text box write returns 'ineffective', screen unchanged). Nothing recorded. SEQ01 back to scripted. EAR01/EAR02 still show narrating from the 1:36pm run (left for the 3-hour reset)."
+  },
+  {
+   "at": "2026-12-22T15:58:00+10:00",
+   "text": "Script run: FUN12 (Permutations and combinations) and FUN17 (Composite functions) scripted (sympy check + fresh review passed); buffer full (6 scripted)"
   }
  ]
 }
