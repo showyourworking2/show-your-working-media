@@ -1,0 +1,224 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene00.wav",
+  "duration": 30.79,
+  "beats": [
+   [
+    0.08,
+    9.41
+   ],
+   [
+    10.84,
+    21.01
+   ],
+   [
+    22.43,
+    29.42
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene01.wav",
+  "duration": 56.14,
+  "beats": [
+   [
+    1.38,
+    12.27
+   ],
+   [
+    13.75,
+    23.19
+   ],
+   [
+    24.58,
+    32.44
+   ],
+   [
+    33.93,
+    46.8
+   ],
+   [
+    48.29,
+    54.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene02.wav",
+  "duration": 48.68,
+  "beats": [
+   [
+    1.33,
+    10.02
+   ],
+   [
+    11.56,
+    24.25
+   ],
+   [
+    25.72,
+    35.91
+   ],
+   [
+    37.39,
+    47.29
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene03.wav",
+  "duration": 44.283541666666665,
+  "beats": [
+   [
+    1.4,
+    13.54
+   ],
+   [
+    15.0,
+    21.08
+   ],
+   [
+    22.57,
+    30.63
+   ],
+   [
+    32.12,
+    44.23
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene04.wav",
+  "duration": 55.69,
+  "beats": [
+   [
+    0.2,
+    12.25
+   ],
+   [
+    13.75,
+    23.31
+   ],
+   [
+    24.8,
+    32.95
+   ],
+   [
+    34.34,
+    42.84
+   ],
+   [
+    44.43,
+    54.32
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene05.wav",
+  "duration": 64.75,
+  "beats": [
+   [
+    1.37,
+    9.5
+   ],
+   [
+    11.02,
+    26.81
+   ],
+   [
+    28.28,
+    36.68
+   ],
+   [
+    38.17,
+    45.79
+   ],
+   [
+    47.21,
+    55.92
+   ],
+   [
+    57.34,
+    63.35
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene06.wav",
+  "duration": 41.119875,
+  "beats": [
+   [
+    1.41,
+    3.71
+   ],
+   [
+    5.11,
+    12.79
+   ],
+   [
+    14.25,
+    22.0
+   ],
+   [
+    23.38,
+    31.07
+   ],
+   [
+    32.53,
+    41.08
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene07.wav",
+  "duration": 87.4,
+  "beats": [
+   [
+    0.23,
+    25.37
+   ],
+   [
+    26.84,
+    29.27
+   ],
+   [
+    30.78,
+    44.15
+   ],
+   [
+    45.59,
+    55.43
+   ],
+   [
+    56.72,
+    67.27
+   ],
+   [
+    68.65,
+    77.17
+   ],
+   [
+    78.56,
+    86.05
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/EAR01/vs/scene08.wav",
+  "duration": 35.845958333333336,
+  "beats": [
+   [
+    1.36,
+    19.1
+   ],
+   [
+    20.57,
+    26.62
+   ],
+   [
+    28.11,
+    35.73
+   ]
+  ]
+ }
+]

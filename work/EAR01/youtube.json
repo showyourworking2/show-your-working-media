@@ -1,0 +1,34 @@
+{
+ "title": "Latitude and Longitude: Distances in 3 Examples",
+ "description": "How to find the distance between two places on Earth using latitude and longitude. Great circles, angular distance, D = 111.2 × angle along a meridian, and D = 111.2 × cos(latitude) × angle along a parallel.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Adelaide to Canberra: how far?\n0:31 Latitude, longitude and great circles\n1:26 How far is one degree?\n2:13 Example 1: Townsville to Hobart\n2:57 Example 2: across the equator\n3:53 Distance along a parallel of latitude\n4:56 Common mistakes that cost marks\n5:37 Exam-style question: distance and position\n7:04 Summary\n\nWhat's covered\n• Reading a position: latitude first, then longitude\n• Great circles, meridians and parallels\n• Where 111.2 km per degree comes from\n• Angular distance: subtract on the same side, add on opposite sides\n• Distance along a parallel using cos(latitude)\n• Working backwards from a distance to a position\n\nWho it's for\nSenior maths students in Australia: NSW Maths Standard, QCE General Maths, TASC General Maths. It assumes you know the circumference of a circle and cos on a calculator.\n\nShow your working.\n\n#maths #latitude #longitude",
+ "tags": [
+  "latitude and longitude",
+  "distance on earth",
+  "great circle",
+  "angular distance",
+  "earth geometry",
+  "111.2 km per degree",
+  "parallel of latitude distance",
+  "general maths",
+  "distance between two places on earth",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:13 Townsville (19° S, 147° E) and Hobart (43° S, 147° E): how far apart are they?",
+  "2:57 Darwin (12° S, 131° E) and Yamaguchi (34° N, 131° E): how far apart are they?",
+  "3:53 Adelaide (35° S, 139° E) and Canberra (35° S, 149° E): how far is it along the parallel?",
+  "5:37 A (28° S, 153° E) and B (28° S, 114° E): find the distance along the parallel, and the position 4448 km due north of A."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "NSW Maths Standard Year 11",
+  "TASC General Maths Level 3"
+ ]
+}
