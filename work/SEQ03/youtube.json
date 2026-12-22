@@ -1,0 +1,49 @@
+{
+ "title": "Geometric Sequences: 1 Cent Becomes $5 Million",
+ "description": "How to find the nth term of a geometric sequence with the formula a × rⁿ⁻¹, the common ratio and a recursive rule. Worked examples on exponential growth and decay, plus an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 1 cent, doubled every day\n0:26 Common ratio, recursive and explicit rules\n1:27 Example 1: find the 8th term\n2:18 Day 30: why the power is 29\n3:05 What r does to the graph\n3:44 Example 2: frogs falling 15% a year\n4:40 Common mistakes that cost marks\n5:24 Exam-style question: find r, a and n\n6:41 Summary\n\nWhat's covered\n• Testing for a geometric sequence and finding the common ratio\n• The recursive rule (next term = r × this term) and the explicit rule for the nth term\n• Why the power is n − 1, not n\n• Graphs for growth, decay and a negative ratio\n• Exponential decay: turning a percentage fall into a ratio\n• Finding r, the first term and n from two given terms\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, ACT Maths Methods, NSW Maths Advanced, QCE General Maths, SACE Maths, TASC General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications, WACE Maths Methods. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know index laws and percentages.\n\nShow your working.\n\n#maths #geometricsequences #sequences",
+ "tags": [
+  "geometric sequence",
+  "geometric sequences",
+  "common ratio",
+  "nth term of a geometric sequence",
+  "geometric progression",
+  "recursive rule",
+  "explicit rule",
+  "exponential growth and decay",
+  "penny doubled for 30 days",
+  "ACT Maths Applications maths",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE General Maths maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "1:28 Is 5, 15, 45, 135, … geometric? Find the 8th term.",
+  "2:19 1 cent doubles every day. How much do you get on day 30?",
+  "3:44 800 frogs fall by 15% a year. How many at the start of year 6, and when is it first below 200?",
+  "5:24 A geometric sequence has third term 20 and sixth term 160. Find r, the first term, and which term equals 2560."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Unit 1",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "VCE Specialist Maths Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

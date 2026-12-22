@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:02,607
+You get one cent today.
+
+2
+00:00:02,607 --> 00:00:04,222
+Tomorrow, two cents.
+
+3
+00:00:04,222 --> 00:00:05,999
+Then four, then eight.
+
+4
+00:00:05,999 --> 00:00:07,694
+It doubles every day.
+
+5
+00:00:07,694 --> 00:00:10,440
+How much do you get on day thirty?
+
+6
+00:00:11,890 --> 00:00:16,220
+Most people grab the calculator and type two to the power of thirty.
+
+7
+00:00:16,220 --> 00:00:19,850
+And that answer is out by more than five million dollars!
+
+8
+00:00:21,280 --> 00:00:24,803
+The real answer needs one tiny fix to the power.
+
+9
+00:00:24,803 --> 00:00:25,830
+Let's find it.
+
+10
+00:00:27,250 --> 00:00:32,224
+In a geometric sequence, you multiply by the same number every time.
+
+11
+00:00:32,224 --> 00:00:34,930
+Take three, six, twelve, twenty four.
+
+12
+00:00:36,520 --> 00:00:39,904
+That number is called the common ratio, r.
+
+13
+00:00:39,904 --> 00:00:43,851
+To find it, divide any term by the one before it.
+
+14
+00:00:43,851 --> 00:00:46,107
+Six divided by three is two.
+
+15
+00:00:46,107 --> 00:00:48,443
+Twelve divided by six is two.
+
+16
+00:00:48,443 --> 00:00:49,410
+So r is two.
+
+17
+00:00:50,970 --> 00:00:53,351
+There are two ways to write the rule.
+
+18
+00:00:53,351 --> 00:00:57,406
+The recursive rule says how to get the next term from this one.
+
+19
+00:00:57,406 --> 00:01:01,590
+The first term is three, and each new term is two times the last.
+
+20
+00:01:03,050 --> 00:01:06,435
+The explicit rule jumps straight to any term.
+
+21
+00:01:06,435 --> 00:01:12,527
+Start with the first term, a, which some courses call t one, and multiply by r, n
+
+22
+00:01:12,527 --> 00:01:13,730
+minus one times.
+
+23
+00:01:15,190 --> 00:01:16,458
+Why n minus one?
+
+24
+00:01:16,458 --> 00:01:19,627
+Because the first term is already there.
+
+25
+00:01:19,627 --> 00:01:23,510
+To reach term four you only multiply three times.
+
+26
+00:01:23,510 --> 00:01:26,600
+Three, times two cubed, is twenty four.
+
+27
+00:01:28,020 --> 00:01:29,054
+Let's try one.
+
+28
+00:01:29,054 --> 00:01:34,077
+Is five, fifteen, forty five, one hundred and thirty five geometric?
+
+29
+00:01:34,077 --> 00:01:36,810
+And if it is, what's the eighth term?
+
+30
+00:01:38,220 --> 00:01:39,585
+Check the ratios.
+
+31
+00:01:39,585 --> 00:01:41,753
+Fifteen over five is three.
+
+32
+00:01:41,753 --> 00:01:44,403
+Forty five over fifteen is three.
+
+33
+00:01:44,403 --> 00:01:48,658
+One hundred and thirty five over forty five is three.
+
+34
+00:01:48,658 --> 00:01:51,870
+Same every time, so yes, it's geometric.
+
+35
+00:01:53,300 --> 00:01:54,437
+Write the rule.
+
+36
+00:01:54,437 --> 00:01:56,408
+a is five, and r is three.
+
+37
+00:01:56,408 --> 00:02:01,410
+So the n-th term is five, times three to the power of n minus one.
+
+38
+00:02:02,880 --> 00:02:06,743
+For the eighth term, n is eight, so the power is seven.
+
+39
+00:02:06,743 --> 00:02:11,940
+Three to the power of seven is two thousand, one hundred and eighty seven.
+
+40
+00:02:13,370 --> 00:02:14,169
+Times five.
+
+41
+00:02:14,169 --> 00:02:17,800
+That's ten thousand, nine hundred and thirty five.
+
+42
+00:02:19,220 --> 00:02:21,022
+Back to the one cent.
+
+43
+00:02:21,022 --> 00:02:25,400
+The first term is one, and it doubles, so r is two.
+
+44
+00:02:26,880 --> 00:02:28,694
+Day thirty is term thirty.
+
+45
+00:02:28,694 --> 00:02:33,578
+But day one is already one cent, so you only double twenty nine times.
+
+46
+00:02:33,578 --> 00:02:36,160
+The power is twenty nine, not thirty.
+
+47
+00:02:37,630 --> 00:02:42,272
+Two to the power of twenty nine is five hundred and thirty six million, eight
+
+48
+00:02:42,272 --> 00:02:45,890
+hundred and seventy thousand, nine hundred and twelve cents.
+
+49
+00:02:47,140 --> 00:02:48,575
+Divide by one hundred.
+
+50
+00:02:48,575 --> 00:02:53,989
+That's five million, three hundred and sixty eight thousand, seven hundred and nine
+
+51
+00:02:53,989 --> 00:02:55,685
+dollars, and twelve cents.
+
+52
+00:02:55,685 --> 00:02:56,990
+On day thirty alone!
+
+53
+00:02:58,480 --> 00:03:00,446
+And two to the power of thirty?
+
+54
+00:03:00,446 --> 00:03:01,841
+That's exactly double.
+
+55
+00:03:01,841 --> 00:03:04,250
+It's what you'd get on day thirty one.
+
+56
+00:03:05,637 --> 00:03:08,162
+The ratio tells you the shape of the graph.
+
+57
+00:03:08,162 --> 00:03:10,217
+We'll keep the first term positive.
+
+58
+00:03:11,697 --> 00:03:16,689
+If r is bigger than one, the terms grow, and they grow faster and faster.
+
+59
+00:03:16,689 --> 00:03:18,467
+That's exponential growth.
+
+60
+00:03:19,957 --> 00:03:25,618
+If r is between zero and one, the terms shrink towards zero, but never reach it.
+
+61
+00:03:25,618 --> 00:03:27,387
+That's exponential decay.
+
+62
+00:03:28,867 --> 00:03:33,574
+And if r is negative, the terms flip sign every time.
+
+63
+00:03:33,574 --> 00:03:37,037
+Positive, negative, positive, negative.
+
+64
+00:03:38,587 --> 00:03:40,983
+Plot separate dots, not a joined curve.
+
+65
+00:03:40,983 --> 00:03:43,317
+There's no term number two and a half.
+
+66
+00:03:44,737 --> 00:03:46,152
+Here's a decay question.
+
+67
+00:03:46,152 --> 00:03:50,989
+A colony has eight hundred frogs at the start of year one, and the number falls by
+
+68
+00:03:50,989 --> 00:03:52,522
+fifteen percent each year.
+
+69
+00:03:52,522 --> 00:03:55,117
+How many are there at the start of year six?
+
+70
+00:03:56,607 --> 00:04:01,293
+Falling by fifteen percent means eighty five percent is left.
+
+71
+00:04:01,293 --> 00:04:03,597
+So r is zero point eight five.
+
+72
+00:04:05,017 --> 00:04:07,556
+The first term is eight hundred.
+
+73
+00:04:07,556 --> 00:04:10,967
+Year six is term six, so the power is five.
+
+74
+00:04:12,447 --> 00:04:17,736
+Eight hundred, times zero point eight five to the power of five, is about three
+
+75
+00:04:17,736 --> 00:04:19,677
+hundred and fifty five frogs.
+
+76
+00:04:21,147 --> 00:04:24,012
+When does it first drop below two hundred?
+
+77
+00:04:24,012 --> 00:04:25,103
+Just try values.
+
+78
+00:04:25,103 --> 00:04:29,741
+Term nine, with a power of eight, is about two hundred and eighteen.
+
+79
+00:04:29,741 --> 00:04:34,447
+Term ten, with a power of nine, is about one hundred and eighty five.
+
+80
+00:04:35,907 --> 00:04:39,157
+So it's first below two hundred at the start of year ten.
+
+81
+00:04:40,577 --> 00:04:42,777
+Now, the mistakes that cost marks.
+
+82
+00:04:44,197 --> 00:04:45,139
+Mistake one.
+
+83
+00:04:45,139 --> 00:04:50,557
+For a fifteen percent decrease, writing r equals zero point one five.
+
+84
+00:04:52,027 --> 00:04:55,283
+That would mean only fifteen percent is left.
+
+85
+00:04:55,283 --> 00:04:58,033
+You want what's left, not what's lost.
+
+86
+00:04:58,033 --> 00:05:00,855
+r is one take away zero point one five.
+
+87
+00:05:00,855 --> 00:05:02,447
+Zero point eight five.
+
+88
+00:05:03,927 --> 00:05:04,737
+Mistake two.
+
+89
+00:05:04,737 --> 00:05:10,272
+For five times three to the power of seven, multiplying first, and getting fifteen
+
+90
+00:05:10,272 --> 00:05:11,757
+to the power of seven.
+
+91
+00:05:13,077 --> 00:05:15,414
+Powers come before multiplying.
+
+92
+00:05:15,414 --> 00:05:20,165
+Work out three to the power of seven first, then times by five.
+
+93
+00:05:20,165 --> 00:05:23,407
+Ten thousand, nine hundred and thirty five.
+
+94
+00:05:24,726 --> 00:05:27,616
+Here's an exam style question to finish.
+
+95
+00:05:27,616 --> 00:05:33,614
+The third term of a geometric sequence is twenty, and the sixth term is one hundred
+
+96
+00:05:33,614 --> 00:05:34,336
+and sixty.
+
+97
+00:05:34,336 --> 00:05:36,793
+Part a, find r and the first term.
+
+98
+00:05:36,793 --> 00:05:41,056
+Part b, which term is two thousand, five hundred and sixty?
+
+99
+00:05:42,486 --> 00:05:44,816
+Pause the video and have a go first.
+
+100
+00:05:46,256 --> 00:05:47,206
+Welcome back.
+
+101
+00:05:47,206 --> 00:05:51,519
+From term three to term six, you multiply by r three times.
+
+102
+00:05:51,519 --> 00:05:56,636
+So r cubed is one hundred and sixty divided by twenty, which is eight.
+
+103
+00:05:58,126 --> 00:06:00,726
+The cube root of eight is two.
+
+104
+00:06:00,726 --> 00:06:01,766
+So r is two.
+
+105
+00:06:03,216 --> 00:06:05,323
+Now go back to the start.
+
+106
+00:06:05,323 --> 00:06:10,212
+Term three is a times two squared, and that equals twenty.
+
+107
+00:06:10,212 --> 00:06:12,825
+So a is twenty divided by four.
+
+108
+00:06:12,825 --> 00:06:13,246
+Five.
+
+109
+00:06:14,656 --> 00:06:15,213
+Part b.
+
+110
+00:06:15,213 --> 00:06:19,906
+Set the rule equal to two thousand, five hundred and sixty.
+
+111
+00:06:19,906 --> 00:06:23,406
+Five, times two to the power of n minus one.
+
+112
+00:06:24,836 --> 00:06:25,914
+Divide by five.
+
+113
+00:06:25,914 --> 00:06:30,156
+Two to the power of n minus one is five hundred and twelve.
+
+114
+00:06:31,546 --> 00:06:35,628
+Five hundred and twelve is two to the power of nine.
+
+115
+00:06:35,628 --> 00:06:38,533
+So n minus one is nine, and n is ten.
+
+116
+00:06:38,533 --> 00:06:40,103
+It's the tenth term.
+
+117
+00:06:40,103 --> 00:06:40,496
+Done!
+
+118
+00:06:41,916 --> 00:06:46,548
+So, geometric means multiply by the same ratio every time.
+
+119
+00:06:46,548 --> 00:06:49,424
+Divide neighbouring terms to find r.
+
+120
+00:06:49,424 --> 00:06:54,216
+And the n-th term is a, times r to the power of n minus one.
+
+121
+00:06:55,786 --> 00:07:00,877
+Next in the playlist is first-order linear recurrence relations, where you multiply
+
+122
+00:07:00,877 --> 00:07:02,226
+and add at every step.
+
+123
+00:07:03,676 --> 00:07:07,968
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:07,968 --> 00:07:10,032
+guide for your course is linked below.
+
+125
+00:07:10,032 --> 00:07:11,336
+See you in the next one.
