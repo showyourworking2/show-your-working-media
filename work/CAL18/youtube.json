@@ -1,0 +1,35 @@
+{
+ "title": "Bisection and Newton's Method: Roots to 5 Decimal Places",
+ "description": "How to find roots numerically with the bisection method and Newton's method: the formula x(n+1) = x(n) − f(x(n))/f'(x(n)), where it comes from, when Newton's method fails, and how to write it as pseudocode.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The equation you can't factorise\n0:22 The idea: a sign change\n1:00 Method 1: bisection\n1:57 Method 2: Newton's method formula\n2:54 Back to the equation: three Newton steps\n3:59 When Newton's method fails\n5:04 Newton's method as pseudocode\n5:38 Common mistakes that cost marks\n6:31 Exam-style question\n7:56 Summary\n\nWhat's covered\n• Locating a root with a sign change\n• The bisection method\n• Newton's method: deriving the formula from the tangent line\n• Why Newton's method can fail: f'(x) = 0 or a poor starting value\n• Writing Newton's method as pseudocode\n• Sign and rounding mistakes that cost marks\n\nWho it's for\nSenior maths students in Australia: VCE Maths Methods. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know derivatives and the equation of a tangent.\n\nShow your working.\n\n#maths #newtonsmethod #calculus",
+ "tags": [
+  "newton's method",
+  "newton raphson method",
+  "bisection method",
+  "numerical methods",
+  "finding roots numerically",
+  "newton's method formula",
+  "newton's method pseudocode",
+  "VCE methods newton's method",
+  "VCE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:00 Use bisection on x³ + x − 3 = 0, starting with the interval [1, 2].",
+  "2:54 Use Newton's method with x₀ = 1 to solve x³ + x − 3 = 0.",
+  "4:00 Show Newton's method fails for x³ − 2x + 2 = 0 with x₀ = 0.",
+  "6:31 f(x) = x² − 5, x₀ = 2. Use Newton's method to find x₂, correct to 4 decimal places."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE Maths Methods Unit 1",
+  "VCE Maths Methods Unit 2",
+  "VCE Maths Methods Units 3 & 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

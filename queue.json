@@ -7600,12 +7600,26 @@
     }
    ],
    "order": 146,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "7MvlRSFCN0E",
+   "publish_at": "2026-12-22T18:42:34+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Solve it to 5 decimal places (Newton's method) #shorts",
+     "status": "live",
+     "yt_id": "334xnuIiIZc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/643337d00e178b87dec03f7f33a102a6ececb80d/short0.mp4",
+     "ig_caption_file": "work/CAL18/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T06:49:14Z"
+   "claimed_at": "2026-12-22T06:49:14Z",
+   "yt_title": "Bisection and Newton's Method: Roots to 5 Decimal Places",
+   "upload_sha": "643337d00e178b87dec03f7f33a102a6ececb80d"
   },
   {
    "id": "FUN12",

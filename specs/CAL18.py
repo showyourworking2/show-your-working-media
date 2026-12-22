@@ -44,13 +44,13 @@ SCENES.append(dict(padtop=90, beats=["Back to x cubed, plus x, minus three, equa
   (0, "pen", '<div class="wl">' + num(1) + '<span class="pen">f′(x) = 3x² + 1,&nbsp; x₀ = 1</span></div>', "f dashed of x", ""),
   (1, "pen", '<div class="wl">' + num(2) + '<span class="pen">x₁ = 1 − (−1)/4 = 1.25</span></div>', "x one is", ""),
   (2, "pen", '<div class="wl">' + num(3) + '<span class="pen">x₂ = 1.25 − 0.203125/5.6875 ≈ 1.2143</span></div>', "So x two is about", ""),
-  (3, "pen", '<div class="wl">' + num(4) + '<span class="pen">x₃ ≈ 1.214286 − 0.004738/5.42347 ≈ 1.21341</span></div>', "One more", ""),
+  (3, "pen", '<div class="wl s">' + num(4) + '<span class="pen">x₃ ≈ 1.214286 − 0.004738/5.42347 ≈ 1.21341</span></div>', "One more", ""),
   (4, "pen", '<div class="wl">' + num(5) + '<span class="pen">x₄ ≈ 1.21341 → settled to 5 d.p.</span></div>', "x four also", ""),
   (4, "stamp", '<div class="answer">' + hl('x ≈ 1.21341') + '</div>', "The root is", ""),]))
 SCENES.append(dict(padtop=90, beats=["Newton's method is fast, but it can fail. Here are the two ways.", "One: if f dashed of x n is zero, you'd divide by zero. The tangent is horizontal, so it never meets the x axis. That happens if you start at, or land on, a turning point.", "Two: a bad starting value can send you the wrong way. Take x cubed, minus two x, plus two, starting at zero.", "f of zero is two, and f dashed of zero is negative two. So x one is zero, minus two over negative two, which is one.", "Then f of one is one, and f dashed of one is one. So x two is one, minus one over one, which is zero. Back where we started! It bounces between zero and one forever, and never finds the root near negative one point seven seven.", "The fix: sketch the graph first, and start close to the root you want."],
   label="When Newton's method fails", right=graph("g3", 560, 540, (-2.5, 2), (-2, 5), [(lambda x: x ** 3 - 2 * x + 2, "ink")], points=[(0, 2), (1, 1), (-1.769, 0)]), right_beat=4, right_at="It bounces", els=[
   (0, "up",  '<div class="mono">When Newton\'s method fails</div>', None, ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">f′(xₙ) = 0 → horizontal tangent, no next step</span></div>', "divide by zero", ""),
+  (1, "pen", '<div class="wl s">' + num(1) + '<span class="pen">f′(xₙ) = 0 → horizontal tangent</span></div>', "divide by zero", ""),
   (2, "pen", '<div class="mid">f(x) = x³ − 2x + 2,&nbsp; x₀ = 0</div>', "Take x cubed", ""),
   (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">x₁ = 0 − 2/(−2) = 1</span></div>', "which is one", ""),
   (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">x₂ = 1 − 1/1 = 0 &nbsp;↻</span></div>', "Back where", ""),
