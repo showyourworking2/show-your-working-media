@@ -1,0 +1,559 @@
+1
+00:00:00,750 --> 00:00:03,224
+A car costs forty thousand dollars.
+
+2
+00:00:03,224 --> 00:00:06,617
+It loses twenty percent of its value every year.
+
+3
+00:00:06,617 --> 00:00:08,950
+What's it worth after five years?
+
+4
+00:00:10,290 --> 00:00:14,649
+Twenty percent, times five years, is one hundred percent.
+
+5
+00:00:14,649 --> 00:00:16,332
+So it's worth nothing?
+
+6
+00:00:16,332 --> 00:00:16,867
+No way!
+
+7
+00:00:16,867 --> 00:00:20,920
+It's still worth more than thirteen thousand dollars.
+
+8
+00:00:22,400 --> 00:00:27,817
+This is called reducing-balance, or declining-balance, depreciation, and it takes
+
+9
+00:00:27,817 --> 00:00:29,690
+one line on your calculator.
+
+10
+00:00:31,110 --> 00:00:32,296
+Here's the key idea.
+
+11
+00:00:32,296 --> 00:00:37,100
+The twenty percent is taken from what the car is worth at the start of that year.
+
+12
+00:00:37,100 --> 00:00:38,760
+Not from the original price.
+
+13
+00:00:40,220 --> 00:00:43,833
+In year one it loses twenty percent of forty thousand.
+
+14
+00:00:43,833 --> 00:00:45,305
+That's eight thousand.
+
+15
+00:00:45,305 --> 00:00:47,580
+So it's worth thirty two thousand.
+
+16
+00:00:49,040 --> 00:00:53,032
+In year two it loses twenty percent of thirty two thousand.
+
+17
+00:00:53,032 --> 00:00:55,603
+That's only six thousand four hundred.
+
+18
+00:00:55,603 --> 00:00:58,850
+Now it's worth twenty five thousand six hundred.
+
+19
+00:01:00,300 --> 00:01:04,075
+In year three it loses five thousand, one hundred and twenty.
+
+20
+00:01:04,075 --> 00:01:08,840
+The loss gets smaller every year, because the value it comes from is smaller.
+
+21
+00:01:10,310 --> 00:01:12,372
+There's a quicker way to see it.
+
+22
+00:01:12,372 --> 00:01:15,531
+Lose twenty percent, and you keep eighty percent.
+
+23
+00:01:15,531 --> 00:01:18,882
+So every year you just multiply by zero point eight.
+
+24
+00:01:18,882 --> 00:01:21,460
+That's a geometric sequence, going down.
+
+25
+00:01:22,880 --> 00:01:24,412
+So here's the formula.
+
+26
+00:01:24,412 --> 00:01:30,263
+The value after n years is the starting value, times one minus r, to the power of n.
+
+27
+00:01:30,263 --> 00:01:32,631
+r is the yearly rate as a decimal.
+
+28
+00:01:32,631 --> 00:01:35,278
+Your course might use S for the value.
+
+29
+00:01:35,278 --> 00:01:36,810
+It's the same formula.
+
+30
+00:01:38,280 --> 00:01:39,522
+Back to the car.
+
+31
+00:01:39,522 --> 00:01:45,190
+The starting value is forty thousand, r is zero point two, and n is five.
+
+32
+00:01:46,610 --> 00:01:49,772
+One minus zero point two is zero point eight.
+
+33
+00:01:49,772 --> 00:01:54,550
+So it's forty thousand, times zero point eight to the power of five.
+
+34
+00:01:56,000 --> 00:02:00,902
+That's thirteen thousand, one hundred and seven dollars, and twenty cents.
+
+35
+00:02:00,902 --> 00:02:02,824
+That's called the book value.
+
+36
+00:02:02,824 --> 00:02:03,420
+Not zero!
+
+37
+00:02:04,920 --> 00:02:07,404
+How much value did it lose altogether?
+
+38
+00:02:07,404 --> 00:02:12,764
+Forty thousand, take away thirteen thousand, one hundred and seven dollars twenty.
+
+39
+00:02:12,764 --> 00:02:18,190
+That's twenty six thousand, eight hundred and ninety two dollars, and eighty cents.
+
+40
+00:02:19,610 --> 00:02:20,175
+Next one.
+
+41
+00:02:20,175 --> 00:02:25,202
+A laptop costs two thousand four hundred dollars, and depreciates at thirty five
+
+42
+00:02:25,202 --> 00:02:27,275
+percent a year, reducing-balance.
+
+43
+00:02:27,275 --> 00:02:30,040
+How much does it lose during the third year?
+
+44
+00:02:31,420 --> 00:02:31,938
+Careful.
+
+45
+00:02:31,938 --> 00:02:34,461
+That's not the value after three years.
+
+46
+00:02:34,461 --> 00:02:36,791
+You want the drop during year three.
+
+47
+00:02:36,791 --> 00:02:41,450
+So find the value after two years, and after three years, then subtract.
+
+48
+00:02:42,780 --> 00:02:46,262
+Lose thirty five percent, keep sixty five percent.
+
+49
+00:02:46,262 --> 00:02:52,042
+After two years, it's two thousand four hundred, times zero point six five squared.
+
+50
+00:02:52,042 --> 00:02:54,410
+One thousand and fourteen dollars.
+
+51
+00:02:55,890 --> 00:02:58,730
+After three years, use the power of three.
+
+52
+00:02:58,730 --> 00:03:02,110
+Six hundred and fifty nine dollars, and ten cents.
+
+53
+00:03:03,410 --> 00:03:04,027
+Subtract.
+
+54
+00:03:04,027 --> 00:03:09,440
+It loses three hundred and fifty four dollars, and ninety cents, in year three.
+
+55
+00:03:10,830 --> 00:03:11,708
+Quick check.
+
+56
+00:03:11,708 --> 00:03:17,563
+Thirty five percent of one thousand and fourteen is three hundred and fifty four
+
+57
+00:03:17,563 --> 00:03:18,661
+dollars ninety.
+
+58
+00:03:18,661 --> 00:03:19,320
+It works!
+
+59
+00:03:20,641 --> 00:03:25,569
+How does that compare with flat rate, also called straight-line depreciation?
+
+60
+00:03:25,569 --> 00:03:27,681
+Take a sixty thousand dollar van.
+
+61
+00:03:29,161 --> 00:03:34,441
+Flat rate takes the same amount every year, a percentage of the original cost.
+
+62
+00:03:34,441 --> 00:03:38,368
+Fifteen percent of sixty thousand is nine thousand a year.
+
+63
+00:03:38,368 --> 00:03:40,331
+The graph is a straight line.
+
+64
+00:03:41,941 --> 00:03:47,406
+Reducing-balance at twenty percent takes twelve thousand in the first year, then a
+
+65
+00:03:47,406 --> 00:03:49,872
+smaller amount every year after that.
+
+66
+00:03:49,872 --> 00:03:52,471
+The graph is a curve that flattens out.
+
+67
+00:03:53,931 --> 00:03:56,117
+Early on, reducing-balance is lower.
+
+68
+00:03:56,117 --> 00:04:01,095
+After three years, it's thirty thousand, seven hundred and twenty dollars, against
+
+69
+00:04:01,095 --> 00:04:03,281
+thirty three thousand for flat rate.
+
+70
+00:04:04,751 --> 00:04:07,223
+But after four years, they've swapped.
+
+71
+00:04:07,223 --> 00:04:12,491
+Twenty four thousand, five hundred and seventy six, against twenty four thousand.
+
+72
+00:04:13,921 --> 00:04:17,081
+Flat rate hits zero before the end of year seven.
+
+73
+00:04:17,081 --> 00:04:19,661
+Reducing-balance never quite gets there.
+
+74
+00:04:21,081 --> 00:04:23,304
+Some courses add a third method.
+
+75
+00:04:23,304 --> 00:04:24,903
+Unit cost depreciation.
+
+76
+00:04:24,903 --> 00:04:29,141
+This one ignores time, and counts how much you use the thing.
+
+77
+00:04:30,451 --> 00:04:32,449
+Same sixty thousand dollar van.
+
+78
+00:04:32,449 --> 00:04:36,381
+Say it loses twenty five cents for every kilometre it drives.
+
+79
+00:04:37,871 --> 00:04:43,177
+If it drives thirty two thousand kilometres in a year, that's thirty two thousand,
+
+80
+00:04:43,177 --> 00:04:44,859
+times zero point two five.
+
+81
+00:04:44,859 --> 00:04:46,671
+Eight thousand dollars lost.
+
+82
+00:04:48,101 --> 00:04:52,344
+So after one year, it's worth fifty two thousand dollars.
+
+83
+00:04:52,344 --> 00:04:55,321
+Drive less next year, and it loses less.
+
+84
+00:04:56,781 --> 00:04:59,271
+So here's how to tell them apart.
+
+85
+00:04:59,271 --> 00:05:01,685
+Percentage of the original cost?
+
+86
+00:05:01,685 --> 00:05:02,440
+Flat rate.
+
+87
+00:05:02,440 --> 00:05:04,854
+Percentage of the current value?
+
+88
+00:05:04,854 --> 00:05:06,137
+Reducing-balance.
+
+89
+00:05:06,137 --> 00:05:09,457
+So much per kilometre, per hour or per page?
+
+90
+00:05:09,457 --> 00:05:10,211
+Unit cost.
+
+91
+00:05:11,631 --> 00:05:13,721
+Now, the mistakes that cost marks.
+
+92
+00:05:15,191 --> 00:05:16,049
+Mistake one.
+
+93
+00:05:16,049 --> 00:05:18,694
+Putting the rate itself to the power.
+
+94
+00:05:18,694 --> 00:05:22,841
+Forty thousand, times zero point two to the power of five.
+
+95
+00:05:24,321 --> 00:05:27,812
+That says the car is worth twelve dollars eighty.
+
+96
+00:05:27,812 --> 00:05:29,950
+Always use one minus the rate.
+
+97
+00:05:29,950 --> 00:05:32,301
+What you keep, not what you lose.
+
+98
+00:05:33,761 --> 00:05:34,607
+Mistake two.
+
+99
+00:05:34,607 --> 00:05:39,471
+The question asks for the total depreciation, and you give the value.
+
+100
+00:05:40,971 --> 00:05:43,522
+The formula gives what it's still worth.
+
+101
+00:05:43,522 --> 00:05:47,286
+For the depreciation, subtract that from the original cost.
+
+102
+00:05:47,286 --> 00:05:49,901
+Read the last line of the question twice.
+
+103
+00:05:51,252 --> 00:05:53,928
+Here's an exam style question to finish.
+
+104
+00:05:53,928 --> 00:05:56,538
+A machine costs fifty thousand dollars.
+
+105
+00:05:56,538 --> 00:06:02,158
+With reducing-balance depreciation, it's worth thirty six thousand, four hundred and
+
+106
+00:06:02,158 --> 00:06:04,300
+fifty dollars after three years.
+
+107
+00:06:04,300 --> 00:06:06,240
+Part a, find the yearly rate.
+
+108
+00:06:06,240 --> 00:06:11,392
+Part b, after how many whole years is it first worth less than half its cost?
+
+109
+00:06:12,772 --> 00:06:14,982
+Pause the video and have a go first.
+
+110
+00:06:16,452 --> 00:06:17,514
+Welcome back.
+
+111
+00:06:17,514 --> 00:06:18,087
+Part a.
+
+112
+00:06:18,087 --> 00:06:19,803
+Put in what you know.
+
+113
+00:06:19,803 --> 00:06:26,505
+Fifty thousand, times one minus r, cubed, equals thirty six thousand, four hundred
+
+114
+00:06:26,505 --> 00:06:27,322
+and fifty.
+
+115
+00:06:28,782 --> 00:06:30,877
+Divide by fifty thousand.
+
+116
+00:06:30,877 --> 00:06:34,982
+One minus r, cubed, is zero point seven two nine.
+
+117
+00:06:36,382 --> 00:06:37,994
+Take the cube root.
+
+118
+00:06:37,994 --> 00:06:40,624
+One minus r is zero point nine.
+
+119
+00:06:40,624 --> 00:06:42,576
+So r is zero point one.
+
+120
+00:06:42,576 --> 00:06:44,782
+That's ten percent a year.
+
+121
+00:06:46,232 --> 00:06:46,746
+Part b.
+
+122
+00:06:46,746 --> 00:06:49,536
+Half the cost is twenty five thousand.
+
+123
+00:06:49,536 --> 00:06:50,710
+Try whole years.
+
+124
+00:06:50,710 --> 00:06:56,363
+After six years, it's about twenty six thousand, five hundred and seventy two
+
+125
+00:06:56,363 --> 00:06:56,951
+dollars.
+
+126
+00:06:56,951 --> 00:06:58,052
+Still too high.
+
+127
+00:06:59,552 --> 00:07:05,053
+After seven years, it's about twenty three thousand, nine hundred and fifteen
+
+128
+00:07:05,053 --> 00:07:05,624
+dollars.
+
+129
+00:07:05,624 --> 00:07:06,553
+That's under.
+
+130
+00:07:06,553 --> 00:07:08,625
+So the answer is seven years.
+
+131
+00:07:08,625 --> 00:07:08,982
+Done!
+
+132
+00:07:10,402 --> 00:07:14,200
+So, reducing-balance means a percentage of what's left.
+
+133
+00:07:14,200 --> 00:07:17,790
+Multiply by one minus the rate, once for every year.
+
+134
+00:07:17,790 --> 00:07:19,585
+That gives the book value.
+
+135
+00:07:19,585 --> 00:07:23,452
+Subtract it from the cost to get the total depreciation.
+
+136
+00:07:24,922 --> 00:07:29,929
+Next in this topic is recurrence relations for interest and depreciation, where you
+
+137
+00:07:29,929 --> 00:07:32,342
+build the same thing one year at a time.
+
+138
+00:07:33,802 --> 00:07:38,105
+And if you want more practice questions like these, the Show Your Working study
+
+139
+00:07:38,105 --> 00:07:40,175
+guide for your course is linked below.
+
+140
+00:07:40,175 --> 00:07:41,482
+See you in the next one.
