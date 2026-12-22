@@ -1,0 +1,35 @@
+{
+ "title": "Time Zones: How to Land 5 Hours Before You Leave",
+ "description": "How to calculate time zones in maths using UTC, longitude (15° = 1 hour) and daylight saving. Work out local times, flight arrival times and flight length, with Australian time zones and the International Date Line.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Landing before you take off\n0:26 15° of longitude is one hour\n0:57 Example 1: time from longitude\n1:53 UTC, Australian time zones and daylight saving\n2:50 Example 2: a summer phone call\n3:41 The Sydney to Los Angeles flight\n4:31 The International Date Line\n5:07 Common mistakes that cost marks\n5:44 Exam-style question: Perth to London\n7:04 Summary\n\nWhat's covered\n• Longitude and time: 15° is one hour and 1° is 4 minutes\n• UTC offsets, and why east is ahead\n• Australian time zones, and which states use daylight saving\n• Flight questions in three steps: to UTC, add the flight, to local time\n• The International Date Line and changing the date\n\nWho it's for\nSenior maths students in Australia: NSW Maths Standard, QCE General Maths, TASC General Maths. It assumes you know latitude and longitude.\n\nShow your working.\n\n#maths #timezones #generalmaths",
+ "tags": [
+  "time zones",
+  "time zones maths",
+  "UTC",
+  "daylight saving",
+  "longitude and time",
+  "international date line",
+  "australian time zones",
+  "flight time questions",
+  "general maths",
+  "standard maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:58 A is at 135° E and B is at 60° W. It is 8 am Wednesday at A. What time is it at B?",
+  "2:50 It is 5:30 pm Friday in Perth in January. What time is it in Brisbane, Adelaide and Sydney?",
+  "3:42 A 14-hour flight leaves Sydney at 10 am Tuesday in December. When does it land in Los Angeles (UTC−8)?",
+  "5:44 A plane leaves Perth (UTC+8) at 6:45 pm Thursday and lands in London (UTC+0) at 4:15 am Friday, London time. How long is the flight?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "NSW Maths Standard Year 11",
+  "TASC General Maths Level 3"
+ ]
+}

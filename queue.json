@@ -7128,12 +7128,26 @@
     }
    ],
    "order": 141,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "_1viYBslRGA",
+   "publish_at": "2026-12-22T15:19:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How to land 5 hours before you leave #shorts",
+     "status": "live",
+     "yt_id": "AT66TFnpF78",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c03942a55f3148625881a8c6314cf1aa6752e4a0/short0.mp4",
+     "ig_caption_file": "work/EAR02/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T03:45:01Z"
+   "claimed_at": "2026-12-22T03:45:01Z",
+   "yt_title": "Time Zones: How to Land 5 Hours Before You Leave",
+   "upload_sha": "c03942a55f3148625881a8c6314cf1aa6752e4a0"
   },
   {
    "id": "FUN15",
