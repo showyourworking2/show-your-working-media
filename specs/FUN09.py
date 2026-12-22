@@ -18,7 +18,7 @@ SCENES.append(dict(padtop=60, beats=["Dividing polynomials works just like divid
   label="Polynomial long division", els=[
   (0, "up",  '<div class="mono">Dividing polynomials · just like numbers</div>', None, ""),
   (0, "pen", '<div class="mid">17 = 5 × 3 + 2</div>', "So seventeen equals", ""),
-  (1, "pen", '<div class="pen huge">(x³ − 4x² + x + 7) ÷ (x − 2)</div>', "Let's divide", ""),
+  (1, "pen", '<div class="pen">(x³ − 4x² + x + 7) ÷ (x − 2)</div>', "Let's divide", ""),
   (2, "pen", '<div class="wl">' + num(1) + '<span class="pen">x² · subtract x³ − 2x² → −2x² + x + 7</span></div>', "Subtract that", ""),
   (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">−2x · subtract −2x² + 4x → −3x + 7</span></div>', "Subtract, and", ""),
   (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">−3 · subtract −3x + 6 → 1</span></div>', "Subtract, and", ""),
@@ -72,7 +72,7 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. P 
   (3, "pen", '<div class="wl s">' + num(2) + '<span class="pen">P(−1) = 18: −1 + a − b + 12 = 18 ⇒ a − b = 7</span></div>', "The remainder", ""),
   (4, "pen", '<div class="wl s">' + num(3) + '<span class="pen">3a = −3 ⇒ </span><span class="pen ans">' + hl('a = −1, b = −8') + '</span></div>', "Add the two", ""),
   (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen">P(x) = x³ − x² − 8x + 12 = (x − 2)(x² + x − 6)</span></div>', "Divide by", ""),
-  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen">x² + x − 6 = (x + 3)(x − 2) ⇒ </span><span class="pen ans">' + hl('P(x) = (x − 2)²(x + 3)') + '</span></div>', "So P of x equals", ""),]))
+  (6, "pen", '<div class="wl s">' + num(5) + '<span class="pen ans">' + hl('P(x) = (x − 2)²(x + 3)') + '</span></div>', "So P of x equals", ""),]))
 SCENES.append(dict(padtop=150, beats=["So, two theorems, one line each. Remainder theorem: dividing by x minus a leaves remainder P of a. Factor theorem: if P of a is zero, x minus a is a factor. Then a cubic takes three steps: find a root, divide, and factorise the quadratic.", "Next up is counting: the multiplication principle, permutations and combinations.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  '<div class="big">' + hl('remainder = P(a)') + '</div>', None, ""),

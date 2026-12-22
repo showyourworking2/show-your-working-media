@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:02,502
+Factorise this cubic.
+
+2
+00:00:02,502 --> 00:00:07,590
+Two x cubed, minus three x squared, minus eleven x, plus six.
+
+3
+00:00:08,990 --> 00:00:10,117
+No common factor.
+
+4
+00:00:10,117 --> 00:00:11,311
+No grouping trick.
+
+5
+00:00:11,311 --> 00:00:14,030
+And guessing brackets could take forever.
+
+6
+00:00:15,480 --> 00:00:18,255
+But one simple test finds a factor in seconds.
+
+7
+00:00:18,255 --> 00:00:23,323
+It's called the factor theorem, and by the end of this video you'll factorise cubics
+
+8
+00:00:23,323 --> 00:00:24,590
+like this in seconds.
+
+9
+00:00:26,010 --> 00:00:30,051
+Dividing polynomials works just like dividing numbers.
+
+10
+00:00:30,051 --> 00:00:33,793
+Seventeen divided by five is three, remainder two.
+
+11
+00:00:33,793 --> 00:00:37,310
+So seventeen equals five times three, plus two.
+
+12
+00:00:38,900 --> 00:00:45,682
+Let's divide x cubed, minus four x squared, plus x, plus seven, by x minus two.
+
+13
+00:00:45,682 --> 00:00:49,030
+We build the answer one term at a time.
+
+14
+00:00:50,450 --> 00:00:53,379
+x cubed divided by x is x squared.
+
+15
+00:00:53,379 --> 00:00:59,495
+Multiply: x squared, times x minus two, is x cubed minus two x squared.
+
+16
+00:00:59,495 --> 00:01:06,300
+Subtract that, and you're left with negative two x squared, plus x, plus seven.
+
+17
+00:01:07,740 --> 00:01:12,138
+Negative two x squared divided by x is negative two x.
+
+18
+00:01:12,138 --> 00:01:15,884
+Multiply: negative two x squared, plus four x.
+
+19
+00:01:15,884 --> 00:01:20,770
+Subtract, and you're left with negative three x, plus seven.
+
+20
+00:01:22,240 --> 00:01:25,781
+Negative three x divided by x is negative three.
+
+21
+00:01:25,781 --> 00:01:28,510
+Multiply: negative three x, plus six.
+
+22
+00:01:28,510 --> 00:01:31,461
+Subtract, and you're left with just one.
+
+23
+00:01:31,461 --> 00:01:33,010
+That's the remainder.
+
+24
+00:01:34,490 --> 00:01:40,403
+So the quotient is x squared, minus two x, minus three, and the remainder is one.
+
+25
+00:01:40,403 --> 00:01:46,388
+Just like the numbers: the polynomial equals x minus two, times the quotient, plus
+
+26
+00:01:46,388 --> 00:01:47,410
+the remainder.
+
+27
+00:01:48,830 --> 00:01:50,740
+Now here's the shortcut.
+
+28
+00:01:50,740 --> 00:01:57,425
+Any division by x minus a can be written like this: P of x equals x minus a, times a
+
+29
+00:01:57,425 --> 00:02:00,290
+quotient Q of x, plus a remainder R.
+
+30
+00:02:01,820 --> 00:02:03,007
+Put x equals a.
+
+31
+00:02:03,007 --> 00:02:09,498
+The bracket x minus a becomes zero, so the whole first part disappears, and P of a
+
+32
+00:02:09,498 --> 00:02:10,210
+equals R.
+
+33
+00:02:11,720 --> 00:02:13,660
+That's the remainder theorem.
+
+34
+00:02:13,660 --> 00:02:17,740
+When you divide P of x by x minus a, the remainder is P of a.
+
+35
+00:02:19,080 --> 00:02:20,961
+Check it on our division.
+
+36
+00:02:20,961 --> 00:02:26,151
+P of two is eight, minus sixteen, plus two, plus seven, which is one.
+
+37
+00:02:26,151 --> 00:02:29,310
+The same remainder, with no long division.
+
+38
+00:02:30,690 --> 00:02:33,284
+Dividing by x plus two instead?
+
+39
+00:02:33,284 --> 00:02:35,209
+Then a is negative two.
+
+40
+00:02:35,209 --> 00:02:42,154
+P of negative two is negative eight, minus sixteen, minus two, plus seven, which is
+
+41
+00:02:42,154 --> 00:02:43,660
+negative nineteen.
+
+42
+00:02:45,090 --> 00:02:50,010
+And for a divisor like a x minus b, the remainder is P of b over a.
+
+43
+00:02:51,430 --> 00:02:55,470
+And if the remainder is zero, x minus a divides in exactly.
+
+44
+00:02:55,470 --> 00:02:57,250
+That's the factor theorem.
+
+45
+00:02:58,800 --> 00:03:03,358
+If P of a equals zero, then x minus a is a factor of P of x.
+
+46
+00:03:03,358 --> 00:03:08,600
+And it works backwards too: if x minus a is a factor, P of a is zero.
+
+47
+00:03:10,050 --> 00:03:14,223
+So to factorise a cubic, hunt for a value that makes P zero.
+
+48
+00:03:14,223 --> 00:03:16,170
+But which values do you try?
+
+49
+00:03:17,640 --> 00:03:22,653
+With integer coefficients, any integer root must divide the constant term, and it
+
+50
+00:03:22,653 --> 00:03:24,386
+can be positive or negative.
+
+51
+00:03:24,386 --> 00:03:29,523
+If the leading coefficient isn't one, also try fractions: a factor of the constant,
+
+52
+00:03:29,523 --> 00:03:32,060
+over a factor of the leading coefficient.
+
+53
+00:03:33,369 --> 00:03:34,539
+Example one.
+
+54
+00:03:34,539 --> 00:03:40,679
+Factorise x cubed, minus two x squared, minus five x, plus six.
+
+55
+00:03:42,079 --> 00:03:45,234
+The constant is six, so try one first.
+
+56
+00:03:45,234 --> 00:03:50,547
+P of one is one, minus two, minus five, plus six, which is zero.
+
+57
+00:03:50,547 --> 00:03:52,789
+So x minus one is a factor.
+
+58
+00:03:54,329 --> 00:03:57,911
+Divide by x minus one, the same way as before.
+
+59
+00:03:57,911 --> 00:04:03,129
+The quotient is x squared, minus x, minus six, with remainder zero.
+
+60
+00:04:04,609 --> 00:04:06,995
+Now factorise the quadratic.
+
+61
+00:04:06,995 --> 00:04:12,619
+x squared, minus x, minus six, is x minus three, times x plus two.
+
+62
+00:04:14,079 --> 00:04:19,180
+So the cubic is x minus one, times x minus three, times x plus two.
+
+63
+00:04:19,180 --> 00:04:23,749
+The graph crosses the x axis at one, three and negative two.
+
+64
+00:04:25,169 --> 00:04:27,602
+Back to the opening question.
+
+65
+00:04:27,602 --> 00:04:33,559
+Factorise two x cubed, minus three x squared, minus eleven x, plus six.
+
+66
+00:04:34,929 --> 00:04:37,692
+Try the factors of six, in order.
+
+67
+00:04:37,692 --> 00:04:39,785
+P of one is negative six.
+
+68
+00:04:39,785 --> 00:04:42,130
+P of negative one is twelve.
+
+69
+00:04:42,130 --> 00:04:44,474
+P of two is negative twelve.
+
+70
+00:04:44,474 --> 00:04:45,479
+No luck yet.
+
+71
+00:04:46,999 --> 00:04:54,318
+P of negative two is negative sixteen, minus twelve, plus twenty two, plus six.
+
+72
+00:04:54,318 --> 00:04:55,430
+That's zero!
+
+73
+00:04:55,430 --> 00:04:57,839
+So x plus two is a factor.
+
+74
+00:04:59,279 --> 00:05:01,082
+Divide by x plus two.
+
+75
+00:05:01,082 --> 00:05:07,349
+The quotient is two x squared, minus seven x, plus three, remainder zero.
+
+76
+00:05:08,809 --> 00:05:14,159
+Factorise the quadratic: two x minus one, times x minus three.
+
+77
+00:05:15,569 --> 00:05:21,747
+So the cubic equals x plus two, times two x minus one, times x minus three.
+
+78
+00:05:21,747 --> 00:05:25,289
+Roots at negative two, one half, and three.
+
+79
+00:05:26,709 --> 00:05:28,949
+Now, the mistakes that cost marks.
+
+80
+00:05:30,379 --> 00:05:31,212
+Mistake one.
+
+81
+00:05:31,212 --> 00:05:33,155
+Getting the sign of a wrong.
+
+82
+00:05:33,155 --> 00:05:38,569
+To find the remainder when dividing by x plus two, students work out P of two.
+
+83
+00:05:40,129 --> 00:05:44,686
+But x plus two is x minus negative two, so a is negative two.
+
+84
+00:05:44,686 --> 00:05:46,703
+You need P of negative two.
+
+85
+00:05:46,703 --> 00:05:50,289
+Set the divisor equal to zero to find the value.
+
+86
+00:05:51,699 --> 00:05:52,656
+Mistake two.
+
+87
+00:05:52,656 --> 00:05:54,171
+Stopping too early.
+
+88
+00:05:54,171 --> 00:06:00,710
+Writing x plus two, times two x squared, minus seven x, plus three, and calling it
+
+89
+00:06:00,710 --> 00:06:01,109
+done.
+
+90
+00:06:02,629 --> 00:06:05,373
+The question said factorise fully.
+
+91
+00:06:05,373 --> 00:06:12,151
+That quadratic factorises, so keep going: x plus two, times two x minus one, times x
+
+92
+00:06:12,151 --> 00:06:13,119
+minus three.
+
+93
+00:06:14,539 --> 00:06:17,803
+Here's an exam style question to finish.
+
+94
+00:06:17,803 --> 00:06:22,944
+P of x equals x cubed, plus a x squared, plus b x, plus twelve.
+
+95
+00:06:22,944 --> 00:06:29,717
+x minus two is a factor, and when P of x is divided by x plus one, the remainder is
+
+96
+00:06:29,717 --> 00:06:30,452
+eighteen.
+
+97
+00:06:30,452 --> 00:06:33,879
+Find a and b, then factorise P of x fully.
+
+98
+00:06:35,299 --> 00:06:37,549
+Pause the video and have a go first.
+
+99
+00:06:39,119 --> 00:06:40,298
+Welcome back.
+
+100
+00:06:40,298 --> 00:06:44,743
+x minus two is a factor, so P of two equals zero.
+
+101
+00:06:44,743 --> 00:06:49,913
+Eight, plus four a, plus two b, plus twelve, equals zero.
+
+102
+00:06:49,913 --> 00:06:54,629
+That simplifies to two a plus b equals negative ten.
+
+103
+00:06:56,129 --> 00:07:00,195
+The remainder for x plus one is P of negative one.
+
+104
+00:07:00,195 --> 00:07:05,075
+Negative one, plus a, minus b, plus twelve, equals eighteen.
+
+105
+00:07:05,075 --> 00:07:07,189
+So a minus b equals seven.
+
+106
+00:07:08,719 --> 00:07:10,338
+Add the two equations.
+
+107
+00:07:10,338 --> 00:07:16,447
+Three a equals negative three, so a equals negative one, and then b equals negative
+
+108
+00:07:16,447 --> 00:07:16,889
+eight.
+
+109
+00:07:18,269 --> 00:07:24,779
+So P of x is x cubed, minus x squared, minus eight x, plus twelve.
+
+110
+00:07:24,779 --> 00:07:30,499
+Divide by x minus two to get x squared, plus x, minus six.
+
+111
+00:07:31,859 --> 00:07:38,448
+And x squared, plus x, minus six, is x plus three, times x minus two.
+
+112
+00:07:38,448 --> 00:07:44,369
+So P of x equals x minus two, all squared, times x plus three.
+
+113
+00:07:45,789 --> 00:07:48,335
+So, two theorems, one line each.
+
+114
+00:07:48,335 --> 00:07:53,508
+Remainder theorem: dividing by x minus a leaves remainder P of a.
+
+115
+00:07:53,508 --> 00:07:58,043
+Factor theorem: if P of a is zero, x minus a is a factor.
+
+116
+00:07:58,043 --> 00:08:04,489
+Then a cubic takes three steps: find a root, divide, and factorise the quadratic.
+
+117
+00:08:05,939 --> 00:08:11,949
+Next up is counting: the multiplication principle, permutations and combinations.
+
+118
+00:08:13,399 --> 00:08:17,652
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:08:17,652 --> 00:08:19,697
+guide for your course is linked below.
+
+120
+00:08:19,697 --> 00:08:20,989
+See you in the next one.

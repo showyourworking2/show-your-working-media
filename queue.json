@@ -7421,12 +7421,26 @@
     }
    ],
    "order": 144,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "FaQ3ZmX_RUY",
+   "publish_at": "2026-12-22T17:29:04+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Factorise a cubic without guessing #shorts",
+     "status": "live",
+     "yt_id": "5oQjEcCmrtg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f10952d4c8c78fad9820e3544618d728ea590410/short0.mp4",
+     "ig_caption_file": "work/FUN09/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T06:12:05Z"
+   "claimed_at": "2026-12-22T06:12:05Z",
+   "yt_title": "Remainder and Factor Theorems: Cubics in 3 Steps",
+   "upload_sha": "f10952d4c8c78fad9820e3544618d728ea590410"
   },
   {
    "id": "ALG06",

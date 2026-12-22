@@ -1,0 +1,39 @@
+{
+ "title": "Remainder and Factor Theorems: Cubics in 3 Steps",
+ "description": "How to use the remainder theorem and the factor theorem to factorise a cubic: polynomial long division, finding the remainder with P(a), and testing values to find a factor. Includes finding unknown coefficients a and b.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:25 Polynomial long division\n1:48 The remainder theorem\n2:51 The factor theorem\n3:33 Example 1: factorise a cubic\n4:24 Back to the exam question\n5:26 Common mistakes that cost marks\n6:14 Exam-style question: find a and b\n7:45 Summary\n\nWhat's covered\n• Polynomial long division: quotient and remainder\n• The remainder theorem: dividing P(x) by (x − a) leaves remainder P(a)\n• The factor theorem: P(a) = 0 means (x − a) is a factor\n• Which values to test: factors of the constant term (and fractions when the leading coefficient isn't 1)\n• Factorising cubics fully, and finding unknown coefficients\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 1, SACE Maths Methods, VCE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know factorising quadratics.\n\nShow your working.\n\n#maths #factortheorem #polynomials",
+ "tags": [
+  "factor theorem",
+  "remainder theorem",
+  "polynomial long division",
+  "factorising cubics",
+  "how to factorise a cubic",
+  "dividing polynomials",
+  "polynomials",
+  "remainder and factor theorem",
+  "NSW Maths Extension 1 maths",
+  "SACE Maths Methods maths",
+  "VCE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:26 Divide x³ − 4x² + x + 7 by x − 2.",
+  "3:33 Factorise x³ − 2x² − 5x + 6.",
+  "4:25 Factorise 2x³ − 3x² − 11x + 6 fully.",
+  "6:14 P(x) = x³ + ax² + bx + 12 has factor (x − 2) and leaves remainder 18 when divided by (x + 1). Find a and b, then factorise P(x)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE Maths Methods Unit 1",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "NSW Maths Extension 1 Year 11",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
