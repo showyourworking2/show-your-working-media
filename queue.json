@@ -6797,7 +6797,7 @@
     }
    ],
    "order": 137,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -7153,11 +7153,12 @@
     }
    ],
    "order": 142,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-22T01:48:20Z"
   },
   {
    "id": "FUN16",
