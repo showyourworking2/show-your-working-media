@@ -1,0 +1,291 @@
+1
+00:00:00,750 --> 00:00:02,620
+A pond has two hundred fish.
+
+2
+00:00:02,620 --> 00:00:08,230
+Every year it loses twenty percent of them, and then one hundred new fish are added.
+
+3
+00:00:09,710 --> 00:00:11,987
+A hundred fish every single year.
+
+4
+00:00:11,987 --> 00:00:14,470
+Surely the population grows forever?
+
+5
+00:00:15,930 --> 00:00:16,703
+It doesn't.
+
+6
+00:00:16,703 --> 00:00:19,444
+It gets closer and closer to a ceiling.
+
+7
+00:00:19,444 --> 00:00:21,060
+Let's find that number.
+
+8
+00:00:22,480 --> 00:00:26,480
+A recurrence relation is a rule that builds each term from the one before it.
+
+9
+00:00:27,950 --> 00:00:29,440
+It needs two things.
+
+10
+00:00:29,440 --> 00:00:31,750
+A starting value, and the rule.
+
+11
+00:00:33,250 --> 00:00:36,304
+A first order linear rule looks like this.
+
+12
+00:00:36,304 --> 00:00:39,940
+The next term is r times the current term, plus d.
+
+13
+00:00:41,440 --> 00:00:44,691
+When r is one you get an arithmetic sequence.
+
+14
+00:00:44,691 --> 00:00:47,870
+When d is zero you get a geometric sequence.
+
+15
+00:00:49,290 --> 00:00:55,263
+For the pond, losing twenty percent means keeping eighty percent, so r is zero point
+
+16
+00:00:55,263 --> 00:00:55,690
+eight.
+
+17
+00:00:57,220 --> 00:01:02,980
+Then we add one hundred, so d is one hundred, and the starting value is two hundred.
+
+18
+00:01:04,440 --> 00:01:08,824
+Year one is zero point eight times two hundred, plus one hundred.
+
+19
+00:01:08,824 --> 00:01:10,780
+That's two hundred and sixty.
+
+20
+00:01:12,220 --> 00:01:13,303
+Feed that back in.
+
+21
+00:01:13,303 --> 00:01:15,470
+Year two is three hundred and eight.
+
+22
+00:01:16,960 --> 00:01:20,402
+Year three is three hundred and forty six point four.
+
+23
+00:01:20,402 --> 00:01:22,610
+The increases are getting smaller.
+
+24
+00:01:24,030 --> 00:01:25,802
+So where does it level off?
+
+25
+00:01:25,802 --> 00:01:28,820
+At the steady state, the value stops changing.
+
+26
+00:01:30,330 --> 00:01:33,889
+That means next year's number equals this year's number.
+
+27
+00:01:33,889 --> 00:01:35,160
+Call both of them u.
+
+28
+00:01:36,530 --> 00:01:40,410
+So u equals zero point eight u, plus one hundred.
+
+29
+00:01:41,790 --> 00:01:45,319
+Subtract zero point eight u from both sides.
+
+30
+00:01:45,319 --> 00:01:49,650
+Zero point two u is one hundred, so u is five hundred.
+
+31
+00:01:51,120 --> 00:01:52,404
+That's the ceiling.
+
+32
+00:01:52,404 --> 00:01:57,540
+At five hundred, the pond loses one hundred fish and gains one hundred back.
+
+33
+00:01:58,960 --> 00:02:00,880
+Not every rule settles down.
+
+34
+00:02:02,380 --> 00:02:07,090
+Try the next term is twice the current term plus one, starting at ten.
+
+35
+00:02:08,530 --> 00:02:12,388
+You get twenty one, then forty three, then eighty seven.
+
+36
+00:02:12,388 --> 00:02:15,350
+It runs away, because r is bigger than one.
+
+37
+00:02:16,830 --> 00:02:22,070
+A steady value only attracts the sequence when r is between negative one and one.
+
+38
+00:02:23,490 --> 00:02:26,145
+Recurrence relations also handle savings.
+
+39
+00:02:26,145 --> 00:02:28,930
+Start an account with one thousand dollars.
+
+40
+00:02:30,330 --> 00:02:35,740
+Each month it earns one percent interest, and then you deposit two hundred dollars.
+
+41
+00:02:37,210 --> 00:02:42,520
+So next month's balance is one point zero one times this month's, plus two hundred.
+
+42
+00:02:43,950 --> 00:02:47,780
+After one month you have one thousand two hundred and ten dollars.
+
+43
+00:02:49,250 --> 00:02:53,660
+After two months you have one thousand four hundred and twenty two dollars ten.
+
+44
+00:02:55,130 --> 00:02:58,878
+Here r is bigger than one, so this time there's no ceiling.
+
+45
+00:02:58,878 --> 00:03:00,530
+The balance keeps growing.
+
+46
+00:03:01,950 --> 00:03:03,810
+Now the mistakes that cost marks.
+
+47
+00:03:05,260 --> 00:03:06,090
+Mistake one.
+
+48
+00:03:06,090 --> 00:03:09,340
+Using zero point two for a twenty percent loss.
+
+49
+00:03:10,800 --> 00:03:12,851
+Zero point two is what's lost.
+
+50
+00:03:12,851 --> 00:03:16,610
+You multiply by what's left, which is zero point eight.
+
+51
+00:03:18,050 --> 00:03:18,903
+Mistake two.
+
+52
+00:03:18,903 --> 00:03:20,750
+Adding before multiplying.
+
+53
+00:03:22,260 --> 00:03:25,487
+The pond loses fish first, then gains them.
+
+54
+00:03:25,487 --> 00:03:29,540
+So multiply by zero point eight, then add one hundred.
+
+55
+00:03:30,960 --> 00:03:32,850
+Here's an exam style question.
+
+56
+00:03:32,850 --> 00:03:38,080
+A patient takes a fifty milligram dose each day, and the body removes forty percent
+
+57
+00:03:38,080 --> 00:03:39,970
+of the medicine between doses.
+
+58
+00:03:41,390 --> 00:03:44,436
+Just after the first dose there are fifty milligrams.
+
+59
+00:03:44,436 --> 00:03:49,206
+Write the rule, find the amount after the third dose, and find the long term amount
+
+60
+00:03:49,206 --> 00:03:50,240
+just after a dose.
+
+61
+00:03:51,680 --> 00:03:53,880
+Pause the video and have a go first.
+
+62
+00:03:55,320 --> 00:03:56,223
+Welcome back.
+
+63
+00:03:56,223 --> 00:04:01,986
+Sixty percent stays, so the next amount is zero point six times the current amount,
+
+64
+00:04:01,986 --> 00:04:02,750
+plus fifty.
+
+65
+00:04:04,250 --> 00:04:08,790
+After the second dose it's eighty milligrams, and after the third it's ninety eight.
+
+66
+00:04:10,240 --> 00:04:14,756
+For the long term, solve a equals zero point six a plus fifty.
+
+67
+00:04:14,756 --> 00:04:18,180
+So a is one hundred and twenty five milligrams.
+
+68
+00:04:19,600 --> 00:04:24,821
+So, write the starting value and the rule, step through the terms, and set the next
+
+69
+00:04:24,821 --> 00:04:28,280
+term equal to the current one to find the steady state.
+
+70
+00:04:29,800 --> 00:04:33,440
+Next up, we use these rules for interest and depreciation.
+
+71
+00:04:34,920 --> 00:04:39,105
+And if you want more practice questions like these, the Show Your Working study
+
+72
+00:04:39,105 --> 00:04:41,119
+guide for your course is linked below.
+
+73
+00:04:41,119 --> 00:04:42,390
+See you in the next one.
