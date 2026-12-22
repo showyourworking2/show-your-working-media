@@ -1,0 +1,543 @@
+1
+00:00:00,750 --> 00:00:02,821
+Start with y equals x squared.
+
+2
+00:00:02,821 --> 00:00:03,994
+Move it up three.
+
+3
+00:00:03,994 --> 00:00:07,169
+Then stretch it vertically by a factor of two.
+
+4
+00:00:07,169 --> 00:00:08,550
+What's the new rule?
+
+5
+00:00:10,010 --> 00:00:14,402
+The quick answer is y equals two x squared, plus three.
+
+6
+00:00:14,402 --> 00:00:15,600
+And it's wrong!
+
+7
+00:00:17,050 --> 00:00:20,163
+The order you do the moves in changes the graph.
+
+8
+00:00:20,163 --> 00:00:23,600
+Let's see exactly how, so you never lose these marks.
+
+9
+00:00:25,020 --> 00:00:26,378
+First, translations.
+
+10
+00:00:26,378 --> 00:00:29,910
+That's sliding the graph without changing its shape.
+
+11
+00:00:31,320 --> 00:00:35,566
+Add a number outside the function, and the graph moves up.
+
+12
+00:00:35,566 --> 00:00:40,470
+y equals x squared plus two is the same parabola, two units higher.
+
+13
+00:00:41,950 --> 00:00:43,505
+Now change the inside.
+
+14
+00:00:43,505 --> 00:00:48,735
+y equals x minus two, all squared, moves the graph two units to the right.
+
+15
+00:00:48,735 --> 00:00:49,371
+Not left!
+
+16
+00:00:49,371 --> 00:00:54,460
+Inside the function, everything does the opposite of what it looks like.
+
+17
+00:00:55,940 --> 00:00:56,828
+Here's why.
+
+18
+00:00:56,828 --> 00:01:00,783
+The new graph hits zero when x minus two is zero.
+
+19
+00:01:00,783 --> 00:01:02,639
+That's at x equals two.
+
+20
+00:01:02,639 --> 00:01:06,190
+So the vertex has moved right, to two, zero.
+
+21
+00:01:07,610 --> 00:01:09,922
+Next, dilations and reflections.
+
+22
+00:01:09,922 --> 00:01:15,484
+We'll use y equals root x, because it isn't symmetrical, so you can see every
+
+23
+00:01:15,484 --> 00:01:15,990
+change.
+
+24
+00:01:17,430 --> 00:01:21,448
+Multiply outside, and every y value is multiplied.
+
+25
+00:01:21,448 --> 00:01:26,993
+y equals two root x is a dilation by a factor of two from the x axis.
+
+26
+00:01:26,993 --> 00:01:28,520
+It's twice as tall.
+
+27
+00:01:29,950 --> 00:01:33,594
+Change the inside, and again it does the opposite.
+
+28
+00:01:33,594 --> 00:01:39,059
+y equals root of x on two is a dilation by a factor of two from the y axis.
+
+29
+00:01:39,059 --> 00:01:43,140
+Every x value is doubled, so the graph is twice as wide.
+
+30
+00:01:44,610 --> 00:01:49,908
+A negative outside reflects the graph in the x axis, so it flips upside down.
+
+31
+00:01:49,908 --> 00:01:55,551
+A negative inside, root of negative x, reflects it in the y axis, so it flips left
+
+32
+00:01:55,551 --> 00:01:56,170
+to right.
+
+33
+00:01:57,590 --> 00:02:01,863
+When there's more than one move, use mapping notation.
+
+34
+00:02:01,863 --> 00:02:06,770
+It follows a single point, x, y, to its image, x dash, y dash.
+
+35
+00:02:08,200 --> 00:02:14,497
+Say y equals x squared is dilated by a factor of three from the x axis.
+
+36
+00:02:14,497 --> 00:02:17,690
+Every point x, y goes to x, three y.
+
+37
+00:02:19,140 --> 00:02:24,045
+Then it's translated two units left and one unit down.
+
+38
+00:02:24,045 --> 00:02:28,860
+So x, three y goes to x minus two, three y minus one.
+
+39
+00:02:30,430 --> 00:02:31,592
+Now rearrange.
+
+40
+00:02:31,592 --> 00:02:35,493
+x dash is x minus two, so x is x dash plus two.
+
+41
+00:02:35,493 --> 00:02:41,220
+y dash is three y minus one, so y is y dash plus one, all over three.
+
+42
+00:02:42,650 --> 00:02:46,348
+Substitute those into y equals x squared.
+
+43
+00:02:46,348 --> 00:02:52,210
+y dash plus one, over three, equals x dash plus two, all squared.
+
+44
+00:02:53,700 --> 00:02:57,312
+Make y dash the subject and drop the dashes.
+
+45
+00:02:57,312 --> 00:03:01,910
+y equals three, times x plus two all squared, minus one.
+
+46
+00:03:03,289 --> 00:03:04,428
+Let's try one.
+
+47
+00:03:04,428 --> 00:03:11,178
+The graph of y equals root x is reflected in the y axis, then translated four units
+
+48
+00:03:11,178 --> 00:03:12,235
+to the right.
+
+49
+00:03:12,235 --> 00:03:13,699
+Find the new rule.
+
+50
+00:03:15,209 --> 00:03:17,201
+Reflect in the y axis.
+
+51
+00:03:17,201 --> 00:03:19,554
+Replace x with negative x.
+
+52
+00:03:19,554 --> 00:03:22,089
+y equals root of negative x.
+
+53
+00:03:23,399 --> 00:03:24,903
+Translate four right.
+
+54
+00:03:24,903 --> 00:03:26,908
+Replace x with x minus four.
+
+55
+00:03:26,908 --> 00:03:32,709
+That gives the root of negative, x minus four, which is the root of four minus x.
+
+56
+00:03:34,129 --> 00:03:36,401
+Check with mapping notation.
+
+57
+00:03:36,401 --> 00:03:39,404
+x, y goes to negative x plus four, y.
+
+58
+00:03:39,404 --> 00:03:42,487
+The point one, one goes to three, one.
+
+59
+00:03:42,487 --> 00:03:45,733
+And the root of four minus three is one.
+
+60
+00:03:45,733 --> 00:03:46,139
+Tick.
+
+61
+00:03:47,569 --> 00:03:50,729
+The endpoint zero, zero goes to four, zero.
+
+62
+00:03:50,729 --> 00:03:54,109
+So the domain is x less than or equal to four.
+
+63
+00:03:55,529 --> 00:03:57,036
+Back to the hook.
+
+64
+00:03:57,036 --> 00:03:58,365
+Up three first.
+
+65
+00:03:58,365 --> 00:04:01,999
+Every point x, y goes to x, y plus three.
+
+66
+00:04:03,559 --> 00:04:09,929
+Then the vertical stretch, a dilation by a factor of two from the x axis, doubles
+
+67
+00:04:09,929 --> 00:04:11,423
+every y coordinate.
+
+68
+00:04:11,423 --> 00:04:14,175
+Including the three you just added!
+
+69
+00:04:14,175 --> 00:04:16,849
+So x, y goes to x, two y plus six.
+
+70
+00:04:18,299 --> 00:04:24,564
+So y dash is two y plus six, and y is y dash minus six, all over two.
+
+71
+00:04:24,564 --> 00:04:31,919
+Substitute into y equals x squared, and you get y equals two x squared, plus six.
+
+72
+00:04:33,389 --> 00:04:37,105
+The vertex ends up at zero, six, not zero, three.
+
+73
+00:04:37,105 --> 00:04:42,869
+Two x squared plus three is what you get if you stretch first, then move up.
+
+74
+00:04:44,289 --> 00:04:46,412
+Exams also go the other way.
+
+75
+00:04:46,412 --> 00:04:52,706
+Describe the transformations that take y equals x squared to y equals negative two,
+
+76
+00:04:52,706 --> 00:04:55,739
+times x plus one all squared, plus five.
+
+77
+00:04:57,219 --> 00:05:02,254
+Reading a rule like this, do the dilations and reflections first, then the
+
+78
+00:05:02,254 --> 00:05:03,139
+translations.
+
+79
+00:05:04,629 --> 00:05:08,854
+The two outside is a dilation by a factor of two from the x axis.
+
+80
+00:05:08,854 --> 00:05:12,169
+The negative outside is a reflection in the x axis.
+
+81
+00:05:13,619 --> 00:05:17,057
+The plus one inside is a translation one unit left.
+
+82
+00:05:17,057 --> 00:05:19,416
+Remember, inside does the opposite.
+
+83
+00:05:19,416 --> 00:05:23,259
+And the plus five outside is a translation five units up.
+
+84
+00:05:24,709 --> 00:05:30,923
+As a mapping, x, y goes to x minus one, negative two y plus five.
+
+85
+00:05:30,923 --> 00:05:32,548
+Check the vertex.
+
+86
+00:05:32,548 --> 00:05:36,181
+Zero, zero goes to negative one, five.
+
+87
+00:05:36,181 --> 00:05:36,659
+Tick.
+
+88
+00:05:38,079 --> 00:05:40,139
+Now, the mistakes that cost marks.
+
+89
+00:05:41,609 --> 00:05:42,580
+Mistake one.
+
+90
+00:05:42,580 --> 00:05:49,294
+Saying y equals x minus two, all squared, is the graph of x squared moved two units
+
+91
+00:05:49,294 --> 00:05:49,699
+left.
+
+92
+00:05:51,139 --> 00:05:53,154
+Inside does the opposite.
+
+93
+00:05:53,154 --> 00:05:54,847
+It's two units right.
+
+94
+00:05:54,847 --> 00:05:59,199
+The vertex is at two, zero, where x minus two is zero.
+
+95
+00:06:00,669 --> 00:06:01,616
+Mistake two.
+
+96
+00:06:01,616 --> 00:06:07,931
+Root x is dilated by a factor of one half from the y axis, then translated three
+
+97
+00:06:07,931 --> 00:06:08,405
+right.
+
+98
+00:06:08,405 --> 00:06:11,799
+Writing y equals root of two x minus three.
+
+99
+00:06:13,309 --> 00:06:17,549
+The translation has to replace x itself with x minus three.
+
+100
+00:06:17,549 --> 00:06:20,784
+So it's the root of two, times x minus three.
+
+101
+00:06:20,784 --> 00:06:23,299
+That's the root of two x minus six.
+
+102
+00:06:24,604 --> 00:06:27,688
+Here's an exam style question to finish.
+
+103
+00:06:27,688 --> 00:06:33,934
+The graph of y equals root x is dilated by a factor of one third from the y axis,
+
+104
+00:06:33,934 --> 00:06:37,943
+then translated two units right and four units down.
+
+105
+00:06:37,943 --> 00:06:39,948
+Part a, write the mapping.
+
+106
+00:06:39,948 --> 00:06:41,953
+Part b, find the new rule.
+
+107
+00:06:41,953 --> 00:06:45,654
+Part c, find the image of the point nine, three.
+
+108
+00:06:47,164 --> 00:06:49,344
+Pause the video and have a go first.
+
+109
+00:06:50,864 --> 00:06:51,943
+Welcome back.
+
+110
+00:06:51,943 --> 00:06:52,524
+Part a.
+
+111
+00:06:52,524 --> 00:06:57,088
+The dilation from the y axis multiplies x by one third.
+
+112
+00:06:57,088 --> 00:07:00,325
+Then add two to x and take four from y.
+
+113
+00:07:00,325 --> 00:07:04,474
+So x, y goes to x on three plus two, y minus four.
+
+114
+00:07:06,044 --> 00:07:06,754
+Part b.
+
+115
+00:07:06,754 --> 00:07:13,748
+x dash is x on three plus two, so x is three, times x dash minus two.
+
+116
+00:07:13,748 --> 00:07:16,384
+And y is y dash plus four.
+
+117
+00:07:17,784 --> 00:07:20,430
+Substitute into y equals root x.
+
+118
+00:07:20,430 --> 00:07:25,887
+y dash plus four equals the root of three, times x dash minus two.
+
+119
+00:07:25,887 --> 00:07:31,344
+So the rule is y equals the root of three x minus six, minus four.
+
+120
+00:07:32,814 --> 00:07:33,364
+Part c.
+
+121
+00:07:33,364 --> 00:07:38,784
+Nine on three plus two is five, and three minus four is negative one.
+
+122
+00:07:38,784 --> 00:07:41,534
+So the image is five, negative one.
+
+123
+00:07:43,004 --> 00:07:44,535
+Check it in the rule.
+
+124
+00:07:44,535 --> 00:07:49,348
+The root of fifteen minus six is the root of nine, which is three.
+
+125
+00:07:49,348 --> 00:07:51,755
+Three minus four is negative one.
+
+126
+00:07:51,755 --> 00:07:52,119
+Tick.
+
+127
+00:07:52,119 --> 00:07:52,484
+Done!
+
+128
+00:07:53,904 --> 00:07:58,531
+So, changes outside the function act on y, and do exactly what they say.
+
+129
+00:07:58,531 --> 00:08:01,422
+Changes inside act on x, and do the opposite.
+
+130
+00:08:01,422 --> 00:08:06,563
+When there are several moves, follow a point with mapping notation, so the order
+
+131
+00:08:06,563 --> 00:08:07,784
+looks after itself.
+
+132
+00:08:09,284 --> 00:08:14,682
+Next in the playlist is inverse functions, where you swap x and y and reflect the
+
+133
+00:08:14,682 --> 00:08:16,614
+graph in the line y equals x.
+
+134
+00:08:18,104 --> 00:08:22,351
+And if you want more practice questions like these, the Show Your Working study
+
+135
+00:08:22,351 --> 00:08:24,394
+guide for your course is linked below.
+
+136
+00:08:24,394 --> 00:08:25,684
+See you in the next one.
