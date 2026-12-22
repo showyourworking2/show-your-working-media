@@ -8387,12 +8387,26 @@
     }
    ],
    "order": 154,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "sqnC_WJ6N2o",
+   "publish_at": "2026-12-23T00:01:51+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Higher median does not mean better #shorts",
+     "status": "live",
+     "yt_id": "rJr3dRKQ1Ao",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/59e03f74f2ff92fe640ee58f910c750d7d97a07b/short0.mp4",
+     "ig_caption_file": "work/STA06/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-22T22:57:16+10:00"
+   "claimed_at": "2026-12-22T22:57:16+10:00",
+   "yt_title": "Comparing Box Plots: Which Group Did Better?",
+   "upload_sha": "59e03f74f2ff92fe640ee58f910c750d7d97a07b"
   },
   {
    "id": "SEQ05",

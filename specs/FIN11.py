@@ -122,6 +122,6 @@ YT = dict(
           "financial maths", "monthly compounding", "general maths"],
     hashtags=["maths", "finance", "interest"],
 )
-THUMB = dict(title_a="DEPRE", title_b="CIATION", pen="3 × 15% ≠ 45% off",
+THUMB = dict(title_a="LOSING", title_b="VALUE", pen="3 × 15% ≠ 45% off",
              head="WORTH <span class=\"hlwrap\">$11K?<b></b></span>", stamp_big="NO!", stamp_small="not $11k")
 SHORTS = [dict(title="15% a year for 3 years is not 45%", scenes=[0, 3], caption_hook="The car is worth more than you think.")]
