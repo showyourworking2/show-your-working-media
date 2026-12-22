@@ -1,0 +1,607 @@
+1
+00:00:00,750 --> 00:00:03,367
+Your plane leaves Sydney at ten a.m.
+
+2
+00:00:03,367 --> 00:00:05,185
+on a Tuesday in December.
+
+3
+00:00:05,185 --> 00:00:07,148
+You fly for fourteen hours.
+
+4
+00:00:07,148 --> 00:00:10,056
+And you land in Los Angeles at five a.m.
+
+5
+00:00:10,056 --> 00:00:11,510
+on the same Tuesday.
+
+6
+00:00:13,050 --> 00:00:15,450
+You land five hours before you took off!
+
+7
+00:00:15,450 --> 00:00:18,090
+That's not a typo, and it's not time travel.
+
+8
+00:00:19,530 --> 00:00:20,551
+It's time zones.
+
+9
+00:00:20,551 --> 00:00:25,020
+One simple method explains it, and it works for every flight question.
+
+10
+00:00:26,440 --> 00:00:28,276
+Start with the Earth spinning.
+
+11
+00:00:28,276 --> 00:00:32,070
+It turns three hundred and sixty degrees in twenty four hours.
+
+12
+00:00:33,580 --> 00:00:37,276
+Three hundred and sixty divided by twenty four is fifteen.
+
+13
+00:00:37,276 --> 00:00:40,590
+So fifteen degrees of longitude is one hour of time.
+
+14
+00:00:42,100 --> 00:00:47,586
+One hour is sixty minutes, so one degree is sixty divided by fifteen.
+
+15
+00:00:47,586 --> 00:00:48,620
+Four minutes.
+
+16
+00:00:50,080 --> 00:00:52,466
+The sun comes up in the east first.
+
+17
+00:00:52,466 --> 00:00:54,716
+So places further east are ahead.
+
+18
+00:00:54,716 --> 00:00:56,830
+Their clocks show a later time.
+
+19
+00:00:58,250 --> 00:00:59,361
+Let's try one.
+
+20
+00:00:59,361 --> 00:01:03,646
+Town A is at one hundred and thirty five degrees east.
+
+21
+00:01:03,646 --> 00:01:06,186
+Town B is at sixty degrees west.
+
+22
+00:01:06,186 --> 00:01:07,376
+It's eight a.m.
+
+23
+00:01:07,376 --> 00:01:08,804
+on Wednesday at A.
+
+24
+00:01:08,804 --> 00:01:11,820
+Using longitude, what time is it at B?
+
+25
+00:01:13,250 --> 00:01:15,718
+One is east and one is west, so add.
+
+26
+00:01:15,718 --> 00:01:19,282
+If they were both east or both west, you'd subtract.
+
+27
+00:01:19,282 --> 00:01:21,750
+One hundred and ninety five degrees.
+
+28
+00:01:23,190 --> 00:01:24,648
+Divide by fifteen.
+
+29
+00:01:24,648 --> 00:01:26,430
+That's thirteen hours.
+
+30
+00:01:27,720 --> 00:01:30,440
+B is further west, so it's behind.
+
+31
+00:01:30,440 --> 00:01:33,480
+Go back thirteen hours from eight a.m.
+
+32
+00:01:33,480 --> 00:01:35,800
+Eight hours back is midnight.
+
+33
+00:01:35,800 --> 00:01:37,640
+Five more is seven p.m.
+
+34
+00:01:37,640 --> 00:01:38,520
+on Tuesday.
+
+35
+00:01:39,990 --> 00:01:40,798
+One warning.
+
+36
+00:01:40,798 --> 00:01:46,186
+The angle is over one hundred and eighty, but for time, don't take it from three
+
+37
+00:01:46,186 --> 00:01:47,398
+hundred and sixty.
+
+38
+00:01:47,398 --> 00:01:49,620
+That's for the shortest distance.
+
+39
+00:01:49,620 --> 00:01:51,910
+For time, you keep the full angle.
+
+40
+00:01:53,330 --> 00:01:56,375
+Real clocks don't follow longitude exactly.
+
+41
+00:01:56,375 --> 00:02:00,908
+Countries use time zones, and every zone is measured from U T C.
+
+42
+00:02:00,908 --> 00:02:05,370
+That's Coordinated Universal Time, the world's reference clock.
+
+43
+00:02:06,770 --> 00:02:09,308
+Plus means ahead of U T C.
+
+44
+00:02:09,308 --> 00:02:11,162
+Minus means behind.
+
+45
+00:02:11,162 --> 00:02:13,700
+Perth is U T C plus eight.
+
+46
+00:02:14,990 --> 00:02:17,926
+Darwin and Adelaide are plus nine and a half.
+
+47
+00:02:17,926 --> 00:02:21,970
+Brisbane, Sydney, Melbourne, Canberra and Hobart are plus ten.
+
+48
+00:02:23,440 --> 00:02:25,422
+Then comes daylight saving.
+
+49
+00:02:25,422 --> 00:02:31,587
+South Australia, New South Wales, the A C T, Victoria and Tasmania move their clocks
+
+50
+00:02:31,587 --> 00:02:32,835
+one hour forward.
+
+51
+00:02:32,835 --> 00:02:38,120
+That runs from the first Sunday in October to the first Sunday in April.
+
+52
+00:02:39,620 --> 00:02:44,521
+So in summer, Adelaide is plus ten and a half, and Sydney is plus eleven.
+
+53
+00:02:44,521 --> 00:02:49,220
+Queensland, the Northern Territory and Western Australia don't change.
+
+54
+00:02:50,578 --> 00:02:51,215
+Try this.
+
+55
+00:02:51,215 --> 00:02:52,135
+It's January.
+
+56
+00:02:52,135 --> 00:02:56,452
+You're in Perth, and you call your family at five thirty p.m.
+
+57
+00:02:56,452 --> 00:02:57,160
+on Friday.
+
+58
+00:02:57,160 --> 00:03:00,628
+What time is it in Brisbane, Adelaide and Sydney?
+
+59
+00:03:02,098 --> 00:03:03,730
+Go through U T C.
+
+60
+00:03:03,730 --> 00:03:08,051
+Perth is plus eight, so take off eight hours.
+
+61
+00:03:08,051 --> 00:03:09,587
+Five thirty p.m.
+
+62
+00:03:09,587 --> 00:03:11,892
+becomes nine thirty a.m.
+
+63
+00:03:11,892 --> 00:03:12,468
+U T C.
+
+64
+00:03:13,948 --> 00:03:16,116
+Now add each city's number.
+
+65
+00:03:16,116 --> 00:03:17,803
+Brisbane is plus ten.
+
+66
+00:03:17,803 --> 00:03:19,168
+Seven thirty p.m.
+
+67
+00:03:20,658 --> 00:03:25,355
+Adelaide is on daylight saving, so it's plus ten and a half.
+
+68
+00:03:25,355 --> 00:03:26,138
+Eight p.m.
+
+69
+00:03:27,468 --> 00:03:31,552
+Sydney is on daylight saving too, so it's plus eleven.
+
+70
+00:03:31,552 --> 00:03:32,838
+Eight thirty p.m.
+
+71
+00:03:34,308 --> 00:03:39,111
+So in January, Sydney is an hour ahead of Brisbane, even though they're almost due
+
+72
+00:03:39,111 --> 00:03:40,868
+north and south of each other.
+
+73
+00:03:42,288 --> 00:03:43,766
+Back to that flight.
+
+74
+00:03:43,766 --> 00:03:45,540
+Three steps, every time.
+
+75
+00:03:45,540 --> 00:03:46,723
+Change to U T C.
+
+76
+00:03:46,723 --> 00:03:48,201
+Add the flying time.
+
+77
+00:03:48,201 --> 00:03:51,158
+Change to the local time where you land.
+
+78
+00:03:52,558 --> 00:03:53,402
+Step one.
+
+79
+00:03:53,402 --> 00:03:56,591
+Sydney in December is plus eleven.
+
+80
+00:03:56,591 --> 00:03:59,404
+Take eleven hours off ten a.m.
+
+81
+00:03:59,404 --> 00:04:00,436
+on Tuesday.
+
+82
+00:04:00,436 --> 00:04:02,124
+That's eleven p.m.
+
+83
+00:04:02,124 --> 00:04:03,718
+on Monday, U T C.
+
+84
+00:04:05,118 --> 00:04:06,088
+Step two.
+
+85
+00:04:06,088 --> 00:04:08,136
+Add fourteen hours.
+
+86
+00:04:08,136 --> 00:04:08,998
+One p.m.
+
+87
+00:04:08,998 --> 00:04:10,938
+on Tuesday, U T C.
+
+88
+00:04:12,348 --> 00:04:13,381
+Step three.
+
+89
+00:04:13,381 --> 00:04:17,606
+Los Angeles in December is U T C minus eight.
+
+90
+00:04:17,606 --> 00:04:19,860
+So take off eight hours.
+
+91
+00:04:19,860 --> 00:04:20,705
+Five a.m.
+
+92
+00:04:20,705 --> 00:04:21,738
+on Tuesday.
+
+93
+00:04:23,188 --> 00:04:24,006
+There it is.
+
+94
+00:04:24,006 --> 00:04:28,435
+Fourteen hours in the air, but the clocks go back nineteen hours.
+
+95
+00:04:28,435 --> 00:04:30,548
+So you land five hours earlier.
+
+96
+00:04:31,968 --> 00:04:35,403
+On that flight you also crossed the International Date Line.
+
+97
+00:04:35,403 --> 00:04:40,097
+It roughly follows the one hundred and eighty degree line of longitude, out in the
+
+98
+00:04:40,097 --> 00:04:40,898
+Pacific Ocean.
+
+99
+00:04:42,368 --> 00:04:46,118
+It bends in places, so that countries can keep one date.
+
+100
+00:04:47,568 --> 00:04:52,075
+Cross it going east, from Australia towards America, and you go back a day.
+
+101
+00:04:52,075 --> 00:04:54,118
+That's why Tuesday happened twice.
+
+102
+00:04:55,568 --> 00:04:59,048
+Cross it going west, coming home, and you skip forward a day.
+
+103
+00:05:00,548 --> 00:05:04,210
+If you go through U T C, you don't have to think about it.
+
+104
+00:05:04,210 --> 00:05:05,978
+The date looks after itself.
+
+105
+00:05:07,398 --> 00:05:09,638
+Now, the mistakes that cost marks.
+
+106
+00:05:11,088 --> 00:05:12,005
+Mistake one.
+
+107
+00:05:12,005 --> 00:05:13,380
+Changing five a.m.
+
+108
+00:05:13,380 --> 00:05:17,658
+in Los Angeles to U T C, and taking off the eight again.
+
+109
+00:05:19,138 --> 00:05:21,787
+Los Angeles is behind U T C.
+
+110
+00:05:21,787 --> 00:05:23,962
+So U T C must be later.
+
+111
+00:05:23,962 --> 00:05:24,908
+Add eight.
+
+112
+00:05:24,908 --> 00:05:25,665
+One p.m.
+
+113
+00:05:25,665 --> 00:05:29,638
+Always ask yourself, which place is ahead?
+
+114
+00:05:31,028 --> 00:05:31,986
+Mistake two.
+
+115
+00:05:31,986 --> 00:05:35,018
+Using plus ten for Sydney in December.
+
+116
+00:05:36,438 --> 00:05:39,689
+December is daylight saving, so it's plus eleven.
+
+117
+00:05:39,689 --> 00:05:43,338
+When a question gives you a month and a city, check it.
+
+118
+00:05:44,695 --> 00:05:48,073
+Here's an exam style question to finish.
+
+119
+00:05:48,073 --> 00:05:53,309
+A plane leaves Perth, U T C plus eight, at six forty five p.m.
+
+120
+00:05:53,309 --> 00:05:54,323
+on Thursday.
+
+121
+00:05:54,323 --> 00:05:59,136
+It lands in London, U T C plus zero, at four fifteen a.m.
+
+122
+00:05:59,136 --> 00:06:01,079
+on Friday, London time.
+
+123
+00:06:01,079 --> 00:06:03,697
+Part a, how long is the flight?
+
+124
+00:06:03,697 --> 00:06:09,355
+Part b, what time is it in Brisbane, U T C plus ten, when it lands?
+
+125
+00:06:10,845 --> 00:06:13,005
+Pause the video and have a go first.
+
+126
+00:06:14,345 --> 00:06:15,608
+Welcome back.
+
+127
+00:06:15,608 --> 00:06:16,288
+Part a.
+
+128
+00:06:16,288 --> 00:06:18,619
+Put both times in U T C.
+
+129
+00:06:18,619 --> 00:06:25,029
+Six forty five p.m., take away eight hours, is ten forty five a.m.
+
+130
+00:06:25,029 --> 00:06:26,195
+on Thursday.
+
+131
+00:06:27,605 --> 00:06:32,702
+London is plus zero, so the landing time is already U T C.
+
+132
+00:06:32,702 --> 00:06:34,196
+Four fifteen a.m.
+
+133
+00:06:34,196 --> 00:06:35,075
+on Friday.
+
+134
+00:06:36,595 --> 00:06:37,531
+Now count.
+
+135
+00:06:37,531 --> 00:06:39,310
+Ten forty five a.m.
+
+136
+00:06:39,310 --> 00:06:41,370
+to ten forty five p.m.
+
+137
+00:06:41,370 --> 00:06:42,868
+is twelve hours.
+
+138
+00:06:42,868 --> 00:06:45,208
+Then to four fifteen a.m.
+
+139
+00:06:45,208 --> 00:06:47,455
+is five and a half more.
+
+140
+00:06:48,885 --> 00:06:51,645
+So the flight takes seventeen and a half hours.
+
+141
+00:06:52,935 --> 00:06:53,670
+Part b.
+
+142
+00:06:53,670 --> 00:06:55,874
+Brisbane is plus ten.
+
+143
+00:06:55,874 --> 00:07:01,541
+Four fifteen a.m., plus ten hours, is two fifteen p.m.
+
+144
+00:07:01,541 --> 00:07:02,590
+on Friday.
+
+145
+00:07:02,590 --> 00:07:03,115
+Done!
+
+146
+00:07:04,535 --> 00:07:08,434
+So, fifteen degrees is one hour, and east is ahead.
+
+147
+00:07:08,434 --> 00:07:14,551
+For any flight, change to U T C, add the flying time, then change to local time.
+
+148
+00:07:14,551 --> 00:07:16,845
+And check for daylight saving.
+
+149
+00:07:18,305 --> 00:07:23,535
+Next in the playlist is right-angled trig, with angles of elevation and depression.
+
+150
+00:07:24,985 --> 00:07:29,215
+And if you want more practice questions like these, the Show Your Working study
+
+151
+00:07:29,215 --> 00:07:31,250
+guide for your course is linked below.
+
+152
+00:07:31,250 --> 00:07:32,535
+See you in the next one.
