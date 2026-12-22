@@ -1,0 +1,38 @@
+{
+ "title": "Time Series: Trend, Seasonality and the $64k Trap",
+ "description": "How to describe a time series plot: trend, seasonality and irregular fluctuations, plus cycles, outliers and structural change. Worked examples in context, and an exam-style question on telling a seasonal drop from a decreasing trend.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Sales doubled, but the shop is shrinking\n0:27 What a time series is\n1:04 Trend, seasonality and irregular fluctuations\n1:44 Cycles, structural change and outliers\n2:20 Example 1: library visits\n3:18 Example 2: a structural change\n4:04 Back to the ice cream shop\n4:46 Common mistakes that cost marks\n5:21 Exam-style question: electricity use\n6:38 Summary\n\nWhat's covered\n• Reading a time series plot, with time on the horizontal axis\n• Trend, seasonality and irregular fluctuations\n• Cycles, outliers and structural change, and how to tell them apart\n• Comparing the same season in different years to see the trend\n• Describing a time series in context for full marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know reading a line graph.\n\nShow your working.\n\n#maths #timeseries #statistics",
+ "tags": [
+  "time series",
+  "time series plot",
+  "trend and seasonality",
+  "seasonality",
+  "irregular fluctuations",
+  "structural change",
+  "time series analysis",
+  "describe a time series",
+  "general maths",
+  "data analysis",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "TASC General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:20 Describe the time series of yearly library visits from 2015 to 2024.",
+  "3:18 A bus route averages about 40 passengers a day, then about 60 from month 7. Describe what happened.",
+  "4:04 An ice cream shop's sales double from Q3 to Q4. Is the business growing?",
+  "5:21 Describe the trend and seasonality in a home's electricity use. Does a fall from Q3 to Q4 show a decreasing trend?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 4",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 4"
+ ]
+}

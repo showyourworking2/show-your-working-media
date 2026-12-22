@@ -1,0 +1,523 @@
+1
+00:00:00,750 --> 00:00:05,551
+An ice cream shop sells thirty two thousand dollars in one quarter.
+
+2
+00:00:05,551 --> 00:00:08,919
+The next quarter, it sells sixty four thousand.
+
+3
+00:00:08,919 --> 00:00:10,280
+Sales just doubled!
+
+4
+00:00:11,760 --> 00:00:14,075
+The owner says, business is booming.
+
+5
+00:00:14,075 --> 00:00:16,391
+But this shop is actually shrinking.
+
+6
+00:00:16,391 --> 00:00:17,420
+Can you see why?
+
+7
+00:00:18,910 --> 00:00:22,903
+You only need to know what to look for in a time series plot.
+
+8
+00:00:22,903 --> 00:00:25,980
+Trend, seasonality, and irregular fluctuations.
+
+9
+00:00:27,400 --> 00:00:32,375
+A time series is just one variable, measured again and again over time.
+
+10
+00:00:32,375 --> 00:00:37,280
+Usually at equal gaps, like every month, every quarter, or every year.
+
+11
+00:00:38,690 --> 00:00:43,859
+Time always goes on the horizontal axis, because time is the explanatory variable.
+
+12
+00:00:43,859 --> 00:00:47,200
+The thing you're measuring goes on the vertical axis.
+
+13
+00:00:48,600 --> 00:00:52,920
+Then plot each value, and join the points with straight lines, in order.
+
+14
+00:00:52,920 --> 00:00:55,380
+The lines make the pattern easier to see.
+
+15
+00:00:56,850 --> 00:00:58,371
+Here's the habit to build.
+
+16
+00:00:58,371 --> 00:01:00,594
+Don't stare at one point and the next.
+
+17
+00:01:00,594 --> 00:01:03,110
+Look at the whole plot, from left to right.
+
+18
+00:01:04,530 --> 00:01:06,660
+Three features turn up again and again.
+
+19
+00:01:08,150 --> 00:01:09,262
+First, the trend.
+
+20
+00:01:09,262 --> 00:01:11,291
+That's the long term direction.
+
+21
+00:01:11,291 --> 00:01:16,460
+Is the data generally increasing, generally decreasing, or staying about level?
+
+22
+00:01:17,870 --> 00:01:19,278
+Second, seasonality.
+
+23
+00:01:19,278 --> 00:01:25,190
+That's a pattern that repeats at the same time in every period, over a year or less.
+
+24
+00:01:25,190 --> 00:01:28,920
+Think every summer, every December, or every weekend.
+
+25
+00:01:30,270 --> 00:01:32,403
+Third, irregular fluctuations.
+
+26
+00:01:32,403 --> 00:01:36,740
+These are small, random ups and downs that you can't predict.
+
+27
+00:01:36,740 --> 00:01:39,300
+Nearly every real data set has them.
+
+28
+00:01:40,820 --> 00:01:43,160
+One plot can have all three at once.
+
+29
+00:01:44,580 --> 00:01:47,010
+Three more words that earn marks when you see them.
+
+30
+00:01:48,470 --> 00:01:53,661
+A cycle is a long rise and fall, over more than a year, and usually with no fixed
+
+31
+00:01:53,661 --> 00:01:54,110
+length.
+
+32
+00:01:54,110 --> 00:01:55,520
+The economy does this.
+
+33
+00:01:57,000 --> 00:01:59,895
+A structural change is a sudden, lasting shift.
+
+34
+00:01:59,895 --> 00:02:04,330
+The pattern jumps to a new level or a new direction, and it stays there.
+
+35
+00:02:05,830 --> 00:02:10,202
+And an outlier is one value that sits well away from the pattern around it.
+
+36
+00:02:10,202 --> 00:02:12,300
+Then everything goes back to normal.
+
+37
+00:02:13,820 --> 00:02:16,054
+So one odd point is an outlier.
+
+38
+00:02:16,054 --> 00:02:19,080
+A shift that lasts is a structural change.
+
+39
+00:02:20,500 --> 00:02:21,291
+Example one.
+
+40
+00:02:21,291 --> 00:02:26,431
+This plot shows the visits to a town library each year, from twenty fifteen to
+
+41
+00:02:26,431 --> 00:02:27,683
+twenty twenty four.
+
+42
+00:02:27,683 --> 00:02:29,330
+Describe the time series.
+
+43
+00:02:30,740 --> 00:02:32,053
+Start with the trend.
+
+44
+00:02:32,053 --> 00:02:35,681
+Visits go from twenty thousand up to thirty four thousand.
+
+45
+00:02:35,681 --> 00:02:37,620
+So there's an increasing trend.
+
+46
+00:02:39,030 --> 00:02:40,689
+Next, anything unusual?
+
+47
+00:02:40,689 --> 00:02:44,799
+In twenty twenty, there were only twelve thousand visits.
+
+48
+00:02:44,799 --> 00:02:48,332
+The years around it are close to thirty thousand.
+
+49
+00:02:48,332 --> 00:02:49,630
+That's an outlier.
+
+50
+00:02:51,100 --> 00:02:52,739
+Is it a structural change?
+
+51
+00:02:52,739 --> 00:02:52,928
+No.
+
+52
+00:02:52,928 --> 00:02:57,340
+In twenty twenty one, the visits are straight back to the old pattern.
+
+53
+00:02:58,830 --> 00:03:00,017
+And seasonality?
+
+54
+00:03:00,017 --> 00:03:01,055
+We can't tell.
+
+55
+00:03:01,055 --> 00:03:06,320
+There's only one value per year, and seasonality happens inside a year.
+
+56
+00:03:07,840 --> 00:03:09,454
+Now write it in context.
+
+57
+00:03:09,454 --> 00:03:14,970
+Library visits show an increasing trend from twenty fifteen to twenty twenty four,
+
+58
+00:03:14,970 --> 00:03:17,190
+with an outlier in twenty twenty.
+
+59
+00:03:18,552 --> 00:03:19,284
+Example two.
+
+60
+00:03:19,284 --> 00:03:24,162
+A bus route records its average number of passengers per day, for twelve months.
+
+61
+00:03:24,162 --> 00:03:27,699
+A train station opened nearby at the start of month seven.
+
+62
+00:03:27,699 --> 00:03:29,102
+Describe what happened.
+
+63
+00:03:30,572 --> 00:03:34,525
+For months one to six, the values stay close to forty.
+
+64
+00:03:34,525 --> 00:03:37,014
+Just small irregular fluctuations.
+
+65
+00:03:37,014 --> 00:03:38,112
+No clear trend.
+
+66
+00:03:39,642 --> 00:03:42,343
+Then in month seven, it jumps to sixty.
+
+67
+00:03:42,343 --> 00:03:44,420
+And look at what happens next.
+
+68
+00:03:44,420 --> 00:03:46,082
+It stays close to sixty.
+
+69
+00:03:47,512 --> 00:03:49,184
+A sudden shift that lasts.
+
+70
+00:03:49,184 --> 00:03:53,172
+That's a structural change, between month six and month seven.
+
+71
+00:03:54,702 --> 00:03:57,516
+This matters if you want to make a prediction.
+
+72
+00:03:57,516 --> 00:03:59,352
+Use the data after the change.
+
+73
+00:03:59,352 --> 00:04:03,512
+One line through all twelve months would mix two different patterns.
+
+74
+00:04:04,932 --> 00:04:06,548
+Back to the ice cream shop.
+
+75
+00:04:06,548 --> 00:04:09,481
+Sales doubled from quarter three to quarter four.
+
+76
+00:04:09,481 --> 00:04:13,312
+But quarter three is winter, and quarter four heads into summer.
+
+77
+00:04:14,812 --> 00:04:17,609
+That jump happens every single year.
+
+78
+00:04:17,609 --> 00:04:19,862
+It's seasonality, not growth.
+
+79
+00:04:21,292 --> 00:04:26,011
+To see the real direction, compare the same quarter in different years.
+
+80
+00:04:26,011 --> 00:04:30,862
+Quarter four was seventy two thousand, then sixty eight, then sixty four.
+
+81
+00:04:32,332 --> 00:04:34,572
+It drops by four thousand every year.
+
+82
+00:04:34,572 --> 00:04:36,872
+And every other quarter does the same.
+
+83
+00:04:38,342 --> 00:04:41,850
+So the trend is decreasing, with strong seasonality.
+
+84
+00:04:41,850 --> 00:04:45,492
+The shop is shrinking, even though sales just doubled!
+
+85
+00:04:46,912 --> 00:04:49,022
+Now, the mistakes that cost marks.
+
+86
+00:04:50,452 --> 00:04:51,266
+Mistake one.
+
+87
+00:04:51,266 --> 00:04:54,181
+Calling every up and down pattern seasonal.
+
+88
+00:04:54,181 --> 00:04:58,182
+If the peaks are several years apart, it can't be seasonal.
+
+89
+00:04:59,572 --> 00:05:03,608
+Seasonality repeats at the same time, within a year or less.
+
+90
+00:05:03,608 --> 00:05:05,492
+Longer than that is a cycle.
+
+91
+00:05:06,932 --> 00:05:07,905
+Mistake two.
+
+92
+00:05:07,905 --> 00:05:10,257
+Writing, it goes up and down.
+
+93
+00:05:10,257 --> 00:05:12,122
+That describes nothing.
+
+94
+00:05:13,552 --> 00:05:16,223
+Name each feature, and put it in context.
+
+95
+00:05:16,223 --> 00:05:20,522
+Sales show a decreasing trend, with seasonal peaks in quarter one.
+
+96
+00:05:21,942 --> 00:05:24,734
+Here's an exam style question to finish.
+
+97
+00:05:24,734 --> 00:05:29,619
+The plot shows a home's electricity use each quarter, for three years.
+
+98
+00:05:29,619 --> 00:05:32,899
+Part a, describe the trend and the seasonality.
+
+99
+00:05:32,899 --> 00:05:38,623
+Part b, in year three, the use fell from fourteen hundred to nine hundred kilowatt
+
+100
+00:05:38,623 --> 00:05:41,763
+hours between quarter three and quarter four.
+
+101
+00:05:41,763 --> 00:05:44,485
+Sam says this shows a decreasing trend.
+
+102
+00:05:44,485 --> 00:05:45,532
+Is Sam correct?
+
+103
+00:05:46,982 --> 00:05:49,332
+Pause the video and have a go first.
+
+104
+00:05:50,832 --> 00:05:51,736
+Welcome back.
+
+105
+00:05:51,736 --> 00:05:52,222
+Part a.
+
+106
+00:05:52,222 --> 00:05:53,474
+Look at the peaks.
+
+107
+00:05:53,474 --> 00:05:57,019
+Twelve hundred, thirteen hundred, fourteen hundred.
+
+108
+00:05:57,019 --> 00:05:58,062
+They're rising.
+
+109
+00:05:58,062 --> 00:06:02,302
+The low points rise too, from five, to six, to seven hundred.
+
+110
+00:06:03,752 --> 00:06:06,622
+So electricity use has an increasing trend.
+
+111
+00:06:08,122 --> 00:06:11,360
+The highest value is in quarter three, every year.
+
+112
+00:06:11,360 --> 00:06:12,785
+That's winter heating.
+
+113
+00:06:12,785 --> 00:06:17,902
+So there is seasonality, with a peak in quarter three and a low in quarter one.
+
+114
+00:06:19,382 --> 00:06:19,876
+Part b.
+
+115
+00:06:19,876 --> 00:06:21,216
+Sam is not correct.
+
+116
+00:06:21,216 --> 00:06:26,577
+The use falls from quarter three to quarter four every year, so that drop is
+
+117
+00:06:26,577 --> 00:06:27,212
+seasonal.
+
+118
+00:06:28,722 --> 00:06:31,933
+Compare quarter four with quarter four instead.
+
+119
+00:06:31,933 --> 00:06:34,871
+Seven hundred, eight hundred, nine hundred.
+
+120
+00:06:34,871 --> 00:06:35,827
+It's going up.
+
+121
+00:06:35,827 --> 00:06:37,672
+That's an increasing trend.
+
+122
+00:06:39,017 --> 00:06:40,365
+So, three features.
+
+123
+00:06:40,365 --> 00:06:42,706
+Trend is the long term direction.
+
+124
+00:06:42,706 --> 00:06:46,253
+Seasonality repeats at the same time every period.
+
+125
+00:06:46,253 --> 00:06:48,665
+Irregular fluctuations are random.
+
+126
+00:06:48,665 --> 00:06:51,857
+And watch for outliers and structural change.
+
+127
+00:06:53,317 --> 00:06:56,403
+Next in the playlist is smoothing with moving averages.
+
+128
+00:06:56,403 --> 00:07:00,107
+It's how you flatten out the seasons, so the trend is easy to see.
+
+129
+00:07:01,677 --> 00:07:05,717
+And if you want more practice questions like these, the Show Your Working study
+
+130
+00:07:05,717 --> 00:07:07,660
+guide for your course is linked below.
+
+131
+00:07:07,660 --> 00:07:08,887
+See you in the next one.
