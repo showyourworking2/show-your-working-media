@@ -1,0 +1,53 @@
+{
+ "title": "The Cosine Rule: Find Any Side or Angle (3 Examples)",
+ "description": "How to use the cosine rule to find a side (two sides and the included angle) or an angle (three sides) in a triangle with no right angle. c² = a² + b² − 2ab cos C, plus when to switch to the sine rule.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The two boats problem\n0:28 Pythagoras with a correction\n1:05 Two forms: side or angle\n1:32 Example 1: find a side\n2:21 Example 2: find an angle\n3:07 Example 3: cosine rule then sine rule\n4:03 Back to the boats\n4:33 Common mistakes that cost marks\n5:08 Exam-style question\n6:19 Summary\n\nWhat's covered\n• The cosine rule\n• Finding a side\n• Finding an angle\n• Cosine rule then sine rule\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, ACT Maths Methods, NSW Maths Advanced, NSW Maths Standard, QCE General Maths, QCE Maths Methods, SACE General Maths, SACE Maths Methods, TASC General Maths, TASC Maths Methods, VCE General Maths, VCE Specialist Maths, WACE Maths Applications, WACE Maths Methods. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know SOH CAH TOA and the sine rule.\n\nShow your working.\n\n#maths #trigonometry #cosinerule",
+ "tags": [
+  "cosine rule",
+  "law of cosines",
+  "non right angled triangles",
+  "find a side",
+  "find an angle",
+  "cosine rule and sine rule",
+  "trigonometry",
+  "obtuse angle",
+  "ACT Maths Applications maths",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "NSW Maths Standard maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "1:32 Find the third side when two sides are 5 and 7 with 120° between them.",
+  "2:21 Find the largest angle of a triangle with sides 6, 8 and 11.",
+  "3:08 Find the third side, then the smallest angle, of a triangle with sides 9 and 12 and 50° between them.",
+  "4:03 Find how far apart two boats are.",
+  "5:09 Find all three angles of triangle XYZ with sides 14, 9 and 8 cm."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE General Maths Unit 2",
+  "NSW Maths Standard 2 Year 12",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Applications ATAR Unit 2",
+  "WACE Mathematics Methods ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC General Maths Level 3",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Applications Unit 2",
+  "ACT BSSS Mathematical Methods Unit 1",
+  "VCE Specialist Maths Unit 2",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

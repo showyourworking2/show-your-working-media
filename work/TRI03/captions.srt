@@ -1,0 +1,339 @@
+1
+00:00:00,750 --> 00:00:06,205
+A triangular block of land has sides thirteen, fourteen and fifteen metres.
+
+2
+00:00:06,205 --> 00:00:06,933
+No height.
+
+3
+00:00:06,933 --> 00:00:07,660
+No angles.
+
+4
+00:00:09,120 --> 00:00:13,380
+Half base times height is no use here, because nobody measured the height.
+
+5
+00:00:14,860 --> 00:00:19,832
+But the area is exactly eighty four square metres, and by the end of this video
+
+6
+00:00:19,832 --> 00:00:22,350
+you'll get that in about thirty seconds.
+
+7
+00:00:23,770 --> 00:00:25,578
+Start with what you know.
+
+8
+00:00:25,578 --> 00:00:28,110
+Area equals half base times height.
+
+9
+00:00:29,580 --> 00:00:34,760
+Take side a as the base, and let C be the angle between sides a and b.
+
+10
+00:00:36,280 --> 00:00:37,841
+Drop the height h.
+
+11
+00:00:37,841 --> 00:00:44,430
+In that right-angled triangle, sine C equals h over b, so h equals b sine C.
+
+12
+00:00:45,910 --> 00:00:50,627
+Put that into half base times height, and the area is half a b sine C.
+
+13
+00:00:50,627 --> 00:00:53,120
+Two sides and the angle between them.
+
+14
+00:00:54,540 --> 00:00:55,367
+Example one.
+
+15
+00:00:55,367 --> 00:01:01,016
+Two sides are eight centimetres and eleven centimetres, and the angle between them
+
+16
+00:01:01,016 --> 00:01:02,600
+is thirty five degrees.
+
+17
+00:01:04,080 --> 00:01:09,270
+Area equals half times eight times eleven times sine thirty five.
+
+18
+00:01:10,680 --> 00:01:15,550
+Half of eight times eleven is forty four, so it's forty four sine thirty five.
+
+19
+00:01:17,040 --> 00:01:20,640
+That's about twenty five point two four square centimetres.
+
+20
+00:01:22,060 --> 00:01:24,170
+Example two runs it backwards.
+
+21
+00:01:24,170 --> 00:01:29,585
+A triangle has sides five and twelve centimetres and an area of twenty square
+
+22
+00:01:29,585 --> 00:01:30,429
+centimetres.
+
+23
+00:01:30,429 --> 00:01:32,890
+Find the angle between those sides.
+
+24
+00:01:34,360 --> 00:01:38,796
+Twenty equals half times five times twelve times sine C.
+
+25
+00:01:38,796 --> 00:01:40,460
+That's thirty sine C.
+
+26
+00:01:41,900 --> 00:01:46,320
+So sine C equals twenty over thirty, which is two thirds.
+
+27
+00:01:47,790 --> 00:01:52,010
+Inverse sine gives C as about forty one point eight degrees.
+
+28
+00:01:53,530 --> 00:01:58,385
+But sine is also positive in the second quadrant, so C could be one hundred and
+
+29
+00:01:58,385 --> 00:02:03,301
+eighty minus forty one point eight, about one hundred and thirty eight point two
+
+30
+00:02:03,301 --> 00:02:03,793
+degrees.
+
+31
+00:02:03,793 --> 00:02:07,050
+Both triangles have that area, so both answers count.
+
+32
+00:02:08,470 --> 00:02:10,894
+What if you only have the three sides?
+
+33
+00:02:10,894 --> 00:02:12,170
+That's Heron's rule.
+
+34
+00:02:13,650 --> 00:02:16,253
+First find s, the semi-perimeter.
+
+35
+00:02:16,253 --> 00:02:20,750
+That's half the perimeter, a plus b plus c, all over two.
+
+36
+00:02:22,290 --> 00:02:29,717
+Then the area is the square root of s, times s minus a, times s minus b, times s
+
+37
+00:02:29,717 --> 00:02:30,460
+minus c.
+
+38
+00:02:31,920 --> 00:02:33,430
+No angles needed at all.
+
+39
+00:02:34,850 --> 00:02:36,717
+Back to the block of land.
+
+40
+00:02:36,717 --> 00:02:41,600
+Thirteen, fourteen and fifteen add to forty two, so s is twenty one.
+
+41
+00:02:43,130 --> 00:02:49,690
+s minus a, s minus b and s minus c are eight, seven and six.
+
+42
+00:02:51,140 --> 00:02:56,370
+Twenty one times eight times seven times six is seven thousand and fifty six.
+
+43
+00:02:57,780 --> 00:03:02,195
+The square root of seven thousand and fifty six is exactly eighty four.
+
+44
+00:03:02,195 --> 00:03:04,620
+The block is eighty four square metres.
+
+45
+00:03:06,040 --> 00:03:07,125
+Example three.
+
+46
+00:03:07,125 --> 00:03:12,550
+Find the area of a triangle with sides five, six and nine centimetres.
+
+47
+00:03:14,040 --> 00:03:17,122
+The perimeter is twenty, so s is ten.
+
+48
+00:03:17,122 --> 00:03:21,120
+Then s minus each side gives five, four and one.
+
+49
+00:03:22,600 --> 00:03:26,500
+Ten times five times four times one is two hundred.
+
+50
+00:03:27,950 --> 00:03:33,350
+So the area is root two hundred, about fourteen point one four square centimetres.
+
+51
+00:03:34,770 --> 00:03:37,030
+Now, the mistakes that cost marks.
+
+52
+00:03:38,470 --> 00:03:39,366
+Mistake one.
+
+53
+00:03:39,366 --> 00:03:42,952
+Using an angle that isn't between the two sides.
+
+54
+00:03:42,952 --> 00:03:47,360
+In half a b sine C, angle C must sit between sides a and b.
+
+55
+00:03:48,860 --> 00:03:49,723
+Mistake two.
+
+56
+00:03:49,723 --> 00:03:52,744
+Using the whole perimeter in Heron's rule.
+
+57
+00:03:52,744 --> 00:03:54,470
+s is half the perimeter.
+
+58
+00:03:55,940 --> 00:03:57,010
+Mistake three.
+
+59
+00:03:57,010 --> 00:03:58,692
+Calculator in radians.
+
+60
+00:03:58,692 --> 00:04:02,590
+For an angle in degrees, check it's in degree mode.
+
+61
+00:04:04,010 --> 00:04:06,810
+Here's an exam style question.
+
+62
+00:04:06,810 --> 00:04:14,648
+In triangle P Q R, P Q is nine centimetres, Q R is twelve centimetres, and angle P Q
+
+63
+00:04:14,648 --> 00:04:16,981
+R is forty eight degrees.
+
+64
+00:04:16,981 --> 00:04:17,634
+Part a.
+
+65
+00:04:17,634 --> 00:04:18,941
+Find the area.
+
+66
+00:04:18,941 --> 00:04:19,594
+Part b.
+
+67
+00:04:19,594 --> 00:04:23,700
+Find the perpendicular height from P to Q R.
+
+68
+00:04:25,150 --> 00:04:27,310
+Pause the video and have a go first.
+
+69
+00:04:28,840 --> 00:04:29,815
+Welcome back.
+
+70
+00:04:29,815 --> 00:04:30,340
+Part a.
+
+71
+00:04:30,340 --> 00:04:36,190
+Angle Q sits between the two given sides, so the area is half times nine times
+
+72
+00:04:36,190 --> 00:04:38,440
+twelve times sine forty eight.
+
+73
+00:04:39,920 --> 00:04:45,130
+That's fifty four sine forty eight, about forty point one three square centimetres.
+
+74
+00:04:46,640 --> 00:04:47,211
+Part b.
+
+75
+00:04:47,211 --> 00:04:51,534
+Area is half base times height, with Q R as the base.
+
+76
+00:04:51,534 --> 00:04:55,530
+So the height is two times the area, over twelve.
+
+77
+00:04:57,000 --> 00:05:00,011
+That's about six point six nine centimetres.
+
+78
+00:05:00,011 --> 00:05:03,500
+Check: nine sine forty eight gives the same height.
+
+79
+00:05:04,920 --> 00:05:08,259
+So, two sides and the angle between them?
+
+80
+00:05:08,259 --> 00:05:10,214
+Area is half a b sine C.
+
+81
+00:05:10,214 --> 00:05:12,332
+Three sides and no angles?
+
+82
+00:05:12,332 --> 00:05:16,160
+Use Heron's rule, with s as half the perimeter.
+
+83
+00:05:17,620 --> 00:05:22,031
+If you want more practice questions like these, the Show Your Working study guide
+
+84
+00:05:22,031 --> 00:05:23,773
+for your course is linked below.
+
+85
+00:05:23,773 --> 00:05:25,080
+See you in the next one.
