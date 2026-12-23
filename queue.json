@@ -9857,12 +9857,26 @@
     }
    ],
    "order": 172,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "nnq0peXECV0",
+   "publish_at": "2026-12-24T09:49:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "No right angle? Use this #shorts",
+     "status": "live",
+     "yt_id": "ubYbifFV8lY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/7dd737daf42bb594457b24ce10e48373e5392d2d/short0.mp4",
+     "ig_caption_file": "work/TRI04/short0.json"
+    }
+   ],
    "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload.",
-   "claimed_at": "2026-12-24T02:13:52+10:00"
+   "claimed_at": "2026-12-24T02:13:52+10:00",
+   "yt_title": "The Sine Rule: Finding Sides and Angles",
+   "upload_sha": "7dd737daf42bb594457b24ce10e48373e5392d2d"
   },
   {
    "id": "TRI05",
@@ -9943,12 +9957,26 @@
     }
    ],
    "order": 173,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "nccfv3rtyrg",
+   "publish_at": "2026-12-24T09:49:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "One triangle? There are two #shorts",
+     "status": "live",
+     "yt_id": "fVwTx8nuVEw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/13a7bf95d6dcf96239884c11c46449c99a088ef5/short0.mp4",
+     "ig_caption_file": "work/TRI05/short0.json"
+    }
+   ],
    "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload.",
-   "claimed_at": "2026-12-24T02:13:52+10:00"
+   "claimed_at": "2026-12-24T02:13:52+10:00",
+   "yt_title": "Ambiguous Case of the Sine Rule: Two Triangles",
+   "upload_sha": "13a7bf95d6dcf96239884c11c46449c99a088ef5"
   },
   {
    "id": "TRI06",
@@ -10085,11 +10113,25 @@
     }
    ],
    "order": 174,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload."
+   "status": "live",
+   "yt_id": "YCFKWqripj4",
+   "publish_at": "2026-12-24T09:49:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "No right angle, no pair? Use this #shorts",
+     "status": "live",
+     "yt_id": "UQVvIQbboh8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d14fa794e01131d93e2860a820ec80343b8044dc/short0.mp4",
+     "ig_caption_file": "work/TRI06/short0.json"
+    }
+   ],
+   "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload.",
+   "yt_title": "The Cosine Rule: Find Any Side or Angle (3 Examples)",
+   "upload_sha": "d14fa794e01131d93e2860a820ec80343b8044dc"
   },
   {
    "id": "TRI03",
@@ -10191,11 +10233,25 @@
     }
    ],
    "order": 175,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload."
+   "status": "live",
+   "yt_id": "4xL82PUI-Js",
+   "publish_at": "2026-12-24T09:49:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Triangle area with no height #shorts",
+     "status": "live",
+     "yt_id": "NdLPCBvIjsY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/930bd04a31ade1517d6b8187ce5b004701f32d13/short0.mp4",
+     "ig_caption_file": "work/TRI03/short0.json"
+    }
+   ],
+   "notes": "Rendered 24 Dec, not uploaded: waiting for Yushan to approve upload.",
+   "yt_title": "Area of a Triangle: ½ab sin C and Heron's Rule (4 Examples)",
+   "upload_sha": "930bd04a31ade1517d6b8187ce5b004701f32d13"
   },
   {
    "id": "SEQ02",
