@@ -1720,10 +1720,11 @@
      "status": "live",
      "yt_id": "9IBevgEiIw0",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2026-12-23T12:26:57+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/a0da0c7566a477d5045bb7fc1005b8c7fa41d136/short0.mp4",
-     "ig_caption_file": "work/FUN14/short0.json"
+     "ig_caption_file": "work/FUN14/short0.json",
+     "ig_permalink": "https://www.instagram.com/reel/DhRjTgBRDwn/"
     }
    ],
    "notes": "",

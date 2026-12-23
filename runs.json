@@ -68,10 +68,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-16T18:43",
-      "text": "Interactive run: CAL12 and its Short published (public)"
-    },
-    {
       "at": "2026-12-16T19:25",
       "text": "Reel posted: Postcodes are numbers. So why aren't they numerical?"
     },
@@ -306,6 +302,10 @@
     {
       "at": "2026-12-23T11:45:00+10:00",
       "text": "Script run: 6 scripts already waiting (buffer full), none written."
+    },
+    {
+      "at": "2026-12-23T12:27:00+10:00",
+      "text": "Reel posted: Centre and radius in under a minute"
     }
   ]
 }
