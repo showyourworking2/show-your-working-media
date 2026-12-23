@@ -1,0 +1,174 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene00.wav",
+  "duration": 26.38,
+  "beats": [
+   [
+    0.2,
+    7.95
+   ],
+   [
+    9.43,
+    11.03
+   ],
+   [
+    12.49,
+    25.03
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene01.wav",
+  "duration": 30.06,
+  "beats": [
+   [
+    1.36,
+    12.48
+   ],
+   [
+    13.9,
+    17.04
+   ],
+   [
+    18.47,
+    22.31
+   ],
+   [
+    23.77,
+    28.66
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene02.wav",
+  "duration": 34.46,
+  "beats": [
+   [
+    1.4,
+    11.0
+   ],
+   [
+    12.48,
+    17.13
+   ],
+   [
+    18.52,
+    24.88
+   ],
+   [
+    26.35,
+    33.07
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene03.wav",
+  "duration": 27.82,
+  "beats": [
+   [
+    1.39,
+    3.79
+   ],
+   [
+    5.22,
+    9.06
+   ],
+   [
+    10.55,
+    17.16
+   ],
+   [
+    18.6,
+    26.47
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene04.wav",
+  "duration": 28.52,
+  "beats": [
+   [
+    1.36,
+    7.69
+   ],
+   [
+    9.13,
+    16.7
+   ],
+   [
+    18.17,
+    22.16
+   ],
+   [
+    23.62,
+    27.14
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene05.wav",
+  "duration": 28.08,
+  "beats": [
+   [
+    1.39,
+    3.77
+   ],
+   [
+    5.18,
+    11.53
+   ],
+   [
+    12.97,
+    18.92
+   ],
+   [
+    20.32,
+    26.72
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene06.wav",
+  "duration": 52.53,
+  "beats": [
+   [
+    1.37,
+    17.62
+   ],
+   [
+    19.06,
+    21.32
+   ],
+   [
+    22.78,
+    29.75
+   ],
+   [
+    31.31,
+    36.39
+   ],
+   [
+    37.87,
+    41.48
+   ],
+   [
+    43.01,
+    51.18
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG10/vs/scene07.wav",
+  "duration": 23.198291666666666,
+  "beats": [
+   [
+    1.36,
+    14.33
+   ],
+   [
+    15.79,
+    23.15
+   ]
+  ]
+ }
+]
