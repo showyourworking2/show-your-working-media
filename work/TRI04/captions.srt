@@ -1,0 +1,275 @@
+1
+00:00:00,750 --> 00:00:05,380
+Two lookouts stand five hundred metres apart, and both spot the same fire.
+
+2
+00:00:06,900 --> 00:00:11,288
+One measures an angle of fifty degrees from the line between them, and the other
+
+3
+00:00:11,288 --> 00:00:12,550
+measures sixty degrees.
+
+4
+00:00:14,150 --> 00:00:18,037
+There's no right angle anywhere, so so ca toa won't work directly.
+
+5
+00:00:18,037 --> 00:00:22,867
+The sine rule puts the fire about four hundred and sixty one metres from the first
+
+6
+00:00:22,867 --> 00:00:23,338
+lookout.
+
+7
+00:00:23,338 --> 00:00:28,050
+By the end of this video you'll use it to find sides and angles in any triangle.
+
+8
+00:00:29,470 --> 00:00:33,754
+Label each side with the small letter of the angle facing it.
+
+9
+00:00:33,754 --> 00:00:35,650
+Side a is opposite angle A.
+
+10
+00:00:37,080 --> 00:00:44,132
+The sine rule says a over sine A equals b over sine B, which also equals c over sine
+
+11
+00:00:44,132 --> 00:00:44,300
+C.
+
+12
+00:00:45,710 --> 00:00:49,660
+To find an angle, it's easier to flip it, with the sines on top.
+
+13
+00:00:51,090 --> 00:00:55,100
+You need one complete pair, a side and the angle opposite it.
+
+14
+00:00:56,520 --> 00:00:57,646
+Back to the fire.
+
+15
+00:00:57,646 --> 00:01:03,141
+The angles in a triangle add to one hundred and eighty, so the angle at the fire is
+
+16
+00:01:03,141 --> 00:01:04,200
+seventy degrees.
+
+17
+00:01:05,630 --> 00:01:09,700
+Now we have a pair, five hundred metres facing seventy degrees.
+
+18
+00:01:11,150 --> 00:01:15,460
+The distance x from the first lookout faces the sixty degree angle.
+
+19
+00:01:16,950 --> 00:01:22,623
+So x equals five hundred times sine sixty over sine seventy, which is about four
+
+20
+00:01:22,623 --> 00:01:24,680
+hundred and sixty one metres.
+
+21
+00:01:26,100 --> 00:01:27,716
+Now find an angle.
+
+22
+00:01:27,716 --> 00:01:34,000
+Say side a is ten, side b is seven, and angle A is sixty five degrees.
+
+23
+00:01:35,430 --> 00:01:37,181
+Put the sines on top.
+
+24
+00:01:37,181 --> 00:01:41,350
+Sine B over seven equals sine sixty five over ten.
+
+25
+00:01:42,790 --> 00:01:46,750
+So sine B is about zero point six three four four.
+
+26
+00:01:48,210 --> 00:01:53,053
+Inverse sine gives angle B as about thirty nine point four degrees.
+
+27
+00:01:53,053 --> 00:01:56,450
+Because b is shorter than a, B has to be acute.
+
+28
+00:01:57,870 --> 00:01:59,387
+Which rule should you pick?
+
+29
+00:01:59,387 --> 00:02:04,050
+Use the sine rule when you have a side and its opposite angle, plus one more piece.
+
+30
+00:02:05,470 --> 00:02:10,734
+Use the cosine rule when you have two sides and the angle between them, or all three
+
+31
+00:02:10,734 --> 00:02:11,110
+sides.
+
+32
+00:02:12,590 --> 00:02:16,062
+And if there is a right angle, stick with so ca toa.
+
+33
+00:02:16,062 --> 00:02:16,930
+It's quicker.
+
+34
+00:02:18,350 --> 00:02:20,510
+Now, the mistakes that cost marks.
+
+35
+00:02:21,980 --> 00:02:22,828
+Mistake one.
+
+36
+00:02:22,828 --> 00:02:25,373
+Pairing a side with the wrong angle.
+
+37
+00:02:25,373 --> 00:02:28,200
+Each side goes with the angle facing it.
+
+38
+00:02:29,630 --> 00:02:30,525
+Mistake two.
+
+39
+00:02:30,525 --> 00:02:32,390
+Rounding halfway through.
+
+40
+00:02:32,390 --> 00:02:35,300
+Keep the full value in your calculator.
+
+41
+00:02:36,770 --> 00:02:37,725
+Mistake three.
+
+42
+00:02:37,725 --> 00:02:42,634
+Finding an angle and leaving it there when the question asks for a side.
+
+43
+00:02:42,634 --> 00:02:44,270
+Read the question again.
+
+44
+00:02:45,690 --> 00:02:48,450
+Here's an exam style question.
+
+45
+00:02:48,450 --> 00:02:55,901
+In triangle P Q R, angle P is thirty five degrees, angle Q is eighty degrees, and
+
+46
+00:02:55,901 --> 00:02:58,569
+side p is twelve centimetres.
+
+47
+00:02:58,569 --> 00:02:59,213
+Part a.
+
+48
+00:02:59,213 --> 00:03:00,409
+Find angle R.
+
+49
+00:03:00,409 --> 00:03:01,052
+Part b.
+
+50
+00:03:01,052 --> 00:03:02,156
+Find side q.
+
+51
+00:03:02,156 --> 00:03:02,800
+Part c.
+
+52
+00:03:02,800 --> 00:03:05,560
+Find the area of the triangle.
+
+53
+00:03:07,040 --> 00:03:09,400
+Pause the video and have a go first.
+
+54
+00:03:10,910 --> 00:03:11,908
+Welcome back.
+
+55
+00:03:11,908 --> 00:03:12,445
+Part a.
+
+56
+00:03:12,445 --> 00:03:18,280
+One hundred and eighty minus thirty five minus eighty is sixty five degrees.
+
+57
+00:03:19,760 --> 00:03:20,368
+Part b.
+
+58
+00:03:20,368 --> 00:03:25,230
+q equals twelve times sine eighty over sine thirty five.
+
+59
+00:03:26,660 --> 00:03:29,220
+That's about twenty point six centimetres.
+
+60
+00:03:30,590 --> 00:03:31,104
+Part c.
+
+61
+00:03:31,104 --> 00:03:37,274
+The area is half times p times q times sine R, which is about one hundred and twelve
+
+62
+00:03:37,274 --> 00:03:38,670
+square centimetres.
+
+63
+00:03:40,090 --> 00:03:46,256
+So, find a side and its opposite angle, match every other side with the angle facing
+
+64
+00:03:46,256 --> 00:03:47,284
+it, and solve.
+
+65
+00:03:47,284 --> 00:03:47,871
+No pair?
+
+66
+00:03:47,871 --> 00:03:49,780
+Reach for the cosine rule.
+
+67
+00:03:51,250 --> 00:03:55,649
+If you want more practice questions like these, the Show Your Working study guide
+
+68
+00:03:55,649 --> 00:03:57,387
+for your course is linked below.
+
+69
+00:03:57,387 --> 00:03:58,690
+See you in the next one.
