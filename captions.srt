@@ -1,0 +1,463 @@
+1
+00:00:00,750 --> 00:00:04,871
+Four players, A, B, C and D, play a round robin.
+
+2
+00:00:04,871 --> 00:00:07,790
+Everyone plays everyone else once.
+
+3
+00:00:09,250 --> 00:00:11,402
+A and B both win two games.
+
+4
+00:00:11,402 --> 00:00:13,394
+So who gets ranked first?
+
+5
+00:00:13,394 --> 00:00:14,350
+Flip a coin?
+
+6
+00:00:15,820 --> 00:00:16,008
+No.
+
+7
+00:00:16,008 --> 00:00:20,907
+A matrix breaks the tie, by counting not just who you beat, but who they beat.
+
+8
+00:00:20,907 --> 00:00:24,550
+By the end of this video you'll rank the whole tournament.
+
+9
+00:00:25,970 --> 00:00:31,588
+First, a binary matrix is a matrix where every entry is a zero or a one.
+
+10
+00:00:31,588 --> 00:00:33,460
+It's a yes or no record.
+
+11
+00:00:35,040 --> 00:00:39,154
+A communication matrix is a binary matrix for a network.
+
+12
+00:00:39,154 --> 00:00:44,150
+Put a one in row P, column Q, if P can send a message straight to Q.
+
+13
+00:00:45,600 --> 00:00:47,319
+Here's a radio network.
+
+14
+00:00:47,319 --> 00:00:51,579
+P talks with Q and R, Q talks with R, and R talks with S.
+
+15
+00:00:51,579 --> 00:00:55,390
+The links go both ways, so the matrix is symmetric.
+
+16
+00:00:56,810 --> 00:01:01,270
+And the leading diagonal is all zeros, because nobody radios themselves.
+
+17
+00:01:02,690 --> 00:01:04,168
+Now square the matrix.
+
+18
+00:01:04,168 --> 00:01:09,610
+C squared counts two step links, where the message goes through exactly one other
+
+19
+00:01:09,610 --> 00:01:10,080
+person.
+
+20
+00:01:11,540 --> 00:01:13,691
+Look at row P, column S.
+
+21
+00:01:13,691 --> 00:01:14,677
+It's a one.
+
+22
+00:01:14,677 --> 00:01:20,324
+So P can reach S through one person, and the network shows how.
+
+23
+00:01:20,324 --> 00:01:21,400
+P to R to S.
+
+24
+00:01:22,840 --> 00:01:27,451
+The diagonal of C squared counts messages that go out and come straight back to the
+
+25
+00:01:27,451 --> 00:01:27,840
+sender.
+
+26
+00:01:27,840 --> 00:01:29,840
+Those are redundant, so ignore them.
+
+27
+00:01:31,250 --> 00:01:36,348
+Add C and C squared, and every entry off the diagonal gives the number of ways to
+
+28
+00:01:36,348 --> 00:01:38,740
+send that message in one or two steps.
+
+29
+00:01:40,160 --> 00:01:41,518
+Now tournaments.
+
+30
+00:01:41,518 --> 00:01:46,867
+In a dominance matrix, a one in row A, column B means A beat B.
+
+31
+00:01:46,867 --> 00:01:48,310
+Row beats column.
+
+32
+00:01:49,800 --> 00:01:52,831
+Each row total is that player's number of wins.
+
+33
+00:01:52,831 --> 00:01:54,960
+That's called one step dominance.
+
+34
+00:01:56,410 --> 00:01:59,166
+Two step dominance is in D squared.
+
+35
+00:01:59,166 --> 00:02:03,890
+If A beat B, and B beat D, then A has a two step win over D.
+
+36
+00:02:05,370 --> 00:02:10,640
+Add the matrices, D plus D squared, and rank the players by their row totals.
+
+37
+00:02:12,060 --> 00:02:13,815
+Back to the tournament.
+
+38
+00:02:13,815 --> 00:02:15,952
+Here's the dominance matrix.
+
+39
+00:02:15,952 --> 00:02:20,150
+A's row has ones under B and C, because A beat B and C.
+
+40
+00:02:21,540 --> 00:02:22,480
+Step one.
+
+41
+00:02:22,480 --> 00:02:28,124
+The row totals of D are A two, B two, C one and D one.
+
+42
+00:02:28,124 --> 00:02:29,900
+A and B are tied.
+
+43
+00:02:31,310 --> 00:02:32,244
+Step two.
+
+44
+00:02:32,244 --> 00:02:33,698
+Now D squared.
+
+45
+00:02:33,698 --> 00:02:35,671
+Row A totals three.
+
+46
+00:02:35,671 --> 00:02:38,474
+A beat B, who beat C and D.
+
+47
+00:02:38,474 --> 00:02:41,070
+And A beat C, who beat D.
+
+48
+00:02:42,520 --> 00:02:45,147
+B's row of D squared totals two.
+
+49
+00:02:45,147 --> 00:02:48,020
+C's totals one, and D's totals two.
+
+50
+00:02:49,490 --> 00:02:50,518
+Step three.
+
+51
+00:02:50,518 --> 00:02:51,920
+Add the totals.
+
+52
+00:02:51,920 --> 00:02:55,285
+A has two plus three, which is five.
+
+53
+00:02:55,285 --> 00:02:58,930
+B has four, C has two, and D has three.
+
+54
+00:03:00,390 --> 00:03:04,330
+So the ranking is A first, then B, then D, then C.
+
+55
+00:03:04,330 --> 00:03:09,530
+The tie is broken, because A's wins came against stronger players.
+
+56
+00:03:10,950 --> 00:03:11,918
+One more type.
+
+57
+00:03:11,918 --> 00:03:17,450
+A permutation matrix is a square binary matrix with a single one in each row and
+
+58
+00:03:17,450 --> 00:03:18,280
+each column.
+
+59
+00:03:19,760 --> 00:03:23,655
+Multiply it by a column, and it rearranges the column.
+
+60
+00:03:23,655 --> 00:03:26,900
+Watch this one act on the letters T, A and R.
+
+61
+00:03:28,420 --> 00:03:32,860
+Row one has its one in column two, so it picks the second letter, A.
+
+62
+00:03:32,860 --> 00:03:35,080
+Row two picks the third letter, R.
+
+63
+00:03:35,080 --> 00:03:37,430
+Row three picks the first letter, T.
+
+64
+00:03:38,680 --> 00:03:40,536
+T, A, R becomes A, R, T.
+
+65
+00:03:40,536 --> 00:03:47,032
+With the permutation matrix on the left, it reorders the rows of what it multiplies.
+
+66
+00:03:47,032 --> 00:03:49,970
+On the right, it reorders the columns.
+
+67
+00:03:51,390 --> 00:03:53,850
+Now, the mistakes that cost marks.
+
+68
+00:03:55,260 --> 00:03:56,250
+Mistake one.
+
+69
+00:03:56,250 --> 00:03:59,881
+Reading a dominance matrix down the columns.
+
+70
+00:03:59,881 --> 00:04:04,750
+A one in row C, column D means C beat D, not that D beat C.
+
+71
+00:04:06,270 --> 00:04:08,332
+Always read across the row.
+
+72
+00:04:08,332 --> 00:04:09,630
+Row beats column.
+
+73
+00:04:11,090 --> 00:04:11,993
+Mistake two.
+
+74
+00:04:11,993 --> 00:04:14,026
+Ranking by D squared alone.
+
+75
+00:04:14,026 --> 00:04:17,640
+That ignores the games each player actually won.
+
+76
+00:04:19,130 --> 00:04:22,017
+Two step wins add to the one step wins.
+
+77
+00:04:22,017 --> 00:04:25,200
+Rank by the row totals of D plus D squared.
+
+78
+00:04:26,620 --> 00:04:28,996
+Here's an exam style question.
+
+79
+00:04:28,996 --> 00:04:35,650
+In a one way network, W can send to X and Z, X can send to Y, Y can send to W and Z,
+
+80
+00:04:35,650 --> 00:04:37,234
+and Z can send to X.
+
+81
+00:04:37,234 --> 00:04:37,788
+Part a.
+
+82
+00:04:37,788 --> 00:04:40,402
+Write the communication matrix C.
+
+83
+00:04:40,402 --> 00:04:40,956
+Part b.
+
+84
+00:04:40,956 --> 00:04:46,976
+In how many ways can Y send a message to X through exactly one other person?
+
+85
+00:04:46,976 --> 00:04:47,530
+Part c.
+
+86
+00:04:47,530 --> 00:04:51,570
+What's the fewest number of steps for X to reach W?
+
+87
+00:04:53,060 --> 00:04:55,420
+Pause the video and have a go first.
+
+88
+00:04:56,830 --> 00:04:58,128
+Welcome back.
+
+89
+00:04:58,128 --> 00:04:58,827
+Part a.
+
+90
+00:04:58,827 --> 00:05:01,722
+Row W has ones under X and Z.
+
+91
+00:05:01,722 --> 00:05:04,119
+Row X has a one under Y.
+
+92
+00:05:04,119 --> 00:05:07,014
+Row Y has ones under W and Z.
+
+93
+00:05:07,014 --> 00:05:09,810
+And row Z has a one under X.
+
+94
+00:05:11,340 --> 00:05:16,672
+Part b needs the entry in row Y, column X of C squared.
+
+95
+00:05:16,672 --> 00:05:19,580
+So multiply row Y by column X.
+
+96
+00:05:21,050 --> 00:05:23,596
+Row Y is one, zero, zero, one.
+
+97
+00:05:23,596 --> 00:05:26,397
+Column X is one, zero, zero, one.
+
+98
+00:05:26,397 --> 00:05:30,980
+That's one plus zero plus zero plus one, which is two.
+
+99
+00:05:32,480 --> 00:05:34,559
+So there are two ways.
+
+100
+00:05:34,559 --> 00:05:37,300
+Y to W to X, and Y to Z to X.
+
+101
+00:05:38,780 --> 00:05:39,468
+Part c.
+
+102
+00:05:39,468 --> 00:05:45,859
+X can't send to W directly, because row X, column W of C is zero.
+
+103
+00:05:45,859 --> 00:05:49,890
+But X can send to Y, and Y can send to W.
+
+104
+00:05:51,320 --> 00:05:55,101
+So the fewest is two steps, X to Y to W.
+
+105
+00:05:55,101 --> 00:06:03,041
+To confirm it, row X of C is zero, zero, one, zero, and column W is zero, zero, one,
+
+106
+00:06:03,041 --> 00:06:03,513
+zero.
+
+107
+00:06:03,513 --> 00:06:06,160
+That gives one in C squared.
+
+108
+00:06:07,527 --> 00:06:10,643
+So, binary matrices hold zeros and ones.
+
+109
+00:06:10,643 --> 00:06:15,238
+In a communication matrix, C squared counts two step links.
+
+110
+00:06:15,238 --> 00:06:21,002
+In a dominance matrix, row beats column, and you rank by D plus D squared.
+
+111
+00:06:21,002 --> 00:06:25,597
+And a permutation matrix rearranges whatever it multiplies.
+
+112
+00:06:27,047 --> 00:06:32,087
+Next up in the playlist is transition matrices, where a matrix predicts what happens
+
+113
+00:06:32,087 --> 00:06:33,407
+next, step after step.
+
+114
+00:06:34,887 --> 00:06:39,431
+And if you want more practice questions like these, the Show Your Working study
+
+115
+00:06:39,431 --> 00:06:41,617
+guide for your course is linked below.
+
+116
+00:06:41,617 --> 00:06:42,997
+See you in the next one.
