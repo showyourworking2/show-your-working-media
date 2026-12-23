@@ -1,0 +1,212 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene00.wav",
+  "duration": 19.98,
+  "beats": [
+   [
+    0.23,
+    5.98
+   ],
+   [
+    7.43,
+    11.28
+   ],
+   [
+    12.72,
+    18.63
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene01.wav",
+  "duration": 25.99,
+  "beats": [
+   [
+    1.36,
+    6.64
+   ],
+   [
+    8.15,
+    14.34
+   ],
+   [
+    15.79,
+    17.8
+   ],
+   [
+    19.3,
+    24.59
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene02.wav",
+  "duration": 31.33,
+  "beats": [
+   [
+    1.41,
+    3.76
+   ],
+   [
+    5.21,
+    9.82
+   ],
+   [
+    11.27,
+    16.42
+   ],
+   [
+    17.85,
+    21.22
+   ],
+   [
+    22.63,
+    29.96
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene03.wav",
+  "duration": 31.32,
+  "beats": [
+   [
+    1.37,
+    5.49
+   ],
+   [
+    6.99,
+    13.41
+   ],
+   [
+    14.8,
+    20.3
+   ],
+   [
+    21.77,
+    24.2
+   ],
+   [
+    25.7,
+    29.96
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene04.wav",
+  "duration": 26.42,
+  "beats": [
+   [
+    1.38,
+    6.55
+   ],
+   [
+    8.04,
+    13.38
+   ],
+   [
+    14.87,
+    19.58
+   ],
+   [
+    21.04,
+    25.05
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene05.wav",
+  "duration": 35.19,
+  "beats": [
+   [
+    1.39,
+    5.65
+   ],
+   [
+    7.1,
+    15.97
+   ],
+   [
+    17.39,
+    26.1
+   ],
+   [
+    27.6,
+    33.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene06.wav",
+  "duration": 21.46,
+  "beats": [
+   [
+    1.36,
+    3.26
+   ],
+   [
+    4.68,
+    7.87
+   ],
+   [
+    9.35,
+    11.12
+   ],
+   [
+    12.54,
+    15.86
+   ],
+   [
+    17.32,
+    20.07
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene07.wav",
+  "duration": 47.96,
+  "beats": [
+   [
+    1.4,
+    9.61
+   ],
+   [
+    11.11,
+    15.89
+   ],
+   [
+    17.3,
+    19.47
+   ],
+   [
+    20.91,
+    28.61
+   ],
+   [
+    30.08,
+    38.95
+   ],
+   [
+    40.33,
+    46.58
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/MAT02/vs/scene08.wav",
+  "duration": 23.437958333333334,
+  "beats": [
+   [
+    1.39,
+    9.03
+   ],
+   [
+    10.51,
+    14.33
+   ],
+   [
+    15.8,
+    23.39
+   ]
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "title": "Matrix Multiplication: Row by Column",
+ "description": "How to add, subtract and scale matrices, decide when two matrices can be multiplied, and multiply them by hand.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Multiply matching numbers?\n0:20 Add, subtract and scalar multiply\n0:44 Can you multiply?\n1:14 Row by column\n1:44 AB is not BA\n2:09 Sales times prices\n2:43 Common mistakes that cost marks\n3:03 Exam-style question\n3:50 Summary\n\nWhat's covered\n• Matrix addition and subtraction\n• Scalar multiplication\n• Conditions for multiplication\n• Multiplying by hand\n• Why order matters\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, ACT Specialist Maths, QCE General Maths, QCE Specialist Maths, SACE General Maths, SACE Maths, TASC Maths Specialised, VCE General Maths, VCE Specialist Maths, WACE Maths Applications, WACE Maths Specialist. It assumes you know the order of a matrix.\n\nShow your working.\n\n#maths #matrices #matrixmultiplication",
+ "tags": [
+  "matrix multiplication",
+  "matrices",
+  "matrix addition",
+  "scalar multiplication",
+  "row by column",
+  "matrix order",
+  "general maths",
+  "specialist maths",
+  "ACT Maths Applications maths",
+  "ACT Specialist Maths maths",
+  "QCE General Maths maths",
+  "QCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:15 Multiply two 2 × 2 matrices.",
+  "3:04 Decide whether PQ and QP exist and evaluate."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "SACE General Maths Stage 2 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 1",
+  "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+  "VCE Specialist Maths Unit 1",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2"
+ ]
+}

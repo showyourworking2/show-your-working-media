@@ -1,0 +1,259 @@
+1
+00:00:00,750 --> 00:00:02,790
+Here are two two by two matrices.
+
+2
+00:00:02,790 --> 00:00:06,500
+To multiply them, do you just multiply the matching numbers?
+
+3
+00:00:07,950 --> 00:00:11,800
+That gives five, twelve, twenty one and thirty two.
+
+4
+00:00:13,240 --> 00:00:13,962
+It's wrong.
+
+5
+00:00:13,962 --> 00:00:19,150
+Matrix multiplication works row by column, and the top left answer is nineteen.
+
+6
+00:00:20,570 --> 00:00:23,178
+Adding and subtracting are the easy part.
+
+7
+00:00:23,178 --> 00:00:25,850
+The two matrices must have the same order.
+
+8
+00:00:27,360 --> 00:00:29,497
+Then work element by element.
+
+9
+00:00:29,497 --> 00:00:33,550
+One plus five is six, two plus six is eight, and so on.
+
+10
+00:00:35,000 --> 00:00:37,010
+Subtracting works the same way.
+
+11
+00:00:38,510 --> 00:00:40,273
+A scalar is just a number.
+
+12
+00:00:40,273 --> 00:00:43,800
+Multiplying by three means every element is tripled.
+
+13
+00:00:45,220 --> 00:00:47,570
+Before you multiply, check the orders.
+
+14
+00:00:49,020 --> 00:00:53,630
+Write them side by side, for example two by three, then three by one.
+
+15
+00:00:55,080 --> 00:00:57,086
+The inside numbers must match.
+
+16
+00:00:57,086 --> 00:01:00,230
+Here they're both three, so the product exists.
+
+17
+00:01:01,660 --> 00:01:05,030
+The outside numbers give the order of the answer, two by one.
+
+18
+00:01:06,440 --> 00:01:12,089
+Flip them around, three by one then two by three, and the inside numbers are one and
+
+19
+00:01:12,089 --> 00:01:13,770
+two, so it isn't defined.
+
+20
+00:01:15,190 --> 00:01:16,240
+Now multiply.
+
+21
+00:01:16,240 --> 00:01:19,310
+Take row one of A and column one of B.
+
+22
+00:01:20,810 --> 00:01:23,006
+Multiply in pairs and add.
+
+23
+00:01:23,006 --> 00:01:27,230
+One times five, plus two times seven, is nineteen.
+
+24
+00:01:28,620 --> 00:01:33,861
+Row one with column two gives one times six plus two times eight, which is twenty
+
+25
+00:01:33,861 --> 00:01:34,120
+two.
+
+26
+00:01:35,590 --> 00:01:38,020
+Row two gives forty three and fifty.
+
+27
+00:01:39,520 --> 00:01:43,780
+So the product is nineteen, twenty two, forty three, fifty.
+
+28
+00:01:45,200 --> 00:01:46,314
+Order matters.
+
+29
+00:01:46,314 --> 00:01:50,370
+B times A takes the rows of B and the columns of A.
+
+30
+00:01:51,860 --> 00:01:57,200
+The top left element is five times one plus six times three, which is twenty three.
+
+31
+00:01:58,690 --> 00:02:03,400
+The full answer is twenty three, thirty four, thirty one, forty six.
+
+32
+00:02:04,860 --> 00:02:08,870
+That's different from A B, so in general you can't swap the order.
+
+33
+00:02:10,290 --> 00:02:14,550
+The same method works up to three by three, and it's useful in context.
+
+34
+00:02:16,000 --> 00:02:21,587
+Suppose a two by three matrix holds two days of sales, and a three by one matrix
+
+35
+00:02:21,587 --> 00:02:24,870
+holds the prices, five, four and three dollars.
+
+36
+00:02:26,290 --> 00:02:31,833
+The first day is twelve pies, eight rolls and five drinks, so it's sixty plus thirty
+
+37
+00:02:31,833 --> 00:02:35,000
+two plus fifteen, one hundred and seven dollars.
+
+38
+00:02:36,500 --> 00:02:42,182
+The second day is forty five plus fifty six plus eighteen, one hundred and nineteen
+
+39
+00:02:42,182 --> 00:02:42,730
+dollars.
+
+40
+00:02:44,150 --> 00:02:46,050
+Now the mistakes that cost marks.
+
+41
+00:02:47,470 --> 00:02:48,381
+Mistake one.
+
+42
+00:02:48,381 --> 00:02:50,660
+Multiplying matching elements.
+
+43
+00:02:52,140 --> 00:02:53,910
+Use row by column instead.
+
+44
+00:02:55,330 --> 00:02:56,235
+Mistake two.
+
+45
+00:02:56,235 --> 00:02:58,650
+Assuming you can swap the order.
+
+46
+00:03:00,110 --> 00:03:02,860
+Keep the matrices in the order the question gives them.
+
+47
+00:03:04,280 --> 00:03:06,743
+Here's an exam style question.
+
+48
+00:03:06,743 --> 00:03:09,781
+P has rows two, one, and zero, three.
+
+49
+00:03:09,781 --> 00:03:12,490
+Q is a column with four and five.
+
+50
+00:03:13,990 --> 00:03:17,417
+Does P Q exist, and if so, what is it?
+
+51
+00:03:17,417 --> 00:03:18,770
+What about Q P?
+
+52
+00:03:20,180 --> 00:03:22,350
+Pause the video and have a go first.
+
+53
+00:03:23,790 --> 00:03:24,781
+Welcome back.
+
+54
+00:03:24,781 --> 00:03:27,907
+The orders are two by two and two by one.
+
+55
+00:03:27,907 --> 00:03:31,490
+The inside numbers match, so P Q is two by one.
+
+56
+00:03:32,960 --> 00:03:37,205
+The top is two times four plus one times five, thirteen.
+
+57
+00:03:37,205 --> 00:03:41,830
+The bottom is zero times four plus three times five, fifteen.
+
+58
+00:03:43,210 --> 00:03:46,261
+Q P would be two by one times two by two.
+
+59
+00:03:46,261 --> 00:03:49,460
+One doesn't match two, so it isn't defined.
+
+60
+00:03:50,880 --> 00:03:56,307
+So, add only matrices of the same order, check the inside numbers before you
+
+61
+00:03:56,307 --> 00:03:58,520
+multiply, and go row by column.
+
+62
+00:04:00,000 --> 00:04:03,820
+Next up in the playlist is more on matrices and their applications.
+
+63
+00:04:05,290 --> 00:04:09,543
+And if you want more practice questions like these, the Show Your Working study
+
+64
+00:04:09,543 --> 00:04:11,588
+guide for your course is linked below.
+
+65
+00:04:11,588 --> 00:04:12,880
+See you in the next one.
