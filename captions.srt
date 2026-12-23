@@ -1,0 +1,271 @@
+1
+00:00:00,750 --> 00:00:03,518
+Four painters can paint a school in six days.
+
+2
+00:00:03,518 --> 00:00:08,500
+The head of the school wants it done sooner, so she hires eight painters instead.
+
+3
+00:00:09,980 --> 00:00:11,580
+Does it now take twelve days?
+
+4
+00:00:13,040 --> 00:00:13,226
+No.
+
+5
+00:00:13,226 --> 00:00:17,386
+Twice as many painters means half the time, so it takes three days.
+
+6
+00:00:17,386 --> 00:00:21,669
+Some quantities grow together and others pull in opposite directions.
+
+7
+00:00:21,669 --> 00:00:25,580
+By the end of this video you'll tell them apart and solve both.
+
+8
+00:00:27,000 --> 00:00:29,069
+First, direct variation.
+
+9
+00:00:29,069 --> 00:00:32,517
+Here y is always the same multiple of x.
+
+10
+00:00:32,517 --> 00:00:38,120
+We write y equals k x, and k is called the constant of variation.
+
+11
+00:00:39,540 --> 00:00:42,680
+Say five litres of fuel costs ten dollars.
+
+12
+00:00:44,110 --> 00:00:47,950
+Ten equals k times five, so k is two.
+
+13
+00:00:49,410 --> 00:00:54,300
+Now thirty five litres costs two times thirty five, which is seventy dollars.
+
+14
+00:00:55,720 --> 00:00:57,506
+Next, inverse variation.
+
+15
+00:00:57,506 --> 00:01:00,036
+This time y equals k divided by x.
+
+16
+00:01:00,036 --> 00:01:05,320
+As one goes up, the other comes down, and their product stays the same.
+
+17
+00:01:06,800 --> 00:01:11,450
+For the painters, the number of painters times the number of days is constant.
+
+18
+00:01:12,840 --> 00:01:16,404
+Four times six is twenty four, so k is twenty four.
+
+19
+00:01:16,404 --> 00:01:19,200
+That's twenty four painter days of work.
+
+20
+00:01:20,670 --> 00:01:25,108
+Eight painters need twenty four divided by eight, which is three days.
+
+21
+00:01:25,108 --> 00:01:27,390
+Twelve painters would need just two.
+
+22
+00:01:28,810 --> 00:01:31,210
+You can also spot each type on a graph.
+
+23
+00:01:32,640 --> 00:01:36,480
+Direct variation is a straight line that passes through the origin.
+
+24
+00:01:37,970 --> 00:01:41,175
+Inverse variation is a curve called a hyperbola.
+
+25
+00:01:41,175 --> 00:01:44,580
+It gets close to both axes, but never touches them.
+
+26
+00:01:46,020 --> 00:01:52,257
+In a table, check the ratio y over x for direct variation, and the product x times y
+
+27
+00:01:52,257 --> 00:01:53,890
+for inverse variation.
+
+28
+00:01:55,310 --> 00:01:56,365
+Try a table.
+
+29
+00:01:56,365 --> 00:02:01,640
+When x is two, three and six, y is eighteen, twelve and six.
+
+30
+00:02:03,080 --> 00:02:04,578
+Multiply each pair.
+
+31
+00:02:04,578 --> 00:02:07,180
+Two times eighteen is thirty six.
+
+32
+00:02:07,180 --> 00:02:10,650
+So is three times twelve, and six times six.
+
+33
+00:02:12,120 --> 00:02:16,110
+The product never changes, so this is inverse variation.
+
+34
+00:02:17,570 --> 00:02:21,090
+The rule is y equals thirty six divided by x.
+
+35
+00:02:22,510 --> 00:02:24,890
+Now, the mistakes that cost marks.
+
+36
+00:02:26,300 --> 00:02:27,128
+Mistake one.
+
+37
+00:02:27,128 --> 00:02:29,199
+Adding instead of multiplying.
+
+38
+00:02:29,199 --> 00:02:32,650
+Four extra painters does not mean four fewer days.
+
+39
+00:02:34,090 --> 00:02:35,140
+Mistake two.
+
+40
+00:02:35,140 --> 00:02:38,115
+Using y equals k x for everything.
+
+41
+00:02:38,115 --> 00:02:40,040
+Decide the type first.
+
+42
+00:02:41,440 --> 00:02:42,574
+Mistake three.
+
+43
+00:02:42,574 --> 00:02:44,437
+Rounding or guessing k.
+
+44
+00:02:44,437 --> 00:02:47,840
+Find k exactly from the pair you're given.
+
+45
+00:02:49,260 --> 00:02:51,953
+Here's an exam style question.
+
+46
+00:02:51,953 --> 00:02:57,250
+y varies inversely with x, and y is fifteen when x is four.
+
+47
+00:02:57,250 --> 00:02:57,879
+Part a.
+
+48
+00:02:57,879 --> 00:02:59,495
+Find the equation.
+
+49
+00:02:59,495 --> 00:03:00,123
+Part b.
+
+50
+00:03:00,123 --> 00:03:02,009
+Find y when x is ten.
+
+51
+00:03:02,009 --> 00:03:02,637
+Part c.
+
+52
+00:03:02,637 --> 00:03:05,510
+Find x when y is two point five.
+
+53
+00:03:06,950 --> 00:03:09,210
+Pause the video and have a go first.
+
+54
+00:03:10,670 --> 00:03:11,983
+Welcome back.
+
+55
+00:03:11,983 --> 00:03:12,690
+Part a.
+
+56
+00:03:12,690 --> 00:03:17,640
+y equals k over x, so fifteen equals k over four.
+
+57
+00:03:19,200 --> 00:03:24,280
+That makes k sixty, and the equation is y equals sixty over x.
+
+58
+00:03:25,760 --> 00:03:26,482
+Part b.
+
+59
+00:03:26,482 --> 00:03:29,370
+Sixty divided by ten is six.
+
+60
+00:03:30,900 --> 00:03:31,450
+Part c.
+
+61
+00:03:31,450 --> 00:03:37,892
+Two point five equals sixty over x, so x is sixty divided by two point five, which
+
+62
+00:03:37,892 --> 00:03:39,070
+is twenty four.
+
+63
+00:03:40,490 --> 00:03:45,847
+So, direct means y equals k x, and the ratio stays fixed.
+
+64
+00:03:45,847 --> 00:03:51,580
+Inverse means y equals k over x, and the product stays fixed.
+
+65
+00:03:51,580 --> 00:03:53,460
+Always find k first.
+
+66
+00:03:54,920 --> 00:03:59,272
+If you want more practice questions like these, the Show Your Working study guide
+
+67
+00:03:59,272 --> 00:04:00,991
+for your course is linked below.
+
+68
+00:04:00,991 --> 00:04:02,280
+See you in the next one.
