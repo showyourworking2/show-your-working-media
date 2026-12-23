@@ -1,0 +1,235 @@
+1
+00:00:00,750 --> 00:00:06,358
+A taxi charges four dollars to start, then two dollars a kilometre for the first
+
+2
+00:00:06,358 --> 00:00:07,480
+five kilometres.
+
+3
+00:00:08,970 --> 00:00:14,590
+So a nine kilometre ride is four plus two times nine, which is twenty two dollars?
+
+4
+00:00:16,050 --> 00:00:16,246
+No.
+
+5
+00:00:16,246 --> 00:00:21,616
+After five kilometres the rate drops to a dollar fifty, so the real fare is twenty
+
+6
+00:00:21,616 --> 00:00:22,140
+dollars.
+
+7
+00:00:23,560 --> 00:00:28,150
+A piecewise, or hybrid, function uses different rules on different intervals.
+
+8
+00:00:29,600 --> 00:00:33,590
+For up to five kilometres, the fare is four plus two d.
+
+9
+00:00:35,130 --> 00:00:37,530
+At five kilometres that's fourteen dollars.
+
+10
+00:00:39,090 --> 00:00:44,338
+Past five kilometres, start from fourteen and add a dollar fifty for each extra
+
+11
+00:00:44,338 --> 00:00:48,590
+kilometre, so fourteen plus one point five lots of d minus five.
+
+12
+00:00:50,010 --> 00:00:52,165
+Back to the nine kilometre ride.
+
+13
+00:00:52,165 --> 00:00:55,330
+Nine is more than five, so use the second rule.
+
+14
+00:00:56,810 --> 00:01:00,310
+Only four of those kilometres are past the first five.
+
+15
+00:01:01,740 --> 00:01:05,510
+Fourteen plus one point five times four is twenty.
+
+16
+00:01:06,970 --> 00:01:10,870
+Always check which interval your value sits in before you substitute.
+
+17
+00:01:12,290 --> 00:01:15,870
+To sketch it, draw each rule only over its own interval.
+
+18
+00:01:17,380 --> 00:01:21,380
+The first piece goes from zero, four to five, fourteen.
+
+19
+00:01:22,800 --> 00:01:27,070
+The second piece starts at the same point and is less steep, because the rate is
+
+20
+00:01:27,070 --> 00:01:27,390
+lower.
+
+21
+00:01:28,860 --> 00:01:33,280
+The pieces meet at five, fourteen, so there's no jump in the price.
+
+22
+00:01:34,700 --> 00:01:37,233
+A step graph is made of flat pieces.
+
+23
+00:01:37,233 --> 00:01:38,640
+Think of a car park.
+
+24
+00:01:40,060 --> 00:01:42,686
+Up to one hour costs five dollars.
+
+25
+00:01:42,686 --> 00:01:45,775
+Over one and up to two hours costs nine.
+
+26
+00:01:45,775 --> 00:01:48,710
+Over two and up to three costs twelve.
+
+27
+00:01:50,140 --> 00:01:55,240
+A closed circle means the point is included, and an open circle means it isn't.
+
+28
+00:01:56,730 --> 00:02:01,780
+So at exactly two hours you pay nine dollars, but one minute more costs twelve.
+
+29
+00:02:03,200 --> 00:02:04,305
+Here's one more.
+
+30
+00:02:04,305 --> 00:02:08,520
+A phone plan costs thirty dollars and includes ten gigabytes.
+
+31
+00:02:09,950 --> 00:02:12,880
+Each extra gigabyte costs five dollars.
+
+32
+00:02:14,340 --> 00:02:19,759
+So the rule is thirty up to ten gigabytes, then thirty plus five lots of g minus
+
+33
+00:02:19,759 --> 00:02:20,030
+ten.
+
+34
+00:02:21,510 --> 00:02:26,330
+For thirteen gigabytes, that's thirty plus fifteen, which is forty five dollars.
+
+35
+00:02:27,750 --> 00:02:29,490
+Now the mistakes that cost marks.
+
+36
+00:02:30,930 --> 00:02:31,742
+Mistake one.
+
+37
+00:02:31,742 --> 00:02:34,720
+Charging the new rate on the whole distance.
+
+38
+00:02:36,150 --> 00:02:39,370
+The new rate only applies to the part past the break.
+
+39
+00:02:40,770 --> 00:02:41,610
+Mistake two.
+
+40
+00:02:41,610 --> 00:02:44,410
+Reading the open circle on a step graph.
+
+41
+00:02:45,830 --> 00:02:48,930
+At a jump, take the value with the closed circle.
+
+42
+00:02:50,350 --> 00:02:52,319
+Here's an exam style question.
+
+43
+00:02:52,319 --> 00:02:56,650
+A courier charges twelve dollars for a parcel up to two kilograms.
+
+44
+00:02:58,050 --> 00:03:02,499
+Heavier parcels cost an extra three dollars for each kilogram over two.
+
+45
+00:03:02,499 --> 00:03:07,449
+Find the cost of a five kilogram parcel, and the weight that costs twenty seven
+
+46
+00:03:07,449 --> 00:03:07,950
+dollars.
+
+47
+00:03:09,390 --> 00:03:11,700
+Pause the video and have a go first.
+
+48
+00:03:13,130 --> 00:03:14,034
+Welcome back.
+
+49
+00:03:14,034 --> 00:03:19,524
+Five kilograms is three over, so it costs twelve plus nine, which is twenty one
+
+50
+00:03:19,524 --> 00:03:20,080
+dollars.
+
+51
+00:03:21,540 --> 00:03:25,020
+For twenty seven dollars, the extra is fifteen dollars.
+
+52
+00:03:26,390 --> 00:03:31,666
+Fifteen divided by three is five extra kilograms, so the parcel weighs seven
+
+53
+00:03:31,666 --> 00:03:32,360
+kilograms.
+
+54
+00:03:33,780 --> 00:03:39,285
+So, pick the right interval, charge each rate only on its own part, and check the
+
+55
+00:03:39,285 --> 00:03:40,780
+circles at every jump.
+
+56
+00:03:42,280 --> 00:03:44,930
+Next up in the playlist is matrix basics.
+
+57
+00:03:46,370 --> 00:03:50,785
+And if you want more practice questions like these, the Show Your Working study
+
+58
+00:03:50,785 --> 00:03:52,909
+guide for your course is linked below.
+
+59
+00:03:52,909 --> 00:03:54,250
+See you in the next one.
