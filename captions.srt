@@ -1,0 +1,211 @@
+1
+00:00:00,750 --> 00:00:03,650
+Here's a matrix with two rows and three columns.
+
+2
+00:00:05,100 --> 00:00:09,460
+So its order is three by two, because there are three numbers going across?
+
+3
+00:00:10,950 --> 00:00:11,177
+No.
+
+4
+00:00:11,177 --> 00:00:16,850
+Order is always rows first, then columns, so this is a two by three matrix.
+
+5
+00:00:18,270 --> 00:00:22,000
+A matrix is a rectangle of numbers arranged in rows and columns.
+
+6
+00:00:23,400 --> 00:00:26,130
+Rows run across, and columns run down.
+
+7
+00:00:27,620 --> 00:00:31,880
+A matrix with m rows and n columns has order m by n.
+
+8
+00:00:33,390 --> 00:00:35,175
+Each number is an element.
+
+9
+00:00:35,175 --> 00:00:40,530
+A sub two three means the element in row two, column three, which here is six.
+
+10
+00:00:41,950 --> 00:00:45,300
+Matrices are useful because they store information neatly.
+
+11
+00:00:46,750 --> 00:00:50,260
+A shop sells pies, rolls and drinks.
+
+12
+00:00:50,260 --> 00:00:53,380
+The rows are Monday and Tuesday.
+
+13
+00:00:54,840 --> 00:00:59,061
+Monday it sold twelve pies, eight rolls and five drinks.
+
+14
+00:00:59,061 --> 00:01:02,000
+Tuesday it sold nine, fourteen and six.
+
+15
+00:01:03,420 --> 00:01:07,596
+The position of each number tells you what it means, so always know what the rows
+
+16
+00:01:07,596 --> 00:01:08,730
+and columns stand for.
+
+17
+00:01:10,150 --> 00:01:11,968
+Some shapes have names.
+
+18
+00:01:11,968 --> 00:01:14,340
+A row matrix has just one row.
+
+19
+00:01:15,820 --> 00:01:18,230
+A column matrix has just one column.
+
+20
+00:01:19,700 --> 00:01:22,910
+A square matrix has the same number of rows as columns.
+
+21
+00:01:24,380 --> 00:01:28,190
+Those names depend only on the order, not on the numbers inside.
+
+22
+00:01:29,610 --> 00:01:31,167
+Two more are special.
+
+23
+00:01:31,167 --> 00:01:36,430
+A zero matrix has every element equal to zero, and it can be any order.
+
+24
+00:01:37,900 --> 00:01:39,440
+Adding it changes nothing.
+
+25
+00:01:40,960 --> 00:01:45,592
+An identity matrix is square, with ones down the leading diagonal and zeros
+
+26
+00:01:45,592 --> 00:01:46,580
+everywhere else.
+
+27
+00:01:48,060 --> 00:01:52,084
+The leading diagonal runs from the top left to the bottom right.
+
+28
+00:01:52,084 --> 00:01:55,480
+Multiplying by the identity leaves a matrix unchanged.
+
+29
+00:01:56,900 --> 00:01:59,980
+Matrices can also describe who is connected to whom.
+
+30
+00:02:01,500 --> 00:02:06,490
+Put a one if two towns have a direct road, and a zero if they don't.
+
+31
+00:02:07,960 --> 00:02:12,540
+Town A has roads to B and to C, but B and C aren't joined.
+
+32
+00:02:14,020 --> 00:02:18,520
+Two way roads make the matrix symmetric, so row one matches column one.
+
+33
+00:02:19,940 --> 00:02:21,810
+Now the mistakes that cost marks.
+
+34
+00:02:23,290 --> 00:02:24,255
+Mistake one.
+
+35
+00:02:24,255 --> 00:02:27,230
+Writing the order as columns by rows.
+
+36
+00:02:28,630 --> 00:02:30,490
+Rows always come first.
+
+37
+00:02:31,950 --> 00:02:32,863
+Mistake two.
+
+38
+00:02:32,863 --> 00:02:36,210
+Calling any matrix full of ones an identity.
+
+39
+00:02:37,690 --> 00:02:42,320
+An identity has ones on the leading diagonal only, with zeros elsewhere.
+
+40
+00:02:43,740 --> 00:02:46,463
+Here's an exam style question.
+
+41
+00:02:46,463 --> 00:02:52,090
+Matrix M has rows four, zero, minus two, and seven, one, five.
+
+42
+00:02:53,540 --> 00:02:57,910
+State the order, find m sub two one, and say whether M is square.
+
+43
+00:02:59,380 --> 00:03:01,830
+Pause the video and have a go first.
+
+44
+00:03:03,260 --> 00:03:04,012
+Welcome back.
+
+45
+00:03:04,012 --> 00:03:07,890
+There are two rows and three columns, so the order is two by three.
+
+46
+00:03:09,330 --> 00:03:13,540
+M sub two one is in row two, column one, so it's seven.
+
+47
+00:03:14,940 --> 00:03:17,720
+It isn't square, because two doesn't equal three.
+
+48
+00:03:19,140 --> 00:03:24,484
+So, order is rows by columns, position gives meaning, and the identity has ones down
+
+49
+00:03:24,484 --> 00:03:25,820
+the leading diagonal.
+
+50
+00:03:27,340 --> 00:03:30,970
+Next up in the playlist is matrix arithmetic and multiplication.
+
+51
+00:03:32,460 --> 00:03:36,679
+And if you want more practice questions like these, the Show Your Working study
+
+52
+00:03:36,679 --> 00:03:38,708
+guide for your course is linked below.
+
+53
+00:03:38,708 --> 00:03:39,990
+See you in the next one.
