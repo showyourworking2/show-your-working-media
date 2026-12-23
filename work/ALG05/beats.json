@@ -1,0 +1,178 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene00.wav",
+  "duration": 23.85,
+  "beats": [
+   [
+    0.19,
+    5.01
+   ],
+   [
+    6.45,
+    8.84
+   ],
+   [
+    10.17,
+    22.43
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene01.wav",
+  "duration": 27.4,
+  "beats": [
+   [
+    1.42,
+    6.62
+   ],
+   [
+    8.09,
+    15.16
+   ],
+   [
+    16.63,
+    21.58
+   ],
+   [
+    23.06,
+    25.98
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene02.wav",
+  "duration": 35.19,
+  "beats": [
+   [
+    1.43,
+    10.97
+   ],
+   [
+    12.46,
+    18.88
+   ],
+   [
+    20.38,
+    24.63
+   ],
+   [
+    26.05,
+    33.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene03.wav",
+  "duration": 31.47,
+  "beats": [
+   [
+    1.37,
+    3.63
+   ],
+   [
+    5.05,
+    10.5
+   ],
+   [
+    11.9,
+    17.39
+   ],
+   [
+    18.84,
+    22.72
+   ],
+   [
+    24.11,
+    30.11
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene04.wav",
+  "duration": 26.38,
+  "beats": [
+   [
+    1.38,
+    7.58
+   ],
+   [
+    9.01,
+    12.43
+   ],
+   [
+    13.87,
+    18.92
+   ],
+   [
+    20.32,
+    25.0
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene05.wav",
+  "duration": 27.06,
+  "beats": [
+   [
+    1.39,
+    3.55
+   ],
+   [
+    4.98,
+    10.36
+   ],
+   [
+    11.78,
+    17.74
+   ],
+   [
+    19.22,
+    25.68
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene06.wav",
+  "duration": 57.65,
+  "beats": [
+   [
+    1.39,
+    20.01
+   ],
+   [
+    21.45,
+    23.66
+   ],
+   [
+    25.13,
+    31.58
+   ],
+   [
+    33.04,
+    38.02
+   ],
+   [
+    39.5,
+    44.67
+   ],
+   [
+    46.27,
+    56.27
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG05/vs/scene07.wav",
+  "duration": 19.734208333333335,
+  "beats": [
+   [
+    1.4,
+    10.87
+   ],
+   [
+    12.34,
+    19.67
+   ]
+  ]
+ }
+]
