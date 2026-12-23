@@ -1,0 +1,263 @@
+1
+00:00:00,750 --> 00:00:03,082
+Angle A is thirty degrees.
+
+2
+00:00:03,082 --> 00:00:06,490
+Side b is twelve, and side a is eight.
+
+3
+00:00:07,940 --> 00:00:09,010
+Draw that triangle.
+
+4
+00:00:10,460 --> 00:00:11,493
+Here's the catch.
+
+5
+00:00:11,493 --> 00:00:16,235
+There are two different triangles that fit, and if you only give one, you lose
+
+6
+00:00:16,235 --> 00:00:16,600
+marks.
+
+7
+00:00:16,600 --> 00:00:21,220
+By the end of this video you'll know when that happens and how to find both.
+
+8
+00:00:22,640 --> 00:00:23,837
+Why does it happen?
+
+9
+00:00:23,837 --> 00:00:29,130
+Side a can swing from corner C like a gate, and it can touch the base in two places.
+
+10
+00:00:30,580 --> 00:00:34,440
+Your calculator only gives the acute angle from inverse sine.
+
+11
+00:00:35,980 --> 00:00:41,010
+But the sine of an angle equals the sine of one hundred and eighty minus that angle.
+
+12
+00:00:42,450 --> 00:00:46,670
+So there's a second, obtuse angle with exactly the same sine.
+
+13
+00:00:48,090 --> 00:00:49,220
+Let's solve it.
+
+14
+00:00:49,220 --> 00:00:52,910
+Sine B over twelve equals sine thirty over eight.
+
+15
+00:00:54,320 --> 00:00:57,340
+So sine B is zero point seven five.
+
+16
+00:00:58,780 --> 00:01:01,920
+Angle B is about forty eight point six degrees.
+
+17
+00:01:03,370 --> 00:01:08,574
+Or one hundred and eighty minus that, which is one hundred and thirty one point four
+
+18
+00:01:08,574 --> 00:01:09,070
+degrees.
+
+19
+00:01:10,490 --> 00:01:12,691
+Check each one by adding angle A.
+
+20
+00:01:12,691 --> 00:01:15,960
+The total must stay under one hundred and eighty.
+
+21
+00:01:17,390 --> 00:01:22,535
+Thirty plus forty eight point six is fine, and so is thirty plus one hundred and
+
+22
+00:01:22,535 --> 00:01:23,950
+thirty one point four.
+
+23
+00:01:25,440 --> 00:01:29,920
+Each triangle then has its own angle C and its own third side.
+
+24
+00:01:31,350 --> 00:01:36,664
+Side c is about fifteen point seven in the first triangle, and about five point one
+
+25
+00:01:36,664 --> 00:01:37,560
+in the second.
+
+26
+00:01:38,980 --> 00:01:39,830
+A quick test.
+
+27
+00:01:39,830 --> 00:01:45,253
+Ambiguity is only possible when you know two sides and an angle that is not between
+
+28
+00:01:45,253 --> 00:01:45,580
+them.
+
+29
+00:01:47,030 --> 00:01:51,430
+If side a is at least as long as side b, there's only one triangle.
+
+30
+00:01:52,900 --> 00:01:57,040
+If a is shorter than b but longer than b sine A, there are two.
+
+31
+00:01:58,570 --> 00:02:03,702
+And if a is shorter than b sine A, it can't reach the base, so there's no triangle
+
+32
+00:02:03,702 --> 00:02:04,140
+at all.
+
+33
+00:02:05,560 --> 00:02:08,110
+Now, the mistakes that cost marks.
+
+34
+00:02:09,540 --> 00:02:10,421
+Mistake one.
+
+35
+00:02:10,421 --> 00:02:12,990
+Writing only the calculator answer.
+
+36
+00:02:12,990 --> 00:02:16,220
+Always test one hundred and eighty minus it.
+
+37
+00:02:17,650 --> 00:02:18,523
+Mistake two.
+
+38
+00:02:18,523 --> 00:02:21,505
+Keeping an obtuse angle that doesn't fit.
+
+39
+00:02:21,505 --> 00:02:22,960
+Check the angle sum.
+
+40
+00:02:24,380 --> 00:02:25,436
+Mistake three.
+
+41
+00:02:25,436 --> 00:02:28,755
+Reusing the same angle C for both triangles.
+
+42
+00:02:28,755 --> 00:02:31,470
+Recalculate everything that follows.
+
+43
+00:02:32,890 --> 00:02:35,679
+Here's an exam style question.
+
+44
+00:02:35,679 --> 00:02:42,279
+In triangle A B C, angle A is forty degrees, a is nine and b is eleven.
+
+45
+00:02:42,279 --> 00:02:42,929
+Part a.
+
+46
+00:02:42,929 --> 00:02:46,369
+Find both possible values of angle B.
+
+47
+00:02:46,369 --> 00:02:47,019
+Part b.
+
+48
+00:02:47,019 --> 00:02:49,901
+Find the two values of angle C.
+
+49
+00:02:49,901 --> 00:02:50,552
+Part c.
+
+50
+00:02:50,552 --> 00:02:54,270
+Find the two possible lengths of side c.
+
+51
+00:02:55,710 --> 00:02:58,290
+Pause the video and have a go first.
+
+52
+00:02:59,740 --> 00:03:00,847
+Welcome back.
+
+53
+00:03:00,847 --> 00:03:01,443
+Part a.
+
+54
+00:03:01,443 --> 00:03:08,340
+Sine B equals eleven sine forty over nine, about zero point seven eight five six.
+
+55
+00:03:09,750 --> 00:03:15,232
+So B is fifty one point eight degrees, or one hundred and twenty eight point two
+
+56
+00:03:15,232 --> 00:03:15,780
+degrees.
+
+57
+00:03:17,230 --> 00:03:17,677
+Part b.
+
+58
+00:03:17,677 --> 00:03:23,043
+Subtracting from one hundred and eighty gives C as eighty eight point two, or eleven
+
+59
+00:03:23,043 --> 00:03:24,320
+point eight degrees.
+
+60
+00:03:25,880 --> 00:03:26,400
+Part c.
+
+61
+00:03:26,400 --> 00:03:31,670
+Using the sine rule again, c is fourteen point zero, or two point nine.
+
+62
+00:03:33,090 --> 00:03:38,257
+So, when you're given two sides and an angle that isn't between them, find the acute
+
+63
+00:03:38,257 --> 00:03:43,240
+angle, test one hundred and eighty minus it, and finish each triangle separately.
+
+64
+00:03:44,730 --> 00:03:49,365
+If you want more practice questions like these, the Show Your Working study guide
+
+65
+00:03:49,365 --> 00:03:51,197
+for your course is linked below.
+
+66
+00:03:51,197 --> 00:03:52,570
+See you in the next one.
