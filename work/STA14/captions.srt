@@ -1,0 +1,291 @@
+1
+00:00:00,750 --> 00:00:04,910
+These points curve upwards, so a straight line would fit them badly.
+
+2
+00:00:06,400 --> 00:00:08,650
+So can you still use linear regression?
+
+3
+00:00:10,090 --> 00:00:10,340
+Yes.
+
+4
+00:00:10,340 --> 00:00:15,337
+Change the scale of one axis and the curve turns into a perfectly straight line.
+
+5
+00:00:15,337 --> 00:00:18,960
+By the end of this video you'll know which change to make.
+
+6
+00:00:20,380 --> 00:00:25,240
+A transformation changes every value of one variable using the same rule.
+
+7
+00:00:26,730 --> 00:00:28,410
+You have three choices.
+
+8
+00:00:28,410 --> 00:00:29,141
+Square it.
+
+9
+00:00:29,141 --> 00:00:30,821
+Take the log, base ten.
+
+10
+00:00:30,821 --> 00:00:34,400
+Or take the reciprocal, one divided by the value.
+
+11
+00:00:35,860 --> 00:00:39,600
+Apply it to x or to y, never just to some of the points.
+
+12
+00:00:41,100 --> 00:00:43,560
+Then fit a straight line to the new data.
+
+13
+00:00:44,980 --> 00:00:47,671
+To choose, use the circle of transformations.
+
+14
+00:00:47,671 --> 00:00:50,960
+Match the bend of your data to a quarter of the circle.
+
+15
+00:00:52,460 --> 00:00:55,859
+If the curve bulges to the right, try x squared.
+
+16
+00:00:55,859 --> 00:00:59,400
+If it bulges to the left, try log x or one over x.
+
+17
+00:01:00,880 --> 00:01:03,769
+If it bulges upwards, try y squared.
+
+18
+00:01:03,769 --> 00:01:07,620
+If it bulges downwards, try log y or one over y.
+
+19
+00:01:09,090 --> 00:01:11,680
+So every shape gives you a short list to test.
+
+20
+00:01:13,100 --> 00:01:14,278
+Back to the hook.
+
+21
+00:01:14,278 --> 00:01:18,920
+The curve bulges down and to the right, so x squared is one choice.
+
+22
+00:01:20,310 --> 00:01:22,385
+Square every x value.
+
+23
+00:01:22,385 --> 00:01:26,140
+One, four, nine, sixteen, twenty five.
+
+24
+00:01:27,580 --> 00:01:31,940
+Plot y against x squared, and the points fall on a straight line.
+
+25
+00:01:33,400 --> 00:01:37,650
+The line is y equals five plus two times x squared.
+
+26
+00:01:39,130 --> 00:01:41,802
+Notice the x squared stays in the equation.
+
+27
+00:01:41,802 --> 00:01:46,400
+That's the new model, and you use it just like any other line of best fit.
+
+28
+00:01:47,820 --> 00:01:51,678
+Now try data that rises quickly and then levels off.
+
+29
+00:01:51,678 --> 00:01:55,610
+It bulges up and to the left, so log x is worth a go.
+
+30
+00:01:57,110 --> 00:02:03,740
+When x is one, ten, one hundred and one thousand, log x is zero, one, two and three.
+
+31
+00:02:05,260 --> 00:02:10,310
+The y values go up by thirty each time, so against log x it's a straight line.
+
+32
+00:02:11,800 --> 00:02:15,260
+The model is y equals twenty plus thirty log x.
+
+33
+00:02:16,680 --> 00:02:21,160
+To check a transformation worked, look at the new scatterplot and its residual plot.
+
+34
+00:02:22,620 --> 00:02:26,383
+A random scatter of residuals means a line is a good fit.
+
+35
+00:02:26,383 --> 00:02:28,760
+A clear curve means try another one.
+
+36
+00:02:30,240 --> 00:02:34,880
+Between two choices that both look random, the higher r squared fits better.
+
+37
+00:02:36,300 --> 00:02:38,550
+Now, the mistakes that cost marks.
+
+38
+00:02:40,050 --> 00:02:40,895
+Mistake one.
+
+39
+00:02:40,895 --> 00:02:44,205
+Leaving the transformation out of the equation.
+
+40
+00:02:44,205 --> 00:02:46,600
+If you squared x, write x squared.
+
+41
+00:02:48,050 --> 00:02:48,887
+Mistake two.
+
+42
+00:02:48,887 --> 00:02:51,189
+Putting the raw x into the model.
+
+43
+00:02:51,189 --> 00:02:53,770
+When you predict, transform it first.
+
+44
+00:02:55,170 --> 00:02:56,213
+Mistake three.
+
+45
+00:02:56,213 --> 00:02:59,266
+Forgetting to undo a transformation on y.
+
+46
+00:02:59,266 --> 00:03:02,990
+If the model gives log y, raise ten to that power.
+
+47
+00:03:04,410 --> 00:03:06,964
+Here's an exam style question.
+
+48
+00:03:06,964 --> 00:03:14,031
+When x is one, two, four, five and eight, y is forty three, twenty three, thirteen,
+
+49
+00:03:14,031 --> 00:03:15,479
+eleven and eight.
+
+50
+00:03:15,479 --> 00:03:16,075
+Part a.
+
+51
+00:03:16,075 --> 00:03:19,395
+Apply a reciprocal transformation to x.
+
+52
+00:03:19,395 --> 00:03:19,991
+Part b.
+
+53
+00:03:19,991 --> 00:03:22,631
+Write the equation of the line.
+
+54
+00:03:22,631 --> 00:03:23,227
+Part c.
+
+55
+00:03:23,227 --> 00:03:25,270
+Predict y when x is ten.
+
+56
+00:03:26,740 --> 00:03:29,080
+Pause the video and have a go first.
+
+57
+00:03:30,510 --> 00:03:31,502
+Welcome back.
+
+58
+00:03:31,502 --> 00:03:32,037
+Part a.
+
+59
+00:03:32,037 --> 00:03:38,450
+One over x gives one, zero point five, zero point two five, zero point two, and zero
+
+60
+00:03:38,450 --> 00:03:39,900
+point one two five.
+
+61
+00:03:41,330 --> 00:03:41,813
+Part b.
+
+62
+00:03:41,813 --> 00:03:47,541
+When one over x goes from zero point five to one, y goes from twenty three to forty
+
+63
+00:03:47,541 --> 00:03:47,955
+three.
+
+64
+00:03:47,955 --> 00:03:52,510
+So the slope is twenty divided by zero point five, which is forty.
+
+65
+00:03:53,980 --> 00:03:59,910
+Forty three minus forty is three, so y equals three plus forty over x.
+
+66
+00:04:01,360 --> 00:04:02,027
+Part c.
+
+67
+00:04:02,027 --> 00:04:03,076
+Put in ten.
+
+68
+00:04:03,076 --> 00:04:05,460
+Three plus four is seven.
+
+69
+00:04:06,880 --> 00:04:12,000
+So, look at the bend, pick from the circle, fit the line, and check the residuals.
+
+70
+00:04:12,000 --> 00:04:14,810
+And keep the transformation in your equation.
+
+71
+00:04:16,250 --> 00:04:20,791
+If you want more practice questions like these, the Show Your Working study guide
+
+72
+00:04:20,791 --> 00:04:22,585
+for your course is linked below.
+
+73
+00:04:22,585 --> 00:04:23,930
+See you in the next one.

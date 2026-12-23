@@ -1,0 +1,28 @@
+{
+ "title": "Data Transformations: Turn Curves into Straight Lines",
+ "description": "How to straighten a curved scatterplot with squared, log and reciprocal transformations, choose one with the circle of transformations, and use the new model to predict.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 A curve, not a line\n0:20 What a transformation is\n0:44 The circle of transformations\n1:12 Squaring x\n1:47 Using a log\n2:16 Checking the fit\n2:36 Common mistakes that cost marks\n3:04 Exam-style question\n4:06 Summary\n\nWhat's covered\n• Squared, log and reciprocal transformations\n• The circle of transformations\n• Writing the transformed model\n• Predicting and checking residuals\n\nWho it's for\nSenior maths students in Australia: VCE General Maths. It assumes you know fitting a least squares line.\n\nShow your working.\n\n#maths #statistics #generalmaths",
+ "tags": [
+  "data transformations",
+  "circle of transformations",
+  "linearisation",
+  "log transformation",
+  "reciprocal transformation",
+  "residual plot",
+  "VCE general maths data analysis",
+  "statistics",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:13 Apply a squared transformation and write the model.",
+  "3:04 Apply a reciprocal transformation, find the line and predict."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4"
+ ]
+}

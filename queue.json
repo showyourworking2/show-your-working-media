@@ -9294,12 +9294,26 @@
     }
    ],
    "order": 166,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "jDdJzX3N8v8",
+   "publish_at": "2026-12-23T23:04:02+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Turn a curve into a straight line #shorts",
+     "status": "live",
+     "yt_id": "XmYLe0QVKYA",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/aca78754cd14b9f2208f79010e09ab8d808a1ab7/short0.mp4",
+     "ig_caption_file": "work/STA14/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T22:16:09+10:00"
+   "claimed_at": "2026-12-23T22:16:09+10:00",
+   "yt_title": "Data Transformations: Turn Curves into Straight Lines",
+   "upload_sha": "aca78754cd14b9f2208f79010e09ab8d808a1ab7"
   },
   {
    "id": "FIN12",
