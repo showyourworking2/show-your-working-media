@@ -9417,11 +9417,25 @@
     }
    ],
    "order": 168,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "nzsD2i5LijE",
+   "publish_at": "2026-12-24T00:06:38+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Pay $6,000, still owe $20,000? #shorts",
+     "status": "live",
+     "yt_id": "ZiNFl_EkVy4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/e7633873af5151a00d621ee9385c7ff55ffbbc4d/short0.mp4",
+     "ig_caption_file": "work/FIN16/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Interest-Only Loans vs Principal and Interest",
+   "upload_sha": "e7633873af5151a00d621ee9385c7ff55ffbbc4d"
   },
   {
    "id": "ALG05",

@@ -1,0 +1,174 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene00.wav",
+  "duration": 28.96,
+  "beats": [
+   [
+    0.22,
+    5.64
+   ],
+   [
+    7.1,
+    12.33
+   ],
+   [
+    13.71,
+    27.58
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene01.wav",
+  "duration": 25.69,
+  "beats": [
+   [
+    1.4,
+    8.3
+   ],
+   [
+    9.74,
+    12.42
+   ],
+   [
+    13.81,
+    17.18
+   ],
+   [
+    18.67,
+    24.34
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene02.wav",
+  "duration": 28.46,
+  "beats": [
+   [
+    1.37,
+    6.43
+   ],
+   [
+    7.88,
+    15.02
+   ],
+   [
+    16.47,
+    22.09
+   ],
+   [
+    23.58,
+    27.13
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene03.wav",
+  "duration": 20.98,
+  "beats": [
+   [
+    1.37,
+    3.84
+   ],
+   [
+    5.34,
+    10.31
+   ],
+   [
+    11.8,
+    15.18
+   ],
+   [
+    16.69,
+    19.61
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene04.wav",
+  "duration": 31.89,
+  "beats": [
+   [
+    1.38,
+    7.99
+   ],
+   [
+    9.52,
+    16.18
+   ],
+   [
+    17.62,
+    22.02
+   ],
+   [
+    23.51,
+    30.52
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene05.wav",
+  "duration": 28.46,
+  "beats": [
+   [
+    1.38,
+    3.65
+   ],
+   [
+    5.07,
+    10.95
+   ],
+   [
+    12.39,
+    19.39
+   ],
+   [
+    20.83,
+    27.03
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene06.wav",
+  "duration": 61.31,
+  "beats": [
+   [
+    1.44,
+    23.2
+   ],
+   [
+    24.64,
+    26.84
+   ],
+   [
+    28.32,
+    39.27
+   ],
+   [
+    40.64,
+    48.3
+   ],
+   [
+    49.74,
+    55.2
+   ],
+   [
+    56.68,
+    59.95
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN16/vs/scene07.wav",
+  "duration": 19.332958333333334,
+  "beats": [
+   [
+    1.37,
+    10.08
+   ],
+   [
+    11.55,
+    19.26
+   ]
+  ]
+ }
+]

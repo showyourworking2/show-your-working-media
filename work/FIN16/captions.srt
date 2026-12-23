@@ -1,0 +1,287 @@
+1
+00:00:00,750 --> 00:00:05,805
+You borrow twenty thousand dollars and pay one hundred dollars every month for five
+
+2
+00:00:05,805 --> 00:00:06,170
+years.
+
+3
+00:00:07,630 --> 00:00:09,994
+That's six thousand dollars paid.
+
+4
+00:00:09,994 --> 00:00:12,430
+So you must owe fourteen thousand.
+
+5
+00:00:12,430 --> 00:00:12,860
+Right?
+
+6
+00:00:14,240 --> 00:00:14,434
+No.
+
+7
+00:00:14,434 --> 00:00:16,962
+You still owe the full twenty thousand.
+
+8
+00:00:16,962 --> 00:00:20,656
+Every one of those payments went to the bank as interest.
+
+9
+00:00:20,656 --> 00:00:25,971
+By the end of this video you'll see why, how extra repayments change that, and how
+
+10
+00:00:25,971 --> 00:00:28,110
+to work out the numbers yourself.
+
+11
+00:00:29,530 --> 00:00:31,395
+This is an interest only loan.
+
+12
+00:00:31,395 --> 00:00:36,430
+Each repayment is exactly the interest, so the amount you borrowed never changes.
+
+13
+00:00:37,870 --> 00:00:40,550
+Six percent a year is half a percent a month.
+
+14
+00:00:41,940 --> 00:00:45,310
+Half a percent of twenty thousand is one hundred dollars.
+
+15
+00:00:46,800 --> 00:00:51,449
+Add one hundred dollars of interest, take off one hundred dollars, and you're back
+
+16
+00:00:51,449 --> 00:00:52,470
+where you started.
+
+17
+00:00:53,890 --> 00:00:56,694
+Now pay three hundred dollars a month instead.
+
+18
+00:00:56,694 --> 00:00:58,950
+That's a principal and interest loan.
+
+19
+00:01:00,400 --> 00:01:01,061
+Month one.
+
+20
+00:01:01,061 --> 00:01:04,896
+One hundred dollars is interest, so two hundred comes off.
+
+21
+00:01:04,896 --> 00:01:07,540
+You owe nineteen thousand eight hundred.
+
+22
+00:01:08,990 --> 00:01:09,692
+Month two.
+
+23
+00:01:09,692 --> 00:01:14,610
+The interest is ninety nine dollars, so two hundred and one comes off.
+
+24
+00:01:16,100 --> 00:01:19,650
+Now you owe nineteen thousand five hundred and ninety nine.
+
+25
+00:01:21,070 --> 00:01:23,540
+Extra repayments go straight onto the loan.
+
+26
+00:01:25,040 --> 00:01:30,010
+Pay four hundred in the first month, and three hundred comes off, not two hundred.
+
+27
+00:01:31,500 --> 00:01:34,880
+You owe less, so next month's interest is smaller too.
+
+28
+00:01:36,390 --> 00:01:39,310
+That's why extra money paid early saves the most.
+
+29
+00:01:40,730 --> 00:01:45,537
+Rates can change partway through a loan, and you can also refinance, which means
+
+30
+00:01:45,537 --> 00:01:47,340
+moving the loan to a new deal.
+
+31
+00:01:48,870 --> 00:01:54,198
+If the rate on the interest only loan rises to nine percent, that's zero point seven
+
+32
+00:01:54,198 --> 00:01:55,530
+five percent a month.
+
+33
+00:01:56,970 --> 00:02:01,370
+The repayment has to rise to one hundred and fifty dollars, just to stand still.
+
+34
+00:02:02,860 --> 00:02:08,289
+To compare two loans, work out the new balance, the new rate and any fees, then
+
+35
+00:02:08,289 --> 00:02:09,870
+compare the total cost.
+
+36
+00:02:11,290 --> 00:02:13,560
+Now, the mistakes that cost marks.
+
+37
+00:02:14,980 --> 00:02:15,755
+Mistake one.
+
+38
+00:02:15,755 --> 00:02:19,245
+Subtracting the repayments from an interest only loan.
+
+39
+00:02:19,245 --> 00:02:20,860
+The balance doesn't move.
+
+40
+00:02:22,300 --> 00:02:23,213
+Mistake two.
+
+41
+00:02:23,213 --> 00:02:26,941
+Keeping the old repayment after the rate changes.
+
+42
+00:02:26,941 --> 00:02:29,300
+Recalculate the interest first.
+
+43
+00:02:30,740 --> 00:02:31,726
+Mistake three.
+
+44
+00:02:31,726 --> 00:02:35,038
+Comparing loans by the monthly repayment alone.
+
+45
+00:02:35,038 --> 00:02:36,940
+Compare everything you pay.
+
+46
+00:02:38,360 --> 00:02:40,596
+Here's an exam style question.
+
+47
+00:02:40,596 --> 00:02:46,781
+A fifty thousand dollar interest only loan charges four point eight percent a year,
+
+48
+00:02:46,781 --> 00:02:47,377
+monthly.
+
+49
+00:02:47,377 --> 00:02:47,899
+Part a.
+
+50
+00:02:47,899 --> 00:02:49,911
+Find the monthly repayment.
+
+51
+00:02:49,911 --> 00:02:50,432
+Part b.
+
+52
+00:02:50,432 --> 00:02:54,755
+How much is paid over three years, and what is still owed?
+
+53
+00:02:54,755 --> 00:02:55,276
+Part c.
+
+54
+00:02:55,276 --> 00:02:58,406
+The rate rises to five point four percent.
+
+55
+00:02:58,406 --> 00:03:00,120
+Find the new repayment.
+
+56
+00:03:01,560 --> 00:03:03,760
+Pause the video and have a go first.
+
+57
+00:03:05,240 --> 00:03:06,208
+Welcome back.
+
+58
+00:03:06,208 --> 00:03:06,730
+Part a.
+
+59
+00:03:06,730 --> 00:03:11,348
+Four point eight divided by twelve is zero point four percent.
+
+60
+00:03:11,348 --> 00:03:16,190
+Zero point four percent of fifty thousand is two hundred dollars.
+
+61
+00:03:17,560 --> 00:03:18,052
+Part b.
+
+62
+00:03:18,052 --> 00:03:23,182
+Thirty six payments of two hundred is seven thousand two hundred dollars.
+
+63
+00:03:23,182 --> 00:03:25,220
+You still owe fifty thousand.
+
+64
+00:03:26,660 --> 00:03:27,184
+Part c.
+
+65
+00:03:27,184 --> 00:03:32,120
+Five point four divided by twelve is zero point four five percent.
+
+66
+00:03:33,600 --> 00:03:36,870
+That gives a repayment of two hundred and twenty five dollars.
+
+67
+00:03:38,290 --> 00:03:41,325
+So, interest only means the balance stays put.
+
+68
+00:03:41,325 --> 00:03:44,427
+Anything you pay above the interest reduces it.
+
+69
+00:03:44,427 --> 00:03:47,000
+And when the rate changes, recalculate.
+
+70
+00:03:48,470 --> 00:03:53,028
+If you want more practice questions like these, the Show Your Working study guide
+
+71
+00:03:53,028 --> 00:03:54,829
+for your course is linked below.
+
+72
+00:03:54,829 --> 00:03:56,180
+See you in the next one.
