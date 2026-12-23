@@ -24,16 +24,16 @@ SCENES.append(dict(padtop=130, beats=[
   (0, "pen", P(mx(A) + " " + mx(B)), None, ""),
   (1, "pen", P(mx([[5, 12], [21, 32]]) + " ?"), "gives five", ""),
   (2, "stamp", '<div class="tag">No. Row × column.</div>', "row by column", ""),]))
-SCENES.append(dict(padtop=80, beats=[
+SCENES.append(dict(padtop=30, beats=[
     "Adding and subtracting are the easy part. The two matrices must have the same order.",
     "Then work element by element. One plus five is six, two plus six is eight, and so on.",
     "Subtracting works the same way.",
     "A scalar is just a number. Multiplying by three means every element is tripled."],
   label="Add, subtract, scalar", layout="center", els=[
   (0, "up",  '<div class="mid">Same order only</div>', None, ""),
-  (1, "pen", P("A + B = " + mx([[6, 8], [10, 12]])), "element by element", ""),
-  (2, "pen", P("B − A = " + mx([[4, 4], [4, 4]])), "Subtracting works", ""),
-  (3, "pen", P("3A = " + mx([[3, 6], [9, 12]])), "A scalar is", ""),]))
+  (1, "pen", P("A + B = " + mx([[6, 8], [10, 12]]), "pen"), "element by element", ""),
+  (2, "pen", P("B − A = " + mx([[4, 4], [4, 4]]), "pen"), "Subtracting works", ""),
+  (3, "pen", P("3A = " + mx([[3, 6], [9, 12]]), "pen"), "A scalar is", ""),]))
 SCENES.append(dict(padtop=80, beats=[
     "Before you multiply, check the orders.",
     "Write them side by side, for example two by three, then three by one.",
@@ -68,7 +68,7 @@ SCENES.append(dict(padtop=80, beats=[
   (1, "pen", P("5×1 + 6×3 = 23"), "top left", ""),
   (2, "pen", P("BA = " + mx([[23, 34], [31, 46]])), "full answer", ""),
   (3, "stamp", '<div class="answer">' + hl('AB ≠ BA') + '</div>', "can't swap", ""),]))
-SCENES.append(dict(padtop=70, beats=[
+SCENES.append(dict(padtop=40, beats=[
     "The same method works up to three by three, and it's useful in context.",
     "Suppose a two by three matrix holds two days of sales, and a three by one matrix holds the prices, five, four and three dollars.",
     "The first day is twelve pies, eight rolls and five drinks, so it's sixty plus thirty two plus fifteen, one hundred and seven dollars.",
@@ -78,7 +78,7 @@ SCENES.append(dict(padtop=70, beats=[
   (1, "pen", P(mx([[12, 8, 5], [9, 14, 6]]) + " " + mx([[5], [4], [3]])), "two days of sales", ""),
   (2, "pen", P("60 + 32 + 15 = 107", "pen"), "first day", ""),
   (3, "pen", P("45 + 56 + 18 = 119", "pen"), "second day", ""),
-  (3, "pen", P(hl("revenue = ") + mx([[107], [119]])), "nineteen dollars", ""),]))
+  (3, "pen", P(hl("revenue: $107 then $119"), "pen huge"), "nineteen dollars", ""),]))
 SCENES.append(dict(padtop=120, beats=[
     "Now the mistakes that cost marks.",
     "Mistake one. Multiplying matching elements.",
