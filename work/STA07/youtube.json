@@ -1,0 +1,40 @@
+{
+ "title": "Z-Scores and the 68–95–99.7 Rule Explained",
+ "description": "How to use z-scores to compare results from different tests, and the 68–95–99.7 rule to find normal distribution percentages and work backwards to values.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Is 80 better than 72?\n0:20 The bell curve\n0:45 What a z-score means\n1:06 Comparing two results\n1:45 The 68–95–99.7 rule\n2:09 Using the rule\n2:44 Working backwards\n3:11 Common mistakes that cost marks\n3:40 Exam-style question\n4:45 Summary\n\nWhat's covered\n• The normal distribution: mean and standard deviation\n• z-scores (standardised scores)\n• Comparing results with z-scores\n• The 68–95–99.7 (empirical) rule\n• Normal percentages and quantiles\n\nWho it's for\nSenior maths students in Australia: NSW Maths Standard, SACE General Maths, SACE Maths Methods, VCE General Maths, WACE Maths Applications. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know what a mean is.\n\nShow your working.\n\n#maths #statistics #normaldistribution",
+ "tags": [
+  "normal distribution",
+  "z score",
+  "68 95 99.7 rule",
+  "empirical rule",
+  "standard deviation",
+  "bell curve",
+  "standardised score",
+  "statistics",
+  "NSW Maths Standard maths",
+  "SACE General Maths maths",
+  "SACE Maths Methods maths",
+  "VCE General Maths maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:06 Compare a maths mark of 72 with an English mark of 80 using z-scores.",
+  "3:40 Find normal percentages, an expected number and a value from a z-score."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard 2 Year 12",
+  "WACE Mathematics Applications ATAR Unit 2",
+  "SACE General Maths Stage 2 (SA & NT)",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-20T19:26",
-      "text": "Reel posted: Quadratic equations: factorising, completing the square and the formula"
-    },
-    {
       "at": "2026-12-20T23:40",
       "text": "Interactive run: CAL15 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-23T21:59",
       "text": "Interactive run: MAT06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-23T22:14",
+      "text": "Interactive run: STA07 and its Short published (public)"
     }
   ]
 }

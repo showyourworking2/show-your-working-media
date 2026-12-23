@@ -9250,12 +9250,26 @@
     }
    ],
    "order": 165,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "M79CmftQG-4",
+   "publish_at": "2026-12-23T22:14:57+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "72 can beat 80. Here's the maths #shorts",
+     "status": "live",
+     "yt_id": "Xd9wS9ZUiL4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b04b66bc890f963e76c459e644adf08081015746/short0.mp4",
+     "ig_caption_file": "work/STA07/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T21:24:52+10:00"
+   "claimed_at": "2026-12-23T21:24:52+10:00",
+   "yt_title": "Z-Scores and the 68–95–99.7 Rule Explained",
+   "upload_sha": "b04b66bc890f963e76c459e644adf08081015746"
   },
   {
    "id": "STA14",
