@@ -9062,12 +9062,26 @@
     }
    ],
    "order": 162,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "cC4QhqviF6A",
+   "publish_at": "2026-12-23T21:02:32+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "You can't divide by a matrix. Do this instead #shorts",
+     "status": "live",
+     "yt_id": "ip_ZpCCwLT4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/dcd88037f6201673ea095f6de11577437a7459a7/short0.mp4",
+     "ig_caption_file": "work/MAT04/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T20:38:56+10:00"
+   "claimed_at": "2026-12-23T20:38:56+10:00",
+   "yt_title": "Inverse Matrix: Find It in 3 Steps (2x2)",
+   "upload_sha": "dcd88037f6201673ea095f6de11577437a7459a7"
   },
   {
    "id": "MAT05",

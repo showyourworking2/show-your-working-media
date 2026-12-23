@@ -1,0 +1,42 @@
+{
+ "title": "Inverse Matrix: Find It in 3 Steps (2x2)",
+ "description": "How to find the determinant and inverse of a 2 × 2 matrix, spot a singular matrix, and solve the matrix equation AX = B. Then use the inverse matrix to solve simultaneous equations step by step.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can you divide by a matrix?\n0:28 The determinant: ad − bc\n1:05 The inverse and singular matrices\n1:39 Example 1: finding an inverse\n2:37 Example 2: when is a matrix singular?\n3:17 Solving AX = B\n3:56 Simultaneous equations with matrices\n5:08 Common mistakes that cost marks\n5:56 Exam-style question\n7:33 Summary\n\nWhat's covered\n• The determinant of a 2 × 2 matrix, det A = ad − bc\n• The inverse of a 2 × 2 matrix and the identity matrix\n• Singular matrices: det A = 0 means no inverse\n• Solving AX = B (X = A⁻¹B) and XA = B (X = BA⁻¹)\n• Solving simultaneous equations with matrices, and when there is no unique solution\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE General Maths, VCE Specialist Maths, WACE Maths Specialist. It assumes you know matrix multiplication.\n\nShow your working.\n\n#maths #matrices #inversematrix",
+ "tags": [
+  "inverse matrix",
+  "matrix inverse",
+  "determinant",
+  "2x2 matrix inverse",
+  "singular matrix",
+  "matrix equations",
+  "AX = B",
+  "simultaneous equations matrices",
+  "general maths",
+  "specialist maths",
+  "ACT Specialist Maths maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "TASC Maths Specialised maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:39 Find the inverse of the matrix with rows (4, 7) and (2, 6).",
+  "2:37 For what value of k is the matrix with rows (k, 6) and (2, 3) singular?",
+  "3:56 Use matrices to solve 3x + 2y = 12 and x + y = 5.",
+  "5:57 2x + ky = 3 and 4x + 6y = 5. Find k for no unique solution, then solve when k = 2."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+  "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+  "VCE Specialist Maths Unit 1",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2"
+ ]
+}
