@@ -1,0 +1,255 @@
+1
+00:00:00,750 --> 00:00:02,167
+A club prints shirts.
+
+2
+00:00:02,167 --> 00:00:06,080
+Each one costs eight dollars to make and sells for twenty.
+
+3
+00:00:07,560 --> 00:00:11,494
+They've sold forty shirts, so they're up twelve dollars a shirt.
+
+4
+00:00:11,494 --> 00:00:12,600
+Time to celebrate?
+
+5
+00:00:14,030 --> 00:00:14,501
+Not yet.
+
+6
+00:00:14,501 --> 00:00:19,207
+They paid six hundred dollars to set up, so they're still one hundred and twenty
+
+7
+00:00:19,207 --> 00:00:20,090
+dollars behind.
+
+8
+00:00:21,510 --> 00:00:24,839
+Split the money into two straight line models.
+
+9
+00:00:24,839 --> 00:00:27,010
+Let n be the number of shirts.
+
+10
+00:00:28,430 --> 00:00:34,287
+Cost has a fixed part you pay no matter what, plus a variable part for each shirt.
+
+11
+00:00:34,287 --> 00:00:36,930
+So C equals six hundred plus eight n.
+
+12
+00:00:38,370 --> 00:00:40,473
+Revenue is the money coming in.
+
+13
+00:00:40,473 --> 00:00:44,340
+It's twenty dollars for each shirt, so R equals twenty n.
+
+14
+00:00:45,800 --> 00:00:48,040
+Profit is revenue take away cost.
+
+15
+00:00:49,460 --> 00:00:52,831
+You break even when revenue equals cost.
+
+16
+00:00:52,831 --> 00:00:54,770
+No profit, and no loss.
+
+17
+00:00:56,230 --> 00:01:00,070
+So set twenty n equal to six hundred plus eight n.
+
+18
+00:01:01,520 --> 00:01:05,800
+Take eight n from both sides, and twelve n equals six hundred.
+
+19
+00:01:07,200 --> 00:01:08,324
+So n is fifty.
+
+20
+00:01:08,324 --> 00:01:13,460
+At fifty shirts, cost and revenue are both one thousand dollars.
+
+21
+00:01:14,880 --> 00:01:20,224
+On a graph, cost starts at six hundred on the vertical axis, and revenue starts at
+
+22
+00:01:20,224 --> 00:01:20,550
+zero.
+
+23
+00:01:22,040 --> 00:01:26,910
+The lines cross at the break-even point, fifty shirts and one thousand dollars.
+
+24
+00:01:28,340 --> 00:01:32,150
+To the left, the cost line is higher, so that's the loss region.
+
+25
+00:01:33,650 --> 00:01:36,776
+To the right, revenue is higher, so that's profit.
+
+26
+00:01:36,776 --> 00:01:40,090
+The vertical gap between the lines is the size of it.
+
+27
+00:01:41,510 --> 00:01:45,240
+A spreadsheet does the same job with one row for each value of n.
+
+28
+00:01:46,790 --> 00:01:52,199
+At forty shirts, cost is nine hundred and twenty and revenue is eight hundred, so
+
+29
+00:01:52,199 --> 00:01:55,270
+the profit is negative one hundred and twenty.
+
+30
+00:01:56,760 --> 00:02:01,220
+At fifty, both are one thousand, so profit is zero.
+
+31
+00:02:02,730 --> 00:02:05,412
+At sixty, profit is one hundred and twenty.
+
+32
+00:02:05,412 --> 00:02:09,840
+The break-even point is where profit changes from negative to positive.
+
+33
+00:02:11,260 --> 00:02:13,225
+Questions also run the other way.
+
+34
+00:02:13,225 --> 00:02:16,380
+How many shirts give a profit of six hundred dollars?
+
+35
+00:02:17,850 --> 00:02:22,043
+The profit is twenty n, minus six hundred plus eight n.
+
+36
+00:02:22,043 --> 00:02:25,550
+That simplifies to twelve n minus six hundred.
+
+37
+00:02:27,020 --> 00:02:29,251
+Set it equal to six hundred.
+
+38
+00:02:29,251 --> 00:02:34,430
+Twelve n is one thousand two hundred, so n is one hundred shirts.
+
+39
+00:02:35,900 --> 00:02:40,940
+If an answer isn't a whole number, round up, because you can't sell part of a shirt.
+
+40
+00:02:42,360 --> 00:02:44,230
+Now the mistakes that cost marks.
+
+41
+00:02:45,690 --> 00:02:46,434
+Mistake one.
+
+42
+00:02:46,434 --> 00:02:49,410
+Leaving the brackets off when you subtract cost.
+
+43
+00:02:50,870 --> 00:02:54,670
+The whole cost comes off, so the eight n is subtracted as well.
+
+44
+00:02:56,100 --> 00:02:56,967
+Mistake two.
+
+45
+00:02:56,967 --> 00:02:59,280
+Giving only the number of items.
+
+46
+00:03:00,730 --> 00:03:05,300
+A break-even point has two coordinates, the quantity and the dollar value.
+
+47
+00:03:06,720 --> 00:03:08,520
+Here's an exam style question.
+
+48
+00:03:08,520 --> 00:03:13,440
+A coffee cart costs one hundred and fifty dollars a day, plus one dollar fifty per
+
+49
+00:03:13,440 --> 00:03:13,680
+cup.
+
+50
+00:03:15,150 --> 00:03:17,203
+Each cup sells for four dollars.
+
+51
+00:03:17,203 --> 00:03:21,180
+Find the break-even point, and the profit on one hundred cups.
+
+52
+00:03:22,580 --> 00:03:24,990
+Pause the video and have a go first.
+
+53
+00:03:26,440 --> 00:03:27,375
+Welcome back.
+
+54
+00:03:27,375 --> 00:03:31,980
+Set four n equal to one hundred and fifty plus one point five n.
+
+55
+00:03:33,430 --> 00:03:39,133
+Two point five n is one hundred and fifty, so n is sixty cups, which is two hundred
+
+56
+00:03:39,133 --> 00:03:40,370
+and forty dollars.
+
+57
+00:03:41,860 --> 00:03:46,988
+At one hundred cups, revenue is four hundred and cost is three hundred, so the
+
+58
+00:03:46,988 --> 00:03:48,960
+profit is one hundred dollars.
+
+59
+00:03:50,380 --> 00:03:55,940
+So, write cost and revenue as lines, set them equal, and remember that profit is
+
+60
+00:03:55,940 --> 00:03:57,260
+revenue minus cost.
+
+61
+00:03:58,740 --> 00:04:01,900
+Next up in the playlist is piecewise and step graphs.
+
+62
+00:04:03,380 --> 00:04:08,053
+And if you want more practice questions like these, the Show Your Working study
+
+63
+00:04:08,053 --> 00:04:10,300
+guide for your course is linked below.
+
+64
+00:04:10,300 --> 00:04:11,720
+See you in the next one.
