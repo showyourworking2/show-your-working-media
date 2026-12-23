@@ -1,0 +1,174 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene00.wav",
+  "duration": 22.99,
+  "beats": [
+   [
+    0.24,
+    3.01
+   ],
+   [
+    4.46,
+    10.58
+   ],
+   [
+    12.1,
+    21.57
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene01.wav",
+  "duration": 27.52,
+  "beats": [
+   [
+    1.43,
+    8.16
+   ],
+   [
+    9.63,
+    13.89
+   ],
+   [
+    15.35,
+    19.41
+   ],
+   [
+    20.8,
+    26.16
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene02.wav",
+  "duration": 30.62,
+  "beats": [
+   [
+    1.37,
+    7.64
+   ],
+   [
+    9.08,
+    11.43
+   ],
+   [
+    12.9,
+    16.59
+   ],
+   [
+    18.06,
+    29.25
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene03.wav",
+  "duration": 31.28,
+  "beats": [
+   [
+    1.37,
+    8.46
+   ],
+   [
+    9.94,
+    13.95
+   ],
+   [
+    15.36,
+    21.21
+   ],
+   [
+    22.68,
+    29.89
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene04.wav",
+  "duration": 31.31,
+  "beats": [
+   [
+    1.4,
+    7.99
+   ],
+   [
+    9.46,
+    11.17
+   ],
+   [
+    12.65,
+    17.52
+   ],
+   [
+    18.98,
+    29.93
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene05.wav",
+  "duration": 27.01,
+  "beats": [
+   [
+    1.39,
+    3.55
+   ],
+   [
+    4.98,
+    10.05
+   ],
+   [
+    11.44,
+    17.52
+   ],
+   [
+    18.82,
+    25.64
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene06.wav",
+  "duration": 58.39,
+  "beats": [
+   [
+    1.38,
+    24.16
+   ],
+   [
+    25.67,
+    27.91
+   ],
+   [
+    29.35,
+    37.31
+   ],
+   [
+    38.74,
+    42.03
+   ],
+   [
+    43.44,
+    48.81
+   ],
+   [
+    50.44,
+    57.06
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI01/vs/scene07.wav",
+  "duration": 21.816166666666668,
+  "beats": [
+   [
+    1.34,
+    12.68
+   ],
+   [
+    14.16,
+    21.71
+   ]
+  ]
+ }
+]

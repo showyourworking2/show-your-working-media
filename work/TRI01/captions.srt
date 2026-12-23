@@ -1,0 +1,287 @@
+1
+00:00:00,750 --> 00:00:03,520
+You want the height of a tree, but you're not climbing it.
+
+2
+00:00:04,970 --> 00:00:09,491
+So you walk twenty metres away, look up at the top, and measure an angle of thirty
+
+3
+00:00:09,491 --> 00:00:11,090
+five degrees from the ground.
+
+4
+00:00:12,610 --> 00:00:13,433
+That's enough.
+
+5
+00:00:13,433 --> 00:00:17,257
+One line of trigonometry gives a height of about fourteen metres.
+
+6
+00:00:17,257 --> 00:00:22,080
+By the end of this video you'll find any side or angle in a right angled triangle.
+
+7
+00:00:23,500 --> 00:00:26,448
+Label the sides from the angle you care about.
+
+8
+00:00:26,448 --> 00:00:30,230
+The hypotenuse is the longest side, facing the right angle.
+
+9
+00:00:31,700 --> 00:00:35,960
+The opposite side faces your angle, and the adjacent side sits next to it.
+
+10
+00:00:37,420 --> 00:00:39,129
+Then remember so ca toa.
+
+11
+00:00:39,129 --> 00:00:41,480
+Sine is opposite over hypotenuse.
+
+12
+00:00:42,870 --> 00:00:48,230
+Cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.
+
+13
+00:00:49,650 --> 00:00:50,705
+Back to the tree.
+
+14
+00:00:50,705 --> 00:00:55,920
+We know the adjacent side, twenty metres, and we want the opposite side, the height.
+
+15
+00:00:57,360 --> 00:00:59,710
+Opposite and adjacent means tangent.
+
+16
+00:01:01,180 --> 00:01:04,870
+So tan thirty five equals h divided by twenty.
+
+17
+00:01:06,340 --> 00:01:08,578
+Multiply both sides by twenty.
+
+18
+00:01:08,578 --> 00:01:14,397
+h equals twenty times tan thirty five, which is fourteen metres to one decimal
+
+19
+00:01:14,397 --> 00:01:14,844
+place.
+
+20
+00:01:14,844 --> 00:01:17,530
+Check your calculator is in degrees.
+
+21
+00:01:18,950 --> 00:01:21,881
+To find an angle, use the inverse function.
+
+22
+00:01:21,881 --> 00:01:26,040
+Say the opposite side is three and the adjacent side is four.
+
+23
+00:01:27,520 --> 00:01:31,530
+Tan theta is three quarters, which is zero point seven five.
+
+24
+00:01:32,940 --> 00:01:38,281
+So theta is inverse tan of zero point seven five, about thirty six point eight seven
+
+25
+00:01:38,281 --> 00:01:38,790
+degrees.
+
+26
+00:01:40,260 --> 00:01:44,122
+For degrees and minutes, multiply the decimal part by sixty.
+
+27
+00:01:44,122 --> 00:01:47,470
+That gives thirty six degrees and fifty two minutes.
+
+28
+00:01:48,890 --> 00:01:52,101
+An angle of elevation is measured up from the horizontal.
+
+29
+00:01:52,101 --> 00:01:55,480
+An angle of depression is measured down from the horizontal.
+
+30
+00:01:56,950 --> 00:01:58,660
+They're never measured from the vertical.
+
+31
+00:02:00,140 --> 00:02:04,546
+From a forty five metre cliff, a boat has an angle of depression of eighteen
+
+32
+00:02:04,546 --> 00:02:05,010
+degrees.
+
+33
+00:02:06,470 --> 00:02:11,276
+Looking back up from the boat, the angle of elevation is also eighteen degrees.
+
+34
+00:02:11,276 --> 00:02:16,325
+So the distance is forty five over tan eighteen, about one hundred and thirty eight
+
+35
+00:02:16,325 --> 00:02:17,420
+and a half metres.
+
+36
+00:02:18,840 --> 00:02:21,000
+Now, the mistakes that cost marks.
+
+37
+00:02:22,430 --> 00:02:23,381
+Mistake one.
+
+38
+00:02:23,381 --> 00:02:26,074
+Leaving the calculator in radians.
+
+39
+00:02:26,074 --> 00:02:27,500
+Set it to degrees.
+
+40
+00:02:28,890 --> 00:02:29,642
+Mistake two.
+
+41
+00:02:29,642 --> 00:02:33,027
+Measuring the angle of depression from the cliff face.
+
+42
+00:02:33,027 --> 00:02:34,970
+Measure it from the horizontal.
+
+43
+00:02:36,270 --> 00:02:37,122
+Mistake three.
+
+44
+00:02:37,122 --> 00:02:38,888
+Reading a decimal as minutes.
+
+45
+00:02:38,888 --> 00:02:43,090
+Point eight seven of a degree is fifty two minutes, not eighty seven.
+
+46
+00:02:44,510 --> 00:02:46,850
+Here's an exam style question.
+
+47
+00:02:46,850 --> 00:02:52,935
+From the top of a sixty metre lighthouse, a boat has an angle of depression of
+
+48
+00:02:52,935 --> 00:02:54,496
+twenty five degrees.
+
+49
+00:02:54,496 --> 00:03:00,269
+It sails straight towards the lighthouse until the angle is forty degrees.
+
+50
+00:03:00,269 --> 00:03:00,815
+Part a.
+
+51
+00:03:00,815 --> 00:03:02,843
+How far away was it first?
+
+52
+00:03:02,843 --> 00:03:03,389
+Part b.
+
+53
+00:03:03,389 --> 00:03:05,184
+How far away is it now?
+
+54
+00:03:05,184 --> 00:03:05,730
+Part c.
+
+55
+00:03:05,730 --> 00:03:07,290
+How far did it sail?
+
+56
+00:03:08,800 --> 00:03:11,040
+Pause the video and have a go first.
+
+57
+00:03:12,480 --> 00:03:13,412
+Welcome back.
+
+58
+00:03:13,412 --> 00:03:13,914
+Part a.
+
+59
+00:03:13,914 --> 00:03:19,579
+The angle at the boat is twenty five degrees, so the distance is sixty over tan
+
+60
+00:03:19,579 --> 00:03:20,440
+twenty five.
+
+61
+00:03:21,870 --> 00:03:25,160
+That's about one hundred and twenty eight point seven metres.
+
+62
+00:03:26,570 --> 00:03:27,131
+Part b.
+
+63
+00:03:27,131 --> 00:03:31,940
+Sixty over tan forty is about seventy one point five metres.
+
+64
+00:03:33,570 --> 00:03:34,128
+Part c.
+
+65
+00:03:34,128 --> 00:03:36,122
+Subtract before rounding.
+
+66
+00:03:36,122 --> 00:03:40,190
+The boat sailed about fifty seven point two metres.
+
+67
+00:03:41,610 --> 00:03:46,088
+So, label the sides, pick sine, cosine or tangent, then solve.
+
+68
+00:03:46,088 --> 00:03:52,155
+Use the inverse function for an angle, and measure elevation and depression from the
+
+69
+00:03:52,155 --> 00:03:52,950
+horizontal.
+
+70
+00:03:54,430 --> 00:03:58,894
+If you want more practice questions like these, the Show Your Working study guide
+
+71
+00:03:58,894 --> 00:04:00,657
+for your course is linked below.
+
+72
+00:04:00,657 --> 00:04:01,980
+See you in the next one.

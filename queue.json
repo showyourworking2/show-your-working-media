@@ -9701,12 +9701,26 @@
     }
    ],
    "order": 171,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "W3KS2kAxAtU",
+   "publish_at": "2026-12-24T02:12:55+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Measure a tree without climbing it #shorts",
+     "status": "live",
+     "yt_id": "spgpt_Oupic",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/0e397f520fb9a2c4d6fd308d1e188429118eba5f/short0.mp4",
+     "ig_caption_file": "work/TRI01/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-24T00:29:34+10:00"
+   "claimed_at": "2026-12-24T00:29:34+10:00",
+   "yt_title": "SOH CAH TOA, Angles of Elevation and Depression",
+   "upload_sha": "0e397f520fb9a2c4d6fd308d1e188429118eba5f"
   },
   {
    "id": "TRI04",
