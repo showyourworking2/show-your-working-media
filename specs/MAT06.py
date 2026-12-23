@@ -26,7 +26,7 @@ def diagram(gid):
     for x, n in ((260, "A"), (640, "B")):
         out.append(f'<circle cx="{x}" cy="190" r="62" fill="#FFFDF5" stroke="{ink}" stroke-width="5"/>')
         out.append(text(x, 208, n, 54))
-    out += [text(450, 82, "20%"), text(450, 325, "30%"), text(58, 202, "80%"), text(842, 202, "70%")]
+    out += [text(450, 82, "20%"), text(450, 325, "30%"), text(46, 202, "80%"), text(854, 202, "70%")]
     return "".join(out) + "</svg>"
 
 # values used on screen (checked in work/MAT06/check.py)
@@ -82,7 +82,7 @@ SCENES.append(dict(padtop=60, beats=[
   (1, "pen", L(1, "S₁ = T S₀ = " + mx(T) + " " + col(S0)), "Next month's state", ""),
   (2, "pen", L(2, "A: 0.8(800) + 0.3(200) = 700"), "Top row", ""),
   (3, "pen", L(3, "B: 0.2(800) + 0.7(200) = 300"), "Bottom row", ""),
-  (4, "stamp", '<div class="verify">' + TICK + '<span>700 + 300 = 1000</span></div>', "still one thousand", ""),]))
+  (4, "stamp", '<div class="right">' + TICK + '<span class="pen">700 + 300 = 1000</span></div>', "still one thousand", ""),]))
 SCENES.append(dict(padtop=90, beats=[
     "To go two months ahead, multiply by T again. S two is T times S one, which gives six hundred and fifty, and three hundred and fifty.",
     "You can also jump straight there. S n equals T to the power n, times S zero.",
@@ -106,7 +106,7 @@ SCENES.append(dict(padtop=40, beats=[
   (2, "pen", L(2, "0.2a = 0.3b"), "Set them equal", ""),
   (3, "pen", L(3, "a + b = 1000"), "so a plus b", ""),
   (4, "stamp", '<div class="answer">' + hl('a = 600,&nbsp; b = 400') + '</div>', "a is six hundred", ""),
-  (5, "up",  '<div class="verify">' + TICK + '<span>T²⁰ S₀ ≈ (600, 400)</span></div>', "big power", ""),]))
+  (5, "up",  '<div class="right">' + TICK + '<span class="pen">T²⁰ S₀ ≈ (600, 400)</span></div>', "big power", ""),]))
 SCENES.append(dict(padtop=110, beats=[
     "Now, the mistakes that cost marks.",
     "Mistake one. Putting the from values across the rows. With from in the columns, it's the columns that add to one.",

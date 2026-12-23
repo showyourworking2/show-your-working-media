@@ -1,0 +1,30 @@
+{
+ "title": "Transition Matrices: Find the Steady State Fast",
+ "description": "How to set up a transition matrix from a transition diagram, predict future states with S_n = T^n S_0, and find the long-run steady state, with an exam-style question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Does Gym A end up empty?\n0:20 Transition diagrams\n0:47 Building the transition matrix\n1:11 Predicting next month\n1:52 Further ahead with powers of T\n2:30 The steady state\n3:16 Common mistakes that cost marks\n3:46 Exam-style question\n5:01 Summary\n\nWhat's covered\n• Transition diagrams\n• Setting up a transition matrix\n• Initial and future state matrices\n• Sₙ = Tⁿ S₀\n• Long-run steady state\n\nWho it's for\nSenior maths students in Australia: SACE General Maths, VCE General Maths. It assumes you know matrix multiplication.\n\nShow your working.\n\n#maths #matrices #generalmaths",
+ "tags": [
+  "transition matrix",
+  "steady state",
+  "transition diagram",
+  "state matrix",
+  "markov chain",
+  "matrices",
+  "VCE general maths matrices",
+  "general maths",
+  "SACE General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:12 Find the number of members at each gym after one month.",
+  "3:47 Write a transition matrix, find next week's state, and find the steady state."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "SACE General Maths Stage 2 (SA & NT)"
+ ]
+}
