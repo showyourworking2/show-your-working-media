@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T03:55",
-      "text": "Interactive run: INT07 and its Short published (public)"
-    },
-    {
       "at": "2026-12-21T04:06",
       "text": "Interactive run: INT09 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T07:44",
       "text": "Script run: CAL03, CAL07 scripted (sympy check + fresh review passed); buffer full (6)"
+    },
+    {
+      "at": "2026-12-24T09:44",
+      "text": "Script run: FIN05, MEA01 scripted (sympy check + fresh review passed); buffer full (6)"
     }
   ]
 }
