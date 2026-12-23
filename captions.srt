@@ -1,0 +1,375 @@
+1
+00:00:00,750 --> 00:00:05,085
+Every month, Gym A loses twenty percent of its members to Gym B.
+
+2
+00:00:05,085 --> 00:00:07,050
+It starts with eight hundred.
+
+3
+00:00:08,490 --> 00:00:10,470
+So does Gym A end up empty?
+
+4
+00:00:11,920 --> 00:00:12,096
+No.
+
+5
+00:00:12,096 --> 00:00:15,499
+It settles at exactly six hundred members and stays there.
+
+6
+00:00:15,499 --> 00:00:19,430
+By the end of this video you'll find that number in under a minute.
+
+7
+00:00:20,850 --> 00:00:23,608
+Start with a transition diagram.
+
+8
+00:00:23,608 --> 00:00:27,400
+Each circle is a state, here Gym A or Gym B.
+
+9
+00:00:28,900 --> 00:00:33,760
+Each month, eighty percent of A's members stay, and twenty percent switch to B.
+
+10
+00:00:35,270 --> 00:00:39,790
+From B, seventy percent stay, and thirty percent switch to A.
+
+11
+00:00:41,240 --> 00:00:42,368
+Check each state.
+
+12
+00:00:42,368 --> 00:00:45,950
+The arrows leaving it must add to one hundred percent.
+
+13
+00:00:47,370 --> 00:00:49,383
+Now write it as a matrix, T.
+
+14
+00:00:49,383 --> 00:00:51,971
+The columns are where you come from.
+
+15
+00:00:51,971 --> 00:00:53,840
+The rows are where you go.
+
+16
+00:00:55,290 --> 00:00:58,990
+Column A is zero point eight, then zero point two.
+
+17
+00:01:00,450 --> 00:01:04,210
+Column B is zero point three, then zero point seven.
+
+18
+00:01:05,710 --> 00:01:07,300
+Every column adds to one.
+
+19
+00:01:07,300 --> 00:01:10,670
+If a column doesn't, something is in the wrong place.
+
+20
+00:01:12,090 --> 00:01:16,484
+The starting numbers go in a column called the initial state, S zero.
+
+21
+00:01:16,484 --> 00:01:18,840
+Eight hundred in A, two hundred in B.
+
+22
+00:01:20,320 --> 00:01:24,921
+Next month's state, S one, is T times S zero.
+
+23
+00:01:24,921 --> 00:01:26,250
+Matrix first.
+
+24
+00:01:27,680 --> 00:01:33,862
+Top row: zero point eight times eight hundred, plus zero point three times two
+
+25
+00:01:33,862 --> 00:01:34,496
+hundred.
+
+26
+00:01:34,496 --> 00:01:36,160
+That's seven hundred.
+
+27
+00:01:37,590 --> 00:01:43,149
+Bottom row: zero point two times eight hundred, plus zero point seven times two
+
+28
+00:01:43,149 --> 00:01:43,712
+hundred.
+
+29
+00:01:43,712 --> 00:01:45,190
+That's three hundred.
+
+30
+00:01:46,630 --> 00:01:48,944
+The total is still one thousand.
+
+31
+00:01:48,944 --> 00:01:51,620
+Nobody appears and nobody disappears.
+
+32
+00:01:53,040 --> 00:01:56,662
+To go two months ahead, multiply by T again.
+
+33
+00:01:56,662 --> 00:02:03,246
+S two is T times S one, which gives six hundred and fifty, and three hundred and
+
+34
+00:02:03,246 --> 00:02:03,740
+fifty.
+
+35
+00:02:05,220 --> 00:02:07,825
+You can also jump straight there.
+
+36
+00:02:07,825 --> 00:02:11,140
+S n equals T to the power n, times S zero.
+
+37
+00:02:12,620 --> 00:02:18,204
+Put T squared into your calculator, multiply by S zero, and you get the same six
+
+38
+00:02:18,204 --> 00:02:19,460
+hundred and fifty.
+
+39
+00:02:20,950 --> 00:02:24,548
+Month three gives six hundred and twenty five.
+
+40
+00:02:24,548 --> 00:02:29,710
+The drop keeps halving: one hundred, then fifty, then twenty five.
+
+41
+00:02:31,130 --> 00:02:33,789
+Eventually the numbers stop changing.
+
+42
+00:02:33,789 --> 00:02:37,310
+That's the steady state, when T times S equals S.
+
+43
+00:02:38,780 --> 00:02:41,954
+In practice, the people moving each way balance.
+
+44
+00:02:41,954 --> 00:02:44,070
+Call the steady numbers a and b.
+
+45
+00:02:45,530 --> 00:02:50,414
+Twenty percent of a leave A, and thirty percent of b come back.
+
+46
+00:02:50,414 --> 00:02:51,577
+Set them equal.
+
+47
+00:02:51,577 --> 00:02:54,910
+Zero point two a equals zero point three b.
+
+48
+00:02:56,390 --> 00:03:01,030
+There are one thousand members, so a plus b equals one thousand.
+
+49
+00:03:02,420 --> 00:03:03,853
+Solve them together.
+
+50
+00:03:03,853 --> 00:03:06,720
+a is six hundred, and b is four hundred.
+
+51
+00:03:08,200 --> 00:03:12,113
+On a calculator, check with a big power, like T to the twenty.
+
+52
+00:03:12,113 --> 00:03:14,890
+You should see six hundred and four hundred.
+
+53
+00:03:16,310 --> 00:03:18,560
+Now, the mistakes that cost marks.
+
+54
+00:03:19,970 --> 00:03:20,660
+Mistake one.
+
+55
+00:03:20,660 --> 00:03:22,959
+Putting the from values across the rows.
+
+56
+00:03:22,959 --> 00:03:26,350
+With from in the columns, it's the columns that add to one.
+
+57
+00:03:27,810 --> 00:03:29,095
+Mistake two.
+
+58
+00:03:29,095 --> 00:03:31,559
+Writing S zero times T.
+
+59
+00:03:31,559 --> 00:03:35,630
+The matrix goes first: T times S zero.
+
+60
+00:03:37,050 --> 00:03:38,075
+Mistake three.
+
+61
+00:03:38,075 --> 00:03:41,224
+Saying the steady state means nobody moves.
+
+62
+00:03:41,224 --> 00:03:43,567
+People still switch every month.
+
+63
+00:03:43,567 --> 00:03:45,690
+The two flows are just equal.
+
+64
+00:03:47,110 --> 00:03:49,618
+Here's an exam style question.
+
+65
+00:03:49,618 --> 00:03:55,053
+A town has one thousand coffee drinkers who use Cafe X or Cafe Y.
+
+66
+00:03:55,053 --> 00:04:01,992
+Each week, ninety percent of X's customers stay, and forty percent of Y's customers
+
+67
+00:04:01,992 --> 00:04:02,995
+switch to X.
+
+68
+00:04:02,995 --> 00:04:05,504
+This week three hundred use X.
+
+69
+00:04:05,504 --> 00:04:06,089
+Part a.
+
+70
+00:04:06,089 --> 00:04:08,430
+Write the transition matrix.
+
+71
+00:04:08,430 --> 00:04:09,015
+Part b.
+
+72
+00:04:09,015 --> 00:04:11,105
+How many use X next week?
+
+73
+00:04:11,105 --> 00:04:11,691
+Part c.
+
+74
+00:04:11,691 --> 00:04:13,530
+Find the steady state.
+
+75
+00:04:15,020 --> 00:04:17,160
+Pause the video and have a go first.
+
+76
+00:04:18,660 --> 00:04:19,723
+Welcome back.
+
+77
+00:04:19,723 --> 00:04:20,296
+Part a.
+
+78
+00:04:20,296 --> 00:04:24,140
+Ninety percent stay at X, so ten percent leave.
+
+79
+00:04:24,140 --> 00:04:27,820
+Forty percent leave Y, so sixty percent stay.
+
+80
+00:04:29,280 --> 00:04:29,766
+Part b.
+
+81
+00:04:29,766 --> 00:04:33,726
+Multiply T by the state, three hundred and seven hundred.
+
+82
+00:04:33,726 --> 00:04:39,352
+Zero point nine times three hundred, plus zero point four times seven hundred, is
+
+83
+00:04:39,352 --> 00:04:40,950
+five hundred and fifty.
+
+84
+00:04:42,410 --> 00:04:42,991
+Part c.
+
+85
+00:04:42,991 --> 00:04:49,963
+In the steady state the flows balance, so zero point one x equals zero point four y.
+
+86
+00:04:49,963 --> 00:04:52,370
+That means x is four times y.
+
+87
+00:04:53,830 --> 00:04:59,794
+With x plus y equal to one thousand, X has eight hundred customers and Y has two
+
+88
+00:04:59,794 --> 00:05:00,390
+hundred.
+
+89
+00:05:01,810 --> 00:05:07,028
+So, columns are from, rows are to, and each column adds to one.
+
+90
+00:05:07,028 --> 00:05:11,252
+The state n steps ahead is T to the n times S zero.
+
+91
+00:05:11,252 --> 00:05:15,310
+And the steady state is where T times S equals S.
+
+92
+00:05:16,760 --> 00:05:21,366
+If you want more practice questions like these, the Show Your Working study guide
+
+93
+00:05:21,366 --> 00:05:23,185
+for your course is linked below.
+
+94
+00:05:23,185 --> 00:05:24,550
+See you in the next one.
