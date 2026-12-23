@@ -93,7 +93,7 @@ SCENES.append(dict(padtop=90, beats=[
   (1, "pen", P("row total = one-step wins", "pen"), "Each row total", ""),
   (2, "pen", P("A → B → D: a two-step win", "pen"), "If A beat B", ""),
   (3, "up",  '<div class="tag gap">Rank by the row totals of D + D²</div>', "rank the players", ""),]))
-SCENES.append(dict(padtop=30, beats=[
+SCENES.append(dict(padtop=10, beats=[
     "Back to the tournament. Here's the dominance matrix. A's row has ones under B and C, because A beat B and C.",
     "Step one. The row totals of D are A two, B two, C one and D one. A and B are tied.",
     "Step two. Now D squared. Row A totals three. A beat B, who beat C and D. And A beat C, who beat D.",
@@ -104,11 +104,10 @@ SCENES.append(dict(padtop=30, beats=[
   (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
   (0, "pen", '<div>' + lab(NAMES_D, D, ("total", D_TOT)) + '</div>', "Here's the dominance matrix", ""),
   (1, "pen", L(1, "D totals: A 2, B 2, C 1, D 1"), "Step one", ""),
-  (2, "pen", L(2, "D² totals: A 3"), "Row A totals three", ""),
-  (3, "up",  '<div class="wl"><span class="num ghost"></span><span class="pen">B 2, C 1, D 2</span></div>', "B's row", ""),
+  (2, "pen", L(2, "D² totals: A 3, B 2, C 1, D 2"), "Row A totals three", ""),
   (4, "pen", L(3, "D + D²: A 5, B 4, C 2, D 3"), "Add the totals", ""),
   (5, "stamp", '<div class="answer">' + hl('1st A, 2nd B, 3rd D, 4th C') + '</div>', "So the ranking", ""),]))
-SCENES.append(dict(padtop=110, beats=[
+SCENES.append(dict(padtop=20, beats=[
     "One more type. A permutation matrix is a square binary matrix with a single one in each row and each column.",
     "Multiply it by a column, and it rearranges the column. Watch this one act on the letters T, A and R.",
     "Row one has its one in column two, so it picks the second letter, A. Row two picks the third letter, R. Row three picks the first letter, T.",

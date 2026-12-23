@@ -90,7 +90,7 @@ SCENES.append(dict(padtop=100, beats=[
   (1, "pen", P("IX = A⁻¹B", "pen"), "the identity times X", ""),
   (2, "up",  '<div class="big gap">' + hl('X = A⁻¹B') + '</div>', "So X equals", ""),
   (3, "up",  '<div class="sm gap">XA = B ⇒ X = BA⁻¹</div>', "X A equals B instead", ""),]))
-SCENES.append(dict(padtop=30, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "Back to the hook. Three x plus two y equals twelve, and x plus y equals five.",
     "Write it as a matrix equation. The coefficients go in A, with rows three, two and one, one. X is the column x, y. And B is the column twelve, five.",
     "The determinant is three times one, minus two times one, which is one. It's not zero, so there's exactly one solution.",
@@ -105,7 +105,7 @@ SCENES.append(dict(padtop=30, beats=[
   (3, "pen", L(3, "A⁻¹ = " + mx([[1, "−2"], ["−1", 3]])), "Swap a and d", ""),
   (4, "pen", L(4, "X = A⁻¹B = " + mx([["12 − 10"], ["−12 + 15"]]) + " = " + mx([[2], [3]])), "Now X equals", ""),
   (5, "stamp", '<div class="answer">' + hl('x = 2,&nbsp; y = 3') + '</div>', "So x equals two", ""),]))
-SCENES.append(dict(padtop=100, beats=[
+SCENES.append(dict(padtop=20, beats=[
     "Now, the mistakes that cost marks.",
     "Mistake one. Changing the signs on the wrong diagonal. For the matrix four, seven, two, six, some students put negative six and negative four on the leading diagonal.",
     "That gives the negative of the real inverse. Swap the leading diagonal, a and d, and change the signs on the other diagonal, b and c.",
@@ -132,11 +132,9 @@ SCENES.append(dict(padtop=0, beats=[
   label="Exam-style question", pause=1, els=[
   (0, "up",  '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">2x + ky = 3 and 4x + 6y = 5. (a) Find k for which there is no unique solution. (b) Solve when k = 2.</span></div>', None, ""),
   (2, "pen", L(1, "no unique solution ⇒ " + hl("det = 0"), "wl s"), "No unique solution means", ""),
-  (3, "pen", L(2, "det = 2(6) − 4k = 12 − 4k = 0 ⇒ " + hl("k = 3"), "wl s"), "Its determinant is", ""),
-  (4, "up",  '<div class="wl s"><span class="num ghost"></span><span class="mono">k = 3: 4x + 6y = 6 and 4x + 6y = 5 → parallel, no solution</span></div>', "In fact", ""),
-  (5, "pen", L(3, "k = 2: det = 12 − 8 = 4", "wl s"), "Part b", ""),
-  (6, "pen", L(4, "A⁻¹ = " + frac("1", "4") + " " + mx([[6, "−2"], ["−4", 2]]), "wl s"), "one quarter", ""),
-  (7, "pen", L(5, "X = " + frac("1", "4") + " " + mx([["18 − 10"], ["−12 + 10"]]) + " = " + frac("1", "4") + " " + mx([[8], ["−2"]]), "wl s"), "Multiply by", ""),
+  (3, "pen", L(2, "det = 2(6) − 4k = 12 − 4k = 0 ⇒ " + hl("k = 3") + " (no solution)", "wl s"), "Its determinant is", ""),
+  (6, "pen", L(3, "k = 2: A⁻¹ = " + frac("1", "4") + " " + mx([[6, "−2"], ["−4", 2]]), "wl s"), "one quarter", ""),
+  (7, "pen", L(4, "X = " + frac("1", "4") + " " + mx([["18 − 10"], ["−12 + 10"]]) + " = " + frac("1", "4") + " " + mx([[8], ["−2"]]), "wl s"), "Multiply by", ""),
   (8, "stamp", '<div class="answer">' + hl('x = 2,&nbsp; y = −½') + '</div>', "So x equals two", ""),]))
 SCENES.append(dict(padtop=170, beats=[
     "So, the determinant is a d minus b c. For the inverse, swap a and d, change the signs of b and c, and divide by the determinant. Then A X equals B means X equals A inverse B.",

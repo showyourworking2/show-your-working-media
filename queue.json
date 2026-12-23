@@ -8748,7 +8748,7 @@
     }
    ],
    "order": 159,
-   "status": "scripted",
+   "status": "live",
    "yt_id": "ZJpGBDdc0nk",
    "publish_at": "2026-12-23T19:20:00+10:00",
    "shorts": [
@@ -9062,11 +9062,12 @@
     }
    ],
    "order": 162,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T20:38:56+10:00"
   },
   {
    "id": "MAT05",
@@ -9098,11 +9099,12 @@
     }
    ],
    "order": 163,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T20:38:56+10:00"
   },
   {
    "id": "MAT06",
