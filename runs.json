@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T03:33",
-      "text": "Interactive run: INT05 and its Short published (public)"
-    },
-    {
       "at": "2026-12-21T03:44",
       "text": "Interactive run: INT06 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T02:12",
       "text": "Interactive run: TRI01 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T06:40",
+      "text": "Script run: TRI06, TRI03, SEQ02, SEQ04 scripted (sympy check + fresh review passed)"
     }
   ]
 }
