@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T00:13",
-      "text": "Interactive run: INT01 and its Short published (public)"
-    },
-    {
       "at": "2026-12-21T00:20",
       "text": "Interactive run: INT03 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-23T23:04",
       "text": "Interactive run: STA14 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-23T23:32",
+      "text": "Interactive run: FIN12 and its Short published (public)"
     }
   ]
 }

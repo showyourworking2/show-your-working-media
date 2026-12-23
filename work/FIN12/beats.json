@@ -1,0 +1,178 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene00.wav",
+  "duration": 24.22,
+  "beats": [
+   [
+    0.21,
+    3.98
+   ],
+   [
+    5.42,
+    10.0
+   ],
+   [
+    11.49,
+    22.85
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene01.wav",
+  "duration": 22.06,
+  "beats": [
+   [
+    1.38,
+    4.93
+   ],
+   [
+    6.42,
+    10.58
+   ],
+   [
+    12.07,
+    16.17
+   ],
+   [
+    17.57,
+    20.68
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene02.wav",
+  "duration": 32.6,
+  "beats": [
+   [
+    1.38,
+    5.7
+   ],
+   [
+    7.14,
+    12.64
+   ],
+   [
+    14.07,
+    23.94
+   ],
+   [
+    25.4,
+    31.24
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene03.wav",
+  "duration": 34.51,
+  "beats": [
+   [
+    1.37,
+    4.5
+   ],
+   [
+    5.98,
+    11.88
+   ],
+   [
+    13.35,
+    18.06
+   ],
+   [
+    19.59,
+    25.34
+   ],
+   [
+    26.74,
+    33.13
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene04.wav",
+  "duration": 26.66,
+  "beats": [
+   [
+    1.39,
+    4.03
+   ],
+   [
+    5.5,
+    10.78
+   ],
+   [
+    12.27,
+    18.13
+   ],
+   [
+    19.55,
+    25.27
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene05.wav",
+  "duration": 27.7,
+  "beats": [
+   [
+    1.39,
+    3.68
+   ],
+   [
+    5.14,
+    11.49
+   ],
+   [
+    12.87,
+    18.61
+   ],
+   [
+    20.01,
+    26.32
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene06.wav",
+  "duration": 60.78,
+  "beats": [
+   [
+    1.38,
+    21.04
+   ],
+   [
+    22.49,
+    24.69
+   ],
+   [
+    26.16,
+    35.4
+   ],
+   [
+    36.87,
+    41.78
+   ],
+   [
+    43.28,
+    48.71
+   ],
+   [
+    50.04,
+    59.39
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN12/vs/scene07.wav",
+  "duration": 20.27925,
+  "beats": [
+   [
+    1.39,
+    11.49
+   ],
+   [
+    12.93,
+    20.23
+   ]
+  ]
+ }
+]

@@ -24,6 +24,12 @@ R1 = ["1", "$500", "$100.00", "$400.00", "$9,600.00"]
 R2 = ["2", "$500", "$96.00", "$404.00", "$9,196.00"]
 R3 = ["3", "$500", "$91.96", "$408.04", "$8,787.96"]
 
+def row(cells, head=False):
+    """One table row with fixed column widths, so separate rows line up as one table."""
+    tds = "".join('<td style="width:%dpx;border:2px solid #222;text-align:center;padding:6px 0;font-weight:700%s">%s</td>'
+                  % (w, ";background:#FBEDB5" if head else "", c) for w, c in zip((80, 190, 190, 200, 250), cells))
+    return '<table style="border-collapse:collapse;table-layout:fixed;font-size:34px;margin:-9px auto;background:#fff"><tr>' + tds + "</tr></table>"
+
 SCENES = []
 SCENES.append(dict(padtop=120, beats=[
     "You borrow ten thousand dollars and pay back five hundred a month.",
@@ -64,10 +70,11 @@ SCENES.append(dict(padtop=90, beats=[
     "Month three: ninety one dollars ninety six of interest, and four hundred and eight dollars four off the loan."],
   label="The amortisation table", layout="center", els=[
   (0, "up",  head("Amortisation table"), None, ""),
-  (0, "up",  table([HEAD, R0]), "every payment goes", ""),
-  (1, "up",  table([HEAD, R1]), "In month one", ""),
-  (3, "up",  table([HEAD, R2]), "In month two", ""),
-  (4, "up",  table([HEAD, R3]), "Month three", ""),
+  (0, "up",  row(HEAD, True), None, ""),
+  (0, "up",  row(R0), "every payment goes", ""),
+  (1, "up",  row(R1), "In month one", ""),
+  (3, "up",  row(R2), "In month two", ""),
+  (4, "up",  row(R3), "Month three", ""),
   (4, "up",  tag('interest falls, principal rises'), "off the loan", ""),]))
 SCENES.append(dict(padtop=90, beats=[
     "What if the rate doubles to two percent a month?",

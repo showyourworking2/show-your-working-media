@@ -9380,12 +9380,26 @@
     }
    ],
    "order": 167,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "eC8pk3YF8ss",
+   "publish_at": "2026-12-23T23:32:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Pay $500, owe only $400 less? #shorts",
+     "status": "live",
+     "yt_id": "p0ufAgAMmY8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/7491159a275993e8993ea994b825990d8910fe4f/short0.mp4",
+     "ig_caption_file": "work/FIN12/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T22:16:09+10:00"
+   "claimed_at": "2026-12-23T22:16:09+10:00",
+   "yt_title": "Reducing-Balance Loans and Amortisation Tables",
+   "upload_sha": "7491159a275993e8993ea994b825990d8910fe4f"
   },
   {
    "id": "FIN16",
