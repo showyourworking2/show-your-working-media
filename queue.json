@@ -9417,7 +9417,7 @@
     }
    ],
    "order": 168,
-   "status": "queued",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -9495,7 +9495,7 @@
     }
    ],
    "order": 169,
-   "status": "queued",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
