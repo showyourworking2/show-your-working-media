@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-17T03:41",
-   "text": "Interactive run: CAL09 and its Short published (public)"
-  },
-  {
    "at": "2026-12-17T04:14",
    "text": "Interactive run: CAL14 and its Short published (public)"
   },
@@ -101,7 +97,7 @@
   },
   {
    "at": "2026-12-19T12:31",
-   "text": "Reel posted: Prove n\u00b2 even means n even, the easy way"
+   "text": "Reel posted: Prove n² even means n even, the easy way"
   },
   {
    "at": "2026-12-19T19:27",
@@ -221,11 +217,11 @@
   },
   {
    "at": "2026-12-21T09:55:15+10:00",
-   "text": "Script run: wrote and checked MEA04\u2013MEA07 (sympy + fresh review passed) \u2192 scripted"
+   "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
   },
   {
    "at": "2026-12-21T10:21:00+10:00",
-   "text": "Production run: no scripts ready (MEA04\u2013MEA07 already claimed narrating at 09:57 by another run), nothing made"
+   "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
   },
   {
    "at": "2026-12-21T11:52:12+10:00",
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-23T14:35:00+10:00",
    "text": "Production run: VoiceStudio still ignores typing (script box unchanged after 3 methods, 5th time). ALG07 put back to scripted; nothing made."
+  },
+  {
+   "at": "2026-12-23T15:44+10:00",
+   "text": "Script run: buffer full (6 scripted), nothing to write"
   }
  ]
 }
