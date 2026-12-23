@@ -1,0 +1,39 @@
+{
+ "title": "Matrix Basics: Order, Types and Storing Data",
+ "description": "What a matrix is, how to state its order and elements, the special types, and how matrices store information.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 2 × 3 or 3 × 2?\n0:17 Rows, columns and order\n0:41 Storing information\n1:09 Row, column and square matrices\n1:29 Zero and identity matrices\n1:56 Connection matrices\n2:19 Common mistakes that cost marks\n2:43 Exam-style question\n3:18 Summary\n\nWhat's covered\n• Order of a matrix\n• Elements and notation\n• Row, column, square, zero and identity matrices\n• Storing data and connections\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, ACT Specialist Maths, QCE General Maths, QCE Specialist Maths, SACE General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications, WACE Maths Specialist. It assumes you know nothing about matrices.\n\nShow your working.\n\n#maths #matrices #matrix",
+ "tags": [
+  "matrices",
+  "matrix order",
+  "identity matrix",
+  "zero matrix",
+  "square matrix",
+  "matrix basics",
+  "adjacency matrix",
+  "general maths",
+  "ACT Maths Applications maths",
+  "ACT Specialist Maths maths",
+  "QCE General Maths maths",
+  "QCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:41 Store two days of shop sales in a matrix.",
+  "2:43 State the order and an element of a matrix."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 1",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 1",
+  "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+  "VCE Specialist Maths Unit 1",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "ACT BSSS Specialist Mathematics Unit 2"
+ ]
+}

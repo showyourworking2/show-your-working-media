@@ -8848,12 +8848,26 @@
     }
    ],
    "order": 160,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "j0RO9LrD18o",
+   "publish_at": "2026-12-23T19:26:48+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Rows first. Always. #shorts",
+     "status": "live",
+     "yt_id": "u651W23_rWk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1ba1ee103ca84867dd13ac115efd95e0559e1275/short0.mp4",
+     "ig_caption_file": "work/MAT01/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T00:27:08+10:00"
+   "claimed_at": "2026-12-23T00:27:08+10:00",
+   "yt_title": "Matrix Basics: Order, Types and Storing Data",
+   "upload_sha": "1ba1ee103ca84867dd13ac115efd95e0559e1275"
   },
   {
    "id": "MAT02",
