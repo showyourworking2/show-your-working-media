@@ -9580,11 +9580,12 @@
     }
    ],
    "order": 170,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-24T00:29:34+10:00"
   },
   {
    "id": "TRI01",
@@ -9686,11 +9687,12 @@
     }
    ],
    "order": 171,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-24T00:29:34+10:00"
   },
   {
    "id": "TRI04",
