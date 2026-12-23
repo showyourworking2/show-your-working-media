@@ -9294,11 +9294,12 @@
     }
    ],
    "order": 166,
-   "status": "queued",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T22:16:09+10:00"
   },
   {
    "id": "FIN12",
@@ -9365,11 +9366,12 @@
     }
    ],
    "order": 167,
-   "status": "queued",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T22:16:09+10:00"
   },
   {
    "id": "FIN16",
