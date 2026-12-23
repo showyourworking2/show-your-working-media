@@ -1,0 +1,204 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene00.wav",
+  "duration": 22.98,
+  "beats": [
+   [
+    0.23,
+    6.96
+   ],
+   [
+    8.45,
+    14.07
+   ],
+   [
+    15.53,
+    21.62
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene01.wav",
+  "duration": 27.77,
+  "beats": [
+   [
+    1.36,
+    5.95
+   ],
+   [
+    7.4,
+    11.39
+   ],
+   [
+    12.93,
+    15.33
+   ],
+   [
+    16.89,
+    26.39
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene02.wav",
+  "duration": 23.61,
+  "beats": [
+   [
+    1.39,
+    6.71
+   ],
+   [
+    8.19,
+    11.69
+   ],
+   [
+    13.12,
+    16.89
+   ],
+   [
+    18.35,
+    22.25
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene03.wav",
+  "duration": 23.74,
+  "beats": [
+   [
+    1.37,
+    4.95
+   ],
+   [
+    6.46,
+    10.46
+   ],
+   [
+    11.88,
+    16.47
+   ],
+   [
+    17.94,
+    22.36
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene04.wav",
+  "duration": 29.81,
+  "beats": [
+   [
+    1.39,
+    5.33
+   ],
+   [
+    6.75,
+    15.4
+   ],
+   [
+    16.83,
+    21.93
+   ],
+   [
+    23.42,
+    28.47
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene05.wav",
+  "duration": 25.85,
+  "beats": [
+   [
+    1.34,
+    6.66
+   ],
+   [
+    8.09,
+    11.02
+   ],
+   [
+    12.48,
+    18.17
+   ],
+   [
+    19.65,
+    24.47
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene06.wav",
+  "duration": 23.95,
+  "beats": [
+   [
+    1.39,
+    3.13
+   ],
+   [
+    4.57,
+    8.36
+   ],
+   [
+    9.79,
+    13.01
+   ],
+   [
+    14.41,
+    18.05
+   ],
+   [
+    19.47,
+    22.57
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene07.wav",
+  "duration": 44.74,
+  "beats": [
+   [
+    1.38,
+    7.68
+   ],
+   [
+    9.08,
+    18.98
+   ],
+   [
+    20.42,
+    22.73
+   ],
+   [
+    24.16,
+    31.11
+   ],
+   [
+    32.57,
+    36.05
+   ],
+   [
+    37.42,
+    43.39
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG08/vs/scene08.wav",
+  "duration": 21.883541666666666,
+  "beats": [
+   [
+    1.36,
+    8.36
+   ],
+   [
+    9.86,
+    12.51
+   ],
+   [
+    13.95,
+    21.83
+   ]
+  ]
+ }
+]

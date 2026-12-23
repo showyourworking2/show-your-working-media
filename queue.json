@@ -8747,12 +8747,26 @@
     }
    ],
    "order": 159,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "ZJpGBDdc0nk",
+   "publish_at": "2026-12-23T19:20:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The taxi fare trap after 5 km #shorts",
+     "status": "live",
+     "yt_id": "25rfRKLWL68",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/2fe41a76b1a0d62963e6fb354b39622e82992adb/short0.mp4",
+     "ig_caption_file": "work/ALG08/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T00:27:08+10:00"
+   "claimed_at": "2026-12-23T00:27:08+10:00",
+   "yt_title": "Piecewise and Step Graphs: Taxi Fares and Parking",
+   "upload_sha": "2fe41a76b1a0d62963e6fb354b39622e82992adb"
   },
   {
    "id": "MAT01",
