@@ -1,0 +1,31 @@
+{
+ "title": "Dominance Matrices: Rank a Tournament in 3 Steps",
+ "description": "How to use dominance matrices to rank a round robin tournament with one-step and two-step dominance, and how communication matrices count the ways a message can travel through a network. Plus binary and permutation matrices.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Who wins the tie?\n0:25 Binary and communication matrices\n1:02 Two-step communication: C²\n1:39 Dominance matrices\n2:11 Ranking the tournament with D + D²\n3:10 Permutation matrices\n3:51 Common mistakes that cost marks\n4:26 Exam-style question\n6:07 Summary\n\nWhat's covered\n• Binary matrices\n• Communication matrices for one-way and two-way networks\n• Two-step communication with C² and redundant links on the diagonal\n• Dominance matrices: one-step and two-step dominance and ranking with D + D²\n• Permutation matrices and how they rearrange rows and columns\n\nWho it's for\nSenior maths students in Australia: SACE General Maths, VCE General Maths. It assumes you know matrix multiplication.\n\nShow your working.\n\n#maths #matrices #generalmaths",
+ "tags": [
+  "dominance matrix",
+  "communication matrix",
+  "two step dominance",
+  "binary matrix",
+  "permutation matrix",
+  "matrices networks",
+  "VCE general maths matrices",
+  "general maths",
+  "matrices",
+  "SACE General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:12 Rank four round robin players using D + D².",
+  "4:26 Write the communication matrix for a one-way network, count two-step paths, and find the fewest steps between two people."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE General Maths Unit 1",
+  "VCE General Maths Units 3 & 4",
+  "SACE General Maths Stage 2 (SA & NT)"
+ ]
+}

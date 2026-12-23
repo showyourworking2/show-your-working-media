@@ -9113,12 +9113,26 @@
     }
    ],
    "order": 163,
-   "status": "narrating",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "6159A_iFXPk",
+   "publish_at": "2026-12-23T21:21:34+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Two players tied? A matrix picks the winner #shorts",
+     "status": "live",
+     "yt_id": "SEHKYw4brgc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/fe97de0c62b1ee4e698d2a24872a0abea9293612/short0.mp4",
+     "ig_caption_file": "work/MAT05/short0.json"
+    }
+   ],
    "notes": "",
-   "claimed_at": "2026-12-23T20:38:56+10:00"
+   "claimed_at": "2026-12-23T20:38:56+10:00",
+   "yt_title": "Dominance Matrices: Rank a Tournament in 3 Steps",
+   "upload_sha": "fe97de0c62b1ee4e698d2a24872a0abea9293612"
   },
   {
    "id": "MAT06",

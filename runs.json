@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-20T05:46",
-      "text": "Script run: reset stale narrating claim on CAL15 (>3 h, from 19 Dec 22:49) to scripted. Buffer full (6 scripted), no new scripts needed."
-    },
-    {
       "at": "2026-12-20T12:26",
       "text": "Reel posted: Rationalise this in 3 lines"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-23T21:02",
       "text": "Interactive run: MAT04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-23T21:21",
+      "text": "Interactive run: MAT05 and its Short published (public)"
     }
   ]
 }
