@@ -9164,11 +9164,12 @@
     }
    ],
    "order": 164,
-   "status": "queued",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T21:24:52+10:00"
   },
   {
    "id": "STA07",
@@ -9235,11 +9236,12 @@
     }
    ],
    "order": 165,
-   "status": "queued",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-23T21:24:52+10:00"
   },
   {
    "id": "STA14",
