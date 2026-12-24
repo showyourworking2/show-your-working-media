@@ -1,0 +1,208 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene00.wav",
+  "duration": 19.4,
+  "beats": [
+   [
+    0.2,
+    3.74
+   ],
+   [
+    5.17,
+    8.16
+   ],
+   [
+    9.65,
+    18.04
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene01.wav",
+  "duration": 33.54,
+  "beats": [
+   [
+    1.39,
+    8.13
+   ],
+   [
+    9.59,
+    13.43
+   ],
+   [
+    14.89,
+    20.12
+   ],
+   [
+    21.59,
+    26.26
+   ],
+   [
+    27.74,
+    32.16
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene02.wav",
+  "duration": 31.89,
+  "beats": [
+   [
+    1.38,
+    8.5
+   ],
+   [
+    9.98,
+    14.15
+   ],
+   [
+    15.6,
+    19.82
+   ],
+   [
+    21.22,
+    30.5
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene03.wav",
+  "duration": 29.64,
+  "beats": [
+   [
+    1.4,
+    7.62
+   ],
+   [
+    9.07,
+    15.4
+   ],
+   [
+    16.78,
+    22.26
+   ],
+   [
+    23.72,
+    28.27
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene04.wav",
+  "duration": 22.56,
+  "beats": [
+   [
+    1.38,
+    5.53
+   ],
+   [
+    6.98,
+    9.18
+   ],
+   [
+    10.55,
+    15.77
+   ],
+   [
+    17.2,
+    21.17
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene05.wav",
+  "duration": 37.29,
+  "beats": [
+   [
+    1.39,
+    8.34
+   ],
+   [
+    9.67,
+    16.45
+   ],
+   [
+    17.91,
+    26.25
+   ],
+   [
+    27.72,
+    29.64
+   ],
+   [
+    31.08,
+    35.9
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene06.wav",
+  "duration": 26.29,
+  "beats": [
+   [
+    1.4,
+    3.72
+   ],
+   [
+    5.18,
+    8.88
+   ],
+   [
+    10.35,
+    13.05
+   ],
+   [
+    14.52,
+    18.23
+   ],
+   [
+    19.65,
+    24.91
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene07.wav",
+  "duration": 44.31,
+  "beats": [
+   [
+    1.4,
+    12.84
+   ],
+   [
+    14.32,
+    16.38
+   ],
+   [
+    17.83,
+    25.75
+   ],
+   [
+    27.11,
+    32.3
+   ],
+   [
+    33.77,
+    42.97
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SPR04/vs/scene08.wav",
+  "duration": 26.6965,
+  "beats": [
+   [
+    1.35,
+    13.15
+   ],
+   [
+    14.68,
+    17.38
+   ],
+   [
+    18.86,
+    26.61
+   ]
+  ]
+ }
+]
