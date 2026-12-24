@@ -30,7 +30,7 @@ SCENES.append(dict(padtop=50, beats=['One plus i has modulus root two and argume
   (1, 'pen', '<div class="wl"><span class="num">2</span><span class="pen">(√2)⁸ = 16</span></div>', 'is sixteen', ''),
   (1, 'pen', '<div class="wl"><span class="num">3</span><span class="pen">8 × π/4 = 2π</span></div>', 'Eight times', ''),
   (2, 'pen', '<div class="wl"><span class="num">4</span><span class="pen">16 cis 2π = <span class="hlwrap"><span class="hlbar"></span>16</span></span></div>', 'just sixteen', ''),]))
-SCENES.append(dict(padtop=60, beats=['Why is it true? Multiplying complex numbers multiplies the moduli and adds the arguments.', 'By induction: it's clearly true for n equals one. If it works for k, multiply once more by cis theta.', 'The argument becomes k theta plus theta, which is k plus one, times theta.'],
+SCENES.append(dict(padtop=60, beats=['Why is it true? Multiplying complex numbers multiplies the moduli and adds the arguments.', 'By induction: it is clearly true for n equals one. If it works for k, multiply once more by cis theta.', 'The argument becomes k theta plus theta, which is k plus one, times theta.'],
   label='Why it works', els=[
   (0, 'pen', '<div class="wl"><span class="num">1</span><span class="pen">multiply: add the arguments</span></div>', 'adds the arguments', ''),
   (1, 'pen', '<div class="wl"><span class="num">2</span><span class="pen">assume (cis θ)<sup>k</sup> = cis kθ</span></div>', 'works for k', ''),
