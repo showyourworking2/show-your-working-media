@@ -12134,11 +12134,25 @@
     }
    ],
    "order": 201,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "bHRm4uo4oJw",
+   "publish_at": "2026-12-24T20:35:27+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Pay $600,000, borrow only $310,000 #maths #shorts",
+     "status": "live",
+     "yt_id": "_7v4YyDKMdY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/369439ece4ca0ed0cb3223c7f910dbd5e042bdb4/short0.mp4",
+     "ig_caption_file": "work/FIN14/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Present Value of an Annuity: How Much Can You Borrow?",
+   "upload_sha": "369439ece4ca0ed0cb3223c7f910dbd5e042bdb4"
   },
   {
    "id": "FIN17",
