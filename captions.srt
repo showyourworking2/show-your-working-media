@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:01,601
+Four towns.
+
+2
+00:00:01,601 --> 00:00:04,850
+Every pair of towns is joined by one road.
+
+3
+00:00:06,330 --> 00:00:11,323
+How many different ways can you drive from A to D using exactly three roads?
+
+4
+00:00:11,323 --> 00:00:13,820
+You can revisit towns and reuse roads.
+
+5
+00:00:15,270 --> 00:00:18,182
+Most people start listing routes and lose count.
+
+6
+00:00:18,182 --> 00:00:19,274
+You don't have to.
+
+7
+00:00:19,274 --> 00:00:24,369
+One matrix, multiplied by itself, gives you the answer, and by the end of this video
+
+8
+00:00:24,369 --> 00:00:26,310
+you'll get it in under a minute.
+
+9
+00:00:27,730 --> 00:00:31,608
+An adjacency matrix records a graph as a table of numbers.
+
+10
+00:00:31,608 --> 00:00:34,750
+There's one row and one column for each vertex.
+
+11
+00:00:36,270 --> 00:00:41,881
+The entry in row P, column Q is the number of edges joining P and Q.
+
+12
+00:00:41,881 --> 00:00:46,750
+Here, P and Q are joined by one edge, so that entry is one.
+
+13
+00:00:48,100 --> 00:00:52,892
+Q and R are joined by two edges, so row Q, column R is two.
+
+14
+00:00:52,892 --> 00:00:56,790
+Multiple edges are counted, not just ticked off.
+
+15
+00:00:58,290 --> 00:01:00,247
+Fill in the rest the same way.
+
+16
+00:01:00,247 --> 00:01:03,966
+There are no loops, so the leading diagonal is all zeros.
+
+17
+00:01:03,966 --> 00:01:07,750
+And every edge goes both ways, so the matrix is symmetric.
+
+18
+00:01:09,250 --> 00:01:10,290
+One more thing.
+
+19
+00:01:10,290 --> 00:01:15,769
+When there are no loops, add along a row and you get the degree of that vertex.
+
+20
+00:01:15,769 --> 00:01:18,820
+P has degree two, Q three, R four and S one.
+
+21
+00:01:20,240 --> 00:01:23,560
+Now a directed graph, where every edge is an arrow.
+
+22
+00:01:25,130 --> 00:01:26,980
+The rule changes a little.
+
+23
+00:01:26,980 --> 00:01:32,030
+The entry in row J, column K is the number of arrows going from J to K.
+
+24
+00:01:32,030 --> 00:01:33,880
+Row is from, column is to.
+
+25
+00:01:35,360 --> 00:01:41,329
+J has arrows to K and to L, so row J is zero, one, one, zero.
+
+26
+00:01:41,329 --> 00:01:42,698
+K points to L.
+
+27
+00:01:42,698 --> 00:01:44,949
+L points to J and to M.
+
+28
+00:01:44,949 --> 00:01:46,710
+And M points to K.
+
+29
+00:01:48,160 --> 00:01:50,200
+This matrix isn't symmetric.
+
+30
+00:01:50,200 --> 00:01:54,570
+There's an arrow from J to K, but no arrow back from K to J.
+
+31
+00:01:56,140 --> 00:02:00,124
+Row totals now give the number of arrows leaving each vertex.
+
+32
+00:02:00,124 --> 00:02:02,671
+Column totals give the number arriving.
+
+33
+00:02:02,671 --> 00:02:05,480
+Both lots add to six, the number of arrows.
+
+34
+00:02:06,900 --> 00:02:10,630
+You also need to go the other way, from a matrix back to a graph.
+
+35
+00:02:12,170 --> 00:02:17,647
+This matrix is symmetric with zeros on the diagonal, so it's an undirected graph
+
+36
+00:02:17,647 --> 00:02:18,606
+with no loops.
+
+37
+00:02:18,606 --> 00:02:20,660
+Draw the three vertices first.
+
+38
+00:02:22,130 --> 00:02:26,950
+Row A, column B is two, so draw two edges between A and B.
+
+39
+00:02:28,390 --> 00:02:33,280
+Row A, column C is one, so draw one edge between A and C.
+
+40
+00:02:33,280 --> 00:02:37,570
+Row B, column C is zero, so there's no edge there.
+
+41
+00:02:38,850 --> 00:02:39,470
+Check it.
+
+42
+00:02:39,470 --> 00:02:45,118
+The total of all the entries is six, and that's twice the number of edges, because
+
+43
+00:02:45,118 --> 00:02:47,874
+each edge is counted once from each end.
+
+44
+00:02:47,874 --> 00:02:49,802
+Six over two is three edges.
+
+45
+00:02:49,802 --> 00:02:50,560
+It matches.
+
+46
+00:02:51,980 --> 00:02:53,383
+Now the powerful part.
+
+47
+00:02:53,383 --> 00:02:58,550
+A walk is any route along edges, and you're allowed to repeat vertices and edges.
+
+48
+00:02:59,810 --> 00:03:01,761
+Square the adjacency matrix.
+
+49
+00:03:01,761 --> 00:03:07,613
+Each entry of G squared is the number of walks of length two between those vertices.
+
+50
+00:03:07,613 --> 00:03:10,470
+That means walks using exactly two edges.
+
+51
+00:03:11,840 --> 00:03:15,733
+For example, row Q, column S of G squared.
+
+52
+00:03:15,733 --> 00:03:19,162
+Multiply row Q of G by column S of G.
+
+53
+00:03:19,162 --> 00:03:26,577
+That's one times zero, plus zero times zero, plus two times one, plus zero times
+
+54
+00:03:26,577 --> 00:03:27,040
+zero.
+
+55
+00:03:27,040 --> 00:03:28,060
+That's two.
+
+56
+00:03:29,550 --> 00:03:31,118
+And the graph agrees.
+
+57
+00:03:31,118 --> 00:03:35,523
+Q to R to S, using either of the two edges between Q and R.
+
+58
+00:03:35,523 --> 00:03:36,270
+Two walks.
+
+59
+00:03:37,740 --> 00:03:39,011
+This keeps going.
+
+60
+00:03:39,011 --> 00:03:45,290
+G cubed counts walks of length three, and G to the power n counts walks of length n.
+
+61
+00:03:46,710 --> 00:03:48,325
+Back to the four towns.
+
+62
+00:03:48,325 --> 00:03:50,432
+Call their adjacency matrix T.
+
+63
+00:03:50,432 --> 00:03:56,260
+Every pair is joined, so every entry of T is one, except the zeros on the diagonal.
+
+64
+00:03:57,780 --> 00:04:03,100
+We need walks of length three, so we need T cubed, row A, column D.
+
+65
+00:04:04,560 --> 00:04:05,796
+First, T squared.
+
+66
+00:04:05,796 --> 00:04:10,160
+Every diagonal entry is three, and every other entry is two.
+
+67
+00:04:11,700 --> 00:04:15,384
+Now multiply row A of T squared by column D of T.
+
+68
+00:04:15,384 --> 00:04:21,700
+That's three times one, plus two times one, plus two times one, plus two times zero.
+
+69
+00:04:23,150 --> 00:04:26,185
+Three plus two plus two plus zero is seven.
+
+70
+00:04:26,185 --> 00:04:30,420
+There are seven walks from A to D using exactly three roads.
+
+71
+00:04:31,880 --> 00:04:34,552
+And here they are, if you want to check.
+
+72
+00:04:34,552 --> 00:04:36,690
+Seven, with no counting by hand.
+
+73
+00:04:38,110 --> 00:04:40,340
+Now, the mistakes that cost marks.
+
+74
+00:04:41,830 --> 00:04:42,791
+Mistake one.
+
+75
+00:04:42,791 --> 00:04:46,075
+Finding G squared by squaring each entry.
+
+76
+00:04:46,075 --> 00:04:50,240
+Row Q, column R of G is two, so students write four.
+
+77
+00:04:51,580 --> 00:04:55,302
+G squared means G times G, a matrix multiplication.
+
+78
+00:04:55,302 --> 00:04:57,564
+Row Q times column R gives one.
+
+79
+00:04:57,564 --> 00:05:01,870
+There's only one walk of length two from Q to R, through P.
+
+80
+00:05:03,240 --> 00:05:04,117
+Mistake two.
+
+81
+00:05:04,117 --> 00:05:08,065
+Writing a directed graph's matrix the wrong way round.
+
+82
+00:05:08,065 --> 00:05:12,890
+For an arrow from J to K, students put the one in row K, column J.
+
+83
+00:05:14,390 --> 00:05:16,624
+Row is from, column is to.
+
+84
+00:05:16,624 --> 00:05:20,490
+An arrow from J to K goes in row J, column K.
+
+85
+00:05:21,793 --> 00:05:24,006
+Here's an exam style question.
+
+86
+00:05:24,006 --> 00:05:27,696
+A directed graph has the adjacency matrix M shown.
+
+87
+00:05:27,696 --> 00:05:28,212
+Part a.
+
+88
+00:05:28,212 --> 00:05:30,573
+How many arrows end at vertex C?
+
+89
+00:05:30,573 --> 00:05:31,090
+Part b.
+
+90
+00:05:31,090 --> 00:05:34,336
+How many walks of length two go from A to C?
+
+91
+00:05:34,336 --> 00:05:34,853
+Part c.
+
+92
+00:05:34,853 --> 00:05:38,763
+How many walks of length three start and finish at C?
+
+93
+00:05:40,153 --> 00:05:42,283
+Pause the video and have a go first.
+
+94
+00:05:43,833 --> 00:05:45,021
+Welcome back.
+
+95
+00:05:45,021 --> 00:05:45,661
+Part a.
+
+96
+00:05:45,661 --> 00:05:48,860
+Arrows ending at C are in column C.
+
+97
+00:05:48,860 --> 00:05:54,071
+Column C is zero, one, zero, one, so two arrows end at C.
+
+98
+00:05:54,071 --> 00:05:56,173
+They come from B and D.
+
+99
+00:05:57,663 --> 00:05:58,370
+Part b.
+
+100
+00:05:58,370 --> 00:06:02,107
+We need row A, column C of M squared.
+
+101
+00:06:02,107 --> 00:06:05,845
+Multiply row A of M by column C of M.
+
+102
+00:06:05,845 --> 00:06:12,713
+Row A is zero, one, zero, one, and column C is zero, one, zero, one.
+
+103
+00:06:14,153 --> 00:06:18,334
+That's zero plus one plus zero plus one, which is two.
+
+104
+00:06:18,334 --> 00:06:21,973
+The two walks are A to B to C, and A to D to C.
+
+105
+00:06:23,433 --> 00:06:24,119
+Part c.
+
+106
+00:06:24,119 --> 00:06:27,549
+We need row C, column C of M cubed.
+
+107
+00:06:27,549 --> 00:06:35,584
+First, row C of M is one, zero, zero, zero, so row C of M squared is just row A of
+
+108
+00:06:35,584 --> 00:06:37,935
+M: zero, one, zero, one.
+
+109
+00:06:37,935 --> 00:06:40,973
+Multiply that by column C of M.
+
+110
+00:06:42,353 --> 00:06:46,284
+Zero plus one plus zero plus one is two again.
+
+111
+00:06:46,284 --> 00:06:50,813
+The walks are C to A to B to C, and C to A to D to C.
+
+112
+00:06:52,233 --> 00:06:55,045
+So, adjacency matrices in one line each.
+
+113
+00:06:55,045 --> 00:06:58,490
+Each entry counts the edges joining two vertices.
+
+114
+00:06:58,490 --> 00:07:02,075
+For a directed graph, row is from and column is to.
+
+115
+00:07:02,075 --> 00:07:06,223
+And the matrix to the power n counts the walks of length n.
+
+116
+00:07:07,723 --> 00:07:12,601
+Next up in the playlist is the key terms for graphs and networks, so you can name
+
+117
+00:07:12,601 --> 00:07:15,973
+every part of a graph exactly the way exam questions do.
+
+118
+00:07:17,443 --> 00:07:21,589
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:07:21,589 --> 00:07:23,583
+guide for your course is linked below.
+
+120
+00:07:23,583 --> 00:07:24,843
+See you in the next one.
