@@ -13424,11 +13424,25 @@
     }
    ],
    "order": 217,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "tyN2-HRIHhY",
+   "publish_at": "2026-12-25T01:18:28+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Lines can miss in 3D #maths #shorts",
+     "status": "live",
+     "yt_id": "YeEldskzYh8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c718f008a3a72404ff5771206361e3a58c2b4a8e/short0.mp4",
+     "ig_caption_file": "work/SVE09/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vector Equations of Lines: Parallel, Meeting or Skew",
+   "upload_sha": "c718f008a3a72404ff5771206361e3a58c2b4a8e"
   },
   {
    "id": "SVE10",
