@@ -1,0 +1,36 @@
+{
+ "title": "Equations of Planes: Normals, Intersections, Distance",
+ "description": "Cartesian equations of planes from a point and a normal, line and plane intersections, and the distance from a point to a plane.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 What shape is x + y = 1?\n0:17 Back to the hook\n0:30 Normal form\n0:55 Where they meet\n1:25 Distance to a plane\n1:43 Common mistakes that cost marks\n2:04 Exam-style question\n2:34 Summary\n\nWhat's covered\n• Equations of planes\n• Line and plane intersections\n• Plane and plane intersections\n• Distance from a point\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know 3D vectors, dot and cross product.\n\nShow your working.\n\n#maths #specialistmaths #vectors",
+ "tags": [
+  "equation of a plane",
+  "normal vector",
+  "distance point to plane",
+  "intersection of planes",
+  "cartesian form",
+  "specialist maths",
+  "vectors 3d",
+  "ACT Specialist Maths maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "TASC Maths Specialised maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 What shape is x + y = 1 in 3D?",
+  "2:04 Find the distance from a point to a plane."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+  "VCE Specialist Maths Units 3 & 4",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 3",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
