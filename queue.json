@@ -11964,11 +11964,25 @@
     }
    ],
    "order": 199,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "RFmm6QP-iDA",
+   "publish_at": "2026-12-24T19:54:45+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How high does the ball go? No calculus #shorts",
+     "status": "live",
+     "yt_id": "exf0p-iDxlg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/8f112131680908d66a63ee155f30e7727c95c22f/short0.mp4",
+     "ig_caption_file": "work/ALG12/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Quadratic Models: Find the Maximum Without Calculus",
+   "upload_sha": "8f112131680908d66a63ee155f30e7727c95c22f"
   },
   {
    "id": "FIN13",
