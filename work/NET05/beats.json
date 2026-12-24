@@ -1,0 +1,210 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene00.wav",
+  "duration": 23.43,
+  "beats": [
+   [
+    0.2,
+    5.18
+   ],
+   [
+    6.63,
+    14.01
+   ],
+   [
+    15.46,
+    22.06
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene01.wav",
+  "duration": 46.42,
+  "beats": [
+   [
+    1.39,
+    10.42
+   ],
+   [
+    11.97,
+    17.17
+   ],
+   [
+    18.66,
+    25.32
+   ],
+   [
+    26.74,
+    31.45
+   ],
+   [
+    32.93,
+    40.64
+   ],
+   [
+    42.16,
+    45.04
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene02.wav",
+  "duration": 23.08,
+  "beats": [
+   [
+    1.38,
+    8.31
+   ],
+   [
+    9.77,
+    13.72
+   ],
+   [
+    15.14,
+    21.71
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene03.wav",
+  "duration": 23.72,
+  "beats": [
+   [
+    1.39,
+    11.71
+   ],
+   [
+    13.15,
+    22.38
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene04.wav",
+  "duration": 29.63,
+  "beats": [
+   [
+    1.34,
+    11.67
+   ],
+   [
+    13.06,
+    19.9
+   ],
+   [
+    21.39,
+    28.23
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene05.wav",
+  "duration": 42.54,
+  "beats": [
+   [
+    1.4,
+    11.62
+   ],
+   [
+    13.09,
+    25.8
+   ],
+   [
+    27.26,
+    31.04
+   ],
+   [
+    32.5,
+    41.13
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene06.wav",
+  "duration": 35.29,
+  "beats": [
+   [
+    1.42,
+    9.77
+   ],
+   [
+    11.22,
+    18.31
+   ],
+   [
+    19.7,
+    33.92
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene07.wav",
+  "duration": 32.06,
+  "beats": [
+   [
+    1.39,
+    3.63
+   ],
+   [
+    5.08,
+    9.69
+   ],
+   [
+    11.09,
+    15.82
+   ],
+   [
+    17.23,
+    22.73
+   ],
+   [
+    24.27,
+    30.71
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene08.wav",
+  "duration": 65.89,
+  "beats": [
+   [
+    1.36,
+    22.13
+   ],
+   [
+    23.6,
+    25.79
+   ],
+   [
+    27.23,
+    46.09
+   ],
+   [
+    47.36,
+    55.75
+   ],
+   [
+    57.43,
+    64.52
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/NET05/vs/scene09.wav",
+  "duration": 31.679916666666667,
+  "beats": [
+   [
+    1.38,
+    13.71
+   ],
+   [
+    15.19,
+    22.09
+   ],
+   [
+    23.5,
+    31.53
+   ]
+  ]
+ }
+]

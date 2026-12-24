@@ -1,0 +1,36 @@
+{
+ "title": "Euler vs Hamiltonian: Draw It in 1 Stroke by Counting",
+ "description": "Eulerian trails and circuits, the odd and even degree test, and Hamiltonian paths and cycles in graphs and networks, with the seven bridges of Koenigsberg.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can you draw it in one stroke?\n0:23 Euler trails and circuits\n1:08 Why the degree test works\n1:30 Example: an Euler circuit\n1:52 Example: the seven bridges\n2:21 Hamiltonian paths and cycles\n3:02 Back to the hook: where to start\n3:36 Common mistakes that cost marks\n4:07 Exam-style question\n5:11 Summary\n\nWhat's covered\n• Euler trails and Euler circuits\n• The odd and even degree conditions\n• The seven bridges of Koenigsberg\n• Hamiltonian paths and cycles\n• Route problems in context\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, SACE General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications. It assumes you know graph terms: vertices, edges, degree and connected graphs.\n\nShow your working.\n\n#maths #networks #generalmaths",
+ "tags": [
+  "eulerian trail",
+  "eulerian circuit",
+  "hamiltonian path",
+  "hamiltonian cycle",
+  "euler vs hamiltonian",
+  "seven bridges of konigsberg",
+  "graphs and networks",
+  "networks general maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "VCE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Can you draw the house without lifting your pen or repeating a line?",
+  "4:07 Find an Euler trail, the road to repeat, and a Hamiltonian cycle."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "VCE Specialist Maths Unit 1"
+ ]
+}
