@@ -1,0 +1,471 @@
+1
+00:00:00,750 --> 00:00:04,840
+Here's a route through this network.
+
+2
+00:00:04,840 --> 00:00:06,430
+A, B, C, A, D.
+
+3
+00:00:07,880 --> 00:00:10,185
+Is it a walk, a trail or a path?
+
+4
+00:00:10,185 --> 00:00:15,010
+Plenty of students say path, because it doesn't use any road twice.
+
+5
+00:00:16,500 --> 00:00:17,540
+It isn't a path.
+
+6
+00:00:17,540 --> 00:00:21,503
+These five words sound alike, but each one has a strict rule.
+
+7
+00:00:21,503 --> 00:00:26,831
+By the end of this video you'll name any route in seconds, and you'll know exactly
+
+8
+00:00:26,831 --> 00:00:28,520
+why this one isn't a path.
+
+9
+00:00:29,940 --> 00:00:32,225
+Start with the most general word.
+
+10
+00:00:32,225 --> 00:00:36,518
+A walk is any route that follows the edges, one after another.
+
+11
+00:00:36,518 --> 00:00:40,950
+Anything goes: you can repeat vertices and you can repeat edges.
+
+12
+00:00:42,410 --> 00:00:44,669
+For example, A, B, C, A, B.
+
+13
+00:00:44,669 --> 00:00:50,358
+It goes round the triangle and then uses the edge A B a second time.
+
+14
+00:00:50,358 --> 00:00:52,450
+That's allowed in a walk.
+
+15
+00:00:53,860 --> 00:00:58,490
+The length of a walk is the number of edges it uses, counting repeats.
+
+16
+00:00:58,490 --> 00:01:00,210
+This walk has length four.
+
+17
+00:01:01,700 --> 00:01:05,520
+Every other word in this video is a walk with an extra rule.
+
+18
+00:01:06,940 --> 00:01:09,605
+A trail is a walk with no repeated edges.
+
+19
+00:01:09,605 --> 00:01:13,700
+You can visit a vertex again, but you can't use any edge twice.
+
+20
+00:01:15,160 --> 00:01:16,560
+A path is stricter.
+
+21
+00:01:16,560 --> 00:01:19,728
+A path is a walk with no repeated vertices.
+
+22
+00:01:19,728 --> 00:01:22,160
+Each vertex appears once at most.
+
+23
+00:01:23,610 --> 00:01:26,389
+For example, B, C, A, D, E, F.
+
+24
+00:01:26,389 --> 00:01:30,001
+Six different vertices, so it's a path.
+
+25
+00:01:30,001 --> 00:01:35,280
+And because no vertex repeats, no edge can repeat either.
+
+26
+00:01:36,710 --> 00:01:40,326
+So every path is a trail, and every trail is a walk.
+
+27
+00:01:40,326 --> 00:01:45,890
+When a question asks you to name a route, give the most specific word that fits.
+
+28
+00:01:47,310 --> 00:01:51,340
+Now the closed versions, which start and finish at the same vertex.
+
+29
+00:01:52,810 --> 00:01:56,715
+A circuit is a trail that starts and finishes at the same vertex.
+
+30
+00:01:56,715 --> 00:02:01,100
+No repeated edges, but a vertex can come up more than once along the way.
+
+31
+00:02:02,560 --> 00:02:05,239
+For example, A, B, C, A, D, E, A.
+
+32
+00:02:05,239 --> 00:02:08,731
+It goes round one triangle, then the other.
+
+33
+00:02:08,731 --> 00:02:14,414
+That's six edges, no edge is used twice, and it ends where it started.
+
+34
+00:02:14,414 --> 00:02:15,876
+So it's a circuit.
+
+35
+00:02:15,876 --> 00:02:20,910
+A does come up in the middle, but in a circuit that's allowed.
+
+36
+00:02:22,380 --> 00:02:25,228
+A cycle is a path that returns to its start.
+
+37
+00:02:25,228 --> 00:02:29,500
+No repeated vertices, except that the first and last are the same.
+
+38
+00:02:30,910 --> 00:02:32,848
+For example, A, D, E, A.
+
+39
+00:02:32,848 --> 00:02:36,884
+Every vertex is different until you get back to A.
+
+40
+00:02:36,884 --> 00:02:38,095
+That's a cycle.
+
+41
+00:02:38,095 --> 00:02:40,840
+And every cycle is also a circuit.
+
+42
+00:02:42,260 --> 00:02:44,585
+Here are all five side by side.
+
+43
+00:02:44,585 --> 00:02:46,160
+Read across each row.
+
+44
+00:02:47,680 --> 00:02:49,863
+A walk can repeat anything.
+
+45
+00:02:49,863 --> 00:02:52,046
+A trail can't repeat edges.
+
+46
+00:02:52,046 --> 00:02:54,390
+A path can't repeat vertices.
+
+47
+00:02:55,820 --> 00:02:59,950
+A circuit is a closed trail, and a cycle is a closed path.
+
+48
+00:03:01,420 --> 00:03:04,436
+To name a route, ask three questions in order.
+
+49
+00:03:04,436 --> 00:03:05,748
+Does an edge repeat?
+
+50
+00:03:05,748 --> 00:03:09,288
+Does a vertex repeat, apart from the start and finish?
+
+51
+00:03:09,288 --> 00:03:11,190
+Does it end where it started?
+
+52
+00:03:12,610 --> 00:03:13,599
+Two more terms.
+
+53
+00:03:13,599 --> 00:03:18,212
+A graph is connected if there's a path between every pair of vertices.
+
+54
+00:03:18,212 --> 00:03:21,310
+This graph is connected: it's all in one piece.
+
+55
+00:03:22,870 --> 00:03:27,640
+A bridge is an edge that, if you remove it, leaves the graph disconnected.
+
+56
+00:03:29,150 --> 00:03:33,447
+Remove E F, and F is cut off from everything else.
+
+57
+00:03:33,447 --> 00:03:35,080
+So E F is a bridge.
+
+58
+00:03:36,550 --> 00:03:39,096
+Now remove any other edge, say A D.
+
+59
+00:03:39,096 --> 00:03:43,460
+You can still get from A to D the long way round, through E.
+
+60
+00:03:43,460 --> 00:03:45,060
+So A D isn't a bridge.
+
+61
+00:03:46,580 --> 00:03:47,880
+Here's the quick test.
+
+62
+00:03:47,880 --> 00:03:52,546
+An edge that's part of a cycle is never a bridge, because the rest of the cycle
+
+63
+00:03:52,546 --> 00:03:54,200
+gives you another way round.
+
+64
+00:03:55,620 --> 00:03:57,444
+Back to the hook.
+
+65
+00:03:57,444 --> 00:03:58,945
+A, B, C, A, D.
+
+66
+00:03:58,945 --> 00:04:01,520
+Ask the three questions.
+
+67
+00:04:03,090 --> 00:04:04,962
+Does an edge repeat?
+
+68
+00:04:04,962 --> 00:04:08,330
+The edges are A B, B C, C A and A D.
+
+69
+00:04:08,330 --> 00:04:09,641
+All different.
+
+70
+00:04:09,641 --> 00:04:11,980
+So it's at least a trail.
+
+71
+00:04:13,470 --> 00:04:15,255
+Does a vertex repeat?
+
+72
+00:04:15,255 --> 00:04:15,595
+Yes.
+
+73
+00:04:15,595 --> 00:04:16,955
+A appears twice.
+
+74
+00:04:16,955 --> 00:04:18,570
+So it's not a path.
+
+75
+00:04:20,030 --> 00:04:22,250
+Does it end where it started?
+
+76
+00:04:22,250 --> 00:04:24,776
+No, it starts at A and ends at D.
+
+77
+00:04:24,776 --> 00:04:26,996
+So it's not a circuit either.
+
+78
+00:04:26,996 --> 00:04:28,680
+The answer is a trail.
+
+79
+00:04:30,100 --> 00:04:32,430
+Now, the mistakes that cost marks.
+
+80
+00:04:33,860 --> 00:04:35,037
+Mistake one.
+
+81
+00:04:35,037 --> 00:04:42,200
+Calling A, B, C, A, D, E, A a cycle, because it starts and finishes at A.
+
+82
+00:04:43,740 --> 00:04:47,272
+A also appears in the middle, so a vertex repeats.
+
+83
+00:04:47,272 --> 00:04:49,250
+It's a circuit, not a cycle.
+
+84
+00:04:50,670 --> 00:04:51,778
+Mistake two.
+
+85
+00:04:51,778 --> 00:04:58,700
+Calling B, A, C, A, D a trail, because no pair of letters is written twice.
+
+86
+00:05:00,130 --> 00:05:03,706
+A C and C A are the same edge, travelled both ways.
+
+87
+00:05:03,706 --> 00:05:06,580
+So an edge repeats, and it's only a walk.
+
+88
+00:05:08,000 --> 00:05:13,048
+Here's an exam style question, using this graph.
+
+89
+00:05:13,048 --> 00:05:13,784
+Part a.
+
+90
+00:05:13,784 --> 00:05:16,834
+Name the route P, Q, R, S, P.
+
+91
+00:05:16,834 --> 00:05:17,570
+Part b.
+
+92
+00:05:17,570 --> 00:05:20,935
+Name the route P, R, Q, P, S, T.
+
+93
+00:05:20,935 --> 00:05:21,671
+Part c.
+
+94
+00:05:21,671 --> 00:05:24,090
+Which edge is a bridge?
+
+95
+00:05:25,500 --> 00:05:27,680
+Pause the video and have a go first.
+
+96
+00:05:29,130 --> 00:05:30,074
+Welcome back.
+
+97
+00:05:30,074 --> 00:05:30,582
+Part a.
+
+98
+00:05:30,582 --> 00:05:36,683
+P Q R S P uses four different edges, no vertex repeats apart from P at the start and
+
+99
+00:05:36,683 --> 00:05:39,661
+finish, and it finishes where it started.
+
+100
+00:05:39,661 --> 00:05:40,750
+That's a cycle.
+
+101
+00:05:42,190 --> 00:05:42,887
+Part b.
+
+102
+00:05:42,887 --> 00:05:46,970
+The edges are P R, R Q, Q P, P S and S T.
+
+103
+00:05:46,970 --> 00:05:50,356
+All different, so no edge repeats.
+
+104
+00:05:50,356 --> 00:05:54,837
+But P appears twice, and it ends at T, not P.
+
+105
+00:05:54,837 --> 00:05:56,430
+So it's a trail.
+
+106
+00:05:57,960 --> 00:05:58,571
+Part c.
+
+107
+00:05:58,571 --> 00:06:01,102
+Remove S T, and T is cut off.
+
+108
+00:06:01,102 --> 00:06:06,600
+Every other edge is part of a cycle, so S T is the only bridge.
+
+109
+00:06:07,951 --> 00:06:10,580
+So, the five routes in one line each.
+
+110
+00:06:10,580 --> 00:06:12,499
+A walk can repeat anything.
+
+111
+00:06:12,499 --> 00:06:17,117
+A trail never repeats an edge, and a path never repeats a vertex.
+
+112
+00:06:17,117 --> 00:06:21,238
+A circuit is a closed trail, and a cycle is a closed path.
+
+113
+00:06:21,238 --> 00:06:26,141
+And a bridge is an edge that disconnects the graph when it's removed.
+
+114
+00:06:27,641 --> 00:06:31,692
+Next up in the playlist is shortest paths, where you'll find the quickest route
+
+115
+00:06:31,692 --> 00:06:34,461
+through a weighted network using Dijkstra's algorithm.
+
+116
+00:06:35,941 --> 00:06:40,149
+And if you want more practice questions like these, the Show Your Working study
+
+117
+00:06:40,149 --> 00:06:42,173
+guide for your course is linked below.
+
+118
+00:06:42,173 --> 00:06:43,451
+See you in the next one.
