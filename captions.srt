@@ -1,0 +1,275 @@
+1
+00:00:00,750 --> 00:00:05,875
+Five hundred dollars a quarter for three years, at eight percent a year, compounded
+
+2
+00:00:05,875 --> 00:00:06,492
+quarterly.
+
+3
+00:00:06,492 --> 00:00:07,480
+What's it worth?
+
+4
+00:00:08,880 --> 00:00:10,215
+No long formula.
+
+5
+00:00:10,215 --> 00:00:11,050
+No powers.
+
+6
+00:00:12,490 --> 00:00:17,610
+One number from a table, one multiplication: six thousand seven hundred and six
+
+7
+00:00:17,610 --> 00:00:18,129
+dollars.
+
+8
+00:00:18,129 --> 00:00:22,860
+By the end of this video you'll read these tables forwards and backwards.
+
+9
+00:00:24,280 --> 00:00:26,204
+This is a future value table.
+
+10
+00:00:26,204 --> 00:00:30,450
+Each number is what a payment of one dollar per period grows to.
+
+11
+00:00:31,880 --> 00:00:34,410
+Rows are the number of periods, n.
+
+12
+00:00:34,410 --> 00:00:37,460
+Columns are the interest rate per period.
+
+13
+00:00:38,940 --> 00:00:42,990
+So to get your annuity's value, multiply the factor by your payment.
+
+14
+00:00:44,410 --> 00:00:45,514
+Back to the hook.
+
+15
+00:00:45,514 --> 00:00:49,282
+Payments are quarterly, so divide the yearly rate by four.
+
+16
+00:00:49,282 --> 00:00:52,270
+Eight percent becomes two percent per quarter.
+
+17
+00:00:53,700 --> 00:00:56,590
+Three years of quarters is twelve periods.
+
+18
+00:00:58,050 --> 00:01:01,473
+Go to the row for twelve and the column for two percent.
+
+19
+00:01:01,473 --> 00:01:04,040
+The factor is thirteen point four one two.
+
+20
+00:01:05,530 --> 00:01:11,017
+Five hundred times thirteen point four one two is six thousand seven hundred and six
+
+21
+00:01:11,017 --> 00:01:11,540
+dollars.
+
+22
+00:01:12,950 --> 00:01:17,900
+You put in six thousand, so the interest is seven hundred and six dollars.
+
+23
+00:01:19,320 --> 00:01:20,225
+Now backwards.
+
+24
+00:01:20,225 --> 00:01:25,592
+You want ten thousand dollars in two years, saving quarterly at six percent a year,
+
+25
+00:01:25,592 --> 00:01:26,950
+compounded quarterly.
+
+26
+00:01:28,440 --> 00:01:32,870
+The rate per quarter is one point five percent, and there are eight periods.
+
+27
+00:01:34,330 --> 00:01:37,440
+The factor is eight point four three three.
+
+28
+00:01:38,930 --> 00:01:40,190
+This time, divide.
+
+29
+00:01:40,190 --> 00:01:46,070
+Ten thousand divided by eight point four three three is one thousand one hundred and
+
+30
+00:01:46,070 --> 00:01:48,940
+eighty five dollars eighty two a quarter.
+
+31
+00:01:50,360 --> 00:01:53,405
+For loans, you need the present value table.
+
+32
+00:01:53,405 --> 00:01:57,350
+Each number is what one dollar per period is worth today.
+
+33
+00:01:58,900 --> 00:02:04,272
+A fifteen thousand dollar loan, repaid monthly over one year, at twelve percent a
+
+34
+00:02:04,272 --> 00:02:05,930
+year, compounded monthly.
+
+35
+00:02:07,450 --> 00:02:10,234
+That's one percent a month for twelve months.
+
+36
+00:02:10,234 --> 00:02:12,770
+The factor is eleven point two five five.
+
+37
+00:02:14,080 --> 00:02:15,971
+Divide the loan by the factor.
+
+38
+00:02:15,971 --> 00:02:21,266
+Fifteen thousand divided by eleven point two five five is one thousand three hundred
+
+39
+00:02:21,266 --> 00:02:24,040
+and thirty two dollars seventy four a month.
+
+40
+00:02:25,460 --> 00:02:27,790
+Now, the mistakes that cost marks.
+
+41
+00:02:29,200 --> 00:02:30,013
+Mistake one.
+
+42
+00:02:30,013 --> 00:02:33,130
+Using the yearly rate and the number of years.
+
+43
+00:02:34,580 --> 00:02:37,060
+Convert both to the payment period first.
+
+44
+00:02:38,500 --> 00:02:39,347
+Mistake two.
+
+45
+00:02:39,347 --> 00:02:42,170
+Using the future value table for a loan.
+
+46
+00:02:43,640 --> 00:02:47,070
+A loan is money now, so use the present value table.
+
+47
+00:02:48,490 --> 00:02:50,735
+Here's an exam style question.
+
+48
+00:02:50,735 --> 00:02:57,020
+Priya borrows twenty thousand dollars at eight percent a year, compounded quarterly,
+
+49
+00:02:57,020 --> 00:03:00,088
+and repays it quarterly over three years.
+
+50
+00:03:00,088 --> 00:03:01,135
+Use the table.
+
+51
+00:03:01,135 --> 00:03:01,659
+Part a.
+
+52
+00:03:01,659 --> 00:03:03,080
+Find the repayment.
+
+53
+00:03:03,080 --> 00:03:03,604
+Part b.
+
+54
+00:03:03,604 --> 00:03:05,400
+Find the total interest.
+
+55
+00:03:06,830 --> 00:03:08,890
+Pause the video and have a go first.
+
+56
+00:03:10,330 --> 00:03:11,292
+Welcome back.
+
+57
+00:03:11,292 --> 00:03:17,510
+The rate is two percent and n is twelve, so the factor is ten point five seven five.
+
+58
+00:03:18,970 --> 00:03:24,486
+Twenty thousand divided by ten point five seven five is one thousand eight hundred
+
+59
+00:03:24,486 --> 00:03:26,840
+and ninety one dollars twenty five.
+
+60
+00:03:28,240 --> 00:03:33,191
+Twelve repayments total twenty two thousand six hundred and ninety five dollars.
+
+61
+00:03:33,191 --> 00:03:37,400
+So the interest is two thousand six hundred and ninety five dollars.
+
+62
+00:03:38,820 --> 00:03:40,044
+So, three things.
+
+63
+00:03:40,044 --> 00:03:43,140
+Match the rate and periods to the payments.
+
+64
+00:03:43,140 --> 00:03:45,732
+Multiply the factor to find a value.
+
+65
+00:03:45,732 --> 00:03:48,540
+Divide by the factor to find a payment.
+
+66
+00:03:49,990 --> 00:03:53,800
+Next up is perpetuities, a balance that pays out forever.
+
+67
+00:03:55,270 --> 00:03:59,848
+And if you want more practice questions like these, the Show Your Working study
+
+68
+00:03:59,848 --> 00:04:02,049
+guide for your course is linked below.
+
+69
+00:04:02,049 --> 00:04:03,440
+See you in the next one.
