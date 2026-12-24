@@ -1,0 +1,207 @@
+1
+00:00:00,750 --> 00:00:03,889
+A particle is at t squared, comma four t.
+
+2
+00:00:03,889 --> 00:00:07,410
+How fast is it going when t is one and a half?
+
+3
+00:00:08,830 --> 00:00:11,350
+The velocity is three, comma four.
+
+4
+00:00:11,350 --> 00:00:13,500
+So the speed is seven, right?
+
+5
+00:00:14,950 --> 00:00:15,564
+Not quite.
+
+6
+00:00:15,564 --> 00:00:20,601
+By the end of this video you will move between position, velocity and acceleration
+
+7
+00:00:20,601 --> 00:00:21,400
+with vectors.
+
+8
+00:00:22,820 --> 00:00:26,220
+A position vector tells you where the particle is at time t.
+
+9
+00:00:27,710 --> 00:00:30,460
+Differentiate each component to get the velocity.
+
+10
+00:00:31,860 --> 00:00:34,300
+Differentiate again to get the acceleration.
+
+11
+00:00:35,700 --> 00:00:39,900
+Speed is the length of the velocity vector, so it is a single number.
+
+12
+00:00:41,320 --> 00:00:44,160
+The velocity is two t, comma four.
+
+13
+00:00:45,660 --> 00:00:49,710
+At t equals one and a half, that is three, comma four.
+
+14
+00:00:51,180 --> 00:00:55,005
+The components are at right angles, so use Pythagoras.
+
+15
+00:00:55,005 --> 00:00:56,280
+The speed is five.
+
+16
+00:00:57,700 --> 00:01:00,197
+Going the other way, you integrate.
+
+17
+00:01:00,197 --> 00:01:05,903
+Say the acceleration is two, comma six t, and the initial velocity is one, comma
+
+18
+00:01:05,903 --> 00:01:06,260
+zero.
+
+19
+00:01:07,660 --> 00:01:13,050
+Integrating gives two t, comma three t squared, plus a constant vector.
+
+20
+00:01:14,480 --> 00:01:16,947
+The initial velocity fixes it.
+
+21
+00:01:16,947 --> 00:01:20,730
+So v is two t plus one, comma three t squared.
+
+22
+00:01:22,210 --> 00:01:23,571
+Integrate again.
+
+23
+00:01:23,571 --> 00:01:30,715
+If the particle starts at zero, comma two, then r is t squared plus t, comma t cubed
+
+24
+00:01:30,715 --> 00:01:31,480
+plus two.
+
+25
+00:01:32,900 --> 00:01:35,590
+To get the path, remove the parameter t.
+
+26
+00:01:37,060 --> 00:01:41,860
+For our first particle, y is four t, so t is y on four.
+
+27
+00:01:43,360 --> 00:01:45,621
+Then x is y squared on sixteen.
+
+28
+00:01:45,621 --> 00:01:50,290
+For t from zero onwards, the path is the top half of a parabola.
+
+29
+00:01:51,710 --> 00:01:54,190
+Now, the mistakes that cost marks.
+
+30
+00:01:55,580 --> 00:01:56,392
+Mistake one.
+
+31
+00:01:56,392 --> 00:01:58,490
+Forgetting the constant vector.
+
+32
+00:01:59,950 --> 00:02:01,940
+Use the initial velocity to find it.
+
+33
+00:02:03,390 --> 00:02:04,256
+Mistake two.
+
+34
+00:02:04,256 --> 00:02:06,780
+Adding the components to get speed.
+
+35
+00:02:08,170 --> 00:02:09,990
+Speed is the length of the vector.
+
+36
+00:02:11,410 --> 00:02:13,649
+Here is an exam style question.
+
+37
+00:02:13,649 --> 00:02:19,500
+A particle has position two t, comma t squared minus four t, for t at least zero.
+
+38
+00:02:19,500 --> 00:02:24,050
+Find its minimum speed, and the Cartesian equation of its path.
+
+39
+00:02:25,490 --> 00:02:27,870
+Pause the video and have a go first.
+
+40
+00:02:29,340 --> 00:02:30,451
+Welcome back.
+
+41
+00:02:30,451 --> 00:02:34,210
+The velocity is two, comma two t minus four.
+
+42
+00:02:35,680 --> 00:02:40,447
+The speed is smallest when the second component is zero, at t equals two.
+
+43
+00:02:40,447 --> 00:02:42,080
+The minimum speed is two.
+
+44
+00:02:43,560 --> 00:02:49,120
+Since t is x on two, y equals x squared on four, minus two x.
+
+45
+00:02:50,540 --> 00:02:51,689
+So, three things.
+
+46
+00:02:51,689 --> 00:02:55,877
+Differentiate to go from position to velocity to acceleration.
+
+47
+00:02:55,877 --> 00:02:58,918
+Integrate to go back, with a constant vector.
+
+48
+00:02:58,918 --> 00:03:01,620
+And speed is the length of the velocity.
+
+49
+00:03:03,100 --> 00:03:05,150
+Next up is projectile motion.
+
+50
+00:03:06,630 --> 00:03:10,983
+And if you want more practice questions like these, the Show Your Working study
+
+51
+00:03:10,983 --> 00:03:13,077
+guide for your course is linked below.
+
+52
+00:03:13,077 --> 00:03:14,400
+See you in the next one.

@@ -1,0 +1,38 @@
+{
+ "title": "Vector Calculus: Position, Velocity and Acceleration",
+ "description": "How to differentiate and integrate vector functions, find speed, and find the Cartesian path of a particle.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How fast is it going?\n0:22 Differentiate\n0:41 Back to the hook\n0:57 Integrate\n1:32 The path\n1:51 Common mistakes that cost marks\n2:11 Exam-style question\n2:50 Summary\n\nWhat's covered\n• Vector functions\n• Velocity and acceleration\n• Integrating with initial conditions\n• Cartesian equation of a path\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know basic differentiation and integration.\n\nShow your working.\n\n#maths #specialistmaths #vectors",
+ "tags": [
+  "vector calculus",
+  "position vector",
+  "velocity vector",
+  "acceleration vector",
+  "speed of a particle",
+  "specialist maths",
+  "vectors",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "TASC Maths Specialised maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 r(t) = (t², 4t). Find the speed at t = 1.5.",
+  "2:11 Find the minimum speed and the path."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 1 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 3",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
