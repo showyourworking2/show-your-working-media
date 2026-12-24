@@ -1,0 +1,423 @@
+1
+00:00:00,750 --> 00:00:02,321
+Here's a road network.
+
+2
+00:00:02,321 --> 00:00:05,179
+The numbers are distances in kilometres.
+
+3
+00:00:05,179 --> 00:00:07,750
+What's the shortest way from S to T?
+
+4
+00:00:09,170 --> 00:00:15,378
+Most people look for a route with the fewest roads, like S, B, D, T.
+
+5
+00:00:15,378 --> 00:00:18,300
+Three roads, fifteen kilometres.
+
+6
+00:00:19,810 --> 00:00:22,465
+But there's a route with five roads that's shorter.
+
+7
+00:00:22,465 --> 00:00:26,734
+By the end of this video you'll find it, and you'll be able to prove nothing beats
+
+8
+00:00:26,734 --> 00:00:26,890
+it.
+
+9
+00:00:28,310 --> 00:00:32,501
+For a small network, you can find the shortest path by inspection.
+
+10
+00:00:32,501 --> 00:00:36,819
+That just means listing every sensible route and adding up each one.
+
+11
+00:00:36,819 --> 00:00:38,280
+Here we go from P to T.
+
+12
+00:00:39,670 --> 00:00:43,421
+P, Q, T is six plus four, which is ten.
+
+13
+00:00:43,421 --> 00:00:47,750
+P, R, T is three plus eight, which is eleven.
+
+14
+00:00:49,030 --> 00:00:54,335
+P, R, Q, T is three plus two plus four, which is nine.
+
+15
+00:00:54,335 --> 00:01:00,230
+And P, Q, R, T is six plus two plus eight, which is sixteen.
+
+16
+00:01:01,640 --> 00:01:05,746
+So the shortest path is P, R, Q, T, with length nine.
+
+17
+00:01:05,746 --> 00:01:10,860
+Notice that it has more roads than either of the first two routes.
+
+18
+00:01:12,280 --> 00:01:15,250
+Bigger networks have too many routes to list.
+
+19
+00:01:15,250 --> 00:01:18,089
+That's where Dijkstra's algorithm comes in.
+
+20
+00:01:18,089 --> 00:01:22,314
+Every vertex gets a label: the best distance found to it so far.
+
+21
+00:01:22,314 --> 00:01:25,020
+Once it's permanent, that's the shortest.
+
+22
+00:01:26,440 --> 00:01:27,104
+Step one.
+
+23
+00:01:27,104 --> 00:01:28,654
+Label the start zero.
+
+24
+00:01:28,654 --> 00:01:32,860
+That label is permanent, which means it can never change.
+
+25
+00:01:34,200 --> 00:01:34,744
+Step two.
+
+26
+00:01:34,744 --> 00:01:38,193
+From the newest permanent vertex, look at each neighbour.
+
+27
+00:01:38,193 --> 00:01:40,794
+Add the road length to the permanent label.
+
+28
+00:01:40,794 --> 00:01:45,210
+If that's smaller than the neighbour's current working value, replace it.
+
+29
+00:01:46,560 --> 00:01:47,227
+Step three.
+
+30
+00:01:47,227 --> 00:01:51,350
+Look at all the working values, and make the smallest one permanent.
+
+31
+00:01:52,750 --> 00:01:56,146
+Repeat steps two and three until the finish is permanent.
+
+32
+00:01:56,146 --> 00:01:58,470
+Then trace backwards to find the route.
+
+33
+00:01:59,890 --> 00:02:01,439
+Back to our network.
+
+34
+00:02:01,439 --> 00:02:02,214
+S is zero.
+
+35
+00:02:02,214 --> 00:02:06,940
+Its neighbours are A, which gets four, and B, which gets two.
+
+36
+00:02:08,460 --> 00:02:12,550
+The smallest working value is two, so B becomes permanent.
+
+37
+00:02:13,970 --> 00:02:15,147
+Now work from B.
+
+38
+00:02:15,147 --> 00:02:17,869
+To A is two plus one, which is three.
+
+39
+00:02:17,869 --> 00:02:21,620
+That beats four, so cross out four and write three.
+
+40
+00:02:23,030 --> 00:02:25,747
+C gets two plus eight, which is ten.
+
+41
+00:02:25,747 --> 00:02:28,540
+D gets two plus ten, which is twelve.
+
+42
+00:02:29,990 --> 00:02:34,883
+The smallest working value is now three, so A becomes permanent.
+
+43
+00:02:34,883 --> 00:02:38,323
+From A, C is three plus five, which is eight.
+
+44
+00:02:38,323 --> 00:02:39,470
+That beats ten.
+
+45
+00:02:40,890 --> 00:02:45,160
+Next smallest is C, at eight, so C is permanent.
+
+46
+00:02:46,630 --> 00:02:49,870
+From C, D is eight plus two, which is ten.
+
+47
+00:02:49,870 --> 00:02:51,259
+That beats twelve.
+
+48
+00:02:51,259 --> 00:02:54,730
+And T gets eight plus six, which is fourteen.
+
+49
+00:02:56,140 --> 00:02:57,114
+Don't stop here.
+
+50
+00:02:57,114 --> 00:02:59,670
+T has a value, but it isn't permanent yet.
+
+51
+00:03:01,140 --> 00:03:03,794
+D is now the smallest, at ten.
+
+52
+00:03:03,794 --> 00:03:07,951
+From D, T is ten plus three, which is thirteen.
+
+53
+00:03:07,951 --> 00:03:09,720
+That beats fourteen.
+
+54
+00:03:11,140 --> 00:03:15,304
+Thirteen is the only working value left, so T is permanent.
+
+55
+00:03:15,304 --> 00:03:18,480
+The shortest distance is thirteen kilometres.
+
+56
+00:03:19,900 --> 00:03:21,029
+Back to the hook.
+
+57
+00:03:21,029 --> 00:03:23,221
+We know the distance is thirteen.
+
+58
+00:03:23,221 --> 00:03:26,010
+To find the route, trace backwards from T.
+
+59
+00:03:27,530 --> 00:03:32,348
+Ask which neighbour's label plus the road gives exactly this label.
+
+60
+00:03:32,348 --> 00:03:35,296
+D is ten, and ten plus three is thirteen.
+
+61
+00:03:35,296 --> 00:03:36,590
+So we came from D.
+
+62
+00:03:37,990 --> 00:03:42,241
+From D, C works, because eight plus two is ten.
+
+63
+00:03:42,241 --> 00:03:46,764
+From C, A works, because three plus five is eight.
+
+64
+00:03:46,764 --> 00:03:49,930
+From A, it's B, and B comes from S.
+
+65
+00:03:51,320 --> 00:03:54,136
+So the route is S, B, A, C, D, T.
+
+66
+00:03:54,136 --> 00:03:56,866
+Five roads, thirteen kilometres.
+
+67
+00:03:56,866 --> 00:04:00,620
+Two kilometres shorter than the obvious way.
+
+68
+00:04:02,040 --> 00:04:04,460
+Now, the mistakes that cost marks.
+
+69
+00:04:05,900 --> 00:04:06,733
+Mistake one.
+
+70
+00:04:06,733 --> 00:04:09,161
+Stopping as soon as T gets a value.
+
+71
+00:04:09,161 --> 00:04:11,450
+In our table that gives fourteen.
+
+72
+00:04:12,860 --> 00:04:15,120
+Keep going until T is permanent.
+
+73
+00:04:15,120 --> 00:04:19,500
+A shorter way in can still turn up, and here it did: thirteen.
+
+74
+00:04:20,920 --> 00:04:21,616
+Mistake two.
+
+75
+00:04:21,616 --> 00:04:25,620
+Always taking the shortest road out of the vertex you're standing on.
+
+76
+00:04:27,190 --> 00:04:29,427
+Dijkstra doesn't compare single roads.
+
+77
+00:04:29,427 --> 00:04:34,135
+It compares total distances from the start, and picks the smallest working value
+
+78
+00:04:34,135 --> 00:04:35,430
+anywhere in the table.
+
+79
+00:04:36,850 --> 00:04:40,756
+Here's an exam style question, using this network.
+
+80
+00:04:40,756 --> 00:04:41,303
+Part a.
+
+81
+00:04:41,303 --> 00:04:45,288
+Find the shortest path from A to E, and its length.
+
+82
+00:04:45,288 --> 00:04:45,835
+Part b.
+
+83
+00:04:45,835 --> 00:04:48,257
+The road from C to B is closed.
+
+84
+00:04:48,257 --> 00:04:51,460
+How much longer is the shortest path now?
+
+85
+00:04:52,940 --> 00:04:55,210
+Pause the video and have a go first.
+
+86
+00:04:56,750 --> 00:04:57,876
+Welcome back.
+
+87
+00:04:57,876 --> 00:04:58,483
+Part a.
+
+88
+00:04:58,483 --> 00:04:59,349
+A is zero.
+
+89
+00:04:59,349 --> 00:05:00,302
+C is three.
+
+90
+00:05:00,302 --> 00:05:02,815
+B improves to five through C.
+
+91
+00:05:02,815 --> 00:05:09,140
+D is five plus four, which is nine, and E is nine plus one, which is ten.
+
+92
+00:05:10,580 --> 00:05:16,900
+Tracing back gives A, C, B, D, E, with length ten kilometres.
+
+93
+00:05:18,290 --> 00:05:19,041
+Part b.
+
+94
+00:05:19,041 --> 00:05:23,867
+Without that road, B is seven and C is three.
+
+95
+00:05:23,867 --> 00:05:26,978
+D is eleven, and E is twelve.
+
+96
+00:05:26,978 --> 00:05:30,195
+So it's two kilometres longer.
+
+97
+00:05:30,195 --> 00:05:34,700
+Two routes tie: A, B, D, E and A, C, D, E.
+
+98
+00:05:36,120 --> 00:05:38,611
+So, shortest paths in three lines.
+
+99
+00:05:38,611 --> 00:05:40,882
+Small network, list the routes.
+
+100
+00:05:40,882 --> 00:05:46,889
+Bigger network, use Dijkstra: update the neighbours, lock in the smallest, repeat.
+
+101
+00:05:46,889 --> 00:05:49,600
+Then trace backwards from the finish.
+
+102
+00:05:51,130 --> 00:05:55,478
+Next up in the playlist is Eulerian and Hamiltonian trails and circuits, where
+
+103
+00:05:55,478 --> 00:05:59,380
+you'll find out which drawings can be traced without lifting your pen.
+
+104
+00:06:00,860 --> 00:06:05,129
+And if you want more practice questions like these, the Show Your Working study
+
+105
+00:06:05,129 --> 00:06:07,183
+guide for your course is linked below.
+
+106
+00:06:07,183 --> 00:06:08,480
+See you in the next one.
