@@ -1,0 +1,227 @@
+1
+00:00:00,750 --> 00:00:05,640
+A plane flies two hundred kilometres on a bearing of zero six zero.
+
+2
+00:00:07,120 --> 00:00:09,568
+How far east has it actually gone?
+
+3
+00:00:09,568 --> 00:00:10,720
+Not two hundred.
+
+4
+00:00:12,160 --> 00:00:14,486
+It's about one hundred and seventy three.
+
+5
+00:00:14,486 --> 00:00:19,250
+By the end of this video you'll split any vector into components and work with them.
+
+6
+00:00:20,670 --> 00:00:22,700
+A unit vector has length one.
+
+7
+00:00:22,700 --> 00:00:27,040
+We call the one pointing east i, and the one pointing north j.
+
+8
+00:00:28,490 --> 00:00:32,650
+So three i plus four j means three across and four up.
+
+9
+00:00:34,110 --> 00:00:38,680
+You can also write it as a column: three on top, four underneath.
+
+10
+00:00:40,100 --> 00:00:42,733
+The magnitude comes from Pythagoras.
+
+11
+00:00:42,733 --> 00:00:45,220
+For three i plus four j it's five.
+
+12
+00:00:46,650 --> 00:00:51,050
+To get a unit vector in the same direction, divide by the magnitude.
+
+13
+00:00:52,530 --> 00:00:56,380
+That gives zero point six i plus zero point eight j.
+
+14
+00:00:57,800 --> 00:01:00,690
+A position vector goes from the origin to a point.
+
+15
+00:01:02,130 --> 00:01:06,510
+Say A is one, two, and B is four, six.
+
+16
+00:01:07,930 --> 00:01:12,649
+The vector from A to B is b minus a: end take start.
+
+17
+00:01:12,649 --> 00:01:15,100
+That's three i plus four j.
+
+18
+00:01:16,580 --> 00:01:19,070
+So the distance from A to B is five.
+
+19
+00:01:20,490 --> 00:01:21,721
+Back to the plane.
+
+20
+00:01:21,721 --> 00:01:26,780
+A bearing is measured from north, so east is two hundred times sine sixty.
+
+21
+00:01:28,250 --> 00:01:32,010
+That's about one hundred and seventy three point two kilometres.
+
+22
+00:01:33,440 --> 00:01:37,920
+North is two hundred times cos sixty, which is exactly one hundred.
+
+23
+00:01:39,400 --> 00:01:44,880
+So the position is one hundred and seventy three point two i plus one hundred j.
+
+24
+00:01:46,300 --> 00:01:49,428
+Components make vector arithmetic easy.
+
+25
+00:01:49,428 --> 00:01:53,680
+Take a as two i plus five j, and b as four i minus j.
+
+26
+00:01:55,140 --> 00:01:59,113
+To add, add the i parts and add the j parts.
+
+27
+00:01:59,113 --> 00:02:01,460
+You get six i plus four j.
+
+28
+00:02:02,990 --> 00:02:07,127
+For two a minus b, double a first, then subtract.
+
+29
+00:02:07,127 --> 00:02:10,250
+The i parts cancel, leaving eleven j.
+
+30
+00:02:11,670 --> 00:02:13,760
+Now, the mistakes that cost marks.
+
+31
+00:02:15,140 --> 00:02:15,977
+Mistake one.
+
+32
+00:02:15,977 --> 00:02:18,210
+Subtracting the wrong way round.
+
+33
+00:02:19,680 --> 00:02:22,720
+The vector from A to B is the end take the start.
+
+34
+00:02:24,160 --> 00:02:24,947
+Mistake two.
+
+35
+00:02:24,947 --> 00:02:27,570
+Adding the components to get the length.
+
+36
+00:02:28,960 --> 00:02:30,230
+Use Pythagoras.
+
+37
+00:02:30,230 --> 00:02:32,770
+The length is five, not seven.
+
+38
+00:02:34,190 --> 00:02:36,798
+Here's an exam style question.
+
+39
+00:02:36,798 --> 00:02:41,579
+P is negative one, three, and Q is five, negative five.
+
+40
+00:02:41,579 --> 00:02:42,187
+Part a.
+
+41
+00:02:42,187 --> 00:02:45,404
+Find the vector P Q and the distance.
+
+42
+00:02:45,404 --> 00:02:46,012
+Part b.
+
+43
+00:02:46,012 --> 00:02:49,750
+Find a unit vector in the direction of P Q.
+
+44
+00:02:51,230 --> 00:02:53,510
+Pause the video and have a go first.
+
+45
+00:02:54,970 --> 00:02:55,959
+Welcome back.
+
+46
+00:02:55,959 --> 00:03:02,048
+End take start: five minus negative one is six, and negative five minus three is
+
+47
+00:03:02,048 --> 00:03:03,190
+negative eight.
+
+48
+00:03:04,670 --> 00:03:08,530
+The magnitude of six i minus eight j is ten.
+
+49
+00:03:10,000 --> 00:03:16,970
+Divide by ten: the unit vector is zero point six i minus zero point eight j.
+
+50
+00:03:18,390 --> 00:03:19,872
+So, three things.
+
+51
+00:03:19,872 --> 00:03:23,271
+Split a vector into i and j components.
+
+52
+00:03:23,271 --> 00:03:25,362
+Magnitude is Pythagoras.
+
+53
+00:03:25,362 --> 00:03:27,890
+And from A to B is b minus a.
+
+54
+00:03:29,360 --> 00:03:32,350
+Next up is the scalar, or dot, product.
+
+55
+00:03:33,760 --> 00:03:38,085
+And if you want more practice questions like these, the Show Your Working study
+
+56
+00:03:38,085 --> 00:03:40,166
+guide for your course is linked below.
+
+57
+00:03:40,166 --> 00:03:41,480
+See you in the next one.
