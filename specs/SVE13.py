@@ -58,7 +58,7 @@ SCENES.append(dict(padtop=40, beats=['Here is an exam style question. A ball is 
   (4, 'pen', '<div class="wl s"><span class="num">4</span><span class="pen">x = 8 × 3 = <span class="hlwrap"><span class="hlbar"></span>24 m</span></span></div>', 'Then x', ''),]))
 SCENES.append(dict(padtop=150, beats=['So, three things. Split the velocity into components. Horizontal velocity stays constant. And vertical motion has gravity.', 'Next up is systems of equations.', 'And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one.'],
   label='Summary', layout="center", els=[
-  (0, 'up', '<div class="srow"><span class="eq ">u cos θ, u sin θ</span><span class="sm">split</span></div>', 'into components', ''),
+  (0, 'up', '<div class="srow"><span class="eq ">u<sub>x</sub>, u<sub>y</sub></span><span class="sm">split</span></div>', 'into components', ''),
   (0, 'up', '<div class="srow"><span class="eq pn">x = u<sub>x</sub> t</span><span class="sm">constant</span></div>', 'stays constant', ''),
   (0, 'up', '<div class="srow"><span class="eq mr">y = u<sub>y</sub> t − 5t²</span><span class="sm">gravity</span></div>', 'has gravity', ''),
   (1, 'stamp', '<div class="tag gap">Next up: Three equations →</div>', None, ''),]))
