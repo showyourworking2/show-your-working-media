@@ -1,0 +1,539 @@
+1
+00:00:00,750 --> 00:00:04,363
+Two bakery shops sell pies, sausage rolls and lamingtons.
+
+2
+00:00:04,363 --> 00:00:08,040
+Here's what each shop sold today, and here are the prices.
+
+3
+00:00:09,460 --> 00:00:11,107
+Which shop took more money?
+
+4
+00:00:11,107 --> 00:00:16,170
+You could do six multiplications and four additions, and hope you don't lose track.
+
+5
+00:00:17,610 --> 00:00:21,667
+Or you could do one matrix multiplication and get both totals at once.
+
+6
+00:00:21,667 --> 00:00:25,840
+By the end of this video you'll set it up in the right order every time.
+
+7
+00:00:27,260 --> 00:00:29,746
+Here's the rule that makes costing work.
+
+8
+00:00:29,746 --> 00:00:34,843
+To multiply two matrices, the number of columns in the first must equal the number
+
+9
+00:00:34,843 --> 00:00:36,210
+of rows in the second.
+
+10
+00:00:37,770 --> 00:00:41,276
+In a costing problem, that shared number is the items.
+
+11
+00:00:41,276 --> 00:00:46,601
+The quantity matrix has one column for each item, and the price matrix has one row
+
+12
+00:00:46,601 --> 00:00:47,510
+for each item.
+
+13
+00:00:48,940 --> 00:00:51,601
+So quantities first, prices second.
+
+14
+00:00:51,601 --> 00:00:55,935
+A two by three, times a three by one, gives a two by one.
+
+15
+00:00:55,935 --> 00:00:57,760
+One total for each shop.
+
+16
+00:00:59,300 --> 00:01:02,254
+The outside numbers give the order of the answer.
+
+17
+00:01:02,254 --> 00:01:07,077
+The inside numbers have to match, and they drop out of the answer, just like the
+
+18
+00:01:07,077 --> 00:01:07,620
+items do.
+
+19
+00:01:09,040 --> 00:01:10,682
+Let's try a smaller one.
+
+20
+00:01:10,682 --> 00:01:13,349
+A cinema sells adult and child tickets.
+
+21
+00:01:13,349 --> 00:01:18,137
+On Friday it sold a hundred and twenty adult and eighty child tickets.
+
+22
+00:01:18,137 --> 00:01:22,720
+On Saturday, a hundred and fifty adult and a hundred and ten child.
+
+23
+00:01:24,210 --> 00:01:28,331
+Adult tickets cost eighteen dollars and child tickets cost twelve.
+
+24
+00:01:28,331 --> 00:01:31,890
+Put the prices in a column, one row for each ticket type.
+
+25
+00:01:33,370 --> 00:01:34,685
+Check the orders.
+
+26
+00:01:34,685 --> 00:01:36,927
+Two by two, times two by one.
+
+27
+00:01:36,927 --> 00:01:41,180
+The inside numbers match, and the answer is two by one.
+
+28
+00:01:42,620 --> 00:01:47,267
+Friday is a hundred and twenty times eighteen, plus eighty times twelve.
+
+29
+00:01:47,267 --> 00:01:52,431
+That's two thousand one hundred and sixty, plus nine hundred and sixty, which is
+
+30
+00:01:52,431 --> 00:01:55,400
+three thousand one hundred and twenty dollars.
+
+31
+00:01:56,670 --> 00:02:02,138
+Saturday is a hundred and fifty times eighteen, plus a hundred and ten times twelve.
+
+32
+00:02:02,138 --> 00:02:07,606
+That's two thousand seven hundred, plus one thousand three hundred and twenty, which
+
+33
+00:02:07,606 --> 00:02:09,950
+is four thousand and twenty dollars.
+
+34
+00:02:11,370 --> 00:02:12,748
+Back to the bakeries.
+
+35
+00:02:12,748 --> 00:02:16,818
+The quantity matrix is two by three, with a row for each shop.
+
+36
+00:02:16,818 --> 00:02:20,690
+The price matrix is three by one, with a row for each item.
+
+37
+00:02:22,070 --> 00:02:27,911
+North is forty times five fifty, plus twenty five times four, plus thirty times
+
+38
+00:02:27,911 --> 00:02:28,799
+three fifty.
+
+39
+00:02:28,799 --> 00:02:34,344
+That's two hundred and twenty, plus one hundred, plus one hundred and five.
+
+40
+00:02:34,344 --> 00:02:37,080
+Four hundred and twenty five dollars.
+
+41
+00:02:38,460 --> 00:02:43,812
+South is thirty five times five fifty, plus forty times four, plus twenty times
+
+42
+00:02:43,812 --> 00:02:44,625
+three fifty.
+
+43
+00:02:44,625 --> 00:02:50,113
+That's one hundred and ninety two dollars fifty, plus one hundred and sixty, plus
+
+44
+00:02:50,113 --> 00:02:50,655
+seventy.
+
+45
+00:02:50,655 --> 00:02:53,500
+Four hundred and twenty two dollars fifty.
+
+46
+00:02:54,980 --> 00:02:58,422
+So North took more, but only by two dollars fifty.
+
+47
+00:02:58,422 --> 00:03:03,930
+Both totals came out of one multiplication, and on a calculator that's one line.
+
+48
+00:03:05,350 --> 00:03:08,657
+Matrices can do more than one total at a time.
+
+49
+00:03:08,657 --> 00:03:14,480
+Add a second column to the price matrix: what each item costs the bakery to make.
+
+50
+00:03:14,480 --> 00:03:19,440
+Pies cost two twenty, sausage rolls one fifty, lamingtons one twenty.
+
+51
+00:03:20,950 --> 00:03:25,616
+Now it's a two by three times a three by two, which gives a two by two.
+
+52
+00:03:25,616 --> 00:03:27,981
+The first column is the money taken.
+
+53
+00:03:27,981 --> 00:03:31,070
+The second column is the cost of making it all.
+
+54
+00:03:32,570 --> 00:03:38,181
+North's cost is forty times two twenty, plus twenty five times one fifty, plus
+
+55
+00:03:38,181 --> 00:03:39,907
+thirty times one twenty.
+
+56
+00:03:39,907 --> 00:03:45,877
+That's eighty eight, plus thirty seven fifty, plus thirty six, which is one hundred
+
+57
+00:03:45,877 --> 00:03:47,891
+and sixty one dollars fifty.
+
+58
+00:03:47,891 --> 00:03:53,502
+South's cost is thirty five times two twenty, plus forty times one fifty, plus
+
+59
+00:03:53,502 --> 00:03:55,228
+twenty times one twenty.
+
+60
+00:03:55,228 --> 00:04:01,127
+That's seventy seven, plus sixty, plus twenty four, which is one hundred and sixty
+
+61
+00:04:01,127 --> 00:04:01,990
+one dollars.
+
+62
+00:04:03,280 --> 00:04:05,495
+Profit is money taken minus cost.
+
+63
+00:04:05,495 --> 00:04:10,863
+North makes four twenty five minus one sixty one fifty, which is two hundred and
+
+64
+00:04:10,863 --> 00:04:12,608
+sixty three dollars fifty.
+
+65
+00:04:12,608 --> 00:04:17,909
+South makes four twenty two fifty minus one sixty one, which is two hundred and
+
+66
+00:04:17,909 --> 00:04:19,520
+sixty one dollars fifty.
+
+67
+00:04:21,010 --> 00:04:26,221
+The key to reading any answer matrix: rows come from the first matrix, and columns
+
+68
+00:04:26,221 --> 00:04:27,556
+come from the second.
+
+69
+00:04:27,556 --> 00:04:30,670
+Rows are shops, columns are money taken and cost.
+
+70
+00:04:32,090 --> 00:04:32,963
+Now powers.
+
+71
+00:04:32,963 --> 00:04:37,965
+A squared means A times A, and A cubed means A times A times A.
+
+72
+00:04:37,965 --> 00:04:43,920
+Only square matrices have powers, because the orders have to keep matching.
+
+73
+00:04:45,380 --> 00:04:46,945
+Here's a classic use.
+
+74
+00:04:46,945 --> 00:04:52,684
+Four friends, P, Q, R and S, can message each other directly as shown in this
+
+75
+00:04:52,684 --> 00:04:53,205
+matrix.
+
+76
+00:04:53,205 --> 00:04:57,230
+A one means a direct link, and the links go both ways.
+
+77
+00:04:58,680 --> 00:05:00,643
+Use technology to square it.
+
+78
+00:05:00,643 --> 00:05:05,410
+Enter matrix C into your calculator, then raise it to the power two.
+
+79
+00:05:06,940 --> 00:05:12,530
+Each entry of C squared counts the ways one person can contact another through
+
+80
+00:05:12,530 --> 00:05:14,322
+exactly one other person.
+
+81
+00:05:14,322 --> 00:05:15,970
+Row P, column R is two.
+
+82
+00:05:17,390 --> 00:05:18,371
+Interpret it.
+
+83
+00:05:18,371 --> 00:05:22,218
+P can reach R in two ways: through Q, or through S.
+
+84
+00:05:22,218 --> 00:05:28,327
+The diagonal entries count messages that go out and come straight back, so ignore
+
+85
+00:05:28,327 --> 00:05:28,780
+those.
+
+86
+00:05:30,136 --> 00:05:32,226
+Now, the mistakes that cost marks.
+
+87
+00:05:33,666 --> 00:05:34,603
+Mistake one.
+
+88
+00:05:34,603 --> 00:05:36,556
+Writing the prices first.
+
+89
+00:05:36,556 --> 00:05:39,446
+A three by one, times a two by three.
+
+90
+00:05:40,916 --> 00:05:46,267
+The inside numbers, one and two, don't match, so the product isn't even defined.
+
+91
+00:05:46,267 --> 00:05:51,818
+Put the matrix with one column per item first, and the matrix with one row per item
+
+92
+00:05:51,818 --> 00:05:52,286
+second.
+
+93
+00:05:53,846 --> 00:05:54,853
+Mistake two.
+
+94
+00:05:54,853 --> 00:05:58,293
+Finding C squared by squaring each entry.
+
+95
+00:05:58,293 --> 00:06:05,256
+Every entry is a zero or a one, so nothing changes, and row P, column R stays zero.
+
+96
+00:06:06,816 --> 00:06:09,876
+A power means repeated matrix multiplication.
+
+97
+00:06:09,876 --> 00:06:12,324
+Row P, column R of C squared is two.
+
+98
+00:06:12,324 --> 00:06:14,976
+Let your calculator do the multiplying.
+
+99
+00:06:16,396 --> 00:06:18,566
+Here's an exam style question.
+
+100
+00:06:18,566 --> 00:06:23,412
+A florist gets an order for fifteen small and eight large bouquets.
+
+101
+00:06:23,412 --> 00:06:26,811
+A small bouquet uses six roses and four lilies.
+
+102
+00:06:26,811 --> 00:06:30,355
+A large bouquet uses twelve roses and six lilies.
+
+103
+00:06:30,355 --> 00:06:35,057
+Roses cost two dollars fifty each, and lilies cost three dollars.
+
+104
+00:06:35,057 --> 00:06:35,563
+Part a.
+
+105
+00:06:35,563 --> 00:06:39,758
+Use matrices to find how many roses and lilies are needed.
+
+106
+00:06:39,758 --> 00:06:40,264
+Part b.
+
+107
+00:06:40,264 --> 00:06:42,796
+Find the total cost of the flowers.
+
+108
+00:06:44,216 --> 00:06:46,486
+Pause the video and have a go first.
+
+109
+00:06:47,966 --> 00:06:48,955
+Welcome back.
+
+110
+00:06:48,955 --> 00:06:49,488
+Part a.
+
+111
+00:06:49,488 --> 00:06:53,673
+The order is a one by two row matrix, small then large.
+
+112
+00:06:53,673 --> 00:06:59,913
+The bouquet matrix has a row for small and a row for large, with columns for roses
+
+113
+00:06:59,913 --> 00:07:00,750
+and lilies.
+
+114
+00:07:00,750 --> 00:07:04,326
+One by two, times two by two, gives one by two.
+
+115
+00:07:05,816 --> 00:07:09,423
+Roses: fifteen times six, plus eight times twelve.
+
+116
+00:07:09,423 --> 00:07:14,112
+That's ninety plus ninety six, which is a hundred and eighty six.
+
+117
+00:07:14,112 --> 00:07:17,647
+Lilies: fifteen times four, plus eight times six.
+
+118
+00:07:17,647 --> 00:07:21,976
+That's sixty plus forty eight, which is a hundred and eight.
+
+119
+00:07:23,316 --> 00:07:23,921
+Part b.
+
+120
+00:07:23,921 --> 00:07:26,858
+Multiply that by the price column.
+
+121
+00:07:26,858 --> 00:07:31,696
+One by two, times two by one, gives a one by one matrix.
+
+122
+00:07:33,156 --> 00:07:37,822
+A hundred and eighty six times two fifty is four hundred and sixty five.
+
+123
+00:07:37,822 --> 00:07:42,034
+A hundred and eight times three is three hundred and twenty four.
+
+124
+00:07:42,034 --> 00:07:45,923
+That's the one by one matrix, seven hundred and eighty nine.
+
+125
+00:07:45,923 --> 00:07:49,746
+So the total cost is seven hundred and eighty nine dollars.
+
+126
+00:07:51,166 --> 00:07:54,030
+So, matrix applications in one line each.
+
+127
+00:07:54,030 --> 00:07:59,829
+For costing, put the matrix with one column per item first, and the matrix with one
+
+128
+00:07:59,829 --> 00:08:01,226
+row per item second.
+
+129
+00:08:01,226 --> 00:08:06,606
+Read the answer's rows from the first matrix and its columns from the second.
+
+130
+00:08:06,606 --> 00:08:11,426
+And for powers, use technology, then interpret the answer in context.
+
+131
+00:08:12,876 --> 00:08:17,480
+Next up in the playlist is communication and dominance matrices, where you'll take
+
+132
+00:08:17,480 --> 00:08:21,466
+matrix powers further and use them to rank the players in a tournament.
+
+133
+00:08:22,896 --> 00:08:27,193
+And if you want more practice questions like these, the Show Your Working study
+
+134
+00:08:27,193 --> 00:08:29,260
+guide for your course is linked below.
+
+135
+00:08:29,260 --> 00:08:30,566
+See you in the next one.
