@@ -1,0 +1,195 @@
+1
+00:00:00,750 --> 00:00:02,710
+How many cube roots does eight have?
+
+2
+00:00:04,150 --> 00:00:05,760
+Just one: two.
+
+3
+00:00:05,760 --> 00:00:06,450
+Right?
+
+4
+00:00:07,920 --> 00:00:09,175
+No, there are three.
+
+5
+00:00:09,175 --> 00:00:14,320
+By the end of this video you'll find every root of any complex number, and see the
+
+6
+00:00:14,320 --> 00:00:15,450
+pattern they make.
+
+7
+00:00:16,870 --> 00:00:22,322
+To solve z to the n equals a complex number, write that number in polar form: a
+
+8
+00:00:22,322 --> 00:00:24,530
+modulus r and an argument theta.
+
+9
+00:00:25,970 --> 00:00:28,890
+Each root has modulus equal to the nth root of r.
+
+10
+00:00:30,300 --> 00:00:36,934
+Its argument is theta plus two pi k, all divided by n, for k from zero up to n minus
+
+11
+00:00:36,934 --> 00:00:37,250
+one.
+
+12
+00:00:38,670 --> 00:00:41,659
+Eight has modulus eight and argument zero.
+
+13
+00:00:41,659 --> 00:00:44,150
+So every cube root has modulus two.
+
+14
+00:00:45,640 --> 00:00:50,650
+The arguments are zero, two pi on three, and negative two pi on three.
+
+15
+00:00:52,120 --> 00:00:58,300
+That gives two, negative one plus root three i, and negative one minus root three i.
+
+16
+00:00:59,770 --> 00:01:04,100
+On the Argand plane they're equally spaced around a circle of radius two.
+
+17
+00:01:05,520 --> 00:01:09,250
+The roots of z to the n equals one are called the roots of unity.
+
+18
+00:01:10,700 --> 00:01:15,930
+For n equals four, they're one, i, negative one and negative i.
+
+19
+00:01:17,420 --> 00:01:22,550
+They're spaced two pi on n apart, and for n of two or more, they add to zero.
+
+20
+00:01:23,970 --> 00:01:26,390
+Solve z squared equals four i.
+
+21
+00:01:27,810 --> 00:01:31,000
+Four i has modulus four and argument pi on two.
+
+22
+00:01:32,500 --> 00:01:36,722
+So one root has modulus two and argument pi on four.
+
+23
+00:01:36,722 --> 00:01:39,320
+That's root two plus root two i.
+
+24
+00:01:40,790 --> 00:01:45,650
+The other is directly opposite: negative root two minus root two i.
+
+25
+00:01:47,070 --> 00:01:49,190
+Now, the mistakes that cost marks.
+
+26
+00:01:50,660 --> 00:01:51,554
+Mistake one.
+
+27
+00:01:51,554 --> 00:01:53,790
+Stopping after the first root.
+
+28
+00:01:55,270 --> 00:01:57,730
+An equation of degree n has n roots.
+
+29
+00:01:59,160 --> 00:02:00,180
+Mistake two.
+
+30
+00:02:00,180 --> 00:02:02,390
+Dividing the modulus by n.
+
+31
+00:02:03,830 --> 00:02:06,027
+Take the nth root of the modulus.
+
+32
+00:02:06,027 --> 00:02:08,090
+Only the argument gets divided.
+
+33
+00:02:09,510 --> 00:02:11,442
+Here's an exam style question.
+
+34
+00:02:11,442 --> 00:02:16,530
+Solve z cubed equals negative twenty seven, giving the roots in Cartesian form.
+
+35
+00:02:18,000 --> 00:02:20,310
+Pause the video and have a go first.
+
+36
+00:02:21,740 --> 00:02:22,732
+Welcome back.
+
+37
+00:02:22,732 --> 00:02:27,540
+Negative twenty seven has modulus twenty seven and argument pi.
+
+38
+00:02:28,990 --> 00:02:34,693
+So each root has modulus three, with arguments pi on three, pi, and negative pi on
+
+39
+00:02:34,693 --> 00:02:35,110
+three.
+
+40
+00:02:36,580 --> 00:02:38,637
+One root is negative three.
+
+41
+00:02:38,637 --> 00:02:43,970
+The others are three halves, plus or minus three root three on two, i.
+
+42
+00:02:45,390 --> 00:02:46,506
+So, three things.
+
+43
+00:02:46,506 --> 00:02:47,688
+There are n roots.
+
+44
+00:02:47,688 --> 00:02:49,527
+They share the same modulus.
+
+45
+00:02:49,527 --> 00:02:52,350
+And they're equally spaced around a circle.
+
+46
+00:02:53,840 --> 00:02:57,820
+Next up is factorising polynomials over the complex numbers.
+
+47
+00:02:59,290 --> 00:03:03,587
+And if you want more practice questions like these, the Show Your Working study
+
+48
+00:03:03,587 --> 00:03:05,654
+guide for your course is linked below.
+
+49
+00:03:05,654 --> 00:03:06,960
+See you in the next one.
