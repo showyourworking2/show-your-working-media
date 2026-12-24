@@ -9,7 +9,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Introduction to differential calculus",
      "pos": 200
@@ -37,7 +37,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 500
@@ -116,7 +116,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Probability",
      "pos": 400
@@ -217,7 +217,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Surds and quadratic functions",
      "pos": 3
@@ -245,7 +245,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 101
@@ -317,7 +317,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 0
@@ -376,7 +376,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T4 Algebra",
      "pos": 300
@@ -442,7 +442,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Exponential functions",
      "pos": 0
@@ -470,7 +470,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 400
@@ -525,7 +525,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "8 to the power of −2/3 in 3 moves #shorts",
+     "title": "8 to the power of \u22122/3 in 3 moves #shorts",
      "status": "live",
      "yt_id": "_LQxH33yN7s",
      "publish_at": "2026-12-13T23:30:00+10:00",
@@ -550,7 +550,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T4 Univariate data analysis 1",
      "pos": 300
@@ -592,7 +592,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T4 Counting and statistics",
      "pos": 302
@@ -668,11 +668,11 @@
    "group": "Proof & logic",
    "stream": "Specialist",
    "title": "Proof techniques: direct proof, counterexamples, contradiction and contrapositive",
-   "covers": "How to write a proof, converse and contrapositive, proof by contradiction (√2 is irrational, infinitely many primes), disproof by counterexample.",
+   "covers": "How to write a proof, converse and contrapositive, proof by contradiction (\u221a2 is irrational, infinitely many primes), disproof by counterexample.",
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Introduction to proof",
      "pos": 100
@@ -707,7 +707,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T8 Geometry",
      "pos": 101
@@ -741,7 +741,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Prove n² even means n even, the easy way #shorts",
+     "title": "Prove n\u00b2 even means n even, the easy way #shorts",
      "status": "live",
      "yt_id": "ImyKGfsTg2Y",
      "related": "done",
@@ -754,7 +754,7 @@
    "notes": "Spec written 2026-12-06; sympy check + fresh review passed",
    "claimed_at": null,
    "upload_sha": "641edbc395aa5cfd555d89587ce448bdea27048b",
-   "yt_title": "Proof Techniques: √2 Irrational and Infinitely Many Primes"
+   "yt_title": "Proof Techniques: \u221a2 Irrational and Infinitely Many Primes"
   },
   {
    "id": "SCX01",
@@ -765,7 +765,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Complex numbers",
      "pos": 0
@@ -793,7 +793,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T12 Real and complex numbers",
      "pos": 502
@@ -853,7 +853,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Surds and quadratic functions",
      "pos": 0
@@ -927,7 +927,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Surds and quadratic functions",
      "pos": 1
@@ -955,7 +955,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 100
@@ -1035,7 +1035,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Surds and quadratic functions",
      "pos": 2
@@ -1063,7 +1063,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 102
@@ -1143,7 +1143,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Binomial expansion and cubic functions",
      "pos": 100
@@ -1157,7 +1157,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T4 Counting and statistics",
      "pos": 301
@@ -1238,7 +1238,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Binomial expansion and cubic functions",
      "pos": 101
@@ -1266,7 +1266,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 103
@@ -1352,7 +1352,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Binomial expansion and cubic functions",
      "pos": 102
@@ -1373,7 +1373,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 105
@@ -1438,7 +1438,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Functions and relations",
      "pos": 200
@@ -1466,7 +1466,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 4
@@ -1546,7 +1546,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Functions and relations",
      "pos": 201
@@ -1560,7 +1560,7 @@
     },
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 301
@@ -1636,11 +1636,11 @@
    "group": "Functions & algebra",
    "stream": "Methods",
    "title": "Circles and semicircles",
-   "covers": "(x − h)² + (y − k)² = r², completing the square to find centre and radius, semicircles as functions.",
+   "covers": "(x \u2212 h)\u00b2 + (y \u2212 k)\u00b2 = r\u00b2, completing the square to find centre and radius, semicircles as functions.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Functions and relations",
      "pos": 202
@@ -1661,7 +1661,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 3
@@ -1737,11 +1737,11 @@
    "group": "Functions & algebra",
    "stream": "Methods",
    "title": "Power functions and hyperbolas",
-   "covers": "y = 1/x, 1/x², √x, x^n and their transformations, asymptotes, inverse proportion.",
+   "covers": "y = 1/x, 1/x\u00b2, \u221ax, x^n and their transformations, asymptotes, inverse proportion.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Functions and relations",
      "pos": 203
@@ -1776,7 +1776,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 2
@@ -1852,11 +1852,11 @@
    "group": "Trig functions",
    "stream": "Methods",
    "title": "Radians, arc length and sector area",
-   "covers": "Converting degrees and radians, arc length rθ, sector and segment area.",
+   "covers": "Converting degrees and radians, arc length r\u03b8, sector and segment area.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 300
@@ -1884,7 +1884,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 203
@@ -1939,7 +1939,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Arc length: why 6 × 40 = 240 cm is wrong #shorts",
+     "title": "Arc length: why 6 \u00d7 40 = 240 cm is wrong #shorts",
      "status": "live",
      "yt_id": "g8SXM4p0_xw",
      "related": "done",
@@ -1959,11 +1959,11 @@
    "group": "Trig functions",
    "stream": "Methods",
    "title": "The unit circle and exact values",
-   "covers": "sin, cos and tan on the unit circle, ASTC quadrants, exact values for π/6, π/4, π/3 and multiples.",
+   "covers": "sin, cos and tan on the unit circle, ASTC quadrants, exact values for \u03c0/6, \u03c0/4, \u03c0/3 and multiples.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 301
@@ -1991,7 +1991,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 204
@@ -2046,7 +2046,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "cos 5π/4 without a calculator #shorts",
+     "title": "cos 5\u03c0/4 without a calculator #shorts",
      "status": "live",
      "yt_id": "CKphnpURwp8",
      "related": "done",
@@ -2070,7 +2070,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 302
@@ -2098,7 +2098,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 205
@@ -2153,7 +2153,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Period of sin 2x: it's NOT 4π #shorts",
+     "title": "Period of sin 2x: it's NOT 4\u03c0 #shorts",
      "status": "live",
      "yt_id": "ejJ772Il5Lc",
      "related": "done",
@@ -2165,7 +2165,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-15T04:01:22Z",
-   "yt_title": "Graphing Sin, Cos and Tan: Why sin 2x Has Period π",
+   "yt_title": "Graphing Sin, Cos and Tan: Why sin 2x Has Period \u03c0",
    "upload_sha": "72727b92eff974066148db387761f50a3bc4e72f"
   },
   {
@@ -2177,7 +2177,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 303
@@ -2237,7 +2237,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-15T04:01:22Z",
-   "yt_title": "Trig Identities: sin²θ + cos²θ = 1 and Symmetry Rules",
+   "yt_title": "Trig Identities: sin\u00b2\u03b8 + cos\u00b2\u03b8 = 1 and Symmetry Rules",
    "upload_sha": "e767cd0b7d22f7c48cdb6bd5034101769511299e"
   },
   {
@@ -2249,7 +2249,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 304
@@ -2284,7 +2284,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 206
@@ -2363,7 +2363,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Trigonometric functions",
      "pos": 305
@@ -2445,11 +2445,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "The addition rule and mutually exclusive events",
-   "covers": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B), mutually exclusive events, Karnaugh maps.",
+   "covers": "P(A \u222a B) = P(A) + P(B) \u2212 P(A \u2229 B), mutually exclusive events, Karnaugh maps.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Probability",
      "pos": 401
@@ -2549,7 +2549,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Probability",
      "pos": 402
@@ -2645,11 +2645,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "Independent events",
-   "covers": "Testing for independence, P(A ∩ B) = P(A)P(B), independent vs mutually exclusive.",
+   "covers": "Testing for independence, P(A \u2229 B) = P(A)P(B), independent vs mutually exclusive.",
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Probability",
      "pos": 403
@@ -2735,7 +2735,7 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Probability",
      "pos": 404
@@ -2828,7 +2828,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Differentiation of exponential and logarithmic functions",
      "pos": 0
@@ -2921,7 +2921,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Differentiation of exponential and logarithmic functions",
      "pos": 1
@@ -3021,7 +3021,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Differentiation of exponential and logarithmic functions",
      "pos": 2
@@ -3121,7 +3121,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Differentiation of trig functions and differentiation rules",
      "pos": 100
@@ -3221,14 +3221,14 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Further differentiation",
      "pos": 400
     },
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Differentiation of trig functions and differentiation rules",
      "pos": 101
@@ -3335,14 +3335,14 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Further differentiation",
      "pos": 401
     },
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Differentiation of trig functions and differentiation rules",
      "pos": 102
@@ -3418,7 +3418,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Differentiate x² sin x: don't multiply derivatives #shorts",
+     "title": "Differentiate x\u00b2 sin x: don't multiply derivatives #shorts",
      "status": "live",
      "yt_id": "Xri_HhcOTBM",
      "related": "done",
@@ -3442,14 +3442,14 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Further differentiation",
      "pos": 402
     },
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Differentiation of trig functions and differentiation rules",
      "pos": 103
@@ -3525,7 +3525,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Differentiate (2x+3)/(x−1): don't divide derivatives #shorts",
+     "title": "Differentiate (2x+3)/(x\u22121): don't divide derivatives #shorts",
      "status": "live",
      "yt_id": "cXA_0F62_J8",
      "related": "done",
@@ -3545,11 +3545,11 @@
    "group": "Differential calculus",
    "stream": "Methods",
    "title": "The second derivative: concavity and points of inflection",
-   "covers": "f″(x), acceleration, concavity, finding inflection points, second derivative test.",
+   "covers": "f\u2033(x), acceleration, concavity, finding inflection points, second derivative test.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Further applications of differentiation",
      "pos": 200
@@ -3625,7 +3625,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Is x⁴ an inflection at x = 0? Not so fast #shorts",
+     "title": "Is x\u2074 an inflection at x = 0? Not so fast #shorts",
      "status": "live",
      "yt_id": "T9X6XXOK34Y",
      "related": "done",
@@ -3645,11 +3645,11 @@
    "group": "Differential calculus",
    "stream": "Methods",
    "title": "Curve sketching with calculus",
-   "covers": "Using f′ and f″ together to sketch any function, gradient graphs and sketching f′ from f.",
+   "covers": "Using f\u2032 and f\u2033 together to sketch any function, gradient graphs and sketching f\u2032 from f.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Further applications of differentiation",
      "pos": 201
@@ -3725,7 +3725,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Sketch x³ − 3x² + 4: it only touches at 2 #shorts",
+     "title": "Sketch x\u00b3 \u2212 3x\u00b2 + 4: it only touches at 2 #shorts",
      "status": "live",
      "yt_id": "H3_yYO0hzno",
      "related": "done",
@@ -3749,7 +3749,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Further applications of differentiation",
      "pos": 202
@@ -3791,7 +3791,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 505
@@ -3879,12 +3879,12 @@
    "id": "CAL17",
    "group": "Differential calculus",
    "stream": "Methods",
-   "title": "Antidifferentiation and finding f(x) from f′(x)",
+   "title": "Antidifferentiation and finding f(x) from f\u2032(x)",
    "covers": "Reverse of the power rule, families of curves, using a boundary condition to find the constant.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Introduction to integration",
      "pos": 300
@@ -3974,7 +3974,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "f′(x) = 6x² − 2x: why '2x³ − x²' loses marks #shorts",
+     "title": "f\u2032(x) = 6x\u00b2 \u2212 2x: why '2x\u00b3 \u2212 x\u00b2' loses marks #shorts",
      "status": "live",
      "yt_id": "2H2k8JBQxYg",
      "related": "done",
@@ -3994,11 +3994,11 @@
    "group": "Integral calculus",
    "stream": "Methods",
    "title": "Antiderivatives of exponentials, trig and f(ax + b)",
-   "covers": "∫e^(kx), ∫sin, ∫cos, linear-inside functions, linearity of integrals.",
+   "covers": "\u222be^(kx), \u222bsin, \u222bcos, linear-inside functions, linearity of integrals.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Introduction to integration",
      "pos": 301
@@ -4074,7 +4074,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "∫cos 3x dx: why 'sin 3x' is wrong #shorts",
+     "title": "\u222bcos 3x dx: why 'sin 3x' is wrong #shorts",
      "status": "live",
      "yt_id": "3hSJcjkQHrc",
      "related": "done",
@@ -4098,14 +4098,14 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Introduction to integration",
      "pos": 302
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 5
@@ -4205,7 +4205,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 400
@@ -4305,7 +4305,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 401
@@ -4401,11 +4401,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "The Bernoulli distribution",
-   "covers": "Two-outcome trials, mean p and variance p(1 − p), suitable contexts.",
+   "covers": "Two-outcome trials, mean p and variance p(1 \u2212 p), suitable contexts.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 402
@@ -4484,7 +4484,7 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 403
@@ -4580,11 +4580,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "Binomial mean, variance and 'how many trials' problems",
-   "covers": "E(X) = np, Var(X) = np(1 − p), finding n or p, at-least-one problems.",
+   "covers": "E(X) = np, Var(X) = np(1 \u2212 p), finding n or p, at-least-one problems.",
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 404
@@ -4684,7 +4684,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 1
@@ -4742,7 +4742,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 2
@@ -4807,7 +4807,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 3
@@ -4886,7 +4886,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 4
@@ -4944,7 +4944,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 5
@@ -5002,14 +5002,14 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 6
     },
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T4 Growth and decay in sequences",
      "pos": 301
@@ -5109,14 +5109,14 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 7
     },
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T1 Loans, investments and annuities 1",
      "pos": 1
@@ -5230,7 +5230,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 8
@@ -5274,7 +5274,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T2 Shape and measurement",
      "pos": 100
@@ -5367,7 +5367,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T2 Shape and measurement",
      "pos": 101
@@ -5446,7 +5446,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T2 Shape and measurement",
      "pos": 102
@@ -5539,7 +5539,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T2 Shape and measurement",
      "pos": 103
@@ -5628,11 +5628,11 @@
    "group": "Measurement & geometry",
    "stream": "General",
    "title": "Similar figures and scale factors",
-   "covers": "Similar triangles, finding the scale factor, length k, area k² and volume k³ relationships.",
+   "covers": "Similar triangles, finding the scale factor, length k, area k\u00b2 and volume k\u00b3 relationships.",
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T3 Similarity and scale",
      "pos": 200
@@ -5692,7 +5692,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-20T23:57:01.500693+00:00",
-   "yt_title": "Similar Figures: Why 2× Taller Holds 8× More",
+   "yt_title": "Similar Figures: Why 2\u00d7 Taller Holds 8\u00d7 More",
    "upload_sha": "d94d1ded93167e598b98ef6bff5c5573413e66a7"
   },
   {
@@ -5704,7 +5704,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T3 Similarity and scale",
      "pos": 201
@@ -5776,7 +5776,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T5 Linear equations and their graphs",
      "pos": 400
@@ -5841,7 +5841,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T5 Linear equations and their graphs",
      "pos": 401
@@ -5941,7 +5941,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T5 Linear equations and their graphs",
      "pos": 402
@@ -5989,7 +5989,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "This candle is −6 cm tall. What went wrong? #shorts",
+     "title": "This candle is \u22126 cm tall. What went wrong? #shorts",
      "status": "live",
      "yt_id": "02eVk2GiazY",
      "related": "done",
@@ -6013,7 +6013,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T1 Bivariate data analysis 1",
      "pos": 0
@@ -6085,7 +6085,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T1 Bivariate data analysis 1",
      "pos": 1
@@ -6180,12 +6180,12 @@
    "id": "STA10",
    "group": "Statistics",
    "stream": "General",
-   "title": "Correlation coefficient r and coefficient of determination r²",
-   "covers": "Calculating r with technology, interpreting r and r², converting between them.",
+   "title": "Correlation coefficient r and coefficient of determination r\u00b2",
+   "covers": "Calculating r with technology, interpreting r and r\u00b2, converting between them.",
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T1 Bivariate data analysis 1",
      "pos": 2
@@ -6273,7 +6273,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-21T01:49:55.456690+00:00",
-   "yt_title": "Correlation Coefficient r and r²: Not 90%!",
+   "yt_title": "Correlation Coefficient r and r\u00b2: Not 90%!",
    "upload_sha": "5b9d9fb9a33e74f5a35ce05441ba86f12f8c1d69"
   },
   {
@@ -6285,7 +6285,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T2 Bivariate data analysis 2",
      "pos": 100
@@ -6392,7 +6392,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T2 Bivariate data analysis 2",
      "pos": 101
@@ -6464,7 +6464,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T2 Bivariate data analysis 2",
      "pos": 102
@@ -6550,7 +6550,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T3 Time series analysis",
      "pos": 200
@@ -6615,7 +6615,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T3 Time series analysis",
      "pos": 201
@@ -6680,7 +6680,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T3 Time series analysis",
      "pos": 202
@@ -6731,7 +6731,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T4 Growth and decay in sequences",
      "pos": 300
@@ -6794,7 +6794,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T7 Arithmetic and geometric sequences and series",
      "pos": 0
@@ -6835,7 +6835,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Row 25 has how many seats? Don't do 20 + 25 × 3 #shorts",
+     "title": "Row 25 has how many seats? Don't do 20 + 25 \u00d7 3 #shorts",
      "status": "live",
      "yt_id": "JWY3Mlzd5AA",
      "related": "done",
@@ -6859,7 +6859,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T4 Growth and decay in sequences",
      "pos": 302
@@ -6922,7 +6922,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T7 Arithmetic and geometric sequences and series",
      "pos": 2
@@ -6987,7 +6987,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T4 Growth and decay in sequences",
      "pos": 303
@@ -7061,7 +7061,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-22T02:30:48Z",
-   "yt_title": "Reducing-Balance Depreciation: Why 5 × 20% Isn't 100%",
+   "yt_title": "Reducing-Balance Depreciation: Why 5 \u00d7 20% Isn't 100%",
    "upload_sha": "2bf09108921c1554f832ed44408f57510a443b79"
   },
   {
@@ -7073,7 +7073,7 @@
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T5 Earth geometry and time zones",
      "pos": 400
@@ -7100,7 +7100,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Why 10° on the map isn't always 1112 km #shorts",
+     "title": "Why 10\u00b0 on the map isn't always 1112 km #shorts",
      "status": "live",
      "yt_id": "6MXwso5zKQE",
      "related": "done",
@@ -7120,11 +7120,11 @@
    "group": "Measurement & geometry",
    "stream": "General",
    "title": "Time zones, UTC and daylight saving",
-   "covers": "Longitude and time (15° = 1 hour), UTC, the International Date Line, Australian time zones, flight problems.",
+   "covers": "Longitude and time (15\u00b0 = 1 hour), UTC, the International Date Line, Australian time zones, flight problems.",
    "playlists": [
     {
      "code": "QLD-G3",
-     "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+     "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
      "course_short": "QCE General Maths",
      "topic": "T5 Earth geometry and time zones",
      "pos": 401
@@ -7210,7 +7210,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 5
@@ -7265,7 +7265,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Up 3 then stretch: it's NOT 2x² + 3 #shorts",
+     "title": "Up 3 then stretch: it's NOT 2x\u00b2 + 3 #shorts",
      "status": "live",
      "yt_id": "RBKoHYeFZhg",
      "related": "done",
@@ -7277,7 +7277,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-22T08:42:45Z",
-   "yt_title": "Transformations of Graphs: Why f(x − 2) Moves Right",
+   "yt_title": "Transformations of Graphs: Why f(x \u2212 2) Moves Right",
    "upload_sha": "832551c791b6923a3c1cdcede557e795657458b5"
   },
   {
@@ -7285,7 +7285,7 @@
    "group": "Functions & algebra",
    "stream": "Methods",
    "title": "Inverse functions",
-   "covers": "One-to-one functions, finding f⁻¹(x), restricting the domain, reflecting in y = x, domain/range swap.",
+   "covers": "One-to-one functions, finding f\u207b\u00b9(x), restricting the domain, reflecting in y = x, domain/range swap.",
    "playlists": [
     {
      "code": "VIC-M1",
@@ -7384,7 +7384,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-22T05:27:08Z",
-   "yt_title": "Inverse Functions: Find f⁻¹ and Its Domain in 4 Steps",
+   "yt_title": "Inverse Functions: Find f\u207b\u00b9 and Its Domain in 4 Steps",
    "upload_sha": "1fab6c996e5df6ceec1eef3ec35689641a81badc"
   },
   {
@@ -7403,7 +7403,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T2 Polynomials",
      "pos": 104
@@ -7468,7 +7468,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T1 Applications of linear equations and their graphs",
      "pos": 0
@@ -7654,14 +7654,14 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T4 Counting and statistics",
      "pos": 300
     },
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Combinatorics",
      "pos": 0
@@ -7833,7 +7833,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Logarithms and logarithmic functions",
      "pos": 101
@@ -7868,7 +7868,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 404
@@ -7923,7 +7923,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Why x = −2 is not a solution #shorts",
+     "title": "Why x = \u22122 is not a solution #shorts",
      "status": "live",
      "yt_id": "HxzC-n4mxbA",
      "related": "done",
@@ -7935,7 +7935,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-22T10:10:38Z",
-   "yt_title": "Log Equations: Why x = −2 Gets Rejected",
+   "yt_title": "Log Equations: Why x = \u22122 Gets Rejected",
    "upload_sha": "69a747f0310d6522f4c664057be381ad50756e0c"
   },
   {
@@ -7943,7 +7943,7 @@
    "group": "Integral calculus",
    "stream": "Methods",
    "title": "Integrals that give logs",
-   "covers": "∫1/x dx = ln|x|, ∫f′(x)/f(x) dx, using log laws in answers.",
+   "covers": "\u222b1/x dx = ln|x|, \u222bf\u2032(x)/f(x) dx, using log laws in answers.",
    "playlists": [
     {
      "code": "VIC-M34",
@@ -8016,7 +8016,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "∫1/(3x−1) dx: why 'ln(3x−1)' is wrong #shorts",
+     "title": "\u222b1/(3x\u22121) dx: why 'ln(3x\u22121)' is wrong #shorts",
      "status": "live",
      "yt_id": "XWSm35IJPqY",
      "related": "done",
@@ -8040,7 +8040,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T4 Univariate data analysis 1",
      "pos": 301
@@ -8140,7 +8140,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T4 Univariate data analysis 1",
      "pos": 302
@@ -8182,7 +8182,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T4 Counting and statistics",
      "pos": 303
@@ -8250,11 +8250,11 @@
    "group": "Statistics",
    "stream": "General",
    "title": "Box plots, the five-number summary and outliers",
-   "covers": "Quartiles, drawing box plots, the 1.5 × IQR outlier fences.",
+   "covers": "Quartiles, drawing box plots, the 1.5 \u00d7 IQR outlier fences.",
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T5 Univariate data analysis 2",
      "pos": 400
@@ -8349,7 +8349,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-22T10:16:21Z",
-   "yt_title": "Box Plots and Outliers: The 1.5 × IQR Rule",
+   "yt_title": "Box Plots and Outliers: The 1.5 \u00d7 IQR Rule",
    "upload_sha": "267a21dd502ac5596a9bfb19012e311c0bb99b08"
   },
   {
@@ -8361,7 +8361,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T5 Univariate data analysis 2",
      "pos": 401
@@ -8443,7 +8443,7 @@
    "group": "Sequences",
    "stream": "General",
    "title": "First-order linear recurrence relations",
-   "covers": "u(n+1) = r·u(n) + d, generating terms, long-term behaviour and steady state, modelling.",
+   "covers": "u(n+1) = r\u00b7u(n) + d, generating terms, long-term behaviour and steady state, modelling.",
    "playlists": [
     {
      "code": "VIC-G1",
@@ -8515,11 +8515,11 @@
    "group": "Financial maths",
    "stream": "General",
    "title": "Recurrence relations for interest and depreciation",
-   "covers": "Write and use V(n+1) = R·V(n) and V(n+1) = V(n) ± d for compound interest, simple interest and depreciation.",
+   "covers": "Write and use V(n+1) = R\u00b7V(n) and V(n+1) = V(n) \u00b1 d for compound interest, simple interest and depreciation.",
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T1 Loans, investments and annuities 1",
      "pos": 0
@@ -8587,7 +8587,7 @@
    "group": "Algebra & linear",
    "stream": "General",
    "title": "Ratios, rates and the unitary method",
-   "covers": "Simplify ratios, divide a quantity in a ratio, rates and unit conversions, best-buy comparisons, capture–recapture.",
+   "covers": "Simplify ratios, divide a quantity in a ratio, rates and unit conversions, best-buy comparisons, capture\u2013recapture.",
    "playlists": [
     {
      "code": "VIC-G1",
@@ -8649,7 +8649,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T1 Applications of linear equations and their graphs",
      "pos": 1
@@ -8720,7 +8720,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T1 Applications of linear equations and their graphs",
      "pos": 2
@@ -8778,7 +8778,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T3 Matrices",
      "pos": 200
@@ -8820,7 +8820,7 @@
     },
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Matrices",
      "pos": 400
@@ -8874,11 +8874,11 @@
    "group": "Matrices",
    "stream": "General",
    "title": "Matrix arithmetic and multiplication",
-   "covers": "Adding, subtracting, scalar multiplication, when you can multiply, multiplying by hand up to 3×3.",
+   "covers": "Adding, subtracting, scalar multiplication, when you can multiply, multiplying by hand up to 3\u00d73.",
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T3 Matrices",
      "pos": 201
@@ -8927,7 +8927,7 @@
     },
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Matrices",
      "pos": 401
@@ -8948,7 +8948,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T11 Matrices",
      "pos": 400
@@ -8995,7 +8995,7 @@
    "group": "Matrices",
    "stream": "General",
    "title": "Determinants, inverses and matrix equations",
-   "covers": "2×2 determinant and inverse, singular matrices, solving AX = B and simultaneous equations with matrices.",
+   "covers": "2\u00d72 determinant and inverse, singular matrices, solving AX = B and simultaneous equations with matrices.",
    "playlists": [
     {
      "code": "VIC-G1",
@@ -9013,14 +9013,14 @@
     },
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Matrices",
      "pos": 402
     },
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Further matrices",
      "pos": 400
@@ -9041,7 +9041,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T11 Matrices",
      "pos": 401
@@ -9189,7 +9189,7 @@
    "id": "STA07",
    "group": "Statistics",
    "stream": "General",
-   "title": "The normal distribution: z-scores and the 68–95–99.7 rule",
+   "title": "The normal distribution: z-scores and the 68\u201395\u201399.7 rule",
    "covers": "Bell curve, z-scores to compare results, empirical rule percentages, normal probabilities and quantiles (General level).",
    "playlists": [
     {
@@ -9222,7 +9222,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T4 Counting and statistics",
      "pos": 304
@@ -9268,7 +9268,7 @@
    ],
    "notes": "",
    "claimed_at": "2026-12-23T21:24:52+10:00",
-   "yt_title": "Z-Scores and the 68–95–99.7 Rule Explained",
+   "yt_title": "Z-Scores and the 68\u201395\u201399.7 Rule Explained",
    "upload_sha": "b04b66bc890f963e76c459e644adf08081015746"
   },
   {
@@ -9324,7 +9324,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T1 Loans, investments and annuities 1",
      "pos": 3
@@ -9460,7 +9460,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 0
@@ -9559,7 +9559,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T1 Functions and graphs",
      "pos": 1
@@ -9610,7 +9610,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T2 Applications of trigonometry",
      "pos": 100
@@ -9731,14 +9731,14 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T2 Applications of trigonometry",
      "pos": 102
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Trigonometry (sine and cosine rules)",
      "pos": 100
@@ -9787,7 +9787,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 200
@@ -9887,7 +9887,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Trigonometry (sine and cosine rules)",
      "pos": 101
@@ -9915,7 +9915,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 201
@@ -9987,14 +9987,14 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T2 Applications of trigonometry",
      "pos": 103
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Trigonometry (sine and cosine rules)",
      "pos": 102
@@ -10043,7 +10043,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T3 Trigonometry",
      "pos": 202
@@ -10137,19 +10137,19 @@
    "id": "TRI03",
    "group": "Measurement & geometry",
    "stream": "Both",
-   "title": "Area of a triangle: ½ab sin C and Heron's rule",
+   "title": "Area of a triangle: \u00bdab sin C and Heron's rule",
    "covers": "Area with two sides and the included angle, Heron's rule with three sides.",
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T2 Applications of trigonometry",
      "pos": 101
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Trigonometry (sine and cosine rules)",
      "pos": 103
@@ -10250,7 +10250,7 @@
     }
    ],
    "notes": "",
-   "yt_title": "Area of a Triangle: ½ab sin C and Heron's Rule (4 Examples)",
+   "yt_title": "Area of a Triangle: \u00bdab sin C and Heron's Rule (4 Examples)",
    "upload_sha": "930bd04a31ade1517d6b8187ce5b004701f32d13"
   },
   {
@@ -10297,7 +10297,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T7 Arithmetic and geometric sequences and series",
      "pos": 1
@@ -10389,7 +10389,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T7 Arithmetic and geometric sequences and series",
      "pos": 3
@@ -10423,7 +10423,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Is 0.999… really equal to 1? #shorts",
+     "title": "Is 0.999\u2026 really equal to 1? #shorts",
      "status": "live",
      "yt_id": "LT8hs6KhX-Q",
      "related": "done",
@@ -10434,7 +10434,7 @@
     }
    ],
    "notes": "",
-   "yt_title": "Geometric Series and Limiting Sums: Why 0.999… = 1",
+   "yt_title": "Geometric Series and Limiting Sums: Why 0.999\u2026 = 1",
    "upload_sha": "09a5d66c5eb2814702a08cce1d8b409c38863ad7"
   },
   {
@@ -10446,7 +10446,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 0
@@ -10494,7 +10494,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Right endpoints for x²: why 1.75 is wrong #shorts",
+     "title": "Right endpoints for x\u00b2: why 1.75 is wrong #shorts",
      "status": "live",
      "yt_id": "XeLocZgaotE",
      "related": "done",
@@ -10518,7 +10518,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 1
@@ -10594,7 +10594,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "∫₋₁² 3x² dx: why the answer isn't 7 #shorts",
+     "title": "\u222b\u208b\u2081\u00b2 3x\u00b2 dx: why the answer isn't 7 #shorts",
      "status": "live",
      "yt_id": "gp0mkQcR1r8",
      "related": "done",
@@ -10618,7 +10618,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 2
@@ -10694,7 +10694,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Area of y = x² − 4 on [0,3]: it isn't 3 #shorts",
+     "title": "Area of y = x\u00b2 \u2212 4 on [0,3]: it isn't 3 #shorts",
      "status": "live",
      "yt_id": "SXu-F602DaI",
      "related": "done",
@@ -10713,11 +10713,11 @@
    "group": "Differential calculus",
    "stream": "Methods",
    "title": "Differentiating polynomials (power rule)",
-   "covers": "Power rule, negative and fractional powers, Leibniz and f′ notation, derivative as a function.",
+   "covers": "Power rule, negative and fractional powers, Leibniz and f\u2032 notation, derivative as a function.",
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Introduction to differential calculus",
      "pos": 202
@@ -10745,7 +10745,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 502
@@ -10811,7 +10811,7 @@
     }
    ],
    "notes": "",
-   "yt_title": "The Power Rule: Differentiate √x and 1/x² Easily",
+   "yt_title": "The Power Rule: Differentiate \u221ax and 1/x\u00b2 Easily",
    "upload_sha": "89a3a82e2b829023bffd4b4df75bf522e62382f9"
   },
   {
@@ -10823,7 +10823,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Applications of differential calculus",
      "pos": 301
@@ -10851,7 +10851,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 506
@@ -10900,7 +10900,7 @@
     }
    ],
    "order": 182,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -11066,7 +11066,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 201
@@ -11119,7 +11119,7 @@
    "group": "Trig functions",
    "stream": "Methods",
    "title": "Angle sum and difference identities",
-   "covers": "sin(A ± B), cos(A ± B), tan(A ± B) and using them for exact values and proofs.",
+   "covers": "sin(A \u00b1 B), cos(A \u00b1 B), tan(A \u00b1 B) and using them for exact values and proofs.",
    "playlists": [
     {
      "code": "WA-M1",
@@ -11176,7 +11176,7 @@
    "group": "Differential calculus",
    "stream": "Methods",
    "title": "Small changes: the increments formula",
-   "covers": "δy ≈ (dy/dx)·δx to estimate changes and percentage changes.",
+   "covers": "\u03b4y \u2248 (dy/dx)\u00b7\u03b4x to estimate changes and percentage changes.",
    "playlists": [
     {
      "code": "WA-M3",
@@ -11216,7 +11216,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 3
@@ -11292,7 +11292,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Area between y = x and y = x² on [0,2]: it isn't 2/3 #shorts",
+     "title": "Area between y = x and y = x\u00b2 on [0,2]: it isn't 2/3 #shorts",
      "status": "live",
      "yt_id": "tHCXrAVhRwM",
      "related": "done",
@@ -11315,7 +11315,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T3 Matrices",
      "pos": 202
@@ -11358,7 +11358,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 200
@@ -11425,11 +11425,11 @@
    "group": "Networks",
    "stream": "General",
    "title": "Planar graphs and Euler's formula",
-   "covers": "Redrawing a graph as planar, faces, v − e + f = 2.",
+   "covers": "Redrawing a graph as planar, faces, v \u2212 e + f = 2.",
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 202
@@ -11486,7 +11486,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 203
@@ -11543,7 +11543,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 204
@@ -11614,7 +11614,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T3 Graphs and networks",
      "pos": 205
@@ -11667,7 +11667,7 @@
    "group": "Algebra & linear",
    "stream": "General",
    "title": "Practical formulas: speed, stopping distance, BAC and dosages",
-   "covers": "Distance–speed–time with unit changes, stopping distance, blood alcohol content, medication dosage formulas (NSW Standard).",
+   "covers": "Distance\u2013speed\u2013time with unit changes, stopping distance, blood alcohol content, medication dosage formulas (NSW Standard).",
    "playlists": [
     {
      "code": "NSW-S11",
@@ -11689,7 +11689,7 @@
    "group": "Algebra & linear",
    "stream": "General",
    "title": "Exponential models (General maths)",
-   "covers": "Graphs of y = a·b^x for growth and decay, reading values, interpreting the starting value and growth factor, limits of the model.",
+   "covers": "Graphs of y = a\u00b7b^x for growth and decay, reading values, interpreting the starting value and growth factor, limits of the model.",
    "playlists": [
     {
      "code": "VIC-G2",
@@ -11751,7 +11751,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T2 Loans, investments and annuities 2",
      "pos": 100
@@ -11822,7 +11822,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T1 Loans, investments and annuities 1",
      "pos": 2
@@ -11915,14 +11915,14 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T2 Applications of trigonometry",
      "pos": 104
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Trigonometry (sine and cosine rules)",
      "pos": 104
@@ -12002,12 +12002,12 @@
    "id": "SPR09",
    "group": "Proof & logic",
    "stream": "Specialist",
-   "title": "Pigeonhole principle and inclusion–exclusion",
-   "covers": "The pigeonhole principle in counting arguments, inclusion–exclusion for two and three sets, combinatorial identities.",
+   "title": "Pigeonhole principle and inclusion\u2013exclusion",
+   "covers": "The pigeonhole principle in counting arguments, inclusion\u2013exclusion for two and three sets, combinatorial identities.",
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Combinatorics",
      "pos": 1
@@ -12057,7 +12057,7 @@
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Introduction to proof",
      "pos": 101
@@ -12078,7 +12078,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T12 Real and complex numbers",
      "pos": 500
@@ -12121,7 +12121,7 @@
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Vectors in the plane",
      "pos": 200
@@ -12149,7 +12149,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T9 Vectors in the plane",
      "pos": 200
@@ -12195,11 +12195,11 @@
    "group": "Vectors",
    "stream": "Specialist",
    "title": "Vector components, unit vectors and position vectors",
-   "covers": "i–j component form, column vectors, magnitude, unit vectors, position vectors and the vector between two points.",
+   "covers": "i\u2013j component form, column vectors, magnitude, unit vectors, position vectors and the vector between two points.",
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Algebra of vectors in two dimensions",
      "pos": 300
@@ -12227,7 +12227,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T9 Vectors in the plane",
      "pos": 201
@@ -12270,7 +12270,7 @@
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Algebra of vectors in two dimensions",
      "pos": 301
@@ -12298,7 +12298,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T9 Vectors in the plane",
      "pos": 202
@@ -12334,7 +12334,7 @@
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Algebra of vectors in two dimensions",
      "pos": 302
@@ -12362,7 +12362,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T9 Vectors in the plane",
      "pos": 203
@@ -12398,7 +12398,7 @@
    "playlists": [
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Algebra of vectors in two dimensions",
      "pos": 303
@@ -12441,7 +12441,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Further complex numbers",
      "pos": 0
@@ -12512,7 +12512,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Further complex numbers",
      "pos": 1
@@ -12583,7 +12583,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Mathematical induction and trigonometric proofs",
      "pos": 100
@@ -12625,7 +12625,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T12 Real and complex numbers",
      "pos": 501
@@ -12675,7 +12675,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Mathematical induction and trigonometric proofs",
      "pos": 101
@@ -12742,11 +12742,11 @@
    "group": "Vectors",
    "stream": "Specialist",
    "title": "Vectors in 3D",
-   "covers": "i–j–k notation, magnitude, unit vectors, dot product and angles in three dimensions, collinear points.",
+   "covers": "i\u2013j\u2013k notation, magnitude, unit vectors, dot product and angles in three dimensions, collinear points.",
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Vectors in two and three dimensions",
      "pos": 200
@@ -12820,11 +12820,11 @@
    "group": "Vectors",
    "stream": "Specialist",
    "title": "The cross (vector) product",
-   "covers": "Calculating a × b, perpendicular vectors, area of parallelograms and triangles, its properties.",
+   "covers": "Calculating a \u00d7 b, perpendicular vectors, area of parallelograms and triangles, its properties.",
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Vectors in two and three dimensions",
      "pos": 201
@@ -12888,7 +12888,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Vectors in two and three dimensions",
      "pos": 202
@@ -12955,11 +12955,11 @@
    "group": "Vectors",
    "stream": "Specialist",
    "title": "Equations of planes",
-   "covers": "Vector, Cartesian and normal forms of a plane, line–plane and plane–plane intersections, distances.",
+   "covers": "Vector, Cartesian and normal forms of a plane, line\u2013plane and plane\u2013plane intersections, distances.",
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Vectors in two and three dimensions",
      "pos": 203
@@ -13023,7 +13023,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Vector calculus",
      "pos": 300
@@ -13094,7 +13094,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Vector calculus",
      "pos": 301
@@ -13137,7 +13137,7 @@
    "playlists": [
     {
      "code": "QLD-S3",
-     "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Further matrices",
      "pos": 401
@@ -13260,7 +13260,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 2
@@ -13324,7 +13324,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 300
@@ -13391,11 +13391,11 @@
    "group": "Further trig",
    "stream": "Specialist",
    "title": "Reciprocal trig functions: sec, cosec and cot",
-   "covers": "Definitions, graphs and asymptotes, identities like 1 + tan²x = sec²x, solving equations.",
+   "covers": "Definitions, graphs and asymptotes, identities like 1 + tan\u00b2x = sec\u00b2x, solving equations.",
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 302
@@ -13430,7 +13430,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T10 Further trigonometry",
      "pos": 300
@@ -13476,7 +13476,7 @@
    "group": "Further trig",
    "stream": "Specialist",
    "title": "Inverse trig functions",
-   "covers": "sin⁻¹, cos⁻¹, tan⁻¹ definitions and principal domains, graphs and transformations, exact values, simplifying expressions.",
+   "covers": "sin\u207b\u00b9, cos\u207b\u00b9, tan\u207b\u00b9 definitions and principal domains, graphs and transformations, exact values, simplifying expressions.",
    "playlists": [
     {
      "code": "VIC-S2",
@@ -13525,12 +13525,12 @@
    "id": "SCX03",
    "group": "Complex numbers",
    "stream": "Specialist",
-   "title": "Polar (modulus–argument) form",
+   "title": "Polar (modulus\u2013argument) form",
    "covers": "Converting to and from polar form, multiplying and dividing in polar form, geometric meaning as rotation and scaling.",
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Complex arithmetic and algebra",
      "pos": 100
@@ -13604,11 +13604,11 @@
    "group": "Complex numbers",
    "stream": "Specialist",
    "title": "Regions and loci in the complex plane",
-   "covers": "Lines, circles, rays and ellipses from |z − a| and arg(z) conditions, shading regions.",
+   "covers": "Lines, circles, rays and ellipses from |z \u2212 a| and arg(z) conditions, shading regions.",
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Complex arithmetic and algebra",
      "pos": 101
@@ -13746,11 +13746,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Derivatives of inverse trig functions",
-   "covers": "d/dx sin⁻¹, cos⁻¹, tan⁻¹ including with the chain rule, derivative of an inverse function.",
+   "covers": "d/dx sin\u207b\u00b9, cos\u207b\u00b9, tan\u207b\u00b9 including with the chain rule, derivative of an inverse function.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 4
@@ -13810,11 +13810,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Integration by substitution",
-   "covers": "Choosing u, changing the limits, recognising f′(g(x))g′(x) patterns.",
+   "covers": "Choosing u, changing the limits, recognising f\u2032(g(x))g\u2032(x) patterns.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 0
@@ -13895,11 +13895,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Integrating trig powers using identities",
-   "covers": "∫sin²x, ∫cos²x, odd powers and products using double-angle and Pythagorean identities.",
+   "covers": "\u222bsin\u00b2x, \u222bcos\u00b2x, odd powers and products using double-angle and Pythagorean identities.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 6
@@ -13977,7 +13977,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 3
@@ -14055,7 +14055,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 1
@@ -14101,11 +14101,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Integrals giving inverse trig functions",
-   "covers": "∫1/√(a² − x²), ∫a/(a² + x²), completing the square first.",
+   "covers": "\u222b1/\u221a(a\u00b2 \u2212 x\u00b2), \u222ba/(a\u00b2 + x\u00b2), completing the square first.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Integration techniques",
      "pos": 5
@@ -14172,7 +14172,7 @@
    "group": "Functions & graphs (Spec)",
    "stream": "Specialist",
    "title": "Graphs of |f(x)|, f(|x|) and sums of functions",
-   "covers": "Sketching y = |f(x)|, y = f(|x|), y = f(x) ± g(x) from a given graph, domains and ranges.",
+   "covers": "Sketching y = |f(x)|, y = f(|x|), y = f(x) \u00b1 g(x) from a given graph, domains and ranges.",
    "playlists": [
     {
      "code": "NSW-E11",
@@ -14366,7 +14366,7 @@
    "group": "Proof & logic",
    "stream": "Specialist",
    "title": "Proving inequalities (and induction with inequalities)",
-   "covers": "AM–GM and squares-are-non-negative proofs, proving inequalities by induction (NSW Extension 2).",
+   "covers": "AM\u2013GM and squares-are-non-negative proofs, proving inequalities by induction (NSW Extension 2).",
    "playlists": [
     {
      "code": "NSW-X12",
@@ -14399,7 +14399,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Circle and geometric proofs",
      "pos": 201
@@ -14427,7 +14427,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T9 Vectors in the plane",
      "pos": 204
@@ -14463,7 +14463,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T1 Complex numbers",
      "pos": 1
@@ -14491,7 +14491,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T12 Real and complex numbers",
      "pos": 503
@@ -14530,7 +14530,7 @@
    "group": "Complex numbers",
    "stream": "Specialist",
    "title": "Exponential form of complex numbers",
-   "covers": "Euler's formula e^(iθ), exponential form calculations, links to polar form (NSW Extension 2).",
+   "covers": "Euler's formula e^(i\u03b8), exponential form calculations, links to polar form (NSW Extension 2).",
    "playlists": [
     {
      "code": "NSW-X12",
@@ -14563,7 +14563,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Circle and geometric proofs",
      "pos": 200
@@ -14577,7 +14577,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T8 Geometry",
      "pos": 100
@@ -14606,7 +14606,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 303
@@ -14634,7 +14634,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T10 Further trigonometry",
      "pos": 301
@@ -14687,11 +14687,11 @@
    "group": "Further trig",
    "stream": "Specialist",
    "title": "Auxiliary angle form: a sin x + b cos x",
-   "covers": "Writing a sin x + b cos x as R sin(x ± α) or R cos(x ± α), maxima and minima, solving equations.",
+   "covers": "Writing a sin x + b cos x as R sin(x \u00b1 \u03b1) or R cos(x \u00b1 \u03b1), maxima and minima, solving equations.",
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 304
@@ -14719,7 +14719,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T10 Further trigonometry",
      "pos": 302
@@ -14769,7 +14769,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Trigonometry and functions",
      "pos": 305
@@ -14790,7 +14790,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T10 Further trigonometry",
      "pos": 303
@@ -14840,7 +14840,7 @@
    "playlists": [
     {
      "code": "QLD-S2",
-     "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+     "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Matrices and transformations",
      "pos": 400
@@ -14861,7 +14861,7 @@
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "T11 Matrices",
      "pos": 402
@@ -14893,11 +14893,11 @@
    "group": "Exponentials & logs",
    "stream": "Methods",
    "title": "Exponential functions and their graphs",
-   "covers": "y = a·b^(x−h) + k, asymptotes, intercepts, transformations.",
+   "covers": "y = a\u00b7b^(x\u2212h) + k, asymptotes, intercepts, transformations.",
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Exponential functions",
      "pos": 1
@@ -14925,7 +14925,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 401
@@ -14982,7 +14982,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Exponential functions",
      "pos": 2
@@ -15003,7 +15003,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 402
@@ -15060,7 +15060,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Logarithms and logarithmic functions",
      "pos": 100
@@ -15088,7 +15088,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 403
@@ -15152,7 +15152,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Logarithms and logarithmic functions",
      "pos": 102
@@ -15180,7 +15180,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T5 Growth and decay",
      "pos": 405
@@ -15247,11 +15247,11 @@
    "group": "Exponentials & logs",
    "stream": "Both",
    "title": "Exponential and log models",
-   "covers": "Growth/decay A = A₀e^(kt), half-life, decibels, Richter and pH, log scales.",
+   "covers": "Growth/decay A = A\u2080e^(kt), half-life, decibels, Richter and pH, log scales.",
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T2 Logarithms and logarithmic functions",
      "pos": 103
@@ -15353,11 +15353,11 @@
    "group": "Differential calculus",
    "stream": "Methods",
    "title": "The derivative from first principles",
-   "covers": "The limit definition f′(x) = lim (f(x+h) − f(x))/h, worked examples, central difference approximation.",
+   "covers": "The limit definition f\u2032(x) = lim (f(x+h) \u2212 f(x))/h, worked examples, central difference approximation.",
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Introduction to differential calculus",
      "pos": 201
@@ -15385,7 +15385,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 501
@@ -15442,7 +15442,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Applications of differential calculus",
      "pos": 300
@@ -15470,7 +15470,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 503
@@ -15527,7 +15527,7 @@
    "playlists": [
     {
      "code": "QLD-M2",
-     "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+     "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Applications of differential calculus",
      "pos": 302
@@ -15555,7 +15555,7 @@
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "T6 Introduction to differential calculus",
      "pos": 504
@@ -15612,7 +15612,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T1 Further integration",
      "pos": 4
@@ -15653,7 +15653,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Trapezium rule on x² from 0 to 2: it isn't 1.875 #shorts",
+     "title": "Trapezium rule on x\u00b2 from 0 to 2: it isn't 1.875 #shorts",
      "status": "live",
      "yt_id": "JFUZwfecXKk",
      "related": "done",
@@ -15676,7 +15676,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Continuous random variables and the normal distribution",
      "pos": 200
@@ -15755,7 +15755,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Continuous random variables and the normal distribution",
      "pos": 201
@@ -15815,11 +15815,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "The normal distribution (Methods)",
-   "covers": "N(μ, σ²), standard normal, z-scores, finding probabilities with technology, symmetry tricks.",
+   "covers": "N(\u03bc, \u03c3\u00b2), standard normal, z-scores, finding probabilities with technology, symmetry tricks.",
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Continuous random variables and the normal distribution",
      "pos": 202
@@ -15899,12 +15899,12 @@
    "id": "PRB14",
    "group": "Probability",
    "stream": "Methods",
-   "title": "Inverse normal: quantiles and finding μ or σ",
+   "title": "Inverse normal: quantiles and finding \u03bc or \u03c3",
    "covers": "Finding x for a given probability, finding an unknown mean or standard deviation.",
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T3 Continuous random variables and the normal distribution",
      "pos": 203
@@ -15989,7 +15989,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Sampling and proportions",
      "pos": 300
@@ -16042,11 +16042,11 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "The sample proportion and its distribution",
-   "covers": "p̂ as a random variable, its mean and standard deviation, approximate normality, simulation.",
+   "covers": "p\u0302 as a random variable, its mean and standard deviation, approximate normality, simulation.",
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T4 Sampling and proportions",
      "pos": 301
@@ -16103,7 +16103,7 @@
    "playlists": [
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Interval estimates for proportions",
      "pos": 400
@@ -16160,7 +16160,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T2 Loans, investments and annuities 2",
      "pos": 101
@@ -16210,7 +16210,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T4 Networks and decision mathematics 1",
      "pos": 300
@@ -16281,7 +16281,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T4 Networks and decision mathematics 1",
      "pos": 301
@@ -16345,7 +16345,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T5 Networks and decision mathematics 2",
      "pos": 400
@@ -16402,7 +16402,7 @@
    "playlists": [
     {
      "code": "QLD-G4",
-     "name": "QCE General Maths Unit 4 — Investing & networking",
+     "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
      "course_short": "QCE General Maths",
      "topic": "T5 Networks and decision mathematics 2",
      "pos": 401
@@ -16465,7 +16465,7 @@
    "shorts": [
     {
      "n": 0,
-     "title": "Average value of x² on [0,3]: not 9 #shorts",
+     "title": "Average value of x\u00b2 on [0,3]: not 9 #shorts",
      "status": "live",
      "yt_id": "Z7nY56TGL_U",
      "related": "done",
@@ -16542,7 +16542,7 @@
    "group": "Probability",
    "stream": "Methods",
    "title": "Confidence intervals for a population mean",
-   "covers": "Sample mean distribution, CI for μ, sample size needed for a given margin (SACE).",
+   "covers": "Sample mean distribution, CI for \u03bc, sample size needed for a given margin (SACE).",
    "playlists": [
     {
      "code": "SA-M2",
@@ -16553,7 +16553,7 @@
     },
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Statistical inference",
      "pos": 402
@@ -16647,7 +16647,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T2 Applications of integral calculus",
      "pos": 100
@@ -16718,7 +16718,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Rates of change and differential equations",
      "pos": 200
@@ -16796,7 +16796,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Rates of change and differential equations",
      "pos": 201
@@ -16874,7 +16874,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Rates of change and differential equations",
      "pos": 202
@@ -16945,7 +16945,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T3 Rates of change and differential equations",
      "pos": 203
@@ -17012,11 +17012,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Kinematics: acceleration as a function of x or v",
-   "covers": "a = v dv/dx = d/dx(½v²), finding v and x when acceleration depends on position or velocity.",
+   "covers": "a = v dv/dx = d/dx(\u00bdv\u00b2), finding v and x when acceleration depends on position or velocity.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Modelling motion",
      "pos": 300
@@ -17076,11 +17076,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Simple harmonic motion",
-   "covers": "ẍ = −n²x, amplitude, period, centre of motion, solving SHM problems.",
+   "covers": "\u1e8d = \u2212n\u00b2x, amplitude, period, centre of motion, solving SHM problems.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Modelling motion",
      "pos": 301
@@ -17126,11 +17126,11 @@
    "group": "Further calculus",
    "stream": "Specialist",
    "title": "Resisted motion and projectiles with resistance",
-   "covers": "Newton's second law with resistance proportional to v or v², terminal velocity, resisted projectiles.",
+   "covers": "Newton's second law with resistance proportional to v or v\u00b2, terminal velocity, resisted projectiles.",
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T4 Modelling motion",
      "pos": 302
@@ -17159,7 +17159,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Statistical inference",
      "pos": 400
@@ -17209,7 +17209,7 @@
    "playlists": [
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Statistical inference",
      "pos": 401
@@ -17397,7 +17397,7 @@
    "playlists": [
     {
      "code": "QLD-G2",
-     "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+     "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
      "course_short": "QCE General Maths",
      "topic": "T4 Univariate data analysis 1",
      "pos": 303
@@ -17433,14 +17433,14 @@
    "playlists": [
     {
      "code": "QLD-M1",
-     "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+     "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
      "course_short": "QCE Maths Methods",
      "topic": "Calculator skills",
      "pos": 500
     },
     {
      "code": "SA-M1",
-     "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
      "course_short": "SACE Maths Methods",
      "topic": "Calculator skills",
      "pos": 600
@@ -17468,14 +17468,14 @@
     },
     {
      "code": "QLD-S1",
-     "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+     "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
      "course_short": "QCE Specialist Maths",
      "topic": "Calculator skills",
      "pos": 500
     },
     {
      "code": "SA-S1",
-     "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+     "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
      "course_short": "SACE Maths",
      "topic": "Calculator skills",
      "pos": 600
@@ -17511,14 +17511,14 @@
    "playlists": [
     {
      "code": "QLD-M3",
-     "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+     "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Discrete random variables",
      "pos": 405
     },
     {
      "code": "QLD-M4",
-     "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+     "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
      "course_short": "QCE Maths Methods",
      "topic": "T5 Interval estimates for proportions",
      "pos": 401
@@ -17546,7 +17546,7 @@
     },
     {
      "code": "QLD-S4",
-     "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+     "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
      "course_short": "QCE Specialist Maths",
      "topic": "T5 Statistical inference",
      "pos": 403
@@ -17770,7 +17770,7 @@
    "group": "Calculator & tech",
    "stream": "General",
    "title": "Finance solver (TVM)",
-   "covers": "Using the finance/TVM solver for loans, annuities and investments; sign conventions (+/−).",
+   "covers": "Using the finance/TVM solver for loans, annuities and investments; sign conventions (+/\u2212).",
    "playlists": [
     {
      "code": "VIC-G1",
@@ -17838,7 +17838,7 @@
    "playlists": [
     {
      "code": "QLD-G1",
-     "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+     "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
      "course_short": "QCE General Maths",
      "topic": "T1 Consumer arithmetic",
      "pos": 9
@@ -17883,7 +17883,7 @@
  "playlists": {
   "QLD-G1": {
    "code": "QLD-G1",
-   "name": "QCE General Maths Unit 1 — Money, measurement, algebra & linear equations",
+   "name": "QCE General Maths Unit 1 \u2014 Money, measurement, algebra & linear equations",
    "state": "QLD",
    "course": "QCE General Mathematics",
    "unit": "Unit 1",
@@ -17891,7 +17891,7 @@
   },
   "QLD-G2": {
    "code": "QLD-G2",
-   "name": "QCE General Maths Unit 2 — Linear equations, trigonometry, matrices & univariate data",
+   "name": "QCE General Maths Unit 2 \u2014 Linear equations, trigonometry, matrices & univariate data",
    "state": "QLD",
    "course": "QCE General Mathematics",
    "unit": "Unit 2",
@@ -17899,7 +17899,7 @@
   },
   "QLD-G3": {
    "code": "QLD-G3",
-   "name": "QCE General Maths Unit 3 — Bivariate data, time series, sequences & Earth geometry",
+   "name": "QCE General Maths Unit 3 \u2014 Bivariate data, time series, sequences & Earth geometry",
    "state": "QLD",
    "course": "QCE General Mathematics",
    "unit": "Unit 3",
@@ -17907,7 +17907,7 @@
   },
   "QLD-G4": {
    "code": "QLD-G4",
-   "name": "QCE General Maths Unit 4 — Investing & networking",
+   "name": "QCE General Maths Unit 4 \u2014 Investing & networking",
    "state": "QLD",
    "course": "QCE General Mathematics",
    "unit": "Unit 4",
@@ -17915,7 +17915,7 @@
   },
   "QLD-M1": {
    "code": "QLD-M1",
-   "name": "QCE Maths Methods Unit 1 — Surds, algebra, functions & probability",
+   "name": "QCE Maths Methods Unit 1 \u2014 Surds, algebra, functions & probability",
    "state": "QLD",
    "course": "QCE Mathematical Methods",
    "unit": "Unit 1",
@@ -17923,7 +17923,7 @@
   },
   "QLD-M2": {
    "code": "QLD-M2",
-   "name": "QCE Maths Methods Unit 2 — Calculus & further functions",
+   "name": "QCE Maths Methods Unit 2 \u2014 Calculus & further functions",
    "state": "QLD",
    "course": "QCE Mathematical Methods",
    "unit": "Unit 2",
@@ -17931,7 +17931,7 @@
   },
   "QLD-M3": {
    "code": "QLD-M3",
-   "name": "QCE Maths Methods Unit 3 — Further calculus & intro to statistics",
+   "name": "QCE Maths Methods Unit 3 \u2014 Further calculus & intro to statistics",
    "state": "QLD",
    "course": "QCE Mathematical Methods",
    "unit": "Unit 3",
@@ -17939,7 +17939,7 @@
   },
   "QLD-M4": {
    "code": "QLD-M4",
-   "name": "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+   "name": "QCE Maths Methods Unit 4 \u2014 Further calculus, trigonometry & statistics",
    "state": "QLD",
    "course": "QCE Mathematical Methods",
    "unit": "Unit 4",
@@ -18107,7 +18107,7 @@
   },
   "SA-M1": {
    "code": "SA-M1",
-   "name": "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+   "name": "SACE Stage 1 Mathematics \u2014 Methods topics 1\u20136 (SA & NT)",
    "state": "SA & NT",
    "course": "SACE Mathematics (Methods pathway)",
    "unit": "Stage 1",
@@ -18133,7 +18133,7 @@
    "code": "TAS-M3",
    "name": "TASC Maths Methods Foundation Level 3",
    "state": "TAS",
-   "course": "TASC Mathematics Methods – Foundation",
+   "course": "TASC Mathematics Methods \u2013 Foundation",
    "unit": "Level 3 (MTM315117)",
    "yt_id": null
   },
@@ -18211,7 +18211,7 @@
   },
   "QLD-S1": {
    "code": "QLD-S1",
-   "name": "QCE Specialist Maths Unit 1 — Combinatorics, proof, vectors & matrices",
+   "name": "QCE Specialist Maths Unit 1 \u2014 Combinatorics, proof, vectors & matrices",
    "state": "QLD",
    "course": "QCE Specialist Mathematics",
    "unit": "Unit 1",
@@ -18219,7 +18219,7 @@
   },
   "QLD-S2": {
    "code": "QLD-S2",
-   "name": "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+   "name": "QCE Specialist Maths Unit 2 \u2014 Complex numbers, further proof, trigonometry, functions & transformations",
    "state": "QLD",
    "course": "QCE Specialist Mathematics",
    "unit": "Unit 2",
@@ -18227,7 +18227,7 @@
   },
   "QLD-S3": {
    "code": "QLD-S3",
-   "name": "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+   "name": "QCE Specialist Maths Unit 3 \u2014 Further complex numbers, proof, vectors & matrices",
    "state": "QLD",
    "course": "QCE Specialist Mathematics",
    "unit": "Unit 3",
@@ -18235,7 +18235,7 @@
   },
   "QLD-S4": {
    "code": "QLD-S4",
-   "name": "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+   "name": "QCE Specialist Maths Unit 4 \u2014 Further calculus & statistical inference",
    "state": "QLD",
    "course": "QCE Specialist Mathematics",
    "unit": "Unit 4",
@@ -18323,7 +18323,7 @@
   },
   "SA-S1": {
    "code": "SA-S1",
-   "name": "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+   "name": "SACE Stage 1 Mathematics \u2014 Specialist topics 7\u201312 (SA & NT)",
    "state": "SA & NT",
    "course": "SACE Mathematics (Specialist pathway)",
    "unit": "Stage 1",
