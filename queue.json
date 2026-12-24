@@ -12418,11 +12418,25 @@
     }
    ],
    "order": 205,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "02rCOd1Z218",
+   "publish_at": "2026-12-24T21:45:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "0.999… is exactly 1 #maths #shorts",
+     "status": "live",
+     "yt_id": "exRcZsoz5lM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d7b97d21375f10a9f97ee6a9d9b0bfd7524cf9b1/short0.mp4",
+     "ig_caption_file": "work/SPR04/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Number Sets: Rational, Irrational and 0.999… = 1",
+   "upload_sha": "d7b97d21375f10a9f97ee6a9d9b0bfd7524cf9b1"
   },
   {
    "id": "SVE01",
