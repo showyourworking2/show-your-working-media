@@ -10794,11 +10794,25 @@
     }
    ],
    "order": 181,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "LkTbF7VWImg",
+   "publish_at": "2026-12-24T12:12:45+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Differentiate a root and a fraction in one line #shorts",
+     "status": "live",
+     "yt_id": "xQhSuFp5YOo",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/89a3a82e2b829023bffd4b4df75bf522e62382f9/short0.mp4",
+     "ig_caption_file": "work/CAL03/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "The Power Rule: Differentiate √x and 1/x² Easily",
+   "upload_sha": "89a3a82e2b829023bffd4b4df75bf522e62382f9"
   },
   {
    "id": "CAL07",
