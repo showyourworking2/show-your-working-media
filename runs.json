@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-22T11:51:23+10:00",
-      "text": "Script run: wrote and checked 'Arithmetic sequences' and 'Transformations of graphs' (sympy + fresh review passed); buffer full (6 scripted)"
-    },
-    {
       "at": "2026-12-22T12:27:00+10:00",
       "text": "Reel posted: Functions and relations: notation, domain and range (FUN06)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T20:35",
       "text": "Interactive run: FIN14 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T20:45",
+      "text": "Interactive run: FIN17 and its Short published (public)"
     }
   ]
 }

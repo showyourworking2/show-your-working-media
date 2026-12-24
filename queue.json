@@ -12170,11 +12170,25 @@
     }
    ],
    "order": 202,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "YNRLcdChog4",
+   "publish_at": "2026-12-24T20:45:50+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Annuity value with one multiplication #shorts",
+     "status": "live",
+     "yt_id": "BiDBliZjVaU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/0baa00e00211f711ffba55deb7b2abcdcb37d17a/short0.mp4",
+     "ig_caption_file": "work/FIN17/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Annuity Tables: Future and Present Value in One Step",
+   "upload_sha": "0baa00e00211f711ffba55deb7b2abcdcb37d17a"
   },
   {
    "id": "TRI02",
