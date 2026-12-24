@@ -1,0 +1,36 @@
+{
+ "title": "Walks, Trails, Paths, Circuits, Cycles in 3 Questions",
+ "description": "Walks, trails, paths, circuits and cycles in graphs and networks: the definitions side by side, how to name any route, and how to spot a bridge in a connected graph.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Walk, trail or path?\n0:29 Walks\n1:06 Trails and paths\n1:47 Circuits and cycles\n2:41 All five side by side\n3:12 Connected graphs and bridges\n3:55 Back to the hook: it's a trail\n4:29 Common mistakes that cost marks\n5:07 Exam-style question\n6:07 Summary\n\nWhat's covered\n• Walks and the length of a walk\n• Trails (no repeated edges) and paths (no repeated vertices)\n• Circuits (closed trails) and cycles (closed paths)\n• Naming a route with three questions\n• Connected graphs and bridges\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications. It assumes you know graph terms: vertices, edges and degree.\n\nShow your working.\n\n#maths #networks #generalmaths",
+ "tags": [
+  "walks trails paths",
+  "walk trail path circuit cycle",
+  "difference between trail and path",
+  "circuit vs cycle",
+  "bridge graph theory",
+  "connected graph",
+  "graphs and networks",
+  "networks general maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "VCE General Maths maths",
+  "VCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Is the route A, B, C, A, D a walk, a trail or a path?",
+  "5:08 Name the routes P Q R S P and P R Q P S T, and find the bridge."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "VCE Specialist Maths Unit 1"
+ ]
+}
