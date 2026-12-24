@@ -1,0 +1,38 @@
+{
+ "title": "Dijkstra's Algorithm: Shortest Path in 3 Steps",
+ "description": "How to find the shortest path in a weighted network, by inspection and step by step with Dijkstra's algorithm, then trace back to get the route.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The shortest route isn't the obvious one\n0:28 Shortest path by inspection\n1:11 Dijkstra's algorithm\n1:59 Working values\n2:40 Finishing the table\n3:19 Back to the hook: tracing the route\n4:01 Common mistakes that cost marks\n4:36 Exam-style question\n5:35 Summary\n\nWhat's covered\n• Shortest path by inspection\n• Permanent labels and working values\n• Dijkstra's algorithm step by step\n• Tracing back to find the route\n• What happens when a road closes\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know weighted graphs: vertices, edges and weights.\n\nShow your working.\n\n#maths #networks #generalmaths",
+ "tags": [
+  "dijkstra's algorithm",
+  "shortest path",
+  "dijkstra algorithm explained",
+  "shortest path networks",
+  "weighted graph",
+  "dijkstra table method",
+  "graphs and networks",
+  "networks general maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 What is the shortest distance from S to T in this network?",
+  "4:36 Find the shortest path from A to E, then again with road CB closed."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard Year 11",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3"
+ ]
+}
