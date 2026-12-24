@@ -1,0 +1,190 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene00.wav",
+  "duration": 23.75,
+  "beats": [
+   [
+    0.19,
+    8.49
+   ],
+   [
+    9.95,
+    13.47
+   ],
+   [
+    14.96,
+    22.38
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene01.wav",
+  "duration": 30.96,
+  "beats": [
+   [
+    1.39,
+    6.2
+   ],
+   [
+    7.74,
+    17.31
+   ],
+   [
+    18.81,
+    20.97
+   ],
+   [
+    22.49,
+    29.58
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene02.wav",
+  "duration": 37.88,
+  "beats": [
+   [
+    1.38,
+    15.53
+   ],
+   [
+    16.98,
+    23.87
+   ],
+   [
+    25.28,
+    29.87
+   ],
+   [
+    31.3,
+    36.44
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene03.wav",
+  "duration": 58.96,
+  "beats": [
+   [
+    1.46,
+    9.71
+   ],
+   [
+    11.12,
+    16.28
+   ],
+   [
+    17.76,
+    24.04
+   ],
+   [
+    25.57,
+    33.2
+   ],
+   [
+    34.63,
+    49.66
+   ],
+   [
+    51.13,
+    57.54
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene04.wav",
+  "duration": 41.89,
+  "beats": [
+   [
+    1.42,
+    10.22
+   ],
+   [
+    11.63,
+    14.95
+   ],
+   [
+    16.45,
+    21.45
+   ],
+   [
+    22.76,
+    30.02
+   ],
+   [
+    31.49,
+    40.52
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene05.wav",
+  "duration": 34.26,
+  "beats": [
+   [
+    1.39,
+    3.75
+   ],
+   [
+    5.18,
+    9.15
+   ],
+   [
+    10.66,
+    18.69
+   ],
+   [
+    20.13,
+    23.73
+   ],
+   [
+    25.18,
+    32.86
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene06.wav",
+  "duration": 58.05,
+  "beats": [
+   [
+    1.41,
+    20.59
+   ],
+   [
+    22.02,
+    24.39
+   ],
+   [
+    25.81,
+    32.93
+   ],
+   [
+    34.33,
+    41.74
+   ],
+   [
+    43.3,
+    56.68
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG12/vs/scene07.wav",
+  "duration": 30.2725,
+  "beats": [
+   [
+    1.38,
+    13.7
+   ],
+   [
+    15.23,
+    20.82
+   ],
+   [
+    22.29,
+    30.15
+   ]
+  ]
+ }
+]
