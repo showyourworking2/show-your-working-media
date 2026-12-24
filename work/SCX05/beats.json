@@ -1,0 +1,170 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene00.wav",
+  "duration": 16.28,
+  "beats": [
+   [
+    0.2,
+    2.16
+   ],
+   [
+    3.6,
+    5.9
+   ],
+   [
+    7.37,
+    14.9
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene01.wav",
+  "duration": 23.14,
+  "beats": [
+   [
+    1.39,
+    9.05
+   ],
+   [
+    10.49,
+    13.41
+   ],
+   [
+    14.82,
+    21.77
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene02.wav",
+  "duration": 28.17,
+  "beats": [
+   [
+    1.37,
+    6.85
+   ],
+   [
+    8.34,
+    13.35
+   ],
+   [
+    14.82,
+    21.0
+   ],
+   [
+    22.47,
+    26.8
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene03.wav",
+  "duration": 19.79,
+  "beats": [
+   [
+    1.38,
+    5.11
+   ],
+   [
+    6.56,
+    11.79
+   ],
+   [
+    13.28,
+    18.41
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene04.wav",
+  "duration": 24.44,
+  "beats": [
+   [
+    1.38,
+    3.8
+   ],
+   [
+    5.22,
+    8.41
+   ],
+   [
+    9.91,
+    16.73
+   ],
+   [
+    18.2,
+    23.06
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene05.wav",
+  "duration": 23.79,
+  "beats": [
+   [
+    1.38,
+    3.5
+   ],
+   [
+    4.97,
+    8.1
+   ],
+   [
+    9.58,
+    12.04
+   ],
+   [
+    13.47,
+    16.7
+   ],
+   [
+    18.14,
+    22.4
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene06.wav",
+  "duration": 37.24,
+  "beats": [
+   [
+    1.39,
+    8.41
+   ],
+   [
+    9.88,
+    12.19
+   ],
+   [
+    13.62,
+    19.42
+   ],
+   [
+    20.87,
+    26.99
+   ],
+   [
+    28.46,
+    35.85
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SCX05/vs/scene07.wav",
+  "duration": 23.0155,
+  "beats": [
+   [
+    1.39,
+    8.35
+   ],
+   [
+    9.84,
+    13.82
+   ],
+   [
+    15.29,
+    22.96
+   ]
+  ]
+ }
+]
