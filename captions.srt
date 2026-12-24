@@ -1,0 +1,563 @@
+1
+00:00:00,750 --> 00:00:03,026
+A school has twelve hundred students.
+
+2
+00:00:03,026 --> 00:00:08,130
+Seven hundred and twenty are day students and four hundred and eighty are boarders.
+
+3
+00:00:09,570 --> 00:00:13,142
+You're told to survey fifty of them using a stratified sample.
+
+4
+00:00:13,142 --> 00:00:14,870
+How many boarders do you pick?
+
+5
+00:00:16,280 --> 00:00:18,146
+Most people say twenty five.
+
+6
+00:00:18,146 --> 00:00:19,078
+Half and half.
+
+7
+00:00:19,078 --> 00:00:22,010
+That's wrong, and it costs marks every year.
+
+8
+00:00:23,600 --> 00:00:28,789
+By the end of this video you'll get this in one line, pick the right sampling method
+
+9
+00:00:28,789 --> 00:00:31,940
+every time, and spot a biased survey straight away.
+
+10
+00:00:33,360 --> 00:00:34,657
+Start with two words.
+
+11
+00:00:34,657 --> 00:00:38,178
+The population is the whole group you want to know about.
+
+12
+00:00:38,178 --> 00:00:41,020
+The sample is the part of it you actually ask.
+
+13
+00:00:42,520 --> 00:00:46,491
+If you ask everyone in the population, that's called a census.
+
+14
+00:00:46,491 --> 00:00:51,230
+It's accurate, but it's slow and expensive, and sometimes it's impossible.
+
+15
+00:00:52,650 --> 00:00:53,941
+So we take a sample.
+
+16
+00:00:53,941 --> 00:00:58,976
+The whole game is making that sample representative, meaning it looks like the
+
+17
+00:00:58,976 --> 00:01:00,590
+population, just smaller.
+
+18
+00:01:02,150 --> 00:01:07,415
+When a sample is pushed one way, so it keeps over-representing or under-representing
+
+19
+00:01:07,415 --> 00:01:09,295
+some group, we call that bias.
+
+20
+00:01:09,295 --> 00:01:11,364
+A bigger sample doesn't fix bias.
+
+21
+00:01:11,364 --> 00:01:12,680
+A better method does.
+
+22
+00:01:14,100 --> 00:01:18,060
+There are three methods that use randomness, and you need to know all of them.
+
+23
+00:01:19,530 --> 00:01:20,993
+A simple random sample.
+
+24
+00:01:20,993 --> 00:01:26,082
+Every member of the population has the same chance of being picked, like drawing
+
+25
+00:01:26,082 --> 00:01:29,390
+names from a hat or using a random number generator.
+
+26
+00:01:30,820 --> 00:01:32,292
+A systematic sample.
+
+27
+00:01:32,292 --> 00:01:38,180
+Put the population in a list, pick a random starting point, then take every k th
+
+28
+00:01:38,180 --> 00:01:38,695
+person.
+
+29
+00:01:38,695 --> 00:01:42,890
+To find k, divide the population size by the sample size.
+
+30
+00:01:44,380 --> 00:01:45,767
+A stratified sample.
+
+31
+00:01:45,767 --> 00:01:51,313
+Split the population into groups, called strata, like year levels or age groups.
+
+32
+00:01:51,313 --> 00:01:54,710
+Then sample each group in proportion to its size.
+
+33
+00:01:56,170 --> 00:01:58,511
+And one method to be careful with.
+
+34
+00:01:58,511 --> 00:02:03,743
+A self-selected sample, where people choose to respond, like an online poll.
+
+35
+00:02:03,743 --> 00:02:09,250
+The people with strong opinions are the ones who answer, so it's usually biased.
+
+36
+00:02:10,670 --> 00:02:12,639
+Let's try a systematic sample.
+
+37
+00:02:12,639 --> 00:02:17,430
+A factory has a list of six hundred workers, and wants a sample of forty.
+
+38
+00:02:18,880 --> 00:02:19,933
+First find k.
+
+39
+00:02:19,933 --> 00:02:23,175
+Six hundred divided by forty is fifteen.
+
+40
+00:02:23,175 --> 00:02:25,930
+So we take every fifteenth worker.
+
+41
+00:02:27,430 --> 00:02:30,608
+Now choose a random start from one to fifteen.
+
+42
+00:02:30,608 --> 00:02:32,750
+Say the random number is seven.
+
+43
+00:02:34,200 --> 00:02:40,024
+So the sample is worker seven, then twenty two, then thirty seven, then fifty two,
+
+44
+00:02:40,024 --> 00:02:41,800
+adding fifteen each time.
+
+45
+00:02:43,330 --> 00:02:48,614
+The last one is seven plus thirty nine lots of fifteen, which is five hundred and
+
+46
+00:02:48,614 --> 00:02:49,331
+ninety two.
+
+47
+00:02:49,331 --> 00:02:53,180
+That's forty workers, spread evenly through the whole list.
+
+48
+00:02:54,600 --> 00:02:56,214
+Now a stratified sample.
+
+49
+00:02:56,214 --> 00:02:58,970
+A gym has four hundred and fifty members.
+
+50
+00:02:58,970 --> 00:03:04,214
+Two hundred and ten are under thirty, one hundred and fifty four are thirty to
+
+51
+00:03:04,214 --> 00:03:06,701
+fifty, and eighty six are over fifty.
+
+52
+00:03:06,701 --> 00:03:08,920
+The gym wants a sample of thirty.
+
+53
+00:03:10,380 --> 00:03:14,960
+For each group, it's the group's fraction of the population, times the sample size.
+
+54
+00:03:16,450 --> 00:03:22,021
+Under thirty: two hundred and ten over four hundred and fifty, times thirty, is
+
+55
+00:03:22,021 --> 00:03:23,220
+exactly fourteen.
+
+56
+00:03:24,560 --> 00:03:30,173
+Thirty to fifty: one hundred and fifty four over four hundred and fifty, times
+
+57
+00:03:30,173 --> 00:03:32,404
+thirty, is ten point two seven.
+
+58
+00:03:32,404 --> 00:03:33,340
+Round to ten.
+
+59
+00:03:34,780 --> 00:03:40,902
+Over fifty: eighty six over four hundred and fifty, times thirty, is five point
+
+60
+00:03:40,902 --> 00:03:41,832
+seven three.
+
+61
+00:03:41,832 --> 00:03:42,840
+Round to six.
+
+62
+00:03:44,230 --> 00:03:46,005
+Always check the total.
+
+63
+00:03:46,005 --> 00:03:48,861
+Fourteen plus ten plus six is thirty.
+
+64
+00:03:48,861 --> 00:03:49,710
+It matches.
+
+65
+00:03:51,130 --> 00:03:52,528
+Now back to the school.
+
+66
+00:03:52,528 --> 00:03:57,513
+Twelve hundred students, four hundred and eighty boarders, and a stratified sample
+
+67
+00:03:57,513 --> 00:03:58,060
+of fifty.
+
+68
+00:03:59,560 --> 00:04:02,763
+Boarders are four hundred and eighty out of twelve hundred.
+
+69
+00:04:02,763 --> 00:04:04,500
+That's two fifths of the school.
+
+70
+00:04:05,990 --> 00:04:08,756
+So boarders get two fifths of the sample.
+
+71
+00:04:08,756 --> 00:04:10,780
+Two fifths of fifty is twenty.
+
+72
+00:04:12,290 --> 00:04:14,662
+That leaves thirty day students.
+
+73
+00:04:14,662 --> 00:04:20,295
+Check: seven hundred and twenty over twelve hundred, times fifty, is thirty.
+
+74
+00:04:20,295 --> 00:04:22,370
+Twenty plus thirty is fifty.
+
+75
+00:04:23,850 --> 00:04:27,365
+Twenty five was wrong because stratified doesn't mean equal.
+
+76
+00:04:27,365 --> 00:04:28,712
+It means in proportion.
+
+77
+00:04:28,712 --> 00:04:33,340
+Boarders are only forty percent of the school, so they get forty percent of the
+
+78
+00:04:33,340 --> 00:04:33,750
+sample.
+
+79
+00:04:35,170 --> 00:04:38,301
+Even a good method can be wrecked by a bad survey.
+
+80
+00:04:38,301 --> 00:04:41,370
+Here are the sources of bias examiners ask about.
+
+81
+00:04:42,680 --> 00:04:43,578
+Selection bias.
+
+82
+00:04:43,578 --> 00:04:48,545
+The way you choose people leaves some groups out, like surveying only the people at
+
+83
+00:04:48,545 --> 00:04:50,340
+the gym at six in the morning.
+
+84
+00:04:51,730 --> 00:04:52,803
+Non-response bias.
+
+85
+00:04:52,803 --> 00:04:57,632
+Some of the people you pick don't answer, and the ones who don't answer are often
+
+86
+00:04:57,632 --> 00:04:59,480
+different from the ones who do.
+
+87
+00:05:00,910 --> 00:05:02,106
+And question bias.
+
+88
+00:05:02,106 --> 00:05:05,494
+A leading question pushes people towards an answer.
+
+89
+00:05:05,494 --> 00:05:08,285
+Don't you agree the canteen is overpriced?
+
+90
+00:05:08,285 --> 00:05:10,610
+That question is begging for a yes.
+
+91
+00:05:12,090 --> 00:05:17,336
+A good question is neutral, short and clear, and asks about one thing at a time.
+
+92
+00:05:17,336 --> 00:05:21,140
+How would you rate the canteen's prices, from one to five?
+
+93
+00:05:22,489 --> 00:05:24,709
+Now, the mistakes that cost marks.
+
+94
+00:05:26,149 --> 00:05:27,018
+Mistake one.
+
+95
+00:05:27,018 --> 00:05:31,361
+Finding k for a systematic sample by dividing the wrong way.
+
+96
+00:05:31,361 --> 00:05:37,153
+Forty divided by six hundred gives a tiny decimal, which makes no sense as a gap
+
+97
+00:05:37,153 --> 00:05:38,239
+between people.
+
+98
+00:05:39,659 --> 00:05:43,102
+k is always the population divided by the sample.
+
+99
+00:05:43,102 --> 00:05:47,809
+Six hundred divided by forty is fifteen, so every fifteenth person.
+
+100
+00:05:49,239 --> 00:05:50,096
+Mistake two.
+
+101
+00:05:50,096 --> 00:05:55,949
+Saying, I asked the first thirty students at the canteen, so it's a random sample.
+
+102
+00:05:57,499 --> 00:06:00,507
+That's a convenience sample, not a random one.
+
+103
+00:06:00,507 --> 00:06:04,954
+In a random sample every member has the same chance of being chosen.
+
+104
+00:06:04,954 --> 00:06:08,289
+Students who skip the canteen had no chance at all.
+
+105
+00:06:09,709 --> 00:06:12,461
+Here's an exam style question to finish.
+
+106
+00:06:12,461 --> 00:06:15,145
+A council has eight thousand residents.
+
+107
+00:06:15,145 --> 00:06:20,581
+Sixteen hundred are under eighteen, twenty eight hundred are eighteen to thirty
+
+108
+00:06:20,581 --> 00:06:26,361
+nine, twenty four hundred are forty to sixty four, and twelve hundred are sixty five
+
+109
+00:06:26,361 --> 00:06:26,911
+or over.
+
+110
+00:06:26,911 --> 00:06:27,393
+Part a.
+
+111
+00:06:27,393 --> 00:06:32,210
+Find the number from each group in a stratified sample of two hundred.
+
+112
+00:06:32,210 --> 00:06:32,691
+Part b.
+
+113
+00:06:32,691 --> 00:06:36,751
+The council also ran an online poll about a new skate park.
+
+114
+00:06:36,751 --> 00:06:40,329
+Name the type of sample and give one source of bias.
+
+115
+00:06:41,779 --> 00:06:44,099
+Pause the video and have a go first.
+
+116
+00:06:45,529 --> 00:06:46,429
+Welcome back.
+
+117
+00:06:46,429 --> 00:06:46,913
+Part a.
+
+118
+00:06:46,913 --> 00:06:51,757
+Each group's share is its size over eight thousand, times two hundred.
+
+119
+00:06:51,757 --> 00:06:57,293
+That's the same as dividing each group by forty, because eight thousand over two
+
+120
+00:06:57,293 --> 00:06:58,469
+hundred is forty.
+
+121
+00:06:59,869 --> 00:07:02,266
+Sixteen hundred over forty is forty.
+
+122
+00:07:02,266 --> 00:07:05,129
+Twenty eight hundred over forty is seventy.
+
+123
+00:07:06,619 --> 00:07:09,274
+Twenty four hundred over forty is sixty.
+
+124
+00:07:09,274 --> 00:07:11,929
+And twelve hundred over forty is thirty.
+
+125
+00:07:13,399 --> 00:07:18,599
+Check: forty plus seventy plus sixty plus thirty is two hundred.
+
+126
+00:07:19,939 --> 00:07:20,475
+Part b.
+
+127
+00:07:20,475 --> 00:07:26,829
+An online poll is a self-selected sample, because people choose whether to respond.
+
+128
+00:07:28,299 --> 00:07:33,270
+One source of bias: people with strong feelings about the skate park, for or
+
+129
+00:07:33,270 --> 00:07:35,756
+against, are much more likely to vote.
+
+130
+00:07:35,756 --> 00:07:39,484
+Residents without internet access can't take part at all.
+
+131
+00:07:39,484 --> 00:07:41,119
+Either one gets the mark.
+
+132
+00:07:42,539 --> 00:07:44,558
+So, sampling in one breath.
+
+133
+00:07:44,558 --> 00:07:47,923
+Simple random gives everyone the same chance.
+
+134
+00:07:47,923 --> 00:07:52,634
+Systematic takes every k th, where k is population over sample.
+
+135
+00:07:52,634 --> 00:07:55,924
+Stratified samples each group in proportion.
+
+136
+00:07:55,924 --> 00:07:59,289
+And self-selected samples are usually biased.
+
+137
+00:08:00,759 --> 00:08:05,787
+Next in the playlist is relative frequency and probability, where you'll use data
+
+138
+00:08:05,787 --> 00:08:08,519
+from samples like these to estimate chances.
+
+139
+00:08:09,949 --> 00:08:14,157
+And if you want more practice questions like these, the Show Your Working study
+
+140
+00:08:14,157 --> 00:08:16,181
+guide for your course is linked below.
+
+141
+00:08:16,181 --> 00:08:17,459
+See you in the next one.
