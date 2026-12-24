@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T11:52:12+10:00",
-      "text": "Script run: ALG03, ALG04, STA08, STA09 scripted (sympy check + fresh review passed)"
-    },
-    {
       "at": "2026-12-21T12:28:00+10:00",
       "text": "Reel posted: Find this parabola's equation #shorts"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T17:10",
       "text": "Interactive run: NET03 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T17:24",
+      "text": "Interactive run: NET04 and its Short published (public)"
     }
   ]
 }

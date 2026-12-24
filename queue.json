@@ -11684,11 +11684,25 @@
     }
    ],
    "order": 194,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "ACv08N15U9w",
+   "publish_at": "2026-12-24T17:24:33+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Trail or path? The rule that catches students out #shorts",
+     "status": "live",
+     "yt_id": "VoRGGyTKvPs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9d39c46d11e7d9372a322021f618398e5b93c0a8/short0.mp4",
+     "ig_caption_file": "work/NET04/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Walks, Trails, Paths, Circuits, Cycles in 3 Questions",
+   "upload_sha": "9d39c46d11e7d9372a322021f618398e5b93c0a8"
   },
   {
    "id": "NET06",
