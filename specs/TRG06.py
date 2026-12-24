@@ -165,7 +165,7 @@ YT = dict(
     hashtags=["maths", "trigonometry", "identities"],
 )
 THUMB = dict(title_a="ANGLE SUM ", title_b="IDENTITIES", pen="sin 75° = ?",
-             head="DON'T <span class=\"strike\">ADD<b></b></span> <span class=\"hlwrap\">THE SINES<b></b></span>",
+             head='DON\'T <span class="hlwrap">ADD THE SINES<b></b></span>',
              stamp_big="A ± B", stamp_small="exact")
 SHORTS = [dict(title="Don't add the sines: exact sin 75°", scenes=[0, 5],
                caption_hook="sin 75° is NOT sin 45° + sin 30°.")]

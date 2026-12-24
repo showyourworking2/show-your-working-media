@@ -1,0 +1,487 @@
+1
+00:00:00,750 --> 00:00:04,711
+Find the exact value of sine seventy five degrees.
+
+2
+00:00:04,711 --> 00:00:05,820
+No calculator.
+
+3
+00:00:07,290 --> 00:00:09,137
+Here's the tempting move.
+
+4
+00:00:09,137 --> 00:00:14,973
+Seventy five is forty five plus thirty, so add sine forty five and sine thirty.
+
+5
+00:00:14,973 --> 00:00:18,150
+That gives root two plus one, all over two.
+
+6
+00:00:19,690 --> 00:00:21,677
+That's about one point two one.
+
+7
+00:00:21,677 --> 00:00:24,112
+But sine can never be bigger than one.
+
+8
+00:00:24,112 --> 00:00:25,650
+So that answer is wrong.
+
+9
+00:00:27,100 --> 00:00:30,472
+The fix is one formula, the angle sum identity.
+
+10
+00:00:30,472 --> 00:00:35,280
+By the end of this video you'll get the exact value in three lines.
+
+11
+00:00:36,700 --> 00:00:38,772
+Here are the identities.
+
+12
+00:00:38,772 --> 00:00:45,160
+Sine of A plus or minus B equals sine A cos B, plus or minus cos A sine B.
+
+13
+00:00:46,610 --> 00:00:52,317
+Sine mixes the functions, sine cos then cos sine, and it keeps the same sign as the
+
+14
+00:00:52,317 --> 00:00:52,730
+angle.
+
+15
+00:00:54,180 --> 00:01:01,410
+Cos of A plus or minus B equals cos A cos B, minus or plus sine A sine B.
+
+16
+00:01:02,820 --> 00:01:08,565
+Cos keeps the functions together, cos cos then sine sine, and it flips the sign.
+
+17
+00:01:08,565 --> 00:01:11,150
+A plus inside gives a minus outside.
+
+18
+00:01:12,660 --> 00:01:16,338
+These come from the distance between two points on the unit circle.
+
+19
+00:01:16,338 --> 00:01:20,290
+You don't need the proof today, but you do need the signs exactly right.
+
+20
+00:01:21,710 --> 00:01:26,479
+Tan has its own version, and it comes straight from the other two.
+
+21
+00:01:26,479 --> 00:01:30,670
+Tan of A plus B is sine of A plus B, over cos of A plus B.
+
+22
+00:01:32,100 --> 00:01:38,580
+Expand both, then divide every term, top and bottom, by cos A cos B.
+
+23
+00:01:40,010 --> 00:01:44,176
+Sine A cos B over cos A cos B is tan A.
+
+24
+00:01:44,176 --> 00:01:48,343
+Cos A sine B over cos A cos B is tan B.
+
+25
+00:01:48,343 --> 00:01:53,150
+On the bottom you get one, minus tan A tan B.
+
+26
+00:01:54,600 --> 00:02:01,944
+So tan of A plus or minus B equals tan A plus or minus tan B, all over one, minus or
+
+27
+00:02:01,944 --> 00:02:03,430
+plus tan A tan B.
+
+28
+00:02:03,430 --> 00:02:07,190
+Same sign on top, opposite sign underneath.
+
+29
+00:02:08,610 --> 00:02:09,673
+Let's use them.
+
+30
+00:02:09,673 --> 00:02:12,790
+Find the exact value of cos fifteen degrees.
+
+31
+00:02:14,250 --> 00:02:17,589
+Write fifteen as two angles you know exactly.
+
+32
+00:02:17,589 --> 00:02:19,370
+Forty five minus thirty.
+
+33
+00:02:20,640 --> 00:02:24,245
+Cos of a difference, so the sign flips to a plus.
+
+34
+00:02:24,245 --> 00:02:28,660
+Cos forty five cos thirty, plus sine forty five sine thirty.
+
+35
+00:02:30,080 --> 00:02:32,208
+Substitute the exact values.
+
+36
+00:02:32,208 --> 00:02:38,060
+Root two on two, times root three on two, plus root two on two, times a half.
+
+37
+00:02:39,510 --> 00:02:42,885
+That's root six on four, plus root two on four.
+
+38
+00:02:42,885 --> 00:02:47,480
+So cos fifteen degrees is root six plus root two, all over four.
+
+39
+00:02:48,900 --> 00:02:49,885
+Now radians.
+
+40
+00:02:49,885 --> 00:02:53,250
+Find the exact value of tan pi on twelve.
+
+41
+00:02:54,760 --> 00:02:58,070
+Pi on twelve is pi on three minus pi on four.
+
+42
+00:02:58,070 --> 00:02:58,732
+Check it.
+
+43
+00:02:58,732 --> 00:03:02,410
+Four twelfths minus three twelfths is one twelfth.
+
+44
+00:03:03,920 --> 00:03:06,852
+Use the tan identity with a minus.
+
+45
+00:03:06,852 --> 00:03:14,010
+Tan pi on three minus tan pi on four, over one plus tan pi on three tan pi on four.
+
+46
+00:03:15,510 --> 00:03:19,210
+That's root three minus one, over one plus root three.
+
+47
+00:03:20,670 --> 00:03:22,714
+Rationalise the denominator.
+
+48
+00:03:22,714 --> 00:03:26,219
+Multiply top and bottom by root three minus one.
+
+49
+00:03:26,219 --> 00:03:31,330
+The top becomes four minus two root three, and the bottom becomes two.
+
+50
+00:03:32,770 --> 00:03:33,923
+Divide by two.
+
+51
+00:03:33,923 --> 00:03:37,300
+Tan pi on twelve is two minus root three.
+
+52
+00:03:38,720 --> 00:03:41,384
+Back to sine seventy five degrees.
+
+53
+00:03:41,384 --> 00:03:44,440
+Seventy five is forty five plus thirty.
+
+54
+00:03:45,780 --> 00:03:48,188
+Sine of a sum keeps the plus.
+
+55
+00:03:48,188 --> 00:03:53,170
+Sine forty five cos thirty, plus cos forty five sine thirty.
+
+56
+00:03:54,650 --> 00:04:00,950
+That's root two on two, times root three on two, plus root two on two, times a half.
+
+57
+00:04:02,370 --> 00:04:05,385
+Root six on four, plus root two on four.
+
+58
+00:04:05,385 --> 00:04:10,660
+So sine seventy five degrees is root six plus root two, all over four.
+
+59
+00:04:12,120 --> 00:04:15,994
+That's about zero point nine six six, safely below one.
+
+60
+00:04:15,994 --> 00:04:19,375
+And notice it's the same as cos fifteen degrees.
+
+61
+00:04:19,375 --> 00:04:20,714
+That's no accident.
+
+62
+00:04:20,714 --> 00:04:26,560
+Seventy five and fifteen add to ninety, so the sine of one is the cos of the other.
+
+63
+00:04:27,980 --> 00:04:32,881
+Exam questions also give you the ratios instead of the angles.
+
+64
+00:04:32,881 --> 00:04:38,651
+A and B are acute, sine A is three fifths, and cos B is five thirteenths.
+
+65
+00:04:38,651 --> 00:04:42,050
+Find sine of A plus B, and cos of A plus B.
+
+66
+00:04:43,470 --> 00:04:45,856
+First, find the missing ratios.
+
+67
+00:04:45,856 --> 00:04:51,860
+A is acute with sine three fifths, so a three, four, five triangle gives cos A
+
+68
+00:04:51,860 --> 00:04:53,323
+equals four fifths.
+
+69
+00:04:53,323 --> 00:04:59,250
+And a five, twelve, thirteen triangle gives sine B equals twelve thirteenths.
+
+70
+00:05:00,580 --> 00:05:04,492
+Sine of A plus B is sine A cos B plus cos A sine B.
+
+71
+00:05:04,492 --> 00:05:10,553
+Three fifths times five thirteenths, plus four fifths times twelve thirteenths.
+
+72
+00:05:10,553 --> 00:05:16,613
+That's fifteen sixty fifths plus forty eight sixty fifths, which is sixty three
+
+73
+00:05:16,613 --> 00:05:17,610
+sixty fifths.
+
+74
+00:05:18,900 --> 00:05:22,506
+Cos of A plus B is cos A cos B minus sine A sine B.
+
+75
+00:05:22,506 --> 00:05:28,162
+Four fifths times five thirteenths, minus three fifths times twelve thirteenths.
+
+76
+00:05:28,162 --> 00:05:34,031
+That's twenty sixty fifths minus thirty six sixty fifths, which is negative sixteen
+
+77
+00:05:34,031 --> 00:05:34,950
+sixty fifths.
+
+78
+00:05:36,410 --> 00:05:38,485
+Sine positive, cos negative.
+
+79
+00:05:38,485 --> 00:05:44,636
+So A plus B is obtuse, between ninety and a hundred and eighty degrees, even though
+
+80
+00:05:44,636 --> 00:05:46,340
+A and B are both acute.
+
+81
+00:05:47,678 --> 00:05:49,998
+Now, the mistakes that cost marks.
+
+82
+00:05:51,338 --> 00:05:52,211
+Mistake one.
+
+83
+00:05:52,211 --> 00:05:55,411
+Splitting sine of a sum into a sum of sines.
+
+84
+00:05:55,411 --> 00:05:59,848
+Sine of thirty plus sixty is not sine thirty plus sine sixty.
+
+85
+00:06:01,178 --> 00:06:01,814
+Check it.
+
+86
+00:06:01,814 --> 00:06:07,745
+Sine ninety is one, but sine thirty plus sine sixty is one plus root three, all over
+
+87
+00:06:07,745 --> 00:06:10,711
+two, which is about one point three seven.
+
+88
+00:06:10,711 --> 00:06:12,618
+The identity gets it right.
+
+89
+00:06:12,618 --> 00:06:18,550
+Sine thirty cos sixty, plus cos thirty sine sixty, is a quarter plus three quarters,
+
+90
+00:06:18,550 --> 00:06:19,468
+which is one.
+
+91
+00:06:20,838 --> 00:06:21,821
+Mistake two.
+
+92
+00:06:21,821 --> 00:06:25,178
+Keeping the plus sign in cos of A plus B.
+
+93
+00:06:26,578 --> 00:06:28,331
+Cos flips the sign.
+
+94
+00:06:28,331 --> 00:06:33,128
+Cos of A plus B is cos A cos B, minus sine A sine B.
+
+95
+00:06:33,128 --> 00:06:36,450
+Try A and B both forty five degrees.
+
+96
+00:06:36,450 --> 00:06:41,247
+Cos ninety is zero, and a half minus a half is zero.
+
+97
+00:06:41,247 --> 00:06:43,738
+With a plus, you'd get one.
+
+98
+00:06:45,158 --> 00:06:47,596
+Here's an exam style question.
+
+99
+00:06:47,596 --> 00:06:54,259
+Prove that sine of x plus y, times sine of x minus y, equals sine squared x, minus
+
+100
+00:06:54,259 --> 00:06:55,478
+sine squared y.
+
+101
+00:06:56,918 --> 00:06:59,068
+Pause the video and have a go first.
+
+102
+00:07:00,498 --> 00:07:01,597
+Welcome back.
+
+103
+00:07:01,597 --> 00:07:07,939
+Start with the left hand side and expand both brackets with the identities.
+
+104
+00:07:07,939 --> 00:07:13,858
+Sine x cos y plus cos x sine y, times sine x cos y minus cos x sine y.
+
+105
+00:07:15,388 --> 00:07:17,859
+That's a difference of two squares.
+
+106
+00:07:17,859 --> 00:07:22,448
+Sine squared x cos squared y, minus cos squared x sine squared y.
+
+107
+00:07:23,978 --> 00:07:28,976
+The right hand side only has sines, so swap the cos squareds using cos squared
+
+108
+00:07:28,976 --> 00:07:30,898
+equals one minus sine squared.
+
+109
+00:07:32,418 --> 00:07:32,975
+Expand.
+
+110
+00:07:32,975 --> 00:07:39,659
+Sine squared x, minus sine squared x sine squared y, minus sine squared y, plus sine
+
+111
+00:07:39,659 --> 00:07:41,648
+squared x sine squared y.
+
+112
+00:07:43,128 --> 00:07:47,964
+The middle terms cancel, leaving sine squared x minus sine squared y.
+
+113
+00:07:47,964 --> 00:07:51,748
+That's the right hand side, so the identity is proved.
+
+114
+00:07:53,168 --> 00:07:56,193
+So, the angle sum and difference identities.
+
+115
+00:07:56,193 --> 00:07:59,219
+Sine mixes the functions and keeps the sign.
+
+116
+00:07:59,219 --> 00:08:02,175
+Cos keeps them together and flips the sign.
+
+117
+00:08:02,175 --> 00:08:06,438
+Tan has the same sign on top and the opposite sign underneath.
+
+118
+00:08:07,888 --> 00:08:12,789
+Next up in the playlist is compound and double angle formulas, which drop straight
+
+119
+00:08:12,789 --> 00:08:15,778
+out of these when you make A and B the same angle.
+
+120
+00:08:17,248 --> 00:08:21,781
+And if you want more practice questions like these, the Show Your Working study
+
+121
+00:08:21,781 --> 00:08:23,961
+guide for your course is linked below.
+
+122
+00:08:23,961 --> 00:08:25,338
+See you in the next one.
