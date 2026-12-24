@@ -87,9 +87,9 @@ SCENES.append(dict(padtop=110, beats=[
   label="Example 2", els=[
   (0, "up",  head("Example 2 · negative and fractional powers"), None, ""),
   (0, "pen", P("y = 2/x³ + 9∛x"), "two over x cubed", ""),
-  (1, "pen", L(1, "y = 2x^(−3) + 9x^(1/3)"), "Rewrite every term", ""),
-  (2, "pen", L(2, "2x^(−3) → −6x^(−4)"), "negative six x", ""),
-  (3, "pen", L(3, "9x^(1/3) → 3x^(−2/3)"), "three x to the negative two thirds", ""),
+  (1, "pen", L(1, "y = 2x<sup>−3</sup> + 9x<sup>1/3</sup>"), "Rewrite every term", ""),
+  (2, "pen", L(2, "2x<sup>−3</sup> → −6x<sup>−4</sup>"), "negative six x", ""),
+  (3, "pen", L(3, "9x<sup>1/3</sup> → 3x<sup>−2/3</sup>"), "three x to the negative two thirds", ""),
   (4, "stamp", ans("dy/dx = −6/x⁴ + 3/∛(x²)"), "So d y d x", ""),]))
 SCENES.append(dict(padtop=120, beats=[
     "Now back to the opening question. y equals four root x, minus three over x squared.",
@@ -100,9 +100,9 @@ SCENES.append(dict(padtop=120, beats=[
   label="Back to the hook", els=[
   (0, "up",  head("Back to the opening question"), None, ""),
   (0, "pen", P("y = 4√x − 3/x²"), "four root x", ""),
-  (1, "pen", L(1, "y = 4x^(1/2) − 3x^(−2)"), "Rewrite as powers", ""),
-  (2, "pen", L(2, "4x^(1/2) → 2x^(−1/2)"), "two x to the negative one half", ""),
-  (3, "pen", L(3, "−3x^(−2) → " + hl("+6x^(−3)")), "plus six x", ""),
+  (1, "pen", L(1, "y = 4x<sup>1/2</sup> − 3x<sup>−2</sup>"), "Rewrite as powers", ""),
+  (2, "pen", L(2, "4x<sup>1/2</sup> → 2x<sup>−1/2</sup>"), "two x to the negative one half", ""),
+  (3, "pen", L(3, "−3x<sup>−2</sup> → " + hl("+6x<sup>−3</sup>")), "plus six x", ""),
   (4, "stamp", ans("dy/dx = 2/√x + 6/x³"), "So d y d x", ""),]))
 SCENES.append(dict(padtop=120, beats=[
     "Now, the mistakes that cost marks.",
@@ -113,12 +113,11 @@ SCENES.append(dict(padtop=120, beats=[
   label="Mistakes that cost marks", layout="mistakes", els=[
   (0, "up",  MH, None, ""),
   (1, "up",  '<div class="mono gap">Mistake 1 · negative powers</div>', None, ""),
-  (1, "pen", wrong("x^(−2) → −2x^(−1)"), "Students write", ""),
-  (2, "pen", right("x^(−2) → −2x^(−3)"), "So it's negative two", ""),
+  (1, "pen", wrong("x<sup>−2</sup> → −2x<sup>−1</sup>"), "Students write", ""),
+  (2, "pen", right("x<sup>−2</sup> → −2x<sup>−3</sup>"), "So it's negative two", ""),
   (3, "up",  '<div class="mono gap">Mistake 2 · products</div>', None, ""),
   (3, "pen", wrong("(x + 3)(2x − 1) → (1)(2) = 2"), "they write one times two", ""),
-  (4, "pen", right("2x² − x + 6x − 3 = 2x² + 5x − 3"), "Expand first", ""),
-  (4, "pen", right("d/dx = 4x + 5"), "Then the derivative", ""),]))
+  (4, "pen", right("expand: 2x² + 5x − 3, then 4x + 5"), "Expand first", ""),]))
 SCENES.append(dict(padtop=0, beats=[
     "Here's an exam style question to finish. f of x equals x squared minus three x, all over root x. Find the gradient of the curve at x equals four.",
     "Pause the video and have a go first.",
@@ -130,11 +129,11 @@ SCENES.append(dict(padtop=0, beats=[
     "The gradient at x equals four is nine quarters, or two point two five."],
   label="Exam-style question", pause=1, els=[
   (0, "up",  q("f(x) = (x² − 3x)/√x. Find the gradient of the curve at x = 4."), None, ""),
-  (2, "pen", L(1, "Split: divide each term by x^(1/2)", "wl s"), "Split it", ""),
-  (3, "up",  '<div class="mono">xᵃ ÷ xᵇ = xᵃ⁻ᵇ · 2 − 1/2 = 3/2</div>', "subtracting the powers", ""),
-  (3, "pen", L(2, "f(x) = x^(3/2) − 3x^(1/2)", "wl s"), "So f of x equals", ""),
-  (4, "pen", L(3, "f′(x) = (3/2)x^(1/2) − (3/2)x^(−1/2)", "wl s"), "Power rule", ""),
-  (5, "pen", L(4, "4^(1/2) = 2 · 4^(−1/2) = 1/2", "wl s"), "Now x equals four", ""),
+  (2, "pen", L(1, "Split: divide each term by x<sup>1/2</sup>", "wl s"), "Split it", ""),
+  (3, "up",  '<div class="mono" style="text-transform:none">xᵃ ÷ xᵇ = xᵃ⁻ᵇ · 2 − 1/2 = 3/2</div>', "subtracting the powers", ""),
+  (3, "pen", L(2, "f(x) = x<sup>3/2</sup> − 3x<sup>1/2</sup>", "wl s"), "So f of x equals", ""),
+  (4, "pen", L(3, "f′(x) = (3/2)x<sup>1/2</sup> − (3/2)x<sup>−1/2</sup>", "wl s"), "Power rule", ""),
+  (5, "pen", L(4, "4<sup>1/2</sup> = 2, 4<sup>−1/2</sup> = 1/2", "wl s"), "Now x equals four", ""),
   (6, "pen", L(5, "f′(4) = (3/2)(2) − (3/2)(1/2) = 3 − 3/4", "wl s"), "So f dash of four", ""),
   (7, "stamp", ans("f′(4) = 9/4"), "nine quarters", ""),]))
 SCENES.append(dict(padtop=150, beats=[
@@ -173,7 +172,7 @@ YT = dict(
     hashtags=["maths", "calculus", "derivatives"],
 )
 THUMB = dict(title_a="POWER", title_b="RULE", pen="y = 4√x − 3/x²",
-             head="NO <span class=\"strike\">FIRST<b></b></span> <span class=\"hlwrap\">PRINCIPLES<b></b></span>",
+             head="NO <span class=\"hlwrap\">FIRST PRINCIPLES<b></b></span>",
              stamp_big="nxⁿ⁻¹", stamp_small="d/dx xⁿ")
 # Shorts: hook + the scene that pays it off.
 SHORTS = [dict(title="Differentiate a root and a fraction in one line", scenes=[0, 6],

@@ -80,8 +80,8 @@ SCENES.append(dict(padtop=110, beats=[
   (1, "pen", L(1, "v = 3t² − 12t + 9"), "Velocity first", ""),
   (2, "pen", L(2, "v = 3(t² − 4t + 3) = 3(t − 1)(t − 3) = 0"), "That factorises", ""),
   (2, "pen", L(3, hl("t = 1 s or t = 3 s")), "So t equals one", ""),
-  (3, "pen", L(4, "x(1) = 1 − 6 + 9 = 4 · x(3) = 27 − 54 + 27 = 0"), "Where is it then", ""),
-  (4, "pen", L(5, "a = 6t − 12 · a(1) = −6 m/s² · a(3) = 6 m/s²"), "acceleration is six t", ""),]))
+  (3, "pen", L(4, "x(1) = 4, x(3) = 0"), "Where is it then", ""),
+  (4, "pen", L(5, "a = 6t − 12: a(1) = −6, a(3) = 6"), "acceleration is six t", ""),]))
 SCENES.append(dict(padtop=90, beats=[
     "Now back to the opening question. How far does it travel in the first four seconds?",
     "Follow the particle. It starts at the origin, and moves right until it stops at t equals one, at x equals four. That's four metres.",
@@ -146,7 +146,7 @@ SCENES.append(dict(padtop=150, beats=[
     "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
   (0, "up",  big("x → v → a"), None, ""),
-  (0, "up",  '<div class="srow"><span class="eq">v = dx/dt · a = dv/dt</span><span class="sm">differentiate</span></div>', "Differentiate displacement", ""),
+  (0, "up",  '<div class="srow"><span class="eq">x′, v′</span><span class="sm">differentiate</span></div>', "Differentiate displacement", ""),
   (0, "up",  '<div class="srow"><span class="eq pn">v = 0</span><span class="sm">at rest</span></div>', "At rest means", ""),
   (0, "up",  '<div class="srow"><span class="eq mr">distance</span><span class="sm">find where it stops first</span></div>', "for distance", ""),
   (1, "stamp", tag("Next up · Small changes: the increments formula →"), None, ""),]))

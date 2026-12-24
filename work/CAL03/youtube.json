@@ -1,0 +1,49 @@
+{
+ "title": "The Power Rule: Differentiate √x and 1/x² Easily",
+ "description": "How to differentiate using the power rule: d/dx of x to the n is nx to the n − 1. Rewrite roots and fractions as powers, then differentiate polynomials, negative powers and fractional powers term by term, in f′(x) and dy/dx notation.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:25 Where the power rule comes from\n1:00 Constants, sums and numbers in front\n1:28 dy/dx, f′(x) and the gradient function\n2:13 Example 1: a polynomial and its gradient\n3:05 Example 2: negative and fractional powers\n4:03 Back to the opening question\n4:52 Common mistakes that cost marks\n5:46 Exam-style question\n7:06 Summary\n\nWhat's covered\n• The power rule d/dx (xⁿ) = nxⁿ⁻¹ for any real n\n• Constant multiples, sums and differences, and why constants differentiate to zero\n• Leibniz notation dy/dx and function notation f′(x)\n• The derivative as the gradient function, and finding the gradient at a point\n• Rewriting roots and fractions as powers before differentiating\n• The negative-power and product mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know index laws and the idea of a gradient.\n\nShow your working.\n\n#maths #calculus #derivatives",
+ "tags": [
+  "power rule",
+  "power rule differentiation",
+  "differentiating polynomials",
+  "how to differentiate",
+  "differentiate square root",
+  "differentiate fractions",
+  "negative powers derivative",
+  "fractional powers derivative",
+  "dy/dx",
+  "f dash of x",
+  "gradient function",
+  "derivative rules",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:13 Find f′(x) for f(x) = 2x⁴ − 5x³ + x − 7, then find f′(−1).",
+  "3:06 Differentiate y = 2/x³ + 9∛x.",
+  "4:03 Differentiate y = 4√x − 3/x².",
+  "5:47 f(x) = (x² − 3x)/√x. Find the gradient of the curve at x = 4."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

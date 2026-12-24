@@ -93,7 +93,7 @@ SCENES.append(dict(padtop=90, beats=[
     "Now measurement error. A ruler marked in millimetres has a precision of one millimetre, so the absolute error is half of that. Plus or minus point five millimetres.",
     "You measure twelve point four centimetres. The true length is between twelve point three five and twelve point four five centimetres.",
     "The percentage error is the absolute error, point zero five centimetres, divided by twelve point four, times one hundred. That's about point four zero percent."],
-  label="Example 3: significant figures and error", els=[
+  label="Example 3: sig figs and error", els=[
   (0, "up",  head('Example 3 · significant figures and error'), None, ""),
   (1, "pen", L(1, '0.004 562 → ' + hl('0.0046') + ' (2 s.f.)'), "Zero point zero zero four six", ""),
   (2, "pen", L(2, '34 780 → ' + hl('34 800') + ' (3 s.f.)'), "Keep three, four, seven", ""),

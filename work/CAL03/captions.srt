@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:02,318
+Differentiate this.
+
+2
+00:00:02,318 --> 00:00:06,360
+y equals four root x, minus three over x squared.
+
+3
+00:00:07,840 --> 00:00:12,698
+There's a root and a fraction, so a lot of students panic, or reach for first
+
+4
+00:00:12,698 --> 00:00:13,391
+principles.
+
+5
+00:00:13,391 --> 00:00:13,770
+Don't.
+
+6
+00:00:15,260 --> 00:00:18,871
+Rewrite it as powers of x, and one rule does the whole thing.
+
+7
+00:00:18,871 --> 00:00:23,547
+It's called the power rule, and it's the rule you'll use more than any other in
+
+8
+00:00:23,547 --> 00:00:24,080
+calculus.
+
+9
+00:00:25,500 --> 00:00:29,160
+Recall what first principles gives you for a few simple powers.
+
+10
+00:00:30,660 --> 00:00:33,327
+The derivative of x squared is two x.
+
+11
+00:00:33,327 --> 00:00:36,571
+The derivative of x cubed is three x squared.
+
+12
+00:00:36,571 --> 00:00:40,320
+And the derivative of x to the four is four x cubed.
+
+13
+00:00:41,780 --> 00:00:42,812
+See the pattern?
+
+14
+00:00:42,812 --> 00:00:47,260
+The old power comes down to the front, and the new power is one less.
+
+15
+00:00:48,760 --> 00:00:50,232
+That's the power rule.
+
+16
+00:00:50,232 --> 00:00:54,313
+The derivative of x to the n is n times x to the n minus one.
+
+17
+00:00:54,313 --> 00:00:59,130
+And it works for any real power: whole numbers, negatives and fractions.
+
+18
+00:01:00,550 --> 00:01:01,800
+Three rules go with it.
+
+19
+00:01:03,350 --> 00:01:06,823
+A number in front just stays there and multiplies.
+
+20
+00:01:06,823 --> 00:01:12,310
+So five x cubed becomes five times three x squared, which is fifteen x squared.
+
+21
+00:01:13,720 --> 00:01:16,315
+Sums and differences go term by term.
+
+22
+00:01:16,315 --> 00:01:18,840
+Differentiate each piece on its own.
+
+23
+00:01:20,340 --> 00:01:22,884
+And a constant on its own disappears.
+
+24
+00:01:22,884 --> 00:01:27,490
+Its derivative is zero, because a flat line has a gradient of zero.
+
+25
+00:01:28,910 --> 00:01:29,923
+Now the notation.
+
+26
+00:01:29,923 --> 00:01:34,750
+You'll see the derivative written two ways, and they mean exactly the same thing.
+
+27
+00:01:36,220 --> 00:01:40,425
+If the curve is written y equals, we write d y d x.
+
+28
+00:01:40,425 --> 00:01:42,403
+That's Leibniz notation.
+
+29
+00:01:42,403 --> 00:01:47,350
+If it's written as a function, f of x, we write f dash of x.
+
+30
+00:01:48,860 --> 00:01:50,115
+Here's the big idea.
+
+31
+00:01:50,115 --> 00:01:52,374
+The derivative is itself a function.
+
+32
+00:01:52,374 --> 00:01:56,830
+Put in any x, and it gives you the gradient of the curve at that point.
+
+33
+00:01:58,230 --> 00:02:02,151
+For f of x equals x squared, f dash of x is two x.
+
+34
+00:02:02,151 --> 00:02:07,483
+So at x equals three, the gradient is f dash of three, which is six.
+
+35
+00:02:07,483 --> 00:02:12,110
+The tangent at the point three, nine has a gradient of six.
+
+36
+00:02:13,530 --> 00:02:14,601
+Example one.
+
+37
+00:02:14,601 --> 00:02:21,116
+f of x equals two x to the four, minus five x cubed, plus x, minus seven.
+
+38
+00:02:21,116 --> 00:02:26,560
+Find f dash of x, then the gradient at x equals negative one.
+
+39
+00:02:27,920 --> 00:02:28,930
+Term by term.
+
+40
+00:02:28,930 --> 00:02:34,600
+Two x to the four becomes two times four x cubed, which is eight x cubed.
+
+41
+00:02:36,020 --> 00:02:40,948
+Negative five x cubed becomes negative fifteen x squared.
+
+42
+00:02:40,948 --> 00:02:42,159
+x becomes one.
+
+43
+00:02:42,159 --> 00:02:44,320
+And the seven disappears.
+
+44
+00:02:45,730 --> 00:02:52,060
+So f dash of x equals eight x cubed, minus fifteen x squared, plus one.
+
+45
+00:02:53,600 --> 00:02:55,394
+Now put in negative one.
+
+46
+00:02:55,394 --> 00:02:59,056
+Eight times negative one cubed is negative eight.
+
+47
+00:02:59,056 --> 00:03:02,120
+Minus fifteen times one is minus fifteen.
+
+48
+00:03:02,120 --> 00:03:02,792
+Plus one.
+
+49
+00:03:02,792 --> 00:03:04,810
+That's negative twenty two.
+
+50
+00:03:06,230 --> 00:03:09,921
+Example two has negative and fractional powers.
+
+51
+00:03:09,921 --> 00:03:14,790
+y equals two over x cubed, plus nine times the cube root of x.
+
+52
+00:03:16,230 --> 00:03:18,293
+Step one is always the same.
+
+53
+00:03:18,293 --> 00:03:20,871
+Rewrite every term as a power of x.
+
+54
+00:03:20,871 --> 00:03:24,407
+Two over x cubed is two x to the negative three.
+
+55
+00:03:24,407 --> 00:03:28,090
+The cube root of x is x to the power of one third.
+
+56
+00:03:29,590 --> 00:03:30,902
+Now the power rule.
+
+57
+00:03:30,902 --> 00:03:36,356
+Two x to the negative three becomes two times negative three, x to the negative
+
+58
+00:03:36,356 --> 00:03:36,701
+four.
+
+59
+00:03:36,701 --> 00:03:39,670
+That's negative six x to the negative four.
+
+60
+00:03:41,200 --> 00:03:47,110
+Nine x to the one third becomes nine times one third, x to the negative two thirds.
+
+61
+00:03:47,110 --> 00:03:50,100
+That's three x to the negative two thirds.
+
+62
+00:03:51,550 --> 00:03:57,261
+So d y d x equals negative six over x to the four, plus three over the cube root of
+
+63
+00:03:57,261 --> 00:03:57,949
+x squared.
+
+64
+00:03:57,949 --> 00:04:02,490
+Writing it back without negative powers is the neat way to finish.
+
+65
+00:04:03,910 --> 00:04:06,703
+Now back to the opening question.
+
+66
+00:04:06,703 --> 00:04:10,850
+y equals four root x, minus three over x squared.
+
+67
+00:04:12,240 --> 00:04:13,656
+Rewrite as powers.
+
+68
+00:04:13,656 --> 00:04:18,220
+Four x to the one half, minus three x to the negative two.
+
+69
+00:04:19,660 --> 00:04:24,762
+Four x to the one half becomes four times a half, x to the negative one half.
+
+70
+00:04:24,762 --> 00:04:27,280
+That's two x to the negative one half.
+
+71
+00:04:28,680 --> 00:04:34,486
+Negative three x to the negative two becomes negative three times negative two, x to
+
+72
+00:04:34,486 --> 00:04:35,800
+the negative three.
+
+73
+00:04:35,800 --> 00:04:40,500
+Negative times negative, so that's plus six x to the negative three.
+
+74
+00:04:41,930 --> 00:04:47,163
+So d y d x equals two over root x, plus six over x cubed.
+
+75
+00:04:47,163 --> 00:04:48,999
+No first principles.
+
+76
+00:04:48,999 --> 00:04:51,570
+Just rewrite, then one rule.
+
+77
+00:04:52,990 --> 00:04:55,290
+Now, the mistakes that cost marks.
+
+78
+00:04:56,710 --> 00:04:57,497
+Mistake one.
+
+79
+00:04:57,497 --> 00:05:00,515
+Taking one off a negative power the wrong way.
+
+80
+00:05:00,515 --> 00:05:05,697
+Students write the derivative of x to the negative two as negative two x to the
+
+81
+00:05:05,697 --> 00:05:06,550
+negative one.
+
+82
+00:05:07,940 --> 00:05:12,691
+Taking one away from negative two gives negative three, not negative one.
+
+83
+00:05:12,691 --> 00:05:15,620
+So it's negative two x to the negative three.
+
+84
+00:05:17,100 --> 00:05:17,995
+Mistake two.
+
+85
+00:05:17,995 --> 00:05:21,946
+Differentiating each bracket of a product separately.
+
+86
+00:05:21,946 --> 00:05:27,910
+For x plus three, times two x minus one, they write one times two, which is two.
+
+87
+00:05:29,400 --> 00:05:34,057
+The power rule doesn't work on brackets multiplied together.
+
+88
+00:05:34,057 --> 00:05:35,066
+Expand first.
+
+89
+00:05:35,066 --> 00:05:41,431
+Two x squared, minus x, plus six x, minus three, which is two x squared, plus five
+
+90
+00:05:41,431 --> 00:05:42,595
+x, minus three.
+
+91
+00:05:42,595 --> 00:05:45,700
+Then the derivative is four x plus five.
+
+92
+00:05:47,074 --> 00:05:49,991
+Here's an exam style question to finish.
+
+93
+00:05:49,991 --> 00:05:54,003
+f of x equals x squared minus three x, all over root x.
+
+94
+00:05:54,003 --> 00:05:57,504
+Find the gradient of the curve at x equals four.
+
+95
+00:05:58,994 --> 00:06:01,304
+Pause the video and have a go first.
+
+96
+00:06:02,714 --> 00:06:03,558
+Welcome back.
+
+97
+00:06:03,558 --> 00:06:07,128
+There's a fraction, but you don't need a quotient rule.
+
+98
+00:06:07,128 --> 00:06:10,504
+Split it, and divide each term by x to the one half.
+
+99
+00:06:12,024 --> 00:06:14,741
+Dividing means subtracting the powers.
+
+100
+00:06:14,741 --> 00:06:20,462
+x squared over x to the one half is x to the two minus a half, which is x to the
+
+101
+00:06:20,462 --> 00:06:21,391
+three halves.
+
+102
+00:06:21,391 --> 00:06:25,539
+Three x over x to the one half is three x to the one half.
+
+103
+00:06:25,539 --> 00:06:30,544
+So f of x equals x to the three halves, minus three x to the one half.
+
+104
+00:06:31,794 --> 00:06:32,571
+Power rule.
+
+105
+00:06:32,571 --> 00:06:38,082
+f dash of x equals three halves x to the one half, minus three halves x to the
+
+106
+00:06:38,082 --> 00:06:39,354
+negative one half.
+
+107
+00:06:40,804 --> 00:06:42,172
+Now x equals four.
+
+108
+00:06:42,172 --> 00:06:47,874
+Four to the one half is two, and four to the negative one half is one half.
+
+109
+00:06:49,224 --> 00:06:54,778
+So f dash of four equals three halves times two, minus three halves times a half.
+
+110
+00:06:54,778 --> 00:06:58,824
+That's three, minus three quarters, which is nine quarters.
+
+111
+00:07:00,264 --> 00:07:05,374
+The gradient at x equals four is nine quarters, or two point two five.
+
+112
+00:07:06,794 --> 00:07:08,915
+So, the power rule in one line.
+
+113
+00:07:08,915 --> 00:07:11,858
+Bring the power down, then take one off it.
+
+114
+00:07:11,858 --> 00:07:17,332
+Rewrite roots and fractions as powers first, expand any brackets, and go term by
+
+115
+00:07:17,332 --> 00:07:17,674
+term.
+
+116
+00:07:19,154 --> 00:07:23,791
+Next in the playlist is motion, where these derivatives turn into velocity and
+
+117
+00:07:23,791 --> 00:07:24,564
+acceleration.
+
+118
+00:07:26,034 --> 00:07:30,074
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:07:30,074 --> 00:07:32,017
+guide for your course is linked below.
+
+120
+00:07:32,017 --> 00:07:33,244
+See you in the next one.
