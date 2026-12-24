@@ -46,19 +46,19 @@ SCENES.append(dict(padtop=120, beats=["Let's try a systematic sample. A factory 
 SCENES.append(dict(padtop=80, beats=["Now a stratified sample. A gym has four hundred and fifty members. Two hundred and ten are under thirty, one hundred and fifty four are thirty to fifty, and eighty six are over fifty. The gym wants a sample of thirty.", "For each group, it's the group's fraction of the population, times the sample size.", "Under thirty: two hundred and ten over four hundred and fifty, times thirty, is exactly fourteen.", "Thirty to fifty: one hundred and fifty four over four hundred and fifty, times thirty, is ten point two seven. Round to ten.", "Over fifty: eighty six over four hundred and fifty, times thirty, is five point seven three. Round to six.", "Always check the total. Fourteen plus ten plus six is thirty. It matches."],
   label="Example 2", right=table([["Age", "Members"], ["Under 30", "210"], ["30 to 50", "154"], ["Over 50", "86"], ["Total", "450"]]), right_beat=0, right_at="A gym has", els=[
   (0, "up",  '<div class="mono">Example 2 · stratified sample of 30</div>', None, ""),
-  (1, "pen", '<div class="pen big">' + frac('group size', 'population') + ' × sample size</div>', "group's fraction", ""),
-  (2, "pen", '<div class="wl">' + num(1) + '<span class="pen">' + frac('210', '450') + ' × 30 = 14</span></div>', "Under thirty", ""),
-  (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">' + frac('154', '450') + ' × 30 ≈ 10.27 → 10</span></div>', "Round to ten", ""),
-  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">' + frac('86', '450') + ' × 30 ≈ 5.73 → 6</span></div>', "Round to six", ""),
+  (1, "pen", '<div class="pen big">' + 'group size ÷ population × sample size</div>', "group's fraction", ""),
+  (2, "pen", '<div class="wl">' + num(1) + '<span class="pen">210 ÷ 450 × 30 = 14</span></div>', "Under thirty", ""),
+  (3, "pen", '<div class="wl">' + num(2) + '<span class="pen">154 ÷ 450 × 30 ≈ 10.27 → 10</span></div>', "Round to ten", ""),
+  (4, "pen", '<div class="wl">' + num(3) + '<span class="pen">86 ÷ 450 × 30 ≈ 5.73 → 6</span></div>', "Round to six", ""),
   (5, "up",  '<div class="res">' + TICK + '<span class="sm">14 + 10 + 6 = ' + hl('30') + '</span></div>', "Always check", ""),]))
 # 5 back to the hook
 SCENES.append(dict(padtop=110, beats=["Now back to the school. Twelve hundred students, four hundred and eighty boarders, and a stratified sample of fifty.", "Boarders are four hundred and eighty out of twelve hundred. That's two fifths of the school.", "So boarders get two fifths of the sample. Two fifths of fifty is twenty.", "That leaves thirty day students. Check: seven hundred and twenty over twelve hundred, times fifty, is thirty. Twenty plus thirty is fifty.", "Twenty five was wrong because stratified doesn't mean equal. It means in proportion. Boarders are only forty percent of the school, so they get forty percent of the sample."],
   label="Back to the hook", els=[
   (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
-  (0, "pen", '<div class="pen huge">1200 students (480 boarders), sample of 50</div>', "Twelve hundred students", ""),
-  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">Boarders: ' + frac('480', '1200') + ' = ' + frac('2', '5') + '</span></div>', "two fifths of the school", ""),
-  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">' + frac('2', '5') + ' × 50 = ' + hl('20 boarders') + '</span></div>', "Two fifths of fifty", ""),
-  (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">Day students: ' + frac('720', '1200') + ' × 50 = 30</span></div>', "That leaves", ""),
+  (0, "pen", '<div class="pen huge">480 of 1200, sample 50</div>', "Twelve hundred students", ""),
+  (1, "pen", '<div class="wl">' + num(1) + '<span class="pen">Boarders: 480 ÷ 1200 = ⅖</span></div>', "two fifths of the school", ""),
+  (2, "pen", '<div class="wl">' + num(2) + '<span class="pen">⅖ × 50 = ' + hl('20 boarders') + '</span></div>', "Two fifths of fifty", ""),
+  (3, "pen", '<div class="wl">' + num(3) + '<span class="pen">Day students: 720 ÷ 1200 × 50 = 30</span></div>', "That leaves", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">Stratified means <b>in proportion</b>, not equal: 40% of the school → 40% of the sample</span></div>', "doesn't mean equal", ""),]))
 # 6 bias and questionnaire design
 SCENES.append(dict(padtop=90, beats=["Even a good method can be wrecked by a bad survey. Here are the sources of bias examiners ask about.", "Selection bias. The way you choose people leaves some groups out, like surveying only the people at the gym at six in the morning.", "Non-response bias. Some of the people you pick don't answer, and the ones who don't answer are often different from the ones who do.", "And question bias. A leading question pushes people towards an answer. Don't you agree the canteen is overpriced? That question is begging for a yes.", "A good question is neutral, short and clear, and asks about one thing at a time. How would you rate the canteen's prices, from one to five?"],
@@ -92,10 +92,10 @@ SCENES.append(dict(padtop=0, beats=["Here's an exam style question to finish. A 
 # 9 summary
 SCENES.append(dict(padtop=160, beats=["So, sampling in one breath. Simple random gives everyone the same chance. Systematic takes every k th, where k is population over sample. Stratified samples each group in proportion. And self-selected samples are usually biased.", "Next in the playlist is relative frequency and probability, where you'll use data from samples like these to estimate chances.", "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."],
   label="Summary", layout="center", els=[
-  (0, "up",  '<div class="srow"><span class="eq">Simple random</span><span class="sm">same chance for everyone</span></div>', "Simple random", ""),
+  (0, "up",  '<div class="srow"><span class="eq">Random</span><span class="sm">same chance for everyone</span></div>', "Simple random", ""),
   (0, "up",  '<div class="srow"><span class="eq pn">Systematic</span><span class="sm">every k th, k = population ÷ sample</span></div>', "Systematic", ""),
   (0, "up",  '<div class="srow"><span class="eq">Stratified</span><span class="sm">each group in proportion</span></div>', "Stratified", ""),
-  (0, "up",  '<div class="srow"><span class="eq mr">Self-selected</span><span class="sm">usually biased</span></div>', "self-selected", ""),
+  (0, "up",  '<div class="srow"><span class="eq mr">Volunteer</span><span class="sm">self-selected: usually biased</span></div>', "self-selected", ""),
   (1, "stamp", '<div class="tag gap">Next up: Relative frequency and probability →</div>', None, ""),]))
 
 # --- packaging -------------------------------------------------------------

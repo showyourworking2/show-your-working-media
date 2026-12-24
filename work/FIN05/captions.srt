@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:01,396
+Same TV.
+
+2
+00:00:01,396 --> 00:00:02,687
+Two ways to pay.
+
+3
+00:00:02,687 --> 00:00:06,320
+One thousand, two hundred dollars cash today.
+
+4
+00:00:07,770 --> 00:00:12,542
+Or a one hundred and twenty dollar deposit, then fifty dollars a week for twenty
+
+5
+00:00:12,542 --> 00:00:13,198
+four weeks.
+
+6
+00:00:13,198 --> 00:00:14,510
+No big payment at all.
+
+7
+00:00:16,000 --> 00:00:17,286
+Which one costs more?
+
+8
+00:00:17,286 --> 00:00:20,042
+And what interest rate are you really paying?
+
+9
+00:00:20,042 --> 00:00:23,900
+By the end of this video, you'll work it out in under a minute.
+
+10
+00:00:25,320 --> 00:00:30,427
+Buying on terms means you pay a deposit now, then regular repayments until it's paid
+
+11
+00:00:30,427 --> 00:00:30,670
+off.
+
+12
+00:00:32,110 --> 00:00:37,320
+The total you pay is the deposit, plus the repayment times the number of repayments.
+
+13
+00:00:38,820 --> 00:00:42,571
+The interest is the total you pay, minus the cash price.
+
+14
+00:00:42,571 --> 00:00:45,250
+That's the extra it costs you to borrow.
+
+15
+00:00:46,730 --> 00:00:51,527
+And the amount you actually borrowed is the cash price, minus the deposit.
+
+16
+00:00:51,527 --> 00:00:52,953
+Keep that one in mind.
+
+17
+00:00:52,953 --> 00:00:54,250
+We'll need it later.
+
+18
+00:00:55,670 --> 00:00:56,624
+Let's try one.
+
+19
+00:00:56,624 --> 00:01:00,988
+A fridge has a cash price of two thousand, four hundred dollars.
+
+20
+00:01:00,988 --> 00:01:06,578
+On terms, it's a ten percent deposit, then one hundred and ten dollars a month for
+
+21
+00:01:06,578 --> 00:01:07,260
+two years.
+
+22
+00:01:08,700 --> 00:01:10,117
+First, the deposit.
+
+23
+00:01:10,117 --> 00:01:15,710
+Ten percent of two thousand, four hundred is two hundred and forty dollars.
+
+24
+00:01:17,200 --> 00:01:21,093
+Two years of monthly repayments is twenty four repayments.
+
+25
+00:01:21,093 --> 00:01:26,193
+Twenty four times one hundred and ten is two thousand, six hundred and forty
+
+26
+00:01:26,193 --> 00:01:26,730
+dollars.
+
+27
+00:01:28,190 --> 00:01:32,870
+So the total paid is two hundred and forty, plus two thousand, six hundred and
+
+28
+00:01:32,870 --> 00:01:33,230
+forty.
+
+29
+00:01:33,230 --> 00:01:36,470
+That's two thousand, eight hundred and eighty dollars.
+
+30
+00:01:37,960 --> 00:01:42,567
+Take away the cash price, and the interest is four hundred and eighty dollars.
+
+31
+00:01:42,567 --> 00:01:44,870
+That's the cost of not paying up front.
+
+32
+00:01:46,290 --> 00:01:47,870
+Now buy now, pay later.
+
+33
+00:01:47,870 --> 00:01:53,298
+Headphones cost three hundred and sixty dollars, paid in four equal fortnightly
+
+34
+00:01:53,298 --> 00:01:54,123
+instalments.
+
+35
+00:01:54,123 --> 00:01:56,940
+The first one is paid on the day you buy.
+
+36
+00:01:58,470 --> 00:02:02,748
+Three hundred and sixty divided by four is ninety dollars per instalment.
+
+37
+00:02:02,748 --> 00:02:07,318
+There's no interest, so if you pay on time, it costs exactly three hundred and
+
+38
+00:02:07,318 --> 00:02:07,670
+sixty.
+
+39
+00:02:09,160 --> 00:02:10,442
+The catch is the fees.
+
+40
+00:02:10,442 --> 00:02:14,870
+Say there's a ten dollar late fee for each missed payment, and you miss two.
+
+41
+00:02:16,430 --> 00:02:20,729
+That's twenty dollars in fees, so the headphones cost three hundred and eighty
+
+42
+00:02:20,729 --> 00:02:21,170
+dollars.
+
+43
+00:02:22,580 --> 00:02:28,350
+Twenty out of three hundred and sixty is about five point six percent extra, and
+
+44
+00:02:28,350 --> 00:02:30,225
+that's for just six weeks.
+
+45
+00:02:30,225 --> 00:02:33,110
+No interest doesn't always mean no cost.
+
+46
+00:02:34,530 --> 00:02:36,212
+Last one: a credit card.
+
+47
+00:02:36,212 --> 00:02:39,365
+You spend one thousand, five hundred dollars.
+
+48
+00:02:39,365 --> 00:02:43,640
+The card charges twenty percent per annum, compounding daily.
+
+49
+00:02:45,280 --> 00:02:50,350
+Many cards give an interest-free period if you pay the whole balance by the due
+
+50
+00:02:50,350 --> 00:02:50,670
+date.
+
+51
+00:02:50,670 --> 00:02:54,970
+In this question you don't, so interest is charged for thirty days.
+
+52
+00:02:56,450 --> 00:03:01,631
+The daily rate is twenty percent divided by three hundred and sixty five.
+
+53
+00:03:01,631 --> 00:03:04,044
+Use the compound interest formula.
+
+54
+00:03:04,044 --> 00:03:09,864
+A equals one thousand, five hundred, times one plus point two over three six five,
+
+55
+00:03:09,864 --> 00:03:11,780
+all to the power of thirty.
+
+56
+00:03:13,240 --> 00:03:17,860
+That's one thousand, five hundred and twenty four dollars and eighty five cents.
+
+57
+00:03:19,370 --> 00:03:23,815
+So the interest for the month is twenty four dollars and eighty five cents.
+
+58
+00:03:23,815 --> 00:03:26,956
+Keep the daily rate as a fraction in your calculator.
+
+59
+00:03:26,956 --> 00:03:29,090
+Rounding it early changes the cents.
+
+60
+00:03:30,510 --> 00:03:31,764
+Now back to the TV.
+
+61
+00:03:31,764 --> 00:03:37,174
+A one hundred and twenty dollar deposit, then fifty dollars a week for twenty four
+
+62
+00:03:37,174 --> 00:03:37,570
+weeks.
+
+63
+00:03:39,020 --> 00:03:44,139
+Total paid is one hundred and twenty, plus fifty times twenty four, which is one
+
+64
+00:03:44,139 --> 00:03:46,890
+thousand, three hundred and twenty dollars.
+
+65
+00:03:48,320 --> 00:03:53,782
+So the interest is one thousand, three hundred and twenty, minus one thousand, two
+
+66
+00:03:53,782 --> 00:03:54,315
+hundred.
+
+67
+00:03:54,315 --> 00:03:56,380
+One hundred and twenty dollars.
+
+68
+00:03:57,850 --> 00:03:58,908
+Now the real rate.
+
+69
+00:03:58,908 --> 00:04:03,609
+You only borrowed one thousand and eighty dollars, because you paid the deposit.
+
+70
+00:04:03,609 --> 00:04:08,486
+And you borrowed it for twenty four weeks, which is twenty four over fifty two of a
+
+71
+00:04:08,486 --> 00:04:08,780
+year.
+
+72
+00:04:10,270 --> 00:04:13,172
+Use I equals P r n, and rearrange for r.
+
+73
+00:04:13,172 --> 00:04:19,121
+r equals one hundred and twenty, divided by the product of one thousand and eighty
+
+74
+00:04:19,121 --> 00:04:21,370
+and twenty four over fifty two.
+
+75
+00:04:22,860 --> 00:04:25,345
+That's about zero point two four one.
+
+76
+00:04:25,345 --> 00:04:29,173
+About twenty four point one percent per annum, flat rate.
+
+77
+00:04:29,173 --> 00:04:32,330
+So cash wins by one hundred and twenty dollars.
+
+78
+00:04:33,750 --> 00:04:36,140
+Now, the mistakes that cost marks.
+
+79
+00:04:37,580 --> 00:04:38,443
+Mistake one.
+
+80
+00:04:38,443 --> 00:04:44,342
+Fifty dollars times twenty four is one thousand, two hundred, the same as the cash
+
+81
+00:04:44,342 --> 00:04:44,774
+price.
+
+82
+00:04:44,774 --> 00:04:46,860
+So it's interest free, right?
+
+83
+00:04:48,290 --> 00:04:48,695
+Wrong.
+
+84
+00:04:48,695 --> 00:04:50,249
+You forgot the deposit.
+
+85
+00:04:50,249 --> 00:04:54,911
+Total paid is one hundred and twenty, plus one thousand, two hundred.
+
+86
+00:04:54,911 --> 00:04:58,560
+That's one thousand, three hundred and twenty dollars.
+
+87
+00:04:59,860 --> 00:05:00,685
+Mistake two.
+
+88
+00:05:00,685 --> 00:05:03,228
+Finding the rate with the cash price.
+
+89
+00:05:03,228 --> 00:05:08,795
+One hundred and twenty out of one thousand, two hundred, over a whole year, gives
+
+90
+00:05:08,795 --> 00:05:09,620
+ten percent.
+
+91
+00:05:11,180 --> 00:05:14,617
+You didn't borrow the deposit, and it wasn't a whole year.
+
+92
+00:05:14,617 --> 00:05:19,297
+Use the amount borrowed, one thousand and eighty, and n equals twenty four over
+
+93
+00:05:19,297 --> 00:05:19,890
+fifty two.
+
+94
+00:05:21,270 --> 00:05:24,204
+Here's an exam style question to finish.
+
+95
+00:05:24,204 --> 00:05:26,845
+A laptop costs nine hundred dollars.
+
+96
+00:05:26,845 --> 00:05:32,859
+Option A: a credit card at eighteen percent per annum, compounding daily, paid off
+
+97
+00:05:32,859 --> 00:05:34,693
+in full after sixty days.
+
+98
+00:05:34,693 --> 00:05:40,781
+Option B: a ninety dollar deposit, then forty dollars a week for twenty four weeks.
+
+99
+00:05:40,781 --> 00:05:46,869
+Option C: buy now, pay later, four payments of two hundred and twenty five dollars,
+
+100
+00:05:46,869 --> 00:05:48,996
+with one ten dollar late fee.
+
+101
+00:05:48,996 --> 00:05:50,830
+Which option is cheapest?
+
+102
+00:05:52,280 --> 00:05:54,490
+Pause the video and have a go first.
+
+103
+00:05:55,960 --> 00:05:56,858
+Welcome back.
+
+104
+00:05:56,858 --> 00:05:57,479
+Option A.
+
+105
+00:05:57,479 --> 00:06:03,072
+Nine hundred, times one plus point one eight over three six five, to the power of
+
+106
+00:06:03,072 --> 00:06:03,486
+sixty.
+
+107
+00:06:03,486 --> 00:06:07,560
+That's nine hundred and twenty seven dollars and two cents.
+
+108
+00:06:08,980 --> 00:06:09,655
+Option B.
+
+109
+00:06:09,655 --> 00:06:12,428
+Ninety, plus forty times twenty four.
+
+110
+00:06:12,428 --> 00:06:18,650
+That's ninety plus nine hundred and sixty, which is one thousand and fifty dollars.
+
+111
+00:06:20,120 --> 00:06:20,772
+Option C.
+
+112
+00:06:20,772 --> 00:06:26,569
+Four times two hundred and twenty five is nine hundred, plus the ten dollar fee.
+
+113
+00:06:26,569 --> 00:06:28,670
+Nine hundred and ten dollars.
+
+114
+00:06:30,100 --> 00:06:35,425
+So option C is cheapest at nine hundred and ten dollars, then A, and B costs one
+
+115
+00:06:35,425 --> 00:06:38,820
+hundred and fifty dollars more than the cash price.
+
+116
+00:06:40,240 --> 00:06:42,389
+So, three ways to pay later.
+
+117
+00:06:42,389 --> 00:06:47,762
+Terms: deposit plus repayments, minus the cash price, is the interest.
+
+118
+00:06:47,762 --> 00:06:50,449
+Buy now, pay later: watch the fees.
+
+119
+00:06:50,449 --> 00:06:54,440
+Credit cards: compound interest, using a daily rate.
+
+120
+00:06:55,920 --> 00:07:00,392
+Next up is annuities, where you'll see what happens when you save with regular
+
+121
+00:07:00,392 --> 00:07:01,366
+deposits instead.
+
+122
+00:07:01,366 --> 00:07:05,896
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:07:05,896 --> 00:07:08,074
+guide for your course is linked below.
+
+124
+00:07:08,074 --> 00:07:09,450
+See you in the next one.

@@ -1,0 +1,220 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene00.wav",
+  "duration": 24.6,
+  "beats": [
+   [
+    0.07,
+    5.64
+   ],
+   [
+    7.09,
+    13.83
+   ],
+   [
+    15.32,
+    23.22
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene01.wav",
+  "duration": 31.69,
+  "beats": [
+   [
+    1.4,
+    6.75
+   ],
+   [
+    8.19,
+    13.4
+   ],
+   [
+    14.9,
+    21.33
+   ],
+   [
+    22.81,
+    30.33
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene02.wav",
+  "duration": 51.84,
+  "beats": [
+   [
+    1.36,
+    12.95
+   ],
+   [
+    14.39,
+    21.4
+   ],
+   [
+    22.89,
+    32.42
+   ],
+   [
+    33.88,
+    42.16
+   ],
+   [
+    43.65,
+    50.56
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene03.wav",
+  "duration": 49.5,
+  "beats": [
+   [
+    1.3,
+    11.95
+   ],
+   [
+    13.48,
+    22.68
+   ],
+   [
+    24.17,
+    29.88
+   ],
+   [
+    31.44,
+    36.18
+   ],
+   [
+    37.59,
+    48.12
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene04.wav",
+  "duration": 57.33,
+  "beats": [
+   [
+    1.39,
+    10.5
+   ],
+   [
+    12.14,
+    21.83
+   ],
+   [
+    23.31,
+    38.64
+   ],
+   [
+    40.1,
+    44.72
+   ],
+   [
+    46.23,
+    55.95
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene05.wav",
+  "duration": 64.61,
+  "beats": [
+   [
+    1.39,
+    8.45
+   ],
+   [
+    9.9,
+    17.77
+   ],
+   [
+    19.2,
+    27.26
+   ],
+   [
+    28.73,
+    39.66
+   ],
+   [
+    41.15,
+    52.25
+   ],
+   [
+    53.74,
+    63.21
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene06.wav",
+  "duration": 47.629958333333335,
+  "beats": [
+   [
+    1.41,
+    3.8
+   ],
+   [
+    5.24,
+    14.52
+   ],
+   [
+    15.95,
+    26.22
+   ],
+   [
+    27.52,
+    37.28
+   ],
+   [
+    38.84,
+    47.55
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene07.wav",
+  "duration": 79.14,
+  "beats": [
+   [
+    0.22,
+    29.78
+   ],
+   [
+    31.23,
+    33.44
+   ],
+   [
+    34.91,
+    46.51
+   ],
+   [
+    47.93,
+    57.6
+   ],
+   [
+    59.07,
+    67.62
+   ],
+   [
+    69.05,
+    77.77
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/FIN05/vs/scene08.wav",
+  "duration": 30.642166666666668,
+  "beats": [
+   [
+    1.37,
+    15.57
+   ],
+   [
+    17.05,
+    30.58
+   ]
+  ]
+ }
+]
