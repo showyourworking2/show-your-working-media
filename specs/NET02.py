@@ -69,6 +69,7 @@ GRAPH_H = net("n4", 540, 400, {"A": (270, 90), "B": (110, 320), "C": (430, 320)}
 GRAPH_E = net("n5", 520, 460, {"A": (110, 110), "B": (410, 110), "C": (410, 350), "D": (110, 350)},
               [("A", "B"), ("A", "D"), ("B", "C"), ("B", "D"), ("C", "A"), ("D", "C")], directed=True)
 
+def S(n, t, px=46): return '<div class="wl s">' + num(n) + '<span class="pen" style="font-size:%dpx">' % px + t + '</span></div>'
 SCENES = []
 SCENES.append(dict(padtop=40, beats=[
     "Four towns. Every pair of towns is joined by one road.",
@@ -92,7 +93,7 @@ SCENES.append(dict(padtop=40, beats=[
   (3, "pen", '<div class="gap">' + lab(NAMES_G, G) + '</div>', "Fill in the rest", ""),
   (3, "up",  '<div class="sm gap">diagonal all 0 · symmetric</div>', "symmetric", ""),
   (4, "up",  '<div class="sm">no loops: row total = ' + hl('degree') + ': P 2 · Q 3 · R 4 · S 1</div>', "add along a row", ""),]))
-SCENES.append(dict(padtop=40, beats=[
+SCENES.append(dict(padtop=20, beats=[
     "Now a directed graph, where every edge is an arrow.",
     "The rule changes a little. The entry in row J, column K is the number of arrows going from J to K. Row is from, column is to.",
     "J has arrows to K and to L, so row J is zero, one, one, zero. K points to L. L points to J and to M. And M points to K.",
@@ -100,11 +101,11 @@ SCENES.append(dict(padtop=40, beats=[
     "Row totals now give the number of arrows leaving each vertex. Column totals give the number arriving. Both lots add to six, the number of arrows."],
   label="Directed graphs", right=GRAPH_D, right_beat=0, right_at="directed graph", els=[
   (0, "up",  '<div class="mono">Directed graphs</div>', None, ""),
-  (1, "up",  '<div class="big">' + hl('row = from, column = to') + '</div>', "Row is from", ""),
+  (1, "up",  '<div class="sm">' + hl('row = from, column = to') + '</div>', "Row is from", ""),
   (2, "pen", '<div class="gap">' + lab(NAMES_D, D, ("out", D_OUT)) + '</div>', "J has arrows", ""),
   (3, "up",  '<div class="sm gap">J → K: 1, but K → J: 0 · not symmetric</div>', "isn't symmetric", ""),
   (4, "up",  '<div class="sm">column totals (in): J 1, K 2, L 2, M 1 · both total 6 = arrows</div>', "Column totals", ""),]))
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "You also need to go the other way, from a matrix back to a graph.",
     "This matrix is symmetric with zeros on the diagonal, so it's an undirected graph with no loops. Draw the three vertices first.",
     "Row A, column B is two, so draw two edges between A and B.",
@@ -113,10 +114,10 @@ SCENES.append(dict(padtop=90, beats=[
   label="Matrix to graph", right=GRAPH_H, right_beat=1, right_at="Draw the three vertices", els=[
   (0, "up",  '<div class="mono">Matrix to graph</div>', None, ""),
   (0, "pen", '<div>' + lab(NAMES_H, H) + '</div>', "from a matrix", ""),
-  (1, "pen", L(1, "symmetric, diagonal 0 → undirected, no loops"), "This matrix is symmetric", ""),
-  (2, "pen", L(2, "A–B: 2 edges"), "two edges", ""),
-  (3, "pen", L(3, "A–C: 1 edge · B–C: none"), "Row A, column C", ""),
-  (4, "pen", L(4, "sum of entries = 6 = 2 × 3 edges " + TICK), "Check it", ""),]))
+  (1, "pen", S(1, "symmetric, diagonal 0 → undirected"), "This matrix is symmetric", ""),
+  (2, "pen", S(2, "A–B: 2 edges"), "two edges", ""),
+  (3, "pen", S(3, "A–C: 1 edge · B–C: none"), "Row A, column C", ""),
+  (4, "pen", S(4, "sum of entries = 6 = 2 × 3 edges " + TICK), "Check it", ""),]))
 SCENES.append(dict(padtop=40, beats=[
     "Now the powerful part. A walk is any route along edges, and you're allowed to repeat vertices and edges.",
     "Square the adjacency matrix. Each entry of G squared is the number of walks of length two between those vertices. That means walks using exactly two edges.",
@@ -130,7 +131,7 @@ SCENES.append(dict(padtop=40, beats=[
   (2, "pen", L(2, "(1)(0) + (0)(0) + (2)(1) + (0)(0) = " + hl("2")), "That's one times zero", ""),
   (3, "pen", L(3, "Q → R → S, along either Q–R edge " + TICK), "And the graph agrees", ""),
   (4, "up",  '<div class="sm gap">G² → length 2 · G³ → length 3 · Gⁿ → length n</div>', "This keeps going", ""),]))
-SCENES.append(dict(padtop=30, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "Back to the four towns. Call their adjacency matrix T. Every pair is joined, so every entry of T is one, except the zeros on the diagonal.",
     "We need walks of length three, so we need T cubed, row A, column D.",
     "First, T squared. Every diagonal entry is three, and every other entry is two.",
@@ -139,10 +140,10 @@ SCENES.append(dict(padtop=30, beats=[
     "And here they are, if you want to check. Seven, with no counting by hand."],
   label="Back to the hook", right=TOWNS, right_beat=0, right_at="four towns", els=[
   (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
-  (0, "pen", '<div>' + P(mx(T, "T"), "pen") + '</div>', "Every pair is joined", ""),
-  (1, "pen", L(1, "need T³, row A, column D"), "We need walks", ""),
-  (2, "pen", L(2, "T²: diagonal 3, everything else 2"), "First, T squared", ""),
-  (3, "pen", L(3, "T², row A · T, column D = (3)(1) + (2)(1) + (2)(1) + (2)(0)"), "Now multiply", ""),
+  (0, "pen", '<div>' + '<div class="pen" style="font-size:40px">' + mx(T, "T") + '</div>' + '</div>', "Every pair is joined", ""),
+  (1, "pen", S(1, "need T³, row A, column D"), "We need walks", ""),
+  (2, "pen", S(2, "T²: diagonal 3, everything else 2"), "First, T squared", ""),
+  (3, "pen", S(3, "A to D in T²·T = 3 + 2 + 2 + 0"), "Now multiply", ""),
   (4, "stamp", '<div class="answer">' + hl('7 walks') + '</div>', "is seven", ""),
   (5, "up",  '<div class="sm">ABAD · ABCD · ACAD · ACBD · ADAD · ADBD · ADCD</div>', "here they are", ""),]))
 SCENES.append(dict(padtop=110, beats=[

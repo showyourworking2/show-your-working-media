@@ -7,6 +7,7 @@ FOOTER = "Trig functions"
 
 def L(n, t, c="wl"): return '<div class="%s">' % c + num(n) + '<span class="pen">' + t + '</span></div>'
 def P(t, c="pen huge"): return '<div class="%s">%s</div>' % (c, t)
+def S(n, t, px=42): return '<div class="wl s">' + num(n) + '<span class="pen" style="font-size:%dpx">' % px + t + '</span></div>'
 R2, R3, R6 = "√2", "√3", "√6"
 ANS75 = frac("√6 + √2", "4")
 
@@ -35,17 +36,17 @@ SCENES.append(dict(padtop=110, beats=[
   (1, "up",  '<div class="sm">sine: mixed · ' + hl('same sign') + '</div>', "keeps the same sign", ""),
   (2, "pen", P("cos(A ± B) = cos A cos B ∓ sin A sin B", "pen"), "Cos of A plus or minus B", ""),
   (3, "up",  '<div class="sm">cos: together · ' + hl('sign flips') + '</div>', "flips the sign", ""),]))
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=30, beats=[
     "Tan has its own version, and it comes straight from the other two. Tan of A plus B is sine of A plus B, over cos of A plus B.",
     "Expand both, then divide every term, top and bottom, by cos A cos B.",
     "Sine A cos B over cos A cos B is tan A. Cos A sine B over cos A cos B is tan B. On the bottom you get one, minus tan A tan B.",
     "So tan of A plus or minus B equals tan A plus or minus tan B, all over one, minus or plus tan A tan B. Same sign on top, opposite sign underneath."],
   label="The tan identity", els=[
   (0, "up",  '<div class="mono">The tan identity</div>', None, ""),
-  (0, "pen", L(1, "tan(A + B) = " + frac("sin(A + B)", "cos(A + B)")), "Tan of A plus B is", ""),
-  (1, "pen", L(2, "= " + frac("sin A cos B + cos A sin B", "cos A cos B − sin A sin B") + " &nbsp;÷ cos A cos B"), "Expand both", ""),
-  (2, "pen", L(3, "= " + frac("tan A + tan B", "1 − tan A tan B")), "On the bottom", ""),
-  (3, "up",  '<div class="big gap">' + hl("tan(A ± B) = " + frac("tan A ± tan B", "1 ∓ tan A tan B")) + '</div>', "So tan of A plus or minus B", ""),]))
+  (0, "pen", S(1, "tan(A + B) = " + frac("sin(A + B)", "cos(A + B)")), "Tan of A plus B is", ""),
+  (1, "pen", S(2, "= " + frac("sin A cos B + cos A sin B", "cos A cos B − sin A sin B") + " &nbsp;÷ cos A cos B"), "Expand both", ""),
+  (2, "pen", S(3, "= " + frac("tan A + tan B", "1 − tan A tan B")), "On the bottom", ""),
+  (3, "up",  '<div class="sm">' + hl("tan(A ± B) = " + frac("tan A ± tan B", "1 ∓ tan A tan B")) + '</div>', "So tan of A plus or minus B", ""),]))
 SCENES.append(dict(padtop=110, beats=[
     "Let's use them. Find the exact value of cos fifteen degrees.",
     "Write fifteen as two angles you know exactly. Forty five minus thirty.",
@@ -59,7 +60,7 @@ SCENES.append(dict(padtop=110, beats=[
   (2, "pen", L(2, "= cos 45° cos 30° + sin 45° sin 30°"), "Cos forty five cos thirty", ""),
   (3, "pen", L(3, "= " + frac(R2, "2") + " · " + frac(R3, "2") + " + " + frac(R2, "2") + " · " + frac("1", "2")), "Substitute", ""),
   (4, "pen", L(4, "= " + frac(R6, "4") + " + " + frac(R2, "4") + " = " + hl(ANS75)), "That's root six on four", ""),]))
-SCENES.append(dict(padtop=90, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "Now radians. Find the exact value of tan pi on twelve.",
     "Pi on twelve is pi on three minus pi on four. Check it. Four twelfths minus three twelfths is one twelfth.",
     "Use the tan identity with a minus. Tan pi on three minus tan pi on four, over one plus tan pi on three tan pi on four.",
@@ -68,13 +69,13 @@ SCENES.append(dict(padtop=90, beats=[
     "Divide by two. Tan pi on twelve is two minus root three."],
   label="Example 2", els=[
   (0, "up",  '<div class="mono">Example 2 · radians</div>', None, ""),
-  (0, "pen", P("tan " + frac("π", "12")), "tan pi on twelve", ""),
-  (1, "pen", L(1, frac("π", "12") + " = " + frac("π", "3") + " − " + frac("π", "4")), "pi on three minus", ""),
-  (2, "pen", L(2, "tan(π/3 − π/4) = " + frac("tan(π/3) − tan(π/4)", "1 + tan(π/3) tan(π/4)")), "Use the tan identity", ""),
-  (3, "pen", L(3, "= " + frac("√3 − 1", "1 + √3")), "root three minus one", ""),
-  (4, "pen", L(4, "= " + frac("(√3 − 1)²", "3 − 1") + " = " + frac("4 − 2√3", "2")), "Rationalise", ""),
-  (5, "pen", L(5, "= " + hl("2 − √3")), "two minus root three", ""),]))
-SCENES.append(dict(padtop=130, beats=[
+  (0, "pen", P("tan(π/12)", "pen"), "tan pi on twelve", ""),
+  (1, "pen", S(1, frac("π", "12") + " = " + frac("π", "3") + " − " + frac("π", "4")), "pi on three minus", ""),
+  (2, "pen", S(2, "= " + frac("tan(π/3) − tan(π/4)", "1 + tan(π/3) tan(π/4)")), "Use the tan identity", ""),
+  (3, "pen", S(3, "= " + frac("√3 − 1", "1 + √3")), "root three minus one", ""),
+  (4, "pen", S(4, "= " + frac("(√3 − 1)²", "3 − 1") + " = " + frac("4 − 2√3", "2")), "Rationalise", ""),
+  (5, "pen", S(5, "= " + hl("2 − √3")), "two minus root three", ""),]))
+SCENES.append(dict(padtop=0, beats=[
     "Back to sine seventy five degrees. Seventy five is forty five plus thirty.",
     "Sine of a sum keeps the plus. Sine forty five cos thirty, plus cos forty five sine thirty.",
     "That's root two on two, times root three on two, plus root two on two, times a half.",
@@ -82,13 +83,13 @@ SCENES.append(dict(padtop=130, beats=[
     "That's about zero point nine six six, safely below one. And notice it's the same as cos fifteen degrees. That's no accident. Seventy five and fifteen add to ninety, so the sine of one is the cos of the other."],
   label="Back to the hook", els=[
   (0, "up",  '<div class="mono">Back to the hook</div>', None, ""),
-  (0, "pen", L(1, "sin 75° = sin(45° + 30°)"), "Seventy five is", ""),
-  (1, "pen", L(2, "= sin 45° cos 30° + cos 45° sin 30°"), "Sine forty five cos thirty", ""),
-  (2, "pen", L(3, "= " + frac(R2, "2") + " · " + frac(R3, "2") + " + " + frac(R2, "2") + " · " + frac("1", "2")), "That's root two on two", ""),
-  (3, "pen", L(4, "= " + frac(R6, "4") + " + " + frac(R2, "4")), "Root six on four", ""),
+  (0, "pen", S(1, "sin 75° = sin(45° + 30°)"), "Seventy five is", ""),
+  (1, "pen", S(2, "= sin 45° cos 30° + cos 45° sin 30°"), "Sine forty five cos thirty", ""),
+  (2, "pen", S(3, "= " + frac(R2, "2") + " · " + frac(R3, "2") + " + " + frac(R2, "2") + " · " + frac("1", "2")), "That's root two on two", ""),
+  (3, "pen", S(4, "= " + frac(R6, "4") + " + " + frac(R2, "4")), "Root six on four", ""),
   (3, "stamp", '<div class="answer">' + hl("sin 75° = " + ANS75) + '</div>', "So sine seventy five", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">≈ 0.966 · same as cos 15°, since 75° + 15° = 90°</span></div>', "safely below one", ""),]))
-SCENES.append(dict(padtop=60, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "Exam questions also give you the ratios instead of the angles. A and B are acute, sine A is three fifths, and cos B is five thirteenths. Find sine of A plus B, and cos of A plus B.",
     "First, find the missing ratios. A is acute with sine three fifths, so a three, four, five triangle gives cos A equals four fifths. And a five, twelve, thirteen triangle gives sine B equals twelve thirteenths.",
     "Sine of A plus B is sine A cos B plus cos A sine B. Three fifths times five thirteenths, plus four fifths times twelve thirteenths. That's fifteen sixty fifths plus forty eight sixty fifths, which is sixty three sixty fifths.",
@@ -97,11 +98,11 @@ SCENES.append(dict(padtop=60, beats=[
   label="Example 3", els=[
   (0, "up",  '<div class="mono">Example 3 · given the ratios</div>', None, ""),
   (0, "up",  '<div class="sm">A, B acute · sin A = ' + frac("3", "5") + ' · cos B = ' + frac("5", "13") + '</div>', "sine A is three fifths", ""),
-  (1, "pen", L(1, "cos A = " + frac("4", "5") + " &nbsp;·&nbsp; sin B = " + frac("12", "13")), "find the missing ratios", ""),
-  (2, "pen", L(2, "sin(A + B) = " + frac("3", "5") + "·" + frac("5", "13") + " + " + frac("4", "5") + "·" + frac("12", "13") + " = " + frac("15 + 48", "65") + " = " + hl(frac("63", "65"))), "Three fifths times", ""),
-  (3, "pen", L(3, "cos(A + B) = " + frac("4", "5") + "·" + frac("5", "13") + " − " + frac("3", "5") + "·" + frac("12", "13") + " = " + frac("20 − 36", "65") + " = " + hl("−" + frac("16", "65"))), "Four fifths times", ""),
+  (1, "pen", S(1, "cos A = " + frac("4", "5") + " &nbsp;·&nbsp; sin B = " + frac("12", "13")), "find the missing ratios", ""),
+  (2, "pen", S(2, "sin(A + B) = " + frac("3", "5") + "·" + frac("5", "13") + " + " + frac("4", "5") + "·" + frac("12", "13") + " = " + frac("15 + 48", "65") + " = " + hl(frac("63", "65"))), "Three fifths times", ""),
+  (3, "pen", S(3, "cos(A + B) = " + frac("4", "5") + "·" + frac("5", "13") + " − " + frac("3", "5") + "·" + frac("12", "13") + " = " + frac("20 − 36", "65") + " = " + hl("−" + frac("16", "65"))), "Four fifths times", ""),
   (4, "up",  '<div class="res">' + TICK + '<span class="sm">sin positive, cos negative → A + B is obtuse</span></div>', "Sine positive", ""),]))
-SCENES.append(dict(padtop=110, beats=[
+SCENES.append(dict(padtop=0, beats=[
     "Now, the mistakes that cost marks.",
     "Mistake one. Splitting sine of a sum into a sum of sines. Sine of thirty plus sixty is not sine thirty plus sine sixty.",
     "Check it. Sine ninety is one, but sine thirty plus sine sixty is one plus root three, all over two, which is about one point three seven. The identity gets it right. Sine thirty cos sixty, plus cos thirty sine sixty, is a quarter plus three quarters, which is one.",
@@ -109,13 +110,13 @@ SCENES.append(dict(padtop=110, beats=[
     "Cos flips the sign. Cos of A plus B is cos A cos B, minus sine A sine B. Try A and B both forty five degrees. Cos ninety is zero, and a half minus a half is zero. With a plus, you'd get one."],
   label="Mistakes that cost marks", layout="mistakes", els=[
   (0, "up",  '<div class="mid mr">Mistakes that cost marks</div>', None, ""),
-  (1, "up",  '<div class="mono gap">Mistake 1 · splitting the sine</div>', None, ""),
-  (1, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('sin(30° + 60°) = sin 30° + sin 60°') + '</span></div></div>', "is not sine thirty", ""),
-  (2, "up",  '<div class="sm mr">sin 90° = 1, but ' + frac("1 + √3", "2") + ' ≈ 1.37</div>', "Check it", ""),
-  (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">sin 30° cos 60° + cos 30° sin 60° = ¼ + ¾ = 1</span></div></div>', "The identity gets it right", ""),
-  (3, "up",  '<div class="mono gap">Mistake 2 · the cos sign</div>', None, ""),
-  (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike('cos(A + B) = cos A cos B + sin A sin B') + '</span></div></div>', "Keeping the plus sign", ""),
-  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen">cos(A + B) = cos A cos B − sin A sin B</span></div></div>', "Cos flips the sign", ""),
+  (1, "up",  '<div class="mono ">Mistake 1 · splitting the sine</div>', None, ""),
+  (1, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen" style="font-size:50px">' + strike('sin(30° + 60°) = sin 30° + sin 60°') + '</span></div></div>', "is not sine thirty", ""),
+  (2, "up",  '<div class="sm mr">sin 90° = 1, but ' + "(1 + √3) ÷ 2" + ' ≈ 1.37</div>', "Check it", ""),
+  (2, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen" style="font-size:50px">sin 30° cos 60° + cos 30° sin 60° = ¼ + ¾ = 1</span></div></div>', "The identity gets it right", ""),
+  (3, "up",  '<div class="mono ">Mistake 2 · the cos sign</div>', None, ""),
+  (3, "pen", '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen" style="font-size:50px">' + strike('cos(A + B) = cos A cos B + sin A sin B') + '</span></div></div>', "Keeping the plus sign", ""),
+  (4, "pen", '<div class="mrow"><div class="right">' + TICK + '<span class="pen" style="font-size:50px">cos(A + B) = cos A cos B − sin A sin B</span></div></div>', "Cos flips the sign", ""),
   (4, "up",  '<div class="sm">A = B = 45°: cos 90° = 0 = ½ − ½ · with + you\'d get 1</div>', "Try A and B", ""),]))
 SCENES.append(dict(padtop=0, beats=[
     "Here's an exam style question. Prove that sine of x plus y, times sine of x minus y, equals sine squared x, minus sine squared y.",
