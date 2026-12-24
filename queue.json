@@ -12978,11 +12978,25 @@
     }
    ],
    "order": 212,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "iDkchScnnGo",
+   "publish_at": "2026-12-25T00:12:23+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "x² + 4 does factorise #maths #shorts",
+     "status": "live",
+     "yt_id": "62f6hlHu9-4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5d5e1227aa1f6f23f967c57b876a7c5e14d54fbf/short0.mp4",
+     "ig_caption_file": "work/SCX07/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Factorising Polynomials over C: Conjugate Roots",
+   "upload_sha": "5d5e1227aa1f6f23f967c57b876a7c5e14d54fbf"
   },
   {
    "id": "SPR02",

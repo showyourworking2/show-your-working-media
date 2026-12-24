@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-23T13:40:00+10:00",
-      "text": "Production run: VoiceStudio ignored typed text (script box unchanged, window stuck on another Space). ALG07 put back to scripted; nothing made."
-    },
-    {
       "at": "2026-12-23T13:44:00+10:00",
       "text": "Script run: 6 scripts already waiting (buffer full), none written."
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-25T00:03",
       "text": "Interactive run: SCX05 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-25T00:12",
+      "text": "Interactive run: SCX07 and its Short published (public)"
     }
   ]
 }
