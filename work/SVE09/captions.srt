@@ -1,0 +1,211 @@
+1
+00:00:00,750 --> 00:00:02,624
+Two lines aren't parallel.
+
+2
+00:00:02,624 --> 00:00:04,210
+Do they have to cross?
+
+3
+00:00:05,670 --> 00:00:07,040
+Of course they do, right?
+
+4
+00:00:08,530 --> 00:00:09,911
+Not in three dimensions.
+
+5
+00:00:09,911 --> 00:00:11,982
+They can miss each other completely.
+
+6
+00:00:11,982 --> 00:00:16,470
+By the end of this video you'll write lines as vectors and test how they meet.
+
+7
+00:00:17,890 --> 00:00:21,330
+A line needs a point a and a direction d.
+
+8
+00:00:21,330 --> 00:00:24,770
+Every point is r equals a plus t times d.
+
+9
+00:00:26,170 --> 00:00:33,668
+Through A one, two, three, and B three, three, five, the direction is B minus A:
+
+10
+00:00:33,668 --> 00:00:34,980
+two, one, two.
+
+11
+00:00:36,440 --> 00:00:43,434
+In Cartesian form, x minus one on two, equals y minus two on one, equals z minus
+
+12
+00:00:43,434 --> 00:00:44,570
+three on two.
+
+13
+00:00:45,990 --> 00:00:47,112
+Take the x axis.
+
+14
+00:00:47,112 --> 00:00:51,530
+Then take a line one unit above it, running in the y direction.
+
+15
+00:00:52,980 --> 00:00:55,313
+Their directions aren't parallel.
+
+16
+00:00:55,313 --> 00:01:01,040
+But the first line always has z equal to zero, and the second has z equal to one.
+
+17
+00:01:02,510 --> 00:01:03,623
+They never meet.
+
+18
+00:01:03,623 --> 00:01:05,850
+Lines like this are called skew.
+
+19
+00:01:07,270 --> 00:01:11,370
+To test two lines, give them different parameters, t and s.
+
+20
+00:01:12,790 --> 00:01:17,130
+Set them equal, solve two of the equations, then check the third.
+
+21
+00:01:18,660 --> 00:01:20,515
+If it works, they intersect.
+
+22
+00:01:20,515 --> 00:01:23,630
+If not, and they aren't parallel, they're skew.
+
+23
+00:01:25,050 --> 00:01:29,785
+The angle between two lines is the acute angle between their direction vectors, so
+
+24
+00:01:29,785 --> 00:01:31,690
+take the size of the dot product.
+
+25
+00:01:33,120 --> 00:01:37,882
+Take directions one, two, two, and two, three, six.
+
+26
+00:01:37,882 --> 00:01:40,310
+The dot product is twenty.
+
+27
+00:01:41,800 --> 00:01:46,370
+Their lengths are three and seven, so cos theta is twenty on twenty one.
+
+28
+00:01:46,370 --> 00:01:49,100
+That's about seventeen point eight degrees.
+
+29
+00:01:50,520 --> 00:01:52,720
+Now, the mistakes that cost marks.
+
+30
+00:01:54,170 --> 00:01:55,022
+Mistake one.
+
+31
+00:01:55,022 --> 00:01:57,860
+Using the same parameter for both lines.
+
+32
+00:01:59,400 --> 00:02:01,270
+Each line needs its own parameter.
+
+33
+00:02:02,690 --> 00:02:03,451
+Mistake two.
+
+34
+00:02:03,451 --> 00:02:06,240
+Using the starting points to find the angle.
+
+35
+00:02:07,820 --> 00:02:09,760
+Only the directions give the angle.
+
+36
+00:02:11,180 --> 00:02:14,044
+Here's an exam style question.
+
+37
+00:02:14,044 --> 00:02:19,390
+Line one is two, zero, one, plus t times one, one, zero.
+
+38
+00:02:19,390 --> 00:02:25,691
+Line two is one, one, three, plus s times one, zero, negative one.
+
+39
+00:02:25,691 --> 00:02:29,510
+Show they intersect, and find the point.
+
+40
+00:02:30,950 --> 00:02:33,140
+Pause the video and have a go first.
+
+41
+00:02:34,600 --> 00:02:36,022
+Welcome back.
+
+42
+00:02:36,022 --> 00:02:38,320
+From y, t equals one.
+
+43
+00:02:39,750 --> 00:02:43,910
+From z, one equals three minus s, so s equals two.
+
+44
+00:02:45,360 --> 00:02:47,518
+Check x: both give three.
+
+45
+00:02:47,518 --> 00:02:50,280
+So they meet at three, one, one.
+
+46
+00:02:51,700 --> 00:02:53,051
+So, three things.
+
+47
+00:02:53,051 --> 00:02:55,833
+A line is a point plus a direction.
+
+48
+00:02:55,833 --> 00:02:57,343
+Use two parameters.
+
+49
+00:02:57,343 --> 00:02:59,410
+And skew lines never meet.
+
+50
+00:03:00,890 --> 00:03:03,120
+Next up is equations of planes.
+
+51
+00:03:04,620 --> 00:03:08,850
+And if you want more practice questions like these, the Show Your Working study
+
+52
+00:03:08,850 --> 00:03:10,885
+guide for your course is linked below.
+
+53
+00:03:10,885 --> 00:03:12,170
+See you in the next one.
