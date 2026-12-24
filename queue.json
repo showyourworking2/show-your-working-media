@@ -11251,11 +11251,25 @@
     }
    ],
    "order": 188,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "QuY6OoMb_to",
+   "publish_at": "2026-12-24T16:02:39+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't add the sines: exact sin 75° #shorts",
+     "status": "live",
+     "yt_id": "FwI8xuEXvXI",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d49788451faa8f411ca97086c585550aae354f36/short0.mp4",
+     "ig_caption_file": "work/TRG06/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Angle Sum Identities: Exact sin 75° in 3 Lines",
+   "upload_sha": "d49788451faa8f411ca97086c585550aae354f36"
   },
   {
    "id": "CAL16",
