@@ -1,0 +1,331 @@
+1
+00:00:00,750 --> 00:00:06,432
+You put one hundred dollars away every month for ten years, earning six percent a
+
+2
+00:00:06,432 --> 00:00:08,186
+year, compounded monthly.
+
+3
+00:00:08,186 --> 00:00:10,150
+How much do you end up with?
+
+4
+00:00:11,620 --> 00:00:13,751
+You deposit twelve thousand dollars.
+
+5
+00:00:13,751 --> 00:00:15,290
+But that's not the answer.
+
+6
+00:00:16,750 --> 00:00:18,486
+It's over sixteen thousand.
+
+7
+00:00:18,486 --> 00:00:23,695
+By the end of this video you'll calculate it in one line, and work backwards to a
+
+8
+00:00:23,695 --> 00:00:24,660
+savings target.
+
+9
+00:00:26,080 --> 00:00:30,524
+An annuity is a series of equal payments made at regular times.
+
+10
+00:00:30,524 --> 00:00:33,910
+Here, each one is paid at the end of its period.
+
+11
+00:00:35,370 --> 00:00:40,250
+Take one thousand dollars at the end of each year for three years, at five percent.
+
+12
+00:00:41,800 --> 00:00:46,721
+The first deposit earns interest for two years, so it grows to one thousand one
+
+13
+00:00:46,721 --> 00:00:48,590
+hundred and two dollars fifty.
+
+14
+00:00:50,040 --> 00:00:54,094
+The second earns one year: one thousand and fifty.
+
+15
+00:00:54,094 --> 00:00:57,500
+The third earns nothing yet: one thousand.
+
+16
+00:00:58,900 --> 00:01:03,023
+Add them: three thousand one hundred and fifty two dollars fifty.
+
+17
+00:01:03,023 --> 00:01:04,990
+That total is the future value.
+
+18
+00:01:06,410 --> 00:01:10,500
+Adding one by one is slow for a hundred payments, so there's a formula.
+
+19
+00:01:11,930 --> 00:01:18,516
+Future value equals M, times the bracket one plus r to the power n, minus one, all
+
+20
+00:01:18,516 --> 00:01:19,560
+divided by r.
+
+21
+00:01:20,990 --> 00:01:26,419
+M is the payment, r is the interest rate per period, and n is the number of
+
+22
+00:01:26,419 --> 00:01:27,070
+payments.
+
+23
+00:01:28,520 --> 00:01:30,746
+Check it on our three deposits.
+
+24
+00:01:30,746 --> 00:01:36,779
+One point zero five cubed, minus one, divided by point zero five, is three point one
+
+25
+00:01:36,779 --> 00:01:37,785
+five two five.
+
+26
+00:01:37,785 --> 00:01:43,530
+Times one thousand gives three thousand one hundred and fifty two dollars fifty.
+
+27
+00:01:44,950 --> 00:01:46,168
+Back to the hook.
+
+28
+00:01:46,168 --> 00:01:49,320
+The payments are monthly, so work in months.
+
+29
+00:01:50,770 --> 00:01:56,101
+r is six percent divided by twelve, which is zero point zero zero five.
+
+30
+00:01:56,101 --> 00:02:00,230
+n is ten times twelve, which is one hundred and twenty.
+
+31
+00:02:01,700 --> 00:02:07,621
+Future value is one hundred times the bracket one point zero zero five to the power
+
+32
+00:02:07,621 --> 00:02:12,330
+one hundred and twenty, minus one, over zero point zero zero five.
+
+33
+00:02:13,810 --> 00:02:18,660
+That's sixteen thousand three hundred and eighty seven dollars and ninety three
+
+34
+00:02:18,660 --> 00:02:19,028
+cents.
+
+35
+00:02:19,028 --> 00:02:21,300
+Over four thousand of it is interest.
+
+36
+00:02:22,720 --> 00:02:23,495
+Another one.
+
+37
+00:02:23,495 --> 00:02:28,660
+Five hundred dollars each quarter, four percent a year compounded quarterly, for
+
+38
+00:02:28,660 --> 00:02:29,370
+five years.
+
+39
+00:02:30,790 --> 00:02:33,840
+r is point zero one, and n is twenty.
+
+40
+00:02:35,300 --> 00:02:41,410
+Future value is five hundred times one point zero one to the power twenty, minus
+
+41
+00:02:41,410 --> 00:02:43,320
+one, over point zero one.
+
+42
+00:02:44,760 --> 00:02:47,360
+That's eleven thousand and nine dollars fifty.
+
+43
+00:02:48,780 --> 00:02:50,033
+Now work backwards.
+
+44
+00:02:50,033 --> 00:02:53,134
+You want twenty thousand dollars in four years.
+
+45
+00:02:53,134 --> 00:02:57,290
+Deposits are monthly, at six percent a year compounded monthly.
+
+46
+00:02:58,780 --> 00:03:02,940
+r is point zero zero five and n is forty eight.
+
+47
+00:03:04,370 --> 00:03:09,620
+The bracket part, divided by r, is about fifty four point zero nine eight.
+
+48
+00:03:11,090 --> 00:03:15,651
+So M times fifty four point zero nine eight equals twenty thousand.
+
+49
+00:03:15,651 --> 00:03:20,960
+Divide: you need to save three hundred and sixty nine dollars seventy a month.
+
+50
+00:03:22,380 --> 00:03:24,640
+Now, the mistakes that cost marks.
+
+51
+00:03:26,050 --> 00:03:26,851
+Mistake one.
+
+52
+00:03:26,851 --> 00:03:29,790
+Using the yearly rate with monthly payments.
+
+53
+00:03:31,150 --> 00:03:31,949
+Match them.
+
+54
+00:03:31,949 --> 00:03:36,310
+Monthly payments need the monthly rate, and n counts months.
+
+55
+00:03:37,740 --> 00:03:38,541
+Mistake two.
+
+56
+00:03:38,541 --> 00:03:43,480
+Using the compound interest formula for one lump sum on a regular deposit.
+
+57
+00:03:44,900 --> 00:03:48,601
+P times one plus r to the n is for a single deposit.
+
+58
+00:03:48,601 --> 00:03:51,590
+Regular payments need the annuity formula.
+
+59
+00:03:53,010 --> 00:03:55,092
+Here's an exam style question.
+
+60
+00:03:55,092 --> 00:04:00,854
+Mia deposits two hundred and fifty dollars at the end of each month into an account
+
+61
+00:04:00,854 --> 00:04:05,990
+paying four point eight percent a year, compounded monthly, for six years.
+
+62
+00:04:05,990 --> 00:04:06,476
+Part a.
+
+63
+00:04:06,476 --> 00:04:08,003
+Find the future value.
+
+64
+00:04:08,003 --> 00:04:08,489
+Part b.
+
+65
+00:04:08,489 --> 00:04:10,710
+How much interest does she earn?
+
+66
+00:04:12,180 --> 00:04:14,430
+Pause the video and have a go first.
+
+67
+00:04:15,880 --> 00:04:16,981
+Welcome back.
+
+68
+00:04:16,981 --> 00:04:20,960
+r is point zero zero four and n is seventy two.
+
+69
+00:04:22,440 --> 00:04:27,825
+The future value is two hundred and fifty times one point zero zero four to the
+
+70
+00:04:27,825 --> 00:04:31,643
+power seventy two, minus one, over point zero zero four.
+
+71
+00:04:31,643 --> 00:04:36,210
+That's twenty thousand eight hundred and eleven dollars ninety six.
+
+72
+00:04:37,590 --> 00:04:38,062
+Part b.
+
+73
+00:04:38,062 --> 00:04:43,726
+She deposited seventy two lots of two hundred and fifty, which is eighteen thousand.
+
+74
+00:04:43,726 --> 00:04:48,850
+So the interest is two thousand eight hundred and eleven dollars ninety six.
+
+75
+00:04:50,270 --> 00:04:51,373
+So, three things.
+
+76
+00:04:51,373 --> 00:04:55,524
+Match the rate and the number of payments to the payment period.
+
+77
+00:04:55,524 --> 00:04:58,443
+Use the annuity formula for regular deposits.
+
+78
+00:04:58,443 --> 00:05:02,140
+And interest is future value minus everything you put in.
+
+79
+00:05:03,640 --> 00:05:08,525
+Next up in the playlist is present value of annuities, the maths behind loans and
+
+80
+00:05:08,525 --> 00:05:09,610
+retirement income.
+
+81
+00:05:11,090 --> 00:05:15,505
+And if you want more practice questions like these, the Show Your Working study
+
+82
+00:05:15,505 --> 00:05:17,629
+guide for your course is linked below.
+
+83
+00:05:17,629 --> 00:05:18,970
+See you in the next one.
