@@ -1,0 +1,200 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene00.wav",
+  "duration": 25.56,
+  "beats": [
+   [
+    0.24,
+    8.83
+   ],
+   [
+    10.36,
+    15.4
+   ],
+   [
+    16.79,
+    24.19
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene01.wav",
+  "duration": 19.89,
+  "beats": [
+   [
+    1.39,
+    4.06
+   ],
+   [
+    5.57,
+    10.83
+   ],
+   [
+    12.29,
+    18.5
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene02.wav",
+  "duration": 28.91,
+  "beats": [
+   [
+    1.4,
+    6.64
+   ],
+   [
+    8.09,
+    12.03
+   ],
+   [
+    13.53,
+    20.4
+   ],
+   [
+    21.86,
+    27.55
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene03.wav",
+  "duration": 27.1,
+  "beats": [
+   [
+    1.38,
+    4.24
+   ],
+   [
+    5.73,
+    10.45
+   ],
+   [
+    11.94,
+    16.23
+   ],
+   [
+    17.71,
+    25.72
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene04.wav",
+  "duration": 44.13,
+  "beats": [
+   [
+    1.38,
+    11.34
+   ],
+   [
+    12.79,
+    19.25
+   ],
+   [
+    20.78,
+    30.09
+   ],
+   [
+    31.54,
+    37.19
+   ],
+   [
+    38.61,
+    42.74
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene05.wav",
+  "duration": 31.2,
+  "beats": [
+   [
+    1.4,
+    9.47
+   ],
+   [
+    10.92,
+    15.52
+   ],
+   [
+    16.91,
+    22.67
+   ],
+   [
+    24.0,
+    29.83
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene06.wav",
+  "duration": 25.07,
+  "beats": [
+   [
+    1.37,
+    3.72
+   ],
+   [
+    5.16,
+    9.86
+   ],
+   [
+    11.33,
+    13.76
+   ],
+   [
+    15.19,
+    18.34
+   ],
+   [
+    19.78,
+    23.68
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene07.wav",
+  "duration": 53.69,
+  "beats": [
+   [
+    1.39,
+    20.81
+   ],
+   [
+    22.24,
+    24.49
+   ],
+   [
+    25.94,
+    32.49
+   ],
+   [
+    33.95,
+    39.42
+   ],
+   [
+    40.95,
+    52.32
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/TRI02/vs/scene08.wav",
+  "duration": 29.927875,
+  "beats": [
+   [
+    1.38,
+    13.99
+   ],
+   [
+    15.47,
+    20.07
+   ],
+   [
+    21.54,
+    29.81
+   ]
+  ]
+ }
+]
