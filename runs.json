@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T12:55:52+10:00",
-      "text": "Made 'Scatterplots: Direction, Form and Strength in 3 Steps' (+ Short): ready for today's upload"
-    },
-    {
       "at": "2026-12-21T14:45:08+10:00",
       "text": "Made 'Seasonal Indices: When 54 Beats 105' (+ Short): ready for today's upload"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T18:41",
       "text": "Interactive run: NET06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T18:57",
+      "text": "Interactive run: NET05 and its Short published (public)"
     }
   ]
 }

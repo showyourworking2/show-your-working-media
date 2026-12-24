@@ -11840,11 +11840,25 @@
     }
    ],
    "order": 196,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "XmPjxZkppyc",
+   "publish_at": "2026-12-24T18:57:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Draw the house in one stroke: where to start #shorts",
+     "status": "live",
+     "yt_id": "SjEFykFC4iU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/99a921d0b65b97e3cc8a5bf33f91173a8dcabb61/short0.mp4",
+     "ig_caption_file": "work/NET05/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Euler vs Hamiltonian: Draw It in 1 Stroke by Counting",
+   "upload_sha": "99a921d0b65b97e3cc8a5bf33f91173a8dcabb61"
   },
   {
    "id": "ALG14",
