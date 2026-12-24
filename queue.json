@@ -13502,11 +13502,25 @@
     }
    ],
    "order": 218,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "fdDj9YzTjzQ",
+   "publish_at": "2026-12-25T01:40:57+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "x + y = 1 isn't a line in 3D #maths #shorts",
+     "status": "live",
+     "yt_id": "NGa8Khkki9k",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/a968674aad97cea9983c8f79aad9c3823213c292/short0.mp4",
+     "ig_caption_file": "work/SVE10/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Equations of Planes: Normals, Intersections, Distance",
+   "upload_sha": "a968674aad97cea9983c8f79aad9c3823213c292"
   },
   {
    "id": "SVE12",
