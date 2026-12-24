@@ -1,0 +1,212 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene00.wav",
+  "duration": 25.02,
+  "beats": [
+   [
+    0.23,
+    7.61
+   ],
+   [
+    9.06,
+    13.84
+   ],
+   [
+    15.3,
+    23.68
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene01.wav",
+  "duration": 41.83,
+  "beats": [
+   [
+    1.36,
+    10.92
+   ],
+   [
+    12.36,
+    21.36
+   ],
+   [
+    22.79,
+    28.78
+   ],
+   [
+    30.31,
+    40.5
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene02.wav",
+  "duration": 34.35,
+  "beats": [
+   [
+    1.33,
+    11.06
+   ],
+   [
+    12.53,
+    16.56
+   ],
+   [
+    18.12,
+    23.25
+   ],
+   [
+    24.75,
+    32.96
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene03.wav",
+  "duration": 39.47,
+  "beats": [
+   [
+    1.39,
+    7.94
+   ],
+   [
+    9.35,
+    15.75
+   ],
+   [
+    17.07,
+    27.35
+   ],
+   [
+    28.76,
+    38.09
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene04.wav",
+  "duration": 62.78,
+  "beats": [
+   [
+    1.39,
+    12.06
+   ],
+   [
+    13.52,
+    24.22
+   ],
+   [
+    25.73,
+    42.31
+   ],
+   [
+    43.8,
+    52.63
+   ],
+   [
+    54.09,
+    61.4
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene05.wav",
+  "duration": 50.18,
+  "beats": [
+   [
+    1.38,
+    9.44
+   ],
+   [
+    10.88,
+    16.72
+   ],
+   [
+    18.23,
+    24.28
+   ],
+   [
+    25.64,
+    30.93
+   ],
+   [
+    32.5,
+    41.42
+   ],
+   [
+    42.92,
+    48.74
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene06.wav",
+  "duration": 35.35,
+  "beats": [
+   [
+    1.44,
+    3.47
+   ],
+   [
+    4.95,
+    10.49
+   ],
+   [
+    11.98,
+    19.42
+   ],
+   [
+    20.79,
+    25.87
+   ],
+   [
+    27.35,
+    33.99
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene07.wav",
+  "duration": 53.568375,
+  "beats": [
+   [
+    1.36,
+    18.12
+   ],
+   [
+    19.58,
+    21.94
+   ],
+   [
+    23.37,
+    33.7
+   ],
+   [
+    35.08,
+    41.83
+   ],
+   [
+    43.24,
+    53.51
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/ALG14/vs/scene08.wav",
+  "duration": 29.511833333333332,
+  "beats": [
+   [
+    0.21,
+    12.32
+   ],
+   [
+    13.8,
+    20.15
+   ],
+   [
+    21.59,
+    29.39
+   ]
+  ]
+ }
+]

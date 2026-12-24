@@ -1,0 +1,371 @@
+1
+00:00:00,750 --> 00:00:03,841
+You're driving at seventy two kilometres an hour.
+
+2
+00:00:03,841 --> 00:00:05,418
+A dog runs onto the road.
+
+3
+00:00:05,418 --> 00:00:08,130
+How far do you travel before the car stops?
+
+4
+00:00:09,580 --> 00:00:11,936
+Some people only count the braking.
+
+5
+00:00:11,936 --> 00:00:14,360
+That misses about half the distance.
+
+6
+00:00:15,820 --> 00:00:20,823
+By the end of this video you'll get this one right, plus the other formulas that
+
+7
+00:00:20,823 --> 00:00:24,200
+come with it: speed, blood alcohol and medicine doses.
+
+8
+00:00:25,620 --> 00:00:26,941
+Start with speed.
+
+9
+00:00:26,941 --> 00:00:29,506
+Distance equals speed times time.
+
+10
+00:00:29,506 --> 00:00:35,180
+Rearranged, speed is distance over time, and time is distance over speed.
+
+11
+00:00:36,620 --> 00:00:41,280
+Say you drive two hundred and ten kilometres in two hours thirty minutes.
+
+12
+00:00:41,280 --> 00:00:45,620
+Thirty minutes is half an hour, so the time is two point five hours.
+
+13
+00:00:47,050 --> 00:00:51,842
+Speed is two hundred and ten divided by two point five, which is eighty four
+
+14
+00:00:51,842 --> 00:00:53,040
+kilometres an hour.
+
+15
+00:00:54,570 --> 00:01:00,096
+To change kilometres an hour into metres a second, divide by three point six.
+
+16
+00:01:00,096 --> 00:01:04,760
+Seventy two divided by three point six is twenty metres a second.
+
+17
+00:01:06,180 --> 00:01:08,126
+Stopping distance has two parts.
+
+18
+00:01:08,126 --> 00:01:12,687
+Reaction distance is how far you travel before your foot reaches the brake.
+
+19
+00:01:12,687 --> 00:01:15,910
+Braking distance is how far you travel while braking.
+
+20
+00:01:17,380 --> 00:01:21,410
+Stopping distance equals reaction distance plus braking distance.
+
+21
+00:01:22,970 --> 00:01:28,100
+Reaction distance is speed in metres a second times reaction time in seconds.
+
+22
+00:01:29,600 --> 00:01:33,102
+Braking distance comes from a formula the question gives you.
+
+23
+00:01:33,102 --> 00:01:37,810
+Here, it's the speed in kilometres an hour, squared, over one hundred and seventy.
+
+24
+00:01:39,230 --> 00:01:40,944
+Back to the dog on the road.
+
+25
+00:01:40,944 --> 00:01:45,780
+Seventy two kilometres an hour, with a reaction time of one point five seconds.
+
+26
+00:01:47,190 --> 00:01:48,514
+Reaction distance.
+
+27
+00:01:48,514 --> 00:01:53,590
+Twenty metres a second times one point five seconds is thirty metres.
+
+28
+00:01:54,910 --> 00:01:56,091
+Braking distance.
+
+29
+00:01:56,091 --> 00:02:00,606
+Seventy two squared is five thousand one hundred and eighty four.
+
+30
+00:02:00,606 --> 00:02:05,190
+Divide by one hundred and seventy to get thirty point five metres.
+
+31
+00:02:06,600 --> 00:02:07,272
+Add them.
+
+32
+00:02:07,272 --> 00:02:11,526
+Thirty plus thirty point five is sixty point five metres.
+
+33
+00:02:11,526 --> 00:02:15,930
+About half of that happens before you even touch the brake.
+
+34
+00:02:17,350 --> 00:02:20,331
+Next, blood alcohol content, or B A C.
+
+35
+00:02:20,331 --> 00:02:26,608
+N is the number of standard drinks, H is the hours spent drinking, and M is body
+
+36
+00:02:26,608 --> 00:02:28,020
+mass in kilograms.
+
+37
+00:02:29,480 --> 00:02:36,297
+For males, B A C is ten N minus seven point five H, all over six point eight M.
+
+38
+00:02:36,297 --> 00:02:40,180
+For females, the bottom is five point five M.
+
+39
+00:02:41,690 --> 00:02:46,592
+A male, eighty kilograms, has four standard drinks over three hours.
+
+40
+00:02:46,592 --> 00:02:52,071
+The top is forty minus twenty two point five, which is seventeen point five.
+
+41
+00:02:52,071 --> 00:02:55,098
+The bottom is five hundred and forty four.
+
+42
+00:02:55,098 --> 00:02:58,270
+So B A C is about zero point zero three two.
+
+43
+00:02:59,760 --> 00:03:05,788
+Time for it to reach zero is B A C divided by zero point zero one five.
+
+44
+00:03:05,788 --> 00:03:08,590
+That's about two point one hours.
+
+45
+00:03:10,050 --> 00:03:11,727
+These are estimates only.
+
+46
+00:03:11,727 --> 00:03:17,360
+Real people vary a lot, so never use a formula to decide whether it's safe to drive.
+
+47
+00:03:18,780 --> 00:03:20,291
+Last, medicine doses.
+
+48
+00:03:20,291 --> 00:03:26,336
+These rules turn an adult dose into a child's dose, and the question tells you which
+
+49
+00:03:26,336 --> 00:03:26,840
+to use.
+
+50
+00:03:28,280 --> 00:03:30,057
+Fried's rule is for infants.
+
+51
+00:03:30,057 --> 00:03:34,120
+Age in months, times the adult dose, over one hundred and fifty.
+
+52
+00:03:35,630 --> 00:03:38,034
+Young's rule uses age in years.
+
+53
+00:03:38,034 --> 00:03:41,680
+Age times the adult dose, over age plus twelve.
+
+54
+00:03:43,040 --> 00:03:44,641
+Clark's rule uses mass.
+
+55
+00:03:44,641 --> 00:03:48,330
+Mass in kilograms times the adult dose, over seventy.
+
+56
+00:03:49,900 --> 00:03:54,279
+For an eight year old, with an adult dose of six hundred milligrams, Young's rule
+
+57
+00:03:54,279 --> 00:03:58,225
+gives eight times six hundred over twenty, which is two hundred and forty
+
+58
+00:03:58,225 --> 00:03:58,820
+milligrams.
+
+59
+00:04:00,320 --> 00:04:02,213
+This is for exam questions.
+
+60
+00:04:02,213 --> 00:04:06,140
+For real medicine, follow the label or ask a pharmacist.
+
+61
+00:04:07,560 --> 00:04:09,590
+Now, the mistakes that cost marks.
+
+62
+00:04:11,070 --> 00:04:11,922
+Mistake one.
+
+63
+00:04:11,922 --> 00:04:16,610
+Working out reaction distance as seventy two times one point five.
+
+64
+00:04:18,100 --> 00:04:21,206
+That mixes kilometres an hour with seconds.
+
+65
+00:04:21,206 --> 00:04:25,540
+Convert first: twenty times one point five is thirty metres.
+
+66
+00:04:26,910 --> 00:04:27,781
+Mistake two.
+
+67
+00:04:27,781 --> 00:04:31,990
+Writing two hours thirty minutes as two point three hours.
+
+68
+00:04:33,470 --> 00:04:37,728
+An hour has sixty minutes, so thirty minutes is point five.
+
+69
+00:04:37,728 --> 00:04:40,110
+The time is two point five hours.
+
+70
+00:04:41,530 --> 00:04:43,608
+Here's an exam style question.
+
+71
+00:04:43,608 --> 00:04:46,586
+A car travels at ninety kilometres an hour.
+
+72
+00:04:46,586 --> 00:04:52,265
+The reaction time is two seconds, and braking distance in metres is V squared over
+
+73
+00:04:52,265 --> 00:04:53,927
+one hundred and seventy.
+
+74
+00:04:53,927 --> 00:04:56,489
+A fallen tree is ninety metres ahead.
+
+75
+00:04:56,489 --> 00:04:58,290
+Does the car stop in time?
+
+76
+00:04:59,750 --> 00:05:02,110
+Pause the video and have a go first.
+
+77
+00:05:03,540 --> 00:05:04,473
+Welcome back.
+
+78
+00:05:04,473 --> 00:05:09,135
+Ninety divided by three point six is twenty five metres a second.
+
+79
+00:05:09,135 --> 00:05:13,870
+Reaction distance is twenty five times two, which is fifty metres.
+
+80
+00:05:15,250 --> 00:05:20,236
+Braking distance is eight thousand one hundred over one hundred and seventy, about
+
+81
+00:05:20,236 --> 00:05:22,000
+forty seven point six metres.
+
+82
+00:05:23,410 --> 00:05:26,296
+The total is ninety seven point six metres.
+
+83
+00:05:26,296 --> 00:05:30,391
+That's more than ninety, so no, the car doesn't stop in time.
+
+84
+00:05:30,391 --> 00:05:33,680
+It needs seven point six metres more than it has.
+
+85
+00:05:35,038 --> 00:05:36,195
+So, three things.
+
+86
+00:05:36,195 --> 00:05:38,848
+Match your units before you substitute.
+
+87
+00:05:38,848 --> 00:05:41,773
+Stopping distance is reaction plus braking.
+
+88
+00:05:41,773 --> 00:05:47,148
+And for B A C and dosage formulas, pick the right one and substitute carefully.
+
+89
+00:05:48,628 --> 00:05:53,180
+Next up in the playlist is exponential models, where quantities grow or shrink by
+
+90
+00:05:53,180 --> 00:05:54,978
+the same factor again and again.
+
+91
+00:05:56,418 --> 00:06:00,788
+And if you want more practice questions like these, the Show Your Working study
+
+92
+00:06:00,788 --> 00:06:02,890
+guide for your course is linked below.
+
+93
+00:06:02,890 --> 00:06:04,218
+See you in the next one.
