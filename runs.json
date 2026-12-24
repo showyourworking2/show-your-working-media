@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-23T15:44+10:00",
-      "text": "Script run: buffer full (6 scripted), nothing to write"
-    },
-    {
       "at": "2026-12-23T19:08",
       "text": "Interactive run: ALG07 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-25T00:43",
       "text": "Interactive run: SCX04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-25T00:54",
+      "text": "Interactive run: SVE07 and its Short published (public)"
     }
   ]
 }

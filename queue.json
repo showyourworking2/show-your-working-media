@@ -13261,11 +13261,25 @@
     }
    ],
    "order": 215,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "uOGewLsfUKE",
+   "publish_at": "2026-12-25T00:54:43+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The longest stick isn't 12 #maths #shorts",
+     "status": "live",
+     "yt_id": "fOMPX6NlQyc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c67fff4c2457ddb6d9cbca95b4991bea88a3fb83/short0.mp4",
+     "ig_caption_file": "work/SVE07/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vectors in 3D: Magnitude, Angles and Collinear Points",
+   "upload_sha": "c67fff4c2457ddb6d9cbca95b4991bea88a3fb83"
   },
   {
    "id": "SVE08",
