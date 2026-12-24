@@ -1,0 +1,183 @@
+1
+00:00:00,750 --> 00:00:04,980
+In three dimensions, what shape is x plus y equals one?
+
+2
+00:00:06,430 --> 00:00:07,780
+A straight line, right?
+
+3
+00:00:09,220 --> 00:00:09,423
+No.
+
+4
+00:00:09,423 --> 00:00:10,712
+It's a whole plane.
+
+5
+00:00:10,712 --> 00:00:16,341
+By the end of this video you'll write planes, intersect them, and find distances to
+
+6
+00:00:16,341 --> 00:00:16,680
+them.
+
+7
+00:00:18,100 --> 00:00:20,363
+In two dimensions it is a line.
+
+8
+00:00:20,363 --> 00:00:22,700
+But in three, z can be anything.
+
+9
+00:00:24,110 --> 00:00:29,010
+Stack that line at every height and you get a vertical wall: a plane.
+
+10
+00:00:30,430 --> 00:00:35,700
+A plane is fixed by a point, and a normal vector n, at right angles to it.
+
+11
+00:00:37,180 --> 00:00:44,300
+In Cartesian form it's a x plus b y plus c z equals d, where a, b, c is the normal.
+
+12
+00:00:45,820 --> 00:00:53,743
+Through one, two, three, with normal two, one, two: two x plus y plus two z equals
+
+13
+00:00:53,743 --> 00:00:54,130
+ten.
+
+14
+00:00:55,550 --> 00:00:58,272
+To meet a line, substitute it in.
+
+15
+00:00:58,272 --> 00:01:04,210
+The line t, t, t gives five t equals ten, so the point is two, two, two.
+
+16
+00:01:05,760 --> 00:01:09,570
+Two planes that aren't parallel meet in a line.
+
+17
+00:01:09,570 --> 00:01:14,840
+Take x plus y plus z equals six, and x minus y plus z equals two.
+
+18
+00:01:16,190 --> 00:01:21,737
+Subtract: two y equals four, so y is two and x plus z is four.
+
+19
+00:01:21,737 --> 00:01:24,690
+The line is t, two, four minus t.
+
+20
+00:01:26,110 --> 00:01:32,139
+The distance from a point to a plane: put the point into a x plus b y plus c z,
+
+21
+00:01:32,139 --> 00:01:32,750
+minus d.
+
+22
+00:01:34,220 --> 00:01:38,080
+Take the absolute value, and divide by the length of the normal.
+
+23
+00:01:39,580 --> 00:01:42,620
+From the origin to our plane, that's ten on three.
+
+24
+00:01:44,040 --> 00:01:46,130
+Now, the mistakes that cost marks.
+
+25
+00:01:47,590 --> 00:01:48,474
+Mistake one.
+
+26
+00:01:48,474 --> 00:01:50,390
+Putting d into the normal.
+
+27
+00:01:51,860 --> 00:01:55,720
+The normal only takes the coefficients of x, y and z.
+
+28
+00:01:57,240 --> 00:01:58,164
+Mistake two.
+
+29
+00:01:58,164 --> 00:01:59,780
+Forgetting to divide.
+
+30
+00:02:01,250 --> 00:02:03,090
+Divide by the length of the normal.
+
+31
+00:02:04,510 --> 00:02:06,927
+Here's an exam style question.
+
+32
+00:02:06,927 --> 00:02:13,373
+Find the distance from P, three, one, two, to the plane two x minus two y plus z
+
+33
+00:02:13,373 --> 00:02:14,420
+equals three.
+
+34
+00:02:15,890 --> 00:02:18,050
+Pause the video and have a go first.
+
+35
+00:02:19,530 --> 00:02:20,445
+Welcome back.
+
+36
+00:02:20,445 --> 00:02:25,440
+Substituting gives six minus two plus two, minus three, which is three.
+
+37
+00:02:26,940 --> 00:02:28,450
+The normal has length three.
+
+38
+00:02:29,890 --> 00:02:33,520
+So the distance is three divided by three, which is one.
+
+39
+00:02:34,940 --> 00:02:36,065
+So, three things.
+
+40
+00:02:36,065 --> 00:02:38,381
+A plane needs a point and a normal.
+
+41
+00:02:38,381 --> 00:02:40,829
+Substitute to find where things meet.
+
+42
+00:02:40,829 --> 00:02:44,270
+And divide by the length of the normal for distance.
+
+43
+00:02:45,680 --> 00:02:47,770
+Next up is vector calculus.
+
+44
+00:02:49,210 --> 00:02:53,379
+And if you want more practice questions like these, the Show Your Working study
+
+45
+00:02:53,379 --> 00:02:55,384
+guide for your course is linked below.
+
+46
+00:02:55,384 --> 00:02:56,650
+See you in the next one.
