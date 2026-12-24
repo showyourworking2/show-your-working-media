@@ -1,0 +1,195 @@
+1
+00:00:00,750 --> 00:00:03,720
+Factorise x squared plus four.
+
+2
+00:00:05,220 --> 00:00:06,406
+It can't be done.
+
+3
+00:00:06,406 --> 00:00:08,360
+It never equals zero, right?
+
+4
+00:00:09,850 --> 00:00:11,526
+Over the real numbers, sure.
+
+5
+00:00:11,526 --> 00:00:14,040
+Over the complex numbers it splits easily.
+
+6
+00:00:14,040 --> 00:00:18,410
+By the end of this video you'll factorise cubics and quartics completely.
+
+7
+00:00:19,830 --> 00:00:22,486
+Set x squared plus four to zero.
+
+8
+00:00:22,486 --> 00:00:27,550
+Then x squared is negative four, so x is plus or minus two i.
+
+9
+00:00:29,010 --> 00:00:30,950
+Each root gives a factor.
+
+10
+00:00:30,950 --> 00:00:34,210
+So it's x minus two i, times x plus two i.
+
+11
+00:00:35,720 --> 00:00:42,130
+Expand it to check: x squared, minus four i squared, which is x squared plus four.
+
+12
+00:00:43,550 --> 00:00:48,720
+If a polynomial has real coefficients, its non real roots come in conjugate pairs.
+
+13
+00:00:50,180 --> 00:00:54,990
+So if two plus three i is a root, two minus three i is a root too.
+
+14
+00:00:56,500 --> 00:01:02,292
+Those two factors multiply to z squared minus four z plus thirteen, with real
+
+15
+00:01:02,292 --> 00:01:03,270
+coefficients.
+
+16
+00:01:04,690 --> 00:01:09,825
+To factorise a cubic with real coefficients, first find one real root using the
+
+17
+00:01:09,825 --> 00:01:10,800
+factor theorem.
+
+18
+00:01:12,290 --> 00:01:18,490
+For z cubed minus five z squared plus nine z minus five, putting in one gives zero.
+
+19
+00:01:19,980 --> 00:01:22,026
+Divide by z minus one.
+
+20
+00:01:22,026 --> 00:01:25,840
+You get z squared minus four z plus five.
+
+21
+00:01:27,310 --> 00:01:29,900
+Its roots are two plus or minus i.
+
+22
+00:01:31,320 --> 00:01:34,300
+Some quartics split using difference of squares twice.
+
+23
+00:01:35,680 --> 00:01:42,190
+z to the four minus sixteen is z squared minus four, times z squared plus four.
+
+24
+00:01:43,610 --> 00:01:51,207
+So the four linear factors are z minus two, z plus two, z minus two i, and z plus
+
+25
+00:01:51,207 --> 00:01:51,770
+two i.
+
+26
+00:01:53,190 --> 00:01:55,450
+Now, the mistakes that cost marks.
+
+27
+00:01:56,880 --> 00:01:57,728
+Mistake one.
+
+28
+00:01:57,728 --> 00:02:00,200
+Getting the sign wrong in a factor.
+
+29
+00:02:01,630 --> 00:02:04,360
+The factor is z minus the whole root.
+
+30
+00:02:05,840 --> 00:02:06,669
+Mistake two.
+
+31
+00:02:06,669 --> 00:02:09,500
+Using conjugate pairs for any polynomial.
+
+32
+00:02:11,000 --> 00:02:13,780
+The theorem needs every coefficient to be real.
+
+33
+00:02:15,200 --> 00:02:17,507
+Here's an exam style question.
+
+34
+00:02:17,507 --> 00:02:23,581
+One plus two i is a root of z cubed minus four z squared plus nine z minus ten.
+
+35
+00:02:23,581 --> 00:02:26,580
+Find all the roots and factorise fully.
+
+36
+00:02:28,050 --> 00:02:30,370
+Pause the video and have a go first.
+
+37
+00:02:31,790 --> 00:02:32,783
+Welcome back.
+
+38
+00:02:32,783 --> 00:02:37,440
+The coefficients are real, so one minus two i is also a root.
+
+39
+00:02:38,850 --> 00:02:43,000
+Together they give z squared minus two z plus five.
+
+40
+00:02:44,450 --> 00:02:49,481
+The constant is negative ten, so the last factor is z minus two.
+
+41
+00:02:49,481 --> 00:02:51,210
+The third root is two.
+
+42
+00:02:52,630 --> 00:02:53,904
+So, three things.
+
+43
+00:02:53,904 --> 00:02:55,852
+Every root gives a factor.
+
+44
+00:02:55,852 --> 00:02:59,898
+With real coefficients, roots come in conjugate pairs.
+
+45
+00:02:59,898 --> 00:03:02,970
+And over C, polynomials split completely.
+
+46
+00:03:04,430 --> 00:03:06,640
+Next up is De Moivre's theorem.
+
+47
+00:03:08,120 --> 00:03:12,485
+And if you want more practice questions like these, the Show Your Working study
+
+48
+00:03:12,485 --> 00:03:14,584
+guide for your course is linked below.
+
+49
+00:03:14,584 --> 00:03:15,910
+See you in the next one.
