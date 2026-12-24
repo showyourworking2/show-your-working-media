@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-22T14:00+10:00",
-      "text": "Script run: wrote and checked 4 scripts (Inverse functions, Polynomial division/remainder & factor theorems, Simultaneous linear equations, Bisection and Newton's method): sympy + fresh review passed, all scripted"
-    },
-    {
       "at": "2026-12-22T14:35:00+10:00",
       "text": "Production run: VoiceStudio still doesn't accept typing (text box write returns 'ineffective', screen unchanged). Nothing recorded. SEQ01 back to scripted. EAR01/EAR02 still show narrating from the 1:36pm run (left for the 3-hour reset)."
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T20:56",
       "text": "Interactive run: TRI02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T21:28",
+      "text": "Interactive run: SPR09 and its Short published (public)"
     }
   ]
 }

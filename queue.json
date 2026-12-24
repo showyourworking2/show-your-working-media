@@ -12340,11 +12340,25 @@
     }
    ],
    "order": 204,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "A8WBA1xnvs8",
+   "publish_at": "2026-12-24T21:28:23+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "13 people: two share a birth month #maths #shorts",
+     "status": "live",
+     "yt_id": "jSP0E8qzUDQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/1390d68f58a4142e27eda3042c23e1dea5eeee0f/short0.mp4",
+     "ig_caption_file": "work/SPR09/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Pigeonhole Principle and Inclusion-Exclusion",
+   "upload_sha": "1390d68f58a4142e27eda3042c23e1dea5eeee0f"
   },
   {
    "id": "SPR04",
