@@ -11073,11 +11073,25 @@
     }
    ],
    "order": 185,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "Mgj7mFdLhWA",
+   "publish_at": "2026-12-24T14:10:47+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Stratified sampling: don't pick half and half #shorts",
+     "status": "live",
+     "yt_id": "QIaKk9s3yVE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5741c199bd512a18dfa95f6826128990edae2600/short0.mp4",
+     "ig_caption_file": "work/STA02/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Sampling Methods: 3 Ways to Sample and 3 Sources of Bias",
+   "upload_sha": "5741c199bd512a18dfa95f6826128990edae2600"
   },
   {
    "id": "ALG09",
