@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T06:34",
-      "text": "Interactive run: FIN03 and its Short published (public)"
-    },
-    {
       "at": "2026-12-21T06:40",
       "text": "Interactive run: FIN04 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T13:55",
       "text": "Interactive run: MEA01 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T14:01",
+      "text": "Script run: NET02, TRG06, CAL16, MAT03 scripted (sympy + fresh review passed); buffer 6"
     }
   ]
 }
