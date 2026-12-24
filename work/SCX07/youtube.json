@@ -1,0 +1,37 @@
+{
+ "title": "Factorising Polynomials over C: Conjugate Roots",
+ "description": "Factorising over the complex numbers: the conjugate root theorem, the factor theorem with complex roots, and solving cubics and quartics over C.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Factorise x^2 + 4\n0:19 Back to the hook\n0:43 Conjugate root theorem\n1:04 Solving a cubic\n1:31 A quartic\n1:52 Common mistakes that cost marks\n2:14 Exam-style question\n2:52 Summary\n\nWhat's covered\n• Conjugate root theorem\n• Factor theorem\n• Cubics and quartics over C\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know Complex number arithmetic and polynomial division.\n\nShow your working.\n\n#maths #specialistmaths #complexnumbers",
+ "tags": [
+  "factorising over complex numbers",
+  "conjugate root theorem",
+  "complex roots",
+  "factor theorem",
+  "cubic equations",
+  "specialist maths",
+  "polynomials over C",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Factorise x^2 + 4.",
+  "2:15 1+2i is a root of z^3-4z^2+9z-10. Find all roots."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 3 — Further complex numbers, proof, vectors & matrices",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 3",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
