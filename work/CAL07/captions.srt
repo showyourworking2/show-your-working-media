@@ -1,0 +1,495 @@
+1
+00:00:00,750 --> 00:00:03,105
+A particle moves along a line.
+
+2
+00:00:03,105 --> 00:00:09,544
+Its displacement is x equals t cubed, minus six t squared, plus nine t, in metres,
+
+3
+00:00:09,544 --> 00:00:10,800
+after t seconds.
+
+4
+00:00:12,250 --> 00:00:15,792
+How far does it travel in the first four seconds?
+
+5
+00:00:15,792 --> 00:00:20,490
+Most students put in t equals four, get four metres, and move on.
+
+6
+00:00:22,060 --> 00:00:22,433
+Wrong.
+
+7
+00:00:22,433 --> 00:00:24,486
+The real answer is twelve metres.
+
+8
+00:00:24,486 --> 00:00:29,400
+By the end of this video you'll know exactly where the other eight metres went.
+
+9
+00:00:30,820 --> 00:00:33,790
+Three quantities describe motion in a straight line.
+
+10
+00:00:35,110 --> 00:00:38,652
+Displacement, x, is the position relative to the origin.
+
+11
+00:00:38,652 --> 00:00:43,270
+It has a sign: positive on one side of the origin, negative on the other.
+
+12
+00:00:44,650 --> 00:00:48,751
+Velocity, v, is the rate of change of displacement.
+
+13
+00:00:48,751 --> 00:00:52,450
+So v is the derivative of x with respect to t.
+
+14
+00:00:53,970 --> 00:00:57,751
+Acceleration, a, is the rate of change of velocity.
+
+15
+00:00:57,751 --> 00:01:02,570
+So a is the derivative of v, which is the second derivative of x.
+
+16
+00:01:03,910 --> 00:01:06,567
+Differentiate to go down the chain.
+
+17
+00:01:06,567 --> 00:01:10,136
+Displacement, then velocity, then acceleration.
+
+18
+00:01:10,136 --> 00:01:14,160
+Metres, metres per second, metres per second squared.
+
+19
+00:01:15,580 --> 00:01:18,415
+Exam questions use a few key phrases.
+
+20
+00:01:18,415 --> 00:01:21,250
+Learn what each one means in symbols.
+
+21
+00:01:22,720 --> 00:01:24,980
+Initially means t equals zero.
+
+22
+00:01:26,450 --> 00:01:29,040
+At rest means the velocity is zero.
+
+23
+00:01:29,040 --> 00:01:31,630
+Not the acceleration, the velocity.
+
+24
+00:01:33,090 --> 00:01:35,401
+And the sign of v gives the direction.
+
+25
+00:01:35,401 --> 00:01:39,780
+Positive v means moving in the positive direction, usually to the right.
+
+26
+00:01:39,780 --> 00:01:41,970
+Negative v means moving to the left.
+
+27
+00:01:43,390 --> 00:01:44,380
+Example one.
+
+28
+00:01:44,380 --> 00:01:48,091
+x equals t squared, minus four t, plus three.
+
+29
+00:01:48,091 --> 00:01:49,740
+Describe the motion.
+
+30
+00:01:51,170 --> 00:01:53,582
+Initially, put in t equals zero.
+
+31
+00:01:53,582 --> 00:01:58,480
+x is three, so it starts three metres to the right of the origin.
+
+32
+00:01:59,900 --> 00:02:03,084
+Velocity is the derivative, two t minus four.
+
+33
+00:02:03,084 --> 00:02:08,885
+At t equals zero that's negative four, so it starts moving left at four metres per
+
+34
+00:02:08,885 --> 00:02:09,380
+second.
+
+35
+00:02:10,840 --> 00:02:15,379
+At rest when two t minus four equals zero, so t equals two.
+
+36
+00:02:15,379 --> 00:02:20,226
+Then x is four, minus eight, plus three, which is negative one.
+
+37
+00:02:20,226 --> 00:02:25,150
+It stops one metre to the left of the origin, then turns around.
+
+38
+00:02:26,600 --> 00:02:32,031
+And the acceleration is the derivative of two t minus four, which is two metres per
+
+39
+00:02:32,031 --> 00:02:34,060
+second squared, the whole time.
+
+40
+00:02:35,480 --> 00:02:38,133
+Now the particle from the start.
+
+41
+00:02:38,133 --> 00:02:42,360
+x equals t cubed, minus six t squared, plus nine t.
+
+42
+00:02:43,970 --> 00:02:45,324
+Velocity first.
+
+43
+00:02:45,324 --> 00:02:50,020
+v equals three t squared, minus twelve t, plus nine.
+
+44
+00:02:51,510 --> 00:02:53,045
+When is it at rest?
+
+45
+00:02:53,045 --> 00:02:54,660
+Set v equal to zero.
+
+46
+00:02:54,660 --> 00:03:00,072
+Take out the three: three, times t squared minus four t plus three.
+
+47
+00:03:00,072 --> 00:03:05,323
+That factorises to three, times t minus one, times t minus three.
+
+48
+00:03:05,323 --> 00:03:08,150
+So t equals one, or t equals three.
+
+49
+00:03:09,620 --> 00:03:10,984
+Where is it then?
+
+50
+00:03:10,984 --> 00:03:16,037
+At t equals one, x is one, minus six, plus nine, which is four.
+
+51
+00:03:16,037 --> 00:03:22,695
+At t equals three, x is twenty seven, minus fifty four, plus twenty seven, which is
+
+52
+00:03:22,695 --> 00:03:23,096
+zero.
+
+53
+00:03:23,096 --> 00:03:24,620
+Back at the origin.
+
+54
+00:03:26,120 --> 00:03:29,205
+And acceleration is six t minus twelve.
+
+55
+00:03:29,205 --> 00:03:34,900
+That's negative six at t equals one, and positive six at t equals three.
+
+56
+00:03:36,320 --> 00:03:38,187
+Now back to the opening question.
+
+57
+00:03:38,187 --> 00:03:40,960
+How far does it travel in the first four seconds?
+
+58
+00:03:42,350 --> 00:03:43,767
+Follow the particle.
+
+59
+00:03:43,767 --> 00:03:49,719
+It starts at the origin, and moves right until it stops at t equals one, at x equals
+
+60
+00:03:49,719 --> 00:03:50,074
+four.
+
+61
+00:03:50,074 --> 00:03:51,420
+That's four metres.
+
+62
+00:03:52,880 --> 00:03:58,060
+Then it turns around and moves left, back to the origin at t equals three.
+
+63
+00:03:58,060 --> 00:03:59,460
+Another four metres.
+
+64
+00:04:00,840 --> 00:04:03,654
+Then it turns again and moves right.
+
+65
+00:04:03,654 --> 00:04:10,221
+At t equals four, x is sixty four, minus ninety six, plus thirty six, which is four.
+
+66
+00:04:10,221 --> 00:04:11,550
+Four more metres.
+
+67
+00:04:12,960 --> 00:04:17,559
+So the distance travelled is four plus four plus four, which is twelve metres.
+
+68
+00:04:17,559 --> 00:04:22,275
+But the displacement after four seconds is only four metres, because it ended up
+
+69
+00:04:22,275 --> 00:04:24,280
+four metres from where it started.
+
+70
+00:04:25,790 --> 00:04:27,222
+That's the difference.
+
+71
+00:04:27,222 --> 00:04:29,371
+Displacement is where you end up.
+
+72
+00:04:29,371 --> 00:04:31,846
+Distance is how far you actually went.
+
+73
+00:04:31,846 --> 00:04:37,250
+To find distance, always find where the particle stops and changes direction first.
+
+74
+00:04:38,670 --> 00:04:40,800
+Motion graphs show the same story.
+
+75
+00:04:42,300 --> 00:04:46,033
+On a displacement time graph, the gradient is the velocity.
+
+76
+00:04:46,033 --> 00:04:51,222
+Where the graph has a stationary point, with a horizontal tangent, the velocity is
+
+77
+00:04:51,222 --> 00:04:53,310
+zero, so the particle is at rest.
+
+78
+00:04:54,760 --> 00:04:57,558
+Here's the velocity time graph for our particle.
+
+79
+00:04:57,558 --> 00:05:01,580
+It's above the axis before t equals one, so the particle moves right.
+
+80
+00:05:03,020 --> 00:05:08,984
+Between t equals one and three, the graph is below the axis, so the particle moves
+
+81
+00:05:08,984 --> 00:05:09,348
+left.
+
+82
+00:05:09,348 --> 00:05:11,530
+After three, it's above again.
+
+83
+00:05:13,020 --> 00:05:16,410
+And the gradient of the velocity time graph is the acceleration.
+
+84
+00:05:17,830 --> 00:05:20,180
+Now, the mistakes that cost marks.
+
+85
+00:05:21,610 --> 00:05:22,384
+Mistake one.
+
+86
+00:05:22,384 --> 00:05:27,090
+Finding when the particle is at rest by setting the acceleration to zero.
+
+87
+00:05:28,600 --> 00:05:32,444
+At rest means not moving, so the velocity is zero.
+
+88
+00:05:32,444 --> 00:05:34,981
+The acceleration can be anything.
+
+89
+00:05:34,981 --> 00:05:41,131
+In our example, at t equals one the particle is at rest, but the acceleration is
+
+90
+00:05:41,131 --> 00:05:42,130
+negative six.
+
+91
+00:05:43,580 --> 00:05:44,438
+Mistake two.
+
+92
+00:05:44,438 --> 00:05:48,870
+Saying a negative velocity means the particle is slowing down.
+
+93
+00:05:50,470 --> 00:05:53,144
+Negative velocity just means it's moving left.
+
+94
+00:05:53,144 --> 00:05:57,910
+It's slowing down when velocity and acceleration have opposite signs, and speeding
+
+95
+00:05:57,910 --> 00:05:59,770
+up when they have the same sign.
+
+96
+00:06:01,152 --> 00:06:03,827
+Here's an exam style question to finish.
+
+97
+00:06:03,827 --> 00:06:09,377
+A particle has displacement x equals two t cubed, minus nine t squared, plus twelve
+
+98
+00:06:09,377 --> 00:06:13,523
+t, minus four, in metres, for t greater than or equal to zero.
+
+99
+00:06:13,523 --> 00:06:18,672
+Find when it's at rest, and the distance it travels in the first two seconds.
+
+100
+00:06:20,102 --> 00:06:22,192
+Pause the video and have a go first.
+
+101
+00:06:23,672 --> 00:06:24,834
+Welcome back.
+
+102
+00:06:24,834 --> 00:06:26,175
+Velocity first.
+
+103
+00:06:26,175 --> 00:06:31,002
+v equals six t squared, minus eighteen t, plus twelve.
+
+104
+00:06:32,392 --> 00:06:34,291
+Set v equal to zero.
+
+105
+00:06:34,291 --> 00:06:39,609
+Take out six: six, times t minus one, times t minus two.
+
+106
+00:06:39,609 --> 00:06:44,262
+So it's at rest at t equals one and t equals two.
+
+107
+00:06:45,752 --> 00:06:47,356
+Now the positions.
+
+108
+00:06:47,356 --> 00:06:50,653
+At t equals zero, x is negative four.
+
+109
+00:06:50,653 --> 00:06:57,514
+At t equals one, x is two, minus nine, plus twelve, minus four, which is one.
+
+110
+00:06:57,514 --> 00:07:04,999
+At t equals two, x is sixteen, minus thirty six, plus twenty four, minus four, which
+
+111
+00:07:04,999 --> 00:07:05,712
+is zero.
+
+112
+00:07:07,192 --> 00:07:11,055
+So it moves from negative four to one, that's five metres.
+
+113
+00:07:11,055 --> 00:07:14,052
+Then back from one to zero, that's one metre.
+
+114
+00:07:15,532 --> 00:07:20,643
+The distance travelled in the first two seconds is five plus one, which is six
+
+115
+00:07:20,643 --> 00:07:21,102
+metres.
+
+116
+00:07:22,522 --> 00:07:24,007
+So, to sum up motion.
+
+117
+00:07:24,007 --> 00:07:29,452
+Differentiate displacement to get velocity, and velocity to get acceleration.
+
+118
+00:07:29,452 --> 00:07:31,432
+At rest means v equals zero.
+
+119
+00:07:31,432 --> 00:07:37,302
+And for distance, always find where the particle stops and changes direction first.
+
+120
+00:07:38,812 --> 00:07:43,562
+Next in the playlist is small changes, where the derivative helps you estimate how
+
+121
+00:07:43,562 --> 00:07:44,952
+much a quantity changes.
+
+122
+00:07:46,402 --> 00:07:50,800
+And if you want more practice questions like these, the Show Your Working study
+
+123
+00:07:50,800 --> 00:07:52,916
+guide for your course is linked below.
+
+124
+00:07:52,916 --> 00:07:54,252
+See you in the next one.
