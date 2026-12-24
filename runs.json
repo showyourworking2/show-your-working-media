@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T14:45:08+10:00",
-      "text": "Made 'Seasonal Indices: When 54 Beats 105' (+ Short): ready for today's upload"
-    },
-    {
       "at": "2026-12-21T15:53:20+10:00",
       "text": "Script run: SEQ03, FIN10, EAR01, EAR02 scripted (sympy check + fresh review passed). SEQ01 left alone: still claimed by the 1:43pm run"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T18:57",
       "text": "Interactive run: NET05 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T19:08",
+      "text": "Interactive run: ALG14 and its Short published (public)"
     }
   ]
 }

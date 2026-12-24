@@ -11876,11 +11876,25 @@
     }
    ],
    "order": 197,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "qCETLIcT_X4",
+   "publish_at": "2026-12-24T19:08:26+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How far before you actually stop? #shorts",
+     "status": "live",
+     "yt_id": "Z7q0h--ZGgk",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c2a560f31f47ca3bec3b83e097e2c976dbb77931/short0.mp4",
+     "ig_caption_file": "work/ALG14/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Stopping Distance, BAC and Dosages: 4 Formulas",
+   "upload_sha": "c2a560f31f47ca3bec3b83e097e2c976dbb77931"
   },
   {
    "id": "ALG11",
