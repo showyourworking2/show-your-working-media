@@ -1,0 +1,363 @@
+1
+00:00:00,750 --> 00:00:06,529
+You can afford two thousand dollars a month for twenty five years, at six percent a
+
+2
+00:00:06,529 --> 00:00:08,269
+year, compounded monthly.
+
+3
+00:00:08,269 --> 00:00:09,940
+How much can you borrow?
+
+4
+00:00:11,410 --> 00:00:13,879
+You'll pay back six hundred thousand dollars.
+
+5
+00:00:13,879 --> 00:00:15,690
+But the bank won't lend you that.
+
+6
+00:00:17,210 --> 00:00:19,963
+It's about three hundred and ten thousand.
+
+7
+00:00:19,963 --> 00:00:25,470
+By the end of this video you'll find it in one line, and know when a savings balance
+
+8
+00:00:25,470 --> 00:00:26,060
+runs out.
+
+9
+00:00:27,480 --> 00:00:32,911
+Present value is the amount of money today that's worth the same as a set of future
+
+10
+00:00:32,911 --> 00:00:33,500
+payments.
+
+11
+00:00:34,930 --> 00:00:39,570
+Take one thousand dollars paid at the end of each year for three years, at five
+
+12
+00:00:39,570 --> 00:00:40,040
+percent.
+
+13
+00:00:41,490 --> 00:00:46,321
+Money paid later is worth less today, so divide each payment by the growth it
+
+14
+00:00:46,321 --> 00:00:46,760
+misses.
+
+15
+00:00:48,210 --> 00:00:52,746
+The first is worth nine hundred and fifty two dollars thirty eight today.
+
+16
+00:00:52,746 --> 00:00:55,790
+The second, nine hundred and seven dollars three.
+
+17
+00:00:55,790 --> 00:00:59,580
+The third, eight hundred and sixty three dollars eighty four.
+
+18
+00:01:00,970 --> 00:01:05,522
+Add them: two thousand seven hundred and twenty three dollars twenty five.
+
+19
+00:01:05,522 --> 00:01:07,060
+That's the present value.
+
+20
+00:01:08,480 --> 00:01:10,230
+The formula does that adding for you.
+
+21
+00:01:11,700 --> 00:01:18,024
+Present value equals M, times the bracket one minus one plus r to the power negative
+
+22
+00:01:18,024 --> 00:01:19,530
+n, all divided by r.
+
+23
+00:01:21,010 --> 00:01:26,770
+M is the payment, r is the rate per period, and n is the number of payments.
+
+24
+00:01:28,180 --> 00:01:30,319
+Check it on our three payments.
+
+25
+00:01:30,319 --> 00:01:35,839
+One minus one point zero five to the power negative three, divided by point zero
+
+26
+00:01:35,839 --> 00:01:39,288
+five, is about two point seven two three two five.
+
+27
+00:01:39,288 --> 00:01:45,015
+Times one thousand gives two thousand seven hundred and twenty three dollars twenty
+
+28
+00:01:45,015 --> 00:01:45,360
+five.
+
+29
+00:01:46,780 --> 00:01:48,143
+Back to the hook.
+
+30
+00:01:48,143 --> 00:01:54,640
+The repayments are monthly, so r is point zero zero five, and n is three hundred.
+
+31
+00:01:56,020 --> 00:02:01,811
+Present value is two thousand times the bracket one minus one point zero zero five
+
+32
+00:02:01,811 --> 00:02:06,260
+to the power negative three hundred, over point zero zero five.
+
+33
+00:02:07,650 --> 00:02:12,431
+That's three hundred and ten thousand, four hundred and thirteen dollars seventy
+
+34
+00:02:12,431 --> 00:02:12,790
+three.
+
+35
+00:02:14,270 --> 00:02:18,730
+The other two hundred and ninety thousand or so that you pay is interest.
+
+36
+00:02:20,150 --> 00:02:22,463
+The same formula works for retirement.
+
+37
+00:02:22,463 --> 00:02:27,393
+You start with four hundred thousand dollars, at four point eight percent a year,
+
+38
+00:02:27,393 --> 00:02:28,550
+compounded monthly.
+
+39
+00:02:30,030 --> 00:02:33,331
+You want equal monthly withdrawals for twenty years.
+
+40
+00:02:33,331 --> 00:02:35,680
+So the lump sum is the present value.
+
+41
+00:02:37,150 --> 00:02:41,970
+r is point zero zero four, and n is two hundred and forty.
+
+42
+00:02:43,440 --> 00:02:48,575
+The bracket, divided by r, is about one hundred and fifty four point zero nine
+
+43
+00:02:48,575 --> 00:02:48,970
+three.
+
+44
+00:02:50,410 --> 00:02:52,709
+Divide four hundred thousand by that.
+
+45
+00:02:52,709 --> 00:02:57,927
+You can withdraw two thousand five hundred and ninety five dollars eighty three each
+
+46
+00:02:57,927 --> 00:02:58,300
+month.
+
+47
+00:02:59,720 --> 00:03:01,736
+Now, when does the money run out?
+
+48
+00:03:01,736 --> 00:03:06,867
+You have one hundred thousand dollars at six percent a year, compounded monthly, and
+
+49
+00:03:06,867 --> 00:03:08,700
+you take one thousand a month.
+
+50
+00:03:10,060 --> 00:03:13,218
+Set the present value to one hundred thousand.
+
+51
+00:03:13,218 --> 00:03:18,847
+One hundred thousand times point zero zero five, divided by one thousand, is point
+
+52
+00:03:18,847 --> 00:03:19,190
+five.
+
+53
+00:03:20,630 --> 00:03:26,338
+So one minus one point zero zero five to the negative n is point five, which means
+
+54
+00:03:26,338 --> 00:03:29,470
+one point zero zero five to the n equals two.
+
+55
+00:03:30,920 --> 00:03:35,931
+Solving gives n of about one hundred and thirty nine, which you can find by trying
+
+56
+00:03:35,931 --> 00:03:37,826
+values of n on your calculator.
+
+57
+00:03:37,826 --> 00:03:42,837
+That's one hundred and thirty eight full withdrawals, then a slightly smaller one.
+
+58
+00:03:42,837 --> 00:03:44,670
+About eleven and a half years.
+
+59
+00:03:46,090 --> 00:03:48,180
+Now, the mistakes that cost marks.
+
+60
+00:03:49,610 --> 00:03:50,417
+Mistake one.
+
+61
+00:03:50,417 --> 00:03:53,240
+Using the future value formula for a loan.
+
+62
+00:03:54,730 --> 00:03:58,020
+A loan is money you get today, so it's a present value.
+
+63
+00:03:59,460 --> 00:04:00,286
+Mistake two.
+
+64
+00:04:00,286 --> 00:04:03,040
+Dropping the negative sign on the power.
+
+65
+00:04:04,500 --> 00:04:08,043
+Present value uses one plus r to the negative n.
+
+66
+00:04:08,043 --> 00:04:10,110
+Check your calculator entry.
+
+67
+00:04:11,530 --> 00:04:13,749
+Here's an exam style question.
+
+68
+00:04:13,749 --> 00:04:19,887
+Sam borrows eighteen thousand dollars for a car, at seven point two percent a year,
+
+69
+00:04:19,887 --> 00:04:23,659
+compounded monthly, repaid monthly over four years.
+
+70
+00:04:23,659 --> 00:04:24,177
+Part a.
+
+71
+00:04:24,177 --> 00:04:26,174
+Find the monthly repayment.
+
+72
+00:04:26,174 --> 00:04:26,691
+Part b.
+
+73
+00:04:26,691 --> 00:04:28,910
+How much interest does he pay?
+
+74
+00:04:30,370 --> 00:04:32,610
+Pause the video and have a go first.
+
+75
+00:04:34,060 --> 00:04:35,036
+Welcome back.
+
+76
+00:04:35,036 --> 00:04:38,490
+r is point zero zero six and n is forty eight.
+
+77
+00:04:40,040 --> 00:04:45,472
+Divide eighteen thousand by the bracket over r, about forty one point five nine
+
+78
+00:04:45,472 --> 00:04:45,816
+nine.
+
+79
+00:04:45,816 --> 00:04:50,010
+The repayment is four hundred and thirty two dollars seventy.
+
+80
+00:04:51,450 --> 00:04:56,259
+Forty eight payments of four hundred and thirty two dollars seventy is twenty
+
+81
+00:04:56,259 --> 00:04:59,506
+thousand seven hundred and sixty nine dollars sixty.
+
+82
+00:04:59,506 --> 00:05:04,190
+So the interest is two thousand seven hundred and sixty nine dollars sixty.
+
+83
+00:05:05,610 --> 00:05:06,811
+So, three things.
+
+84
+00:05:06,811 --> 00:05:10,624
+Present value is what future payments are worth today.
+
+85
+00:05:10,624 --> 00:05:14,155
+Loans and retirement lump sums are present values.
+
+86
+00:05:14,155 --> 00:05:18,180
+And interest is total payments minus the amount borrowed.
+
+87
+00:05:19,730 --> 00:05:24,120
+Next up in the playlist is interest factor tables, which do the bracket work for
+
+88
+00:05:24,120 --> 00:05:24,340
+you.
+
+89
+00:05:25,870 --> 00:05:30,397
+And if you want more practice questions like these, the Show Your Working study
+
+90
+00:05:30,397 --> 00:05:32,575
+guide for your course is linked below.
+
+91
+00:05:32,575 --> 00:05:33,950
+See you in the next one.
