@@ -12595,7 +12595,7 @@
     }
    ],
    "order": 207,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -12659,7 +12659,7 @@
     }
    ],
    "order": 208,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -12723,7 +12723,7 @@
     }
    ],
    "order": 209,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
