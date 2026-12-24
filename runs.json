@@ -1,319 +1,319 @@
 {
-  "config": {
-    "videos_per_day": 4,
-    "publish_slots": [
-      "17:30",
-      "18:30",
-      "19:30",
-      "20:30"
-    ],
-    "review_hours": 0,
-    "ig_slots": [
-      "12:23",
-      "19:23"
-    ],
-    "running": true,
-    "ig_start": "2026-12-07",
-    "short_slots": [],
-    "run_times": [
-      "08:17",
-      "10:17",
-      "12:17",
-      "14:17",
-      "16:17"
-    ],
-    "videos_per_run": 2,
-    "scripts_per_run": 4,
-    "scripted_buffer": 6,
-    "script_run_times": [
-      "05:43",
-      "07:43",
-      "09:43",
-      "11:43",
-      "13:43",
-      "15:43"
-    ],
-    "upload_time": "16:43 and 18:43 (retry)"
-  },
-  "attention": [
-    {
-      "level": "info",
-      "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
-      "link": "https://myaccount.google.com/video-verification"
-    },
-    {
-      "level": "warn",
-      "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
-    },
-    {
-      "level": "warn",
-      "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
-    },
-    {
-      "level": "info",
-      "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
-    },
-    {
-      "level": "warn",
-      "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio didn't accept text on the 5pm run. Before the next run, leave your Mac awake and unlocked, and quit and reopen VoiceStudio."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio is stuck and ignores typing (2:17pm run, same as 5pm yesterday). Quit and reopen VoiceStudio on your Mac, leave it unlocked, then the next run will work."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio still ignores typing (1:26pm run, 4th time). Quit and fully reopen VoiceStudio on your Mac (leave it on the normal desktop, not full screen), then the next run will work."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio still ignores typing (2:20pm run, 5th time). Quit and fully reopen VoiceStudio on your Mac, leave it unlocked and not full screen. Until then no videos can be narrated."
-    }
+ "config": {
+  "videos_per_day": 4,
+  "publish_slots": [
+   "17:30",
+   "18:30",
+   "19:30",
+   "20:30"
   ],
-  "log": [
-    {
-      "at": "2026-12-21T04:06",
-      "text": "Interactive run: INT09 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T04:39",
-      "text": "Interactive run: PRB06 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T05:31",
-      "text": "Interactive run: PRB07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T05:39",
-      "text": "Interactive run: PRB08 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T05:44",
-      "text": "Interactive run: PRB10 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T05:54",
-      "text": "Script run: FIN02, FIN06, FIN07, FIN08 scripted (sympy check + fresh review passed)"
-    },
-    {
-      "at": "2026-12-21T06:08",
-      "text": "Interactive run: PRB09 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T06:34",
-      "text": "Interactive run: FIN03 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T06:40",
-      "text": "Interactive run: FIN04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T06:43",
-      "text": "Interactive run: PRB11 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T07:25",
-      "text": "Interactive run: FIN02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T07:45",
-      "text": "Interactive run: FIN06 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T08:11",
-      "text": "Interactive run: FIN07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T08:20",
-      "text": "Production run: no scripts ready (FIN08, FIN09, FIN18, MEA02, MEA03 already claimed narrating at 08:11), nothing made"
-    },
-    {
-      "at": "2026-12-21T08:30",
-      "text": "Script run: FIN09, FIN18, MEA02, MEA03 scripted (sympy check + fresh review passed)"
-    },
-    {
-      "at": "2026-12-21T08:50",
-      "text": "Interactive run: FIN08 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-21T09:55:15+10:00",
-      "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
-    },
-    {
-      "at": "2026-12-21T10:21:00+10:00",
-      "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
-    },
-    {
-      "at": "2026-12-21T11:52:12+10:00",
-      "text": "Script run: ALG03, ALG04, STA08, STA09 scripted (sympy check + fresh review passed)"
-    },
-    {
-      "at": "2026-12-21T12:28:00+10:00",
-      "text": "Reel posted: Find this parabola's equation #shorts"
-    },
-    {
-      "at": "2026-12-21T12:55:52+10:00",
-      "text": "Made 'Scatterplots: Direction, Form and Strength in 3 Steps' (+ Short): ready for today's upload"
-    },
-    {
-      "at": "2026-12-21T14:45:08+10:00",
-      "text": "Made 'Seasonal Indices: When 54 Beats 105' (+ Short): ready for today's upload"
-    },
-    {
-      "at": "2026-12-21T15:53:20+10:00",
-      "text": "Script run: SEQ03, FIN10, EAR01, EAR02 scripted (sympy check + fresh review passed). SEQ01 left alone: still claimed by the 1:43pm run"
-    },
-    {
-      "at": "2026-12-21T17:17:25+10:00",
-      "text": "Production run: VoiceStudio didn't respond to typing (screen didn't update), nothing recorded. STA15 and STA16 back to scripted."
-    },
-    {
-      "at": "2026-12-21T19:27:32+10:00",
-      "text": "Reel posted: Find one term without expanding #shorts"
-    },
-    {
-      "at": "2026-12-22T05:44:53+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written. SEQ01 stale claim reset to queued; it is next."
-    },
-    {
-      "at": "2026-12-22T09:46:06+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written."
-    },
-    {
-      "at": "2026-12-22T11:51:23+10:00",
-      "text": "Script run: wrote and checked 'Arithmetic sequences' and 'Transformations of graphs' (sympy + fresh review passed); buffer full (6 scripted)"
-    },
-    {
-      "at": "2026-12-22T12:27:00+10:00",
-      "text": "Reel posted: Functions and relations: notation, domain and range (FUN06)"
-    },
-    {
-      "at": "2026-12-22T14:00+10:00",
-      "text": "Script run: wrote and checked 4 scripts (Inverse functions, Polynomial division/remainder & factor theorems, Simultaneous linear equations, Bisection and Newton's method): sympy + fresh review passed, all scripted"
-    },
-    {
-      "at": "2026-12-22T14:35:00+10:00",
-      "text": "Production run: VoiceStudio still doesn't accept typing (text box write returns 'ineffective', screen unchanged). Nothing recorded. SEQ01 back to scripted. EAR01/EAR02 still show narrating from the 1:36pm run (left for the 3-hour reset)."
-    },
-    {
-      "at": "2026-12-22T15:58:00+10:00",
-      "text": "Script run: FUN12 (Permutations and combinations) and FUN17 (Composite functions) scripted (sympy check + fresh review passed); buffer full (6 scripted)"
-    },
-    {
-      "at": "2026-12-22T19:30:00+10:00",
-      "text": "Reel posted: The absolute value answer everyone misses (FUN07)"
-    },
-    {
-      "at": "2026-12-23T05:53:17+10:00",
-      "text": "Scripted 'Inverse Matrix: Find It in 3 Steps (2x2)' (MAT04) and 'Dominance Matrices: Rank a Tournament in 3 Steps' (MAT05): sympy check + fresh review passed"
-    },
-    {
-      "at": "2026-12-23T09:45:40+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written."
-    },
-    {
-      "at": "2026-12-23T11:45:00+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written."
-    },
-    {
-      "at": "2026-12-23T12:27:00+10:00",
-      "text": "Reel posted: Centre and radius in under a minute"
-    },
-    {
-      "at": "2026-12-23T13:40:00+10:00",
-      "text": "Production run: VoiceStudio ignored typed text (script box unchanged, window stuck on another Space). ALG07 put back to scripted; nothing made."
-    },
-    {
-      "at": "2026-12-23T13:44:00+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written."
-    },
-    {
-      "at": "2026-12-23T14:35:00+10:00",
-      "text": "Production run: VoiceStudio still ignores typing (script box unchanged after 3 methods, 5th time). ALG07 put back to scripted; nothing made."
-    },
-    {
-      "at": "2026-12-23T15:44+10:00",
-      "text": "Script run: buffer full (6 scripted), nothing to write"
-    },
-    {
-      "at": "2026-12-23T19:08",
-      "text": "Interactive run: ALG07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T19:20",
-      "text": "Interactive run: ALG08 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T19:26",
-      "text": "Interactive run: MAT01 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T19:27+10:00",
-      "text": "Reel posted: Hyperbola asymptotes in 4 steps"
-    },
-    {
-      "at": "2026-12-23T20:15+10:00",
-      "text": "Production run: VoiceStudio ignores background typing (6th time); full-screen control then blocked by another Claude session using the Mac. ALG08 put back to scripted; nothing made."
-    },
-    {
-      "at": "2026-12-23T20:38",
-      "text": "Interactive run: MAT02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T21:02",
-      "text": "Interactive run: MAT04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T21:21",
-      "text": "Interactive run: MAT05 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T21:59",
-      "text": "Interactive run: MAT06 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T22:14",
-      "text": "Interactive run: STA07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T23:04",
-      "text": "Interactive run: STA14 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-23T23:32",
-      "text": "Interactive run: FIN12 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T00:06",
-      "text": "Interactive run: FIN16 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T00:29",
-      "text": "Interactive run: ALG05 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T01:58",
-      "text": "Interactive run: ALG10 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T02:12",
-      "text": "Interactive run: TRI01 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T05:54",
-      "text": "Script run: TRI06, TRI03, SEQ02, SEQ04 scripted (sympy check + fresh review passed)"
-    },
-    {
-      "at": "2026-12-24T07:44",
-      "text": "Script run: CAL03, CAL07 scripted (sympy check + fresh review passed); buffer full (6)"
-    },
-    {
-      "at": "2026-12-24T09:44",
-      "text": "Script run: FIN05, MEA01 scripted (sympy check + fresh review passed); buffer full (6)"
-    }
-  ]
+  "review_hours": 0,
+  "ig_slots": [
+   "12:23",
+   "19:23"
+  ],
+  "running": true,
+  "ig_start": "2026-12-07",
+  "short_slots": [],
+  "run_times": [
+   "08:17",
+   "10:17",
+   "12:17",
+   "14:17",
+   "16:17"
+  ],
+  "videos_per_run": 2,
+  "scripts_per_run": 4,
+  "scripted_buffer": 6,
+  "script_run_times": [
+   "05:43",
+   "07:43",
+   "09:43",
+   "11:43",
+   "13:43",
+   "15:43"
+  ],
+  "upload_time": "16:43 and 18:43 (retry)"
+ },
+ "attention": [
+  {
+   "level": "info",
+   "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
+   "link": "https://myaccount.google.com/video-verification"
+  },
+  {
+   "level": "warn",
+   "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
+  },
+  {
+   "level": "warn",
+   "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
+  },
+  {
+   "level": "info",
+   "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
+  },
+  {
+   "level": "warn",
+   "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio didn't accept text on the 5pm run. Before the next run, leave your Mac awake and unlocked, and quit and reopen VoiceStudio."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio is stuck and ignores typing (2:17pm run, same as 5pm yesterday). Quit and reopen VoiceStudio on your Mac, leave it unlocked, then the next run will work."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio still ignores typing (1:26pm run, 4th time). Quit and fully reopen VoiceStudio on your Mac (leave it on the normal desktop, not full screen), then the next run will work."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio still ignores typing (2:20pm run, 5th time). Quit and fully reopen VoiceStudio on your Mac, leave it unlocked and not full screen. Until then no videos can be narrated."
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-21T04:39",
+   "text": "Interactive run: PRB06 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T05:31",
+   "text": "Interactive run: PRB07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T05:39",
+   "text": "Interactive run: PRB08 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T05:44",
+   "text": "Interactive run: PRB10 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T05:54",
+   "text": "Script run: FIN02, FIN06, FIN07, FIN08 scripted (sympy check + fresh review passed)"
+  },
+  {
+   "at": "2026-12-21T06:08",
+   "text": "Interactive run: PRB09 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T06:34",
+   "text": "Interactive run: FIN03 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T06:40",
+   "text": "Interactive run: FIN04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T06:43",
+   "text": "Interactive run: PRB11 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T07:25",
+   "text": "Interactive run: FIN02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T07:45",
+   "text": "Interactive run: FIN06 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T08:11",
+   "text": "Interactive run: FIN07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T08:20",
+   "text": "Production run: no scripts ready (FIN08, FIN09, FIN18, MEA02, MEA03 already claimed narrating at 08:11), nothing made"
+  },
+  {
+   "at": "2026-12-21T08:30",
+   "text": "Script run: FIN09, FIN18, MEA02, MEA03 scripted (sympy check + fresh review passed)"
+  },
+  {
+   "at": "2026-12-21T08:50",
+   "text": "Interactive run: FIN08 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-21T09:55:15+10:00",
+   "text": "Script run: wrote and checked MEA04\u2013MEA07 (sympy + fresh review passed) \u2192 scripted"
+  },
+  {
+   "at": "2026-12-21T10:21:00+10:00",
+   "text": "Production run: no scripts ready (MEA04\u2013MEA07 already claimed narrating at 09:57 by another run), nothing made"
+  },
+  {
+   "at": "2026-12-21T11:52:12+10:00",
+   "text": "Script run: ALG03, ALG04, STA08, STA09 scripted (sympy check + fresh review passed)"
+  },
+  {
+   "at": "2026-12-21T12:28:00+10:00",
+   "text": "Reel posted: Find this parabola's equation #shorts"
+  },
+  {
+   "at": "2026-12-21T12:55:52+10:00",
+   "text": "Made 'Scatterplots: Direction, Form and Strength in 3 Steps' (+ Short): ready for today's upload"
+  },
+  {
+   "at": "2026-12-21T14:45:08+10:00",
+   "text": "Made 'Seasonal Indices: When 54 Beats 105' (+ Short): ready for today's upload"
+  },
+  {
+   "at": "2026-12-21T15:53:20+10:00",
+   "text": "Script run: SEQ03, FIN10, EAR01, EAR02 scripted (sympy check + fresh review passed). SEQ01 left alone: still claimed by the 1:43pm run"
+  },
+  {
+   "at": "2026-12-21T17:17:25+10:00",
+   "text": "Production run: VoiceStudio didn't respond to typing (screen didn't update), nothing recorded. STA15 and STA16 back to scripted."
+  },
+  {
+   "at": "2026-12-21T19:27:32+10:00",
+   "text": "Reel posted: Find one term without expanding #shorts"
+  },
+  {
+   "at": "2026-12-22T05:44:53+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written. SEQ01 stale claim reset to queued; it is next."
+  },
+  {
+   "at": "2026-12-22T09:46:06+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written."
+  },
+  {
+   "at": "2026-12-22T11:51:23+10:00",
+   "text": "Script run: wrote and checked 'Arithmetic sequences' and 'Transformations of graphs' (sympy + fresh review passed); buffer full (6 scripted)"
+  },
+  {
+   "at": "2026-12-22T12:27:00+10:00",
+   "text": "Reel posted: Functions and relations: notation, domain and range (FUN06)"
+  },
+  {
+   "at": "2026-12-22T14:00+10:00",
+   "text": "Script run: wrote and checked 4 scripts (Inverse functions, Polynomial division/remainder & factor theorems, Simultaneous linear equations, Bisection and Newton's method): sympy + fresh review passed, all scripted"
+  },
+  {
+   "at": "2026-12-22T14:35:00+10:00",
+   "text": "Production run: VoiceStudio still doesn't accept typing (text box write returns 'ineffective', screen unchanged). Nothing recorded. SEQ01 back to scripted. EAR01/EAR02 still show narrating from the 1:36pm run (left for the 3-hour reset)."
+  },
+  {
+   "at": "2026-12-22T15:58:00+10:00",
+   "text": "Script run: FUN12 (Permutations and combinations) and FUN17 (Composite functions) scripted (sympy check + fresh review passed); buffer full (6 scripted)"
+  },
+  {
+   "at": "2026-12-22T19:30:00+10:00",
+   "text": "Reel posted: The absolute value answer everyone misses (FUN07)"
+  },
+  {
+   "at": "2026-12-23T05:53:17+10:00",
+   "text": "Scripted 'Inverse Matrix: Find It in 3 Steps (2x2)' (MAT04) and 'Dominance Matrices: Rank a Tournament in 3 Steps' (MAT05): sympy check + fresh review passed"
+  },
+  {
+   "at": "2026-12-23T09:45:40+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written."
+  },
+  {
+   "at": "2026-12-23T11:45:00+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written."
+  },
+  {
+   "at": "2026-12-23T12:27:00+10:00",
+   "text": "Reel posted: Centre and radius in under a minute"
+  },
+  {
+   "at": "2026-12-23T13:40:00+10:00",
+   "text": "Production run: VoiceStudio ignored typed text (script box unchanged, window stuck on another Space). ALG07 put back to scripted; nothing made."
+  },
+  {
+   "at": "2026-12-23T13:44:00+10:00",
+   "text": "Script run: 6 scripts already waiting (buffer full), none written."
+  },
+  {
+   "at": "2026-12-23T14:35:00+10:00",
+   "text": "Production run: VoiceStudio still ignores typing (script box unchanged after 3 methods, 5th time). ALG07 put back to scripted; nothing made."
+  },
+  {
+   "at": "2026-12-23T15:44+10:00",
+   "text": "Script run: buffer full (6 scripted), nothing to write"
+  },
+  {
+   "at": "2026-12-23T19:08",
+   "text": "Interactive run: ALG07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T19:20",
+   "text": "Interactive run: ALG08 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T19:26",
+   "text": "Interactive run: MAT01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T19:27+10:00",
+   "text": "Reel posted: Hyperbola asymptotes in 4 steps"
+  },
+  {
+   "at": "2026-12-23T20:15+10:00",
+   "text": "Production run: VoiceStudio ignores background typing (6th time); full-screen control then blocked by another Claude session using the Mac. ALG08 put back to scripted; nothing made."
+  },
+  {
+   "at": "2026-12-23T20:38",
+   "text": "Interactive run: MAT02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T21:02",
+   "text": "Interactive run: MAT04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T21:21",
+   "text": "Interactive run: MAT05 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T21:59",
+   "text": "Interactive run: MAT06 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T22:14",
+   "text": "Interactive run: STA07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T23:04",
+   "text": "Interactive run: STA14 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-23T23:32",
+   "text": "Interactive run: FIN12 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T00:06",
+   "text": "Interactive run: FIN16 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T00:29",
+   "text": "Interactive run: ALG05 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T01:58",
+   "text": "Interactive run: ALG10 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T02:12",
+   "text": "Interactive run: TRI01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T05:54",
+   "text": "Script run: TRI06, TRI03, SEQ02, SEQ04 scripted (sympy check + fresh review passed)"
+  },
+  {
+   "at": "2026-12-24T07:44",
+   "text": "Script run: CAL03, CAL07 scripted (sympy check + fresh review passed); buffer full (6)"
+  },
+  {
+   "at": "2026-12-24T09:44",
+   "text": "Script run: FIN05, MEA01 scripted (sympy check + fresh review passed); buffer full (6)"
+  },
+  {
+   "at": "2026-12-24T10:30",
+   "text": "Production run: SEQ02 not narrated - VoiceStudio script box wouldn't accept background typing (unconfirmed, text unchanged); stopped cleanly, SEQ02 back to scripted"
+  }
+ ]
 }
