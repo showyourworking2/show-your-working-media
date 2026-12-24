@@ -206,8 +206,8 @@ YT = dict(
           "graphs and networks", "networks general maths", "matrix powers walks", "general maths", "networks"],
     hashtags=["maths", "networks", "generalmaths"],
 )
-THUMB = dict(title_a="ADJACENCY ", title_b="MATRICES", pen="T³",
-             head="DON'T <span class=\"strike\">LIST<b></b></span> <span class=\"hlwrap\">ROUTES<b></b></span>",
+THUMB = dict(title_a="ADJACENCY ", title_b="MATRICES", pen="A → D in 3 roads?",
+             head='DON\'T <span class="hlwrap">LIST ROUTES<b></b></span>',
              stamp_big="Mⁿ", stamp_small="walks")
 SHORTS = [dict(title="Count routes in a network without listing them", scenes=[0, 5],
                caption_hook="Stop listing routes. Cube the matrix.")]
