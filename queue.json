@@ -11613,11 +11613,25 @@
     }
    ],
    "order": 193,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "1vz01ntYfRQ",
+   "publish_at": "2026-12-24T17:10:42+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Count the faces of a graph without drawing it #shorts",
+     "status": "live",
+     "yt_id": "EM5v1j4cn5Q",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/43705d7a1e4f9ff8373e127ea3ff3db78601ab42/short0.mp4",
+     "ig_caption_file": "work/NET03/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Euler's Formula for Planar Graphs: Find the Faces in 1 Line",
+   "upload_sha": "43705d7a1e4f9ff8373e127ea3ff3db78601ab42"
   },
   {
    "id": "NET04",
