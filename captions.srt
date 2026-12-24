@@ -1,0 +1,271 @@
+1
+00:00:00,750 --> 00:00:06,334
+A boat sails six kilometres on a bearing of zero four zero degrees, then eight
+
+2
+00:00:06,334 --> 00:00:09,340
+kilometres on a bearing of one three zero.
+
+3
+00:00:10,870 --> 00:00:15,910
+How far is it from where it started, and which way should it head to get home?
+
+4
+00:00:17,300 --> 00:00:20,260
+Ten kilometres, on a bearing of two seven three.
+
+5
+00:00:20,260 --> 00:00:24,700
+By the end of this video you'll solve problems like this from a diagram.
+
+6
+00:00:26,120 --> 00:00:28,790
+A true bearing is measured clockwise from north.
+
+7
+00:00:30,300 --> 00:00:33,072
+It's always written with three figures.
+
+8
+00:00:33,072 --> 00:00:35,560
+So forty degrees is zero four zero.
+
+9
+00:00:37,020 --> 00:00:43,230
+East is zero nine zero, south is one eight zero, and west is two seven zero.
+
+10
+00:00:44,650 --> 00:00:49,890
+A compass bearing starts from north or south, then turns towards east or west.
+
+11
+00:00:51,340 --> 00:00:55,280
+North forty east is the same as zero four zero.
+
+12
+00:00:56,780 --> 00:00:59,234
+For one three zero, start at south.
+
+13
+00:00:59,234 --> 00:01:03,650
+One eighty minus one thirty is fifty, so it's south fifty east.
+
+14
+00:01:05,110 --> 00:01:07,993
+For two twenty, it's south forty west.
+
+15
+00:01:07,993 --> 00:01:10,800
+And three twenty is north forty west.
+
+16
+00:01:12,220 --> 00:01:15,080
+The back bearing is the direction for the return trip.
+
+17
+00:01:16,570 --> 00:01:21,290
+If the bearing is less than one hundred and eighty, add one hundred and eighty.
+
+18
+00:01:22,780 --> 00:01:27,070
+If it's one hundred and eighty or more, subtract one hundred and eighty.
+
+19
+00:01:28,550 --> 00:01:32,631
+So the back bearing of zero four zero is two two zero.
+
+20
+00:01:32,631 --> 00:01:36,560
+And the back bearing of three ten is one three zero.
+
+21
+00:01:37,980 --> 00:01:39,172
+Back to the boat.
+
+22
+00:01:39,172 --> 00:01:43,732
+The first leg is on zero four zero, the second on one three zero.
+
+23
+00:01:43,732 --> 00:01:47,940
+They differ by ninety degrees, so the turn is a right angle.
+
+24
+00:01:49,390 --> 00:01:54,373
+Pythagoras gives the distance: the square root of six squared plus eight squared,
+
+25
+00:01:54,373 --> 00:01:55,850
+which is ten kilometres.
+
+26
+00:01:57,380 --> 00:02:02,475
+The angle at the start, between the first leg and the line to the finish, has tan
+
+27
+00:02:02,475 --> 00:02:03,985
+equal to eight over six.
+
+28
+00:02:03,985 --> 00:02:06,690
+That's about fifty three point one degrees.
+
+29
+00:02:08,140 --> 00:02:13,182
+So the finish is on a bearing of forty plus fifty three, about zero nine three from
+
+30
+00:02:13,182 --> 00:02:13,790
+the start.
+
+31
+00:02:15,210 --> 00:02:19,340
+To get home, add one hundred and eighty: about two seven three.
+
+32
+00:02:20,760 --> 00:02:21,625
+Another one.
+
+33
+00:02:21,625 --> 00:02:25,588
+You walk five kilometres on a bearing of zero six zero.
+
+34
+00:02:25,588 --> 00:02:28,830
+How far north and how far east have you gone?
+
+35
+00:02:30,280 --> 00:02:32,347
+Draw the right angled triangle.
+
+36
+00:02:32,347 --> 00:02:34,880
+The angle from north is sixty degrees.
+
+37
+00:02:36,270 --> 00:02:42,030
+North is the adjacent side: five cos sixty, which is two point five kilometres.
+
+38
+00:02:43,360 --> 00:02:49,190
+East is the opposite side: five sine sixty, about four point three three kilometres.
+
+39
+00:02:50,610 --> 00:02:52,960
+Now, the mistakes that cost marks.
+
+40
+00:02:54,400 --> 00:02:55,217
+Mistake one.
+
+41
+00:02:55,217 --> 00:02:59,100
+Measuring anticlockwise, or from the east like in graphs.
+
+42
+00:03:00,570 --> 00:03:03,000
+Bearings start at north and go clockwise.
+
+43
+00:03:04,430 --> 00:03:05,452
+Mistake two.
+
+44
+00:03:05,452 --> 00:03:07,580
+Writing only two figures.
+
+45
+00:03:09,020 --> 00:03:12,920
+A true bearing has three figures, so write zero four zero.
+
+46
+00:03:14,340 --> 00:03:16,728
+Here's an exam style question.
+
+47
+00:03:16,728 --> 00:03:22,538
+From A, town B is twelve kilometres away on a bearing of zero seven zero.
+
+48
+00:03:22,538 --> 00:03:27,950
+From B, town C is five kilometres away on a bearing of one six zero.
+
+49
+00:03:27,950 --> 00:03:28,507
+Part a.
+
+50
+00:03:28,507 --> 00:03:30,895
+Find the distance from A to C.
+
+51
+00:03:30,895 --> 00:03:31,452
+Part b.
+
+52
+00:03:31,452 --> 00:03:33,760
+Find the bearing of C from A.
+
+53
+00:03:35,190 --> 00:03:37,440
+Pause the video and have a go first.
+
+54
+00:03:38,890 --> 00:03:39,847
+Welcome back.
+
+55
+00:03:39,847 --> 00:03:45,440
+One six zero minus zero seven zero is ninety, so there's a right angle at B.
+
+56
+00:03:46,900 --> 00:03:51,242
+The distance is the square root of twelve squared plus five squared, which is
+
+57
+00:03:51,242 --> 00:03:52,370
+thirteen kilometres.
+
+58
+00:03:53,900 --> 00:03:59,169
+The angle at A has tan equal to five over twelve, about twenty two point six
+
+59
+00:03:59,169 --> 00:03:59,724
+degrees.
+
+60
+00:03:59,724 --> 00:04:05,270
+So the bearing of C is seventy plus twenty two point six, about zero nine three.
+
+61
+00:04:06,690 --> 00:04:07,855
+So, three things.
+
+62
+00:04:07,855 --> 00:04:12,036
+True bearings go clockwise from north and have three figures.
+
+63
+00:04:12,036 --> 00:04:15,394
+A back bearing differs by one hundred and eighty.
+
+64
+00:04:15,394 --> 00:04:19,300
+And always draw a diagram with a north line at each turn.
+
+65
+00:04:20,780 --> 00:04:25,380
+Next up is area of land, using traverse and offset surveys.
+
+66
+00:04:26,850 --> 00:04:31,484
+And if you want more practice questions like these, the Show Your Working study
+
+67
+00:04:31,484 --> 00:04:33,712
+guide for your course is linked below.
+
+68
+00:04:33,712 --> 00:04:35,120
+See you in the next one.
