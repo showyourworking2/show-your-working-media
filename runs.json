@@ -76,20 +76,16 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T08:30",
-      "text": "Script run: FIN09, FIN18, MEA02, MEA03 scripted (sympy check + fresh review passed)"
-    },
-    {
       "at": "2026-12-21T08:50",
       "text": "Interactive run: FIN08 and its Short published (public)"
     },
     {
       "at": "2026-12-21T09:55:15+10:00",
-      "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
+      "text": "Script run: wrote and checked MEA04\u2013MEA07 (sympy + fresh review passed) \u2192 scripted"
     },
     {
       "at": "2026-12-21T10:21:00+10:00",
-      "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
+      "text": "Production run: no scripts ready (MEA04\u2013MEA07 already claimed narrating at 09:57 by another run), nothing made"
     },
     {
       "at": "2026-12-21T11:52:12+10:00",
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T16:12",
       "text": "Interactive run: CAL16 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T16:26",
+      "text": "Production run: Mac busy (another Claude session is using the computer), MAT03 not started; next run retries"
     }
   ]
 }
