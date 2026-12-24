@@ -12808,11 +12808,25 @@
     }
    ],
    "order": 210,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "FjrWZ9PvwCY",
+   "publish_at": "2026-12-24T23:52:30+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "4 m/s plus 3 m/s isn't 7 #maths #shorts",
+     "status": "live",
+     "yt_id": "SUyzPAucmSA",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/73f17b8e3704176918bacc7900c708b9ca87cff3/short0.mp4",
+     "ig_caption_file": "work/SVE06/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vectors in Context: Rivers, Wind and Forces",
+   "upload_sha": "73f17b8e3704176918bacc7900c708b9ca87cff3"
   },
   {
    "id": "SCX05",

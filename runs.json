@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-23T11:45:00+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written."
-    },
-    {
       "at": "2026-12-23T12:27:00+10:00",
       "text": "Reel posted: Centre and radius in under a minute"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T23:06",
       "text": "Interactive run: SVE04 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T23:52",
+      "text": "Interactive run: SVE06 and its Short published (public)"
     }
   ]
 }
