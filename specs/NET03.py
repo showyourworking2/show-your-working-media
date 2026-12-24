@@ -194,6 +194,13 @@ SCENES.append(dict(padtop=150, beats=[
   (0, "up",  '<div class="srow"><span class="eq mr">v − e + f = 2</span><span class="sm">connected planar graphs</span></div>', "v minus e plus f equals two", ""),
   (1, "stamp", '<div class="tag gap">Next up: Walks, trails, paths, circuits and cycles →</div>', None, ""),]))
 
+# fit-to-screen: shrink the contents of tall slides
+for _i, _z in {1: 84}.items():
+    _e = SCENES[_i]['els'][0]
+    SCENES[_i]['els'][0] = (_e[0], _e[1], _e[2] + '<i class="fit%d"></i><style>.scene .content:has(.fit%d) > * { zoom:%.2f }</style>' % (_z, _z, _z / 100)) + tuple(_e[3:])
+    SCENES[_i]['padtop'] = 0
+# end fit
+
 YT = dict(
     title="Euler's Formula for Planar Graphs: Find the Faces in 1 Line",
     hook="Planar graphs and Euler's formula v − e + f = 2: how to redraw a graph as planar, how to count faces (including the outside face), and how to use Euler's formula to find the number of faces, edges or vertices.",

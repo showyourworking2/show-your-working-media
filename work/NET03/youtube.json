@@ -1,0 +1,38 @@
+{
+ "title": "Euler's Formula for Planar Graphs: Find the Faces in 1 Line",
+ "description": "Planar graphs and Euler's formula v − e + f = 2: how to redraw a graph as planar, how to count faces (including the outside face), and how to use Euler's formula to find the number of faces, edges or vertices.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How many faces?\n0:28 What planar means\n1:16 Faces and the outside face\n1:55 Euler's formula: v − e + f = 2\n3:02 Redrawing a graph as planar\n4:00 Using Euler's formula to find edges\n4:41 Back to the hook: 6 faces\n5:13 Common mistakes that cost marks\n5:55 Exam-style question\n6:49 Summary\n\nWhat's covered\n• Planar graphs: graphs that can be drawn with no edges crossing\n• Redrawing a graph to remove crossings\n• Faces, including the outside (infinite) face\n• Euler's formula v − e + f = 2 for connected planar graphs, and why it works\n• Rearranging Euler's formula to find faces, edges or vertices\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, QCE General Maths, VCE General Maths, VCE Specialist Maths, WACE Maths Applications. It assumes you know graph terms: vertices, edges and degree.\n\nShow your working.\n\n#maths #networks #generalmaths",
+ "tags": [
+  "planar graphs",
+  "euler's formula",
+  "euler's formula graphs",
+  "v - e + f = 2",
+  "faces of a graph",
+  "planar graph",
+  "graphs and networks",
+  "networks general maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "QCE General Maths maths",
+  "VCE General Maths maths",
+  "VCE Specialist Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 A connected planar graph has 8 vertices and 12 edges. How many faces?",
+  "3:02 Redraw a graph with crossings as a planar graph and check Euler's formula.",
+  "4:00 A connected planar graph has 10 vertices and 7 faces. How many edges?",
+  "5:55 A connected planar graph has 8 edges and 5 faces. Find the vertices, then the faces after one more edge is added."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "ACT BSSS Mathematical Applications Unit 3",
+  "VCE Specialist Maths Unit 1"
+ ]
+}
