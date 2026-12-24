@@ -12595,11 +12595,25 @@
     }
    ],
    "order": 207,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "P0PVA-Kg5Lw",
+   "publish_at": "2026-12-24T22:42:48+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How far east is 200 km on 060°? #maths #shorts",
+     "status": "live",
+     "yt_id": "NM-mvgacr8Q",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d2afe341f19c2545cb671bd46b5abcb9ee64c2d0/short0.mp4",
+     "ig_caption_file": "work/SVE02/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vector Components, Unit Vectors and Position Vectors",
+   "upload_sha": "d2afe341f19c2545cb671bd46b5abcb9ee64c2d0"
   },
   {
    "id": "SVE03",
