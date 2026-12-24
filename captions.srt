@@ -1,0 +1,279 @@
+1
+00:00:00,750 --> 00:00:03,580
+Here's a promise about any group of thirteen people.
+
+2
+00:00:05,060 --> 00:00:06,710
+Do you need to ask when they were born?
+
+3
+00:00:08,110 --> 00:00:08,279
+No.
+
+4
+00:00:08,279 --> 00:00:11,273
+At least two of them share a birth month, guaranteed.
+
+5
+00:00:11,273 --> 00:00:15,849
+By the end of this video you'll prove statements like that, and count overlapping
+
+6
+00:00:15,849 --> 00:00:17,600
+groups without double counting.
+
+7
+00:00:19,020 --> 00:00:21,181
+This is the pigeonhole principle.
+
+8
+00:00:21,181 --> 00:00:25,240
+Put more pigeons than holes, and some hole holds at least two.
+
+9
+00:00:26,710 --> 00:00:30,470
+Thirteen people are the pigeons, and twelve months are the holes.
+
+10
+00:00:31,950 --> 00:00:38,184
+More generally, with N objects in k boxes, some box holds at least N divided by k,
+
+11
+00:00:38,184 --> 00:00:39,020
+rounded up.
+
+12
+00:00:40,460 --> 00:00:45,428
+So in a class of thirty, some month has at least thirty over twelve, rounded up,
+
+13
+00:00:45,428 --> 00:00:46,980
+which is three birthdays.
+
+14
+00:00:48,400 --> 00:00:50,713
+A drawer has socks in three colours.
+
+15
+00:00:50,713 --> 00:00:52,641
+You pull them out in the dark.
+
+16
+00:00:52,641 --> 00:00:54,890
+How many guarantee a matching pair?
+
+17
+00:00:56,350 --> 00:00:57,859
+Think of the worst case.
+
+18
+00:00:57,859 --> 00:01:00,310
+The first three could all be different.
+
+19
+00:01:01,740 --> 00:01:04,029
+The fourth must match one of them.
+
+20
+00:01:04,029 --> 00:01:05,510
+So the answer is four.
+
+21
+00:01:06,950 --> 00:01:10,810
+Guaranteed means it works in the worst case, not just when you're lucky.
+
+22
+00:01:12,230 --> 00:01:14,003
+Now counting with overlaps.
+
+23
+00:01:14,003 --> 00:01:19,190
+How many whole numbers from one to one hundred are divisible by two or by five?
+
+24
+00:01:20,670 --> 00:01:24,670
+There are fifty multiples of two, and twenty multiples of five.
+
+25
+00:01:26,130 --> 00:01:28,730
+But the multiples of ten were counted twice.
+
+26
+00:01:28,730 --> 00:01:30,030
+There are ten of them.
+
+27
+00:01:31,490 --> 00:01:36,800
+Add, then subtract the overlap: fifty plus twenty minus ten is sixty.
+
+28
+00:01:38,220 --> 00:01:43,170
+With three sets, add the singles, subtract the pairs, then add back the triple.
+
+29
+00:01:44,620 --> 00:01:47,050
+Divisible by two, three or five.
+
+30
+00:01:47,050 --> 00:01:50,620
+The singles are fifty, thirty three and twenty.
+
+31
+00:01:52,120 --> 00:01:58,040
+The pairs are multiples of six, ten and fifteen: sixteen, ten and six.
+
+32
+00:01:59,540 --> 00:02:02,640
+The triple is multiples of thirty, and there are three.
+
+33
+00:02:04,070 --> 00:02:09,101
+So the total is one hundred and three, minus thirty two, plus three, which is
+
+34
+00:02:09,101 --> 00:02:09,950
+seventy four.
+
+35
+00:02:11,370 --> 00:02:15,443
+Counting one thing two ways also proves identities.
+
+36
+00:02:15,443 --> 00:02:17,120
+Here's Pascal's rule.
+
+37
+00:02:18,550 --> 00:02:22,090
+Choosing r people from n can be done in n choose r ways.
+
+38
+00:02:23,610 --> 00:02:25,606
+Now pick one person, Alex.
+
+39
+00:02:25,606 --> 00:02:28,370
+Either Alex is in the group, or not.
+
+40
+00:02:29,800 --> 00:02:34,267
+If Alex is in, choose the other r minus one from n minus one.
+
+41
+00:02:34,267 --> 00:02:37,050
+If not, choose all r from n minus one.
+
+42
+00:02:38,540 --> 00:02:41,374
+Those cases don't overlap, so add them.
+
+43
+00:02:41,374 --> 00:02:43,190
+That proves the identity.
+
+44
+00:02:44,610 --> 00:02:47,120
+Now, the mistakes that cost marks.
+
+45
+00:02:48,540 --> 00:02:49,324
+Mistake one.
+
+46
+00:02:49,324 --> 00:02:53,050
+Answering what might happen, instead of what must happen.
+
+47
+00:02:54,560 --> 00:02:57,280
+Use the worst case, then add one more.
+
+48
+00:02:58,780 --> 00:02:59,538
+Mistake two.
+
+49
+00:02:59,538 --> 00:03:02,190
+Forgetting to add back the triple overlap.
+
+50
+00:03:03,680 --> 00:03:07,920
+It was added three times and removed three times, so add it once.
+
+51
+00:03:09,340 --> 00:03:11,456
+Here's an exam style question.
+
+52
+00:03:11,456 --> 00:03:11,950
+Part a.
+
+53
+00:03:11,950 --> 00:03:16,535
+How many people guarantee that at least four share a birth month?
+
+54
+00:03:16,535 --> 00:03:17,029
+Part b.
+
+55
+00:03:17,029 --> 00:03:22,460
+How many integers from one to two hundred are divisible by three or by seven?
+
+56
+00:03:23,910 --> 00:03:26,150
+Pause the video and have a go first.
+
+57
+00:03:27,620 --> 00:03:28,528
+Welcome back.
+
+58
+00:03:28,528 --> 00:03:31,879
+In the worst case, every month has three people.
+
+59
+00:03:31,879 --> 00:03:35,370
+That's thirty six, so one more makes thirty seven.
+
+60
+00:03:36,890 --> 00:03:42,332
+For part b, there are sixty six multiples of three, twenty eight multiples of seven,
+
+61
+00:03:42,332 --> 00:03:44,470
+and nine multiples of twenty one.
+
+62
+00:03:45,890 --> 00:03:49,510
+Sixty six plus twenty eight minus nine is eighty five.
+
+63
+00:03:50,930 --> 00:03:52,309
+So, three things.
+
+64
+00:03:52,309 --> 00:03:55,717
+For pigeonhole, decide what the boxes are.
+
+65
+00:03:55,717 --> 00:03:58,557
+For guarantees, use the worst case.
+
+66
+00:03:58,557 --> 00:04:03,750
+And for overlaps, add singles, subtract pairs, add back triples.
+
+67
+00:04:05,230 --> 00:04:09,450
+Next up is number systems: rational and irrational numbers.
+
+68
+00:04:10,930 --> 00:04:15,508
+And if you want more practice questions like these, the Show Your Working study
+
+69
+00:04:15,508 --> 00:04:17,709
+guide for your course is linked below.
+
+70
+00:04:17,709 --> 00:04:19,100
+See you in the next one.
