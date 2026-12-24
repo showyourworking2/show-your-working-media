@@ -1,0 +1,187 @@
+1
+00:00:00,750 --> 00:00:07,250
+Find a vector at right angles to both one, two, three, and four, five, six.
+
+2
+00:00:08,660 --> 00:00:11,540
+So you set up two dot products and solve them, right?
+
+3
+00:00:13,000 --> 00:00:15,196
+You can, but there's a one line way.
+
+4
+00:00:15,196 --> 00:00:20,260
+By the end of this video you'll use the cross product for perpendiculars and areas.
+
+5
+00:00:21,680 --> 00:00:26,500
+The cross product of a and b is a new vector, at right angles to both.
+
+6
+00:00:27,890 --> 00:00:32,000
+The first component is a two b three, minus a three b two.
+
+7
+00:00:33,500 --> 00:00:37,470
+The second is a three b one, minus a one b three.
+
+8
+00:00:38,930 --> 00:00:42,170
+The third is a one b two, minus a two b one.
+
+9
+00:00:43,590 --> 00:00:48,870
+For our two vectors, the first component is twelve minus fifteen, negative three.
+
+10
+00:00:50,350 --> 00:00:53,614
+The second is twelve minus six, which is six.
+
+11
+00:00:53,614 --> 00:00:56,950
+The third is five minus eight, negative three.
+
+12
+00:00:58,400 --> 00:01:04,615
+Check with a dot product: negative three, plus twelve, minus nine, is zero.
+
+13
+00:01:04,615 --> 00:01:06,190
+It's perpendicular.
+
+14
+00:01:07,610 --> 00:01:13,520
+The length of a cross b is the length of a, times the length of b, times sine theta.
+
+15
+00:01:14,970 --> 00:01:19,335
+That's exactly the area of the parallelogram with sides a and b.
+
+16
+00:01:19,335 --> 00:01:21,040
+A triangle is half of it.
+
+17
+00:01:22,500 --> 00:01:29,450
+Take a equals three, zero, zero, and b equals one, four, zero.
+
+18
+00:01:30,910 --> 00:01:34,429
+The cross product is zero, zero, twelve.
+
+19
+00:01:34,429 --> 00:01:36,980
+So the triangle has area six.
+
+20
+00:01:38,400 --> 00:01:39,320
+Order matters.
+
+21
+00:01:39,320 --> 00:01:42,410
+b cross a points the opposite way to a cross b.
+
+22
+00:01:43,860 --> 00:01:48,230
+Parallel vectors give the zero vector, because sine theta is zero.
+
+23
+00:01:49,680 --> 00:01:51,700
+And i cross j equals k.
+
+24
+00:01:53,120 --> 00:01:55,170
+Now, the mistakes that cost marks.
+
+25
+00:01:56,610 --> 00:01:57,441
+Mistake one.
+
+26
+00:01:57,441 --> 00:01:59,520
+Flipping the middle component.
+
+27
+00:02:00,960 --> 00:02:02,730
+It starts with a three b one.
+
+28
+00:02:04,180 --> 00:02:05,140
+Mistake two.
+
+29
+00:02:05,140 --> 00:02:06,660
+Swapping the order.
+
+30
+00:02:08,090 --> 00:02:10,560
+Swapping the order reverses the direction.
+
+31
+00:02:11,980 --> 00:02:14,324
+Here's an exam style question.
+
+32
+00:02:14,324 --> 00:02:20,654
+Find the area of the triangle with vertices A one, zero, zero, B zero, two, zero,
+
+33
+00:02:20,654 --> 00:02:22,530
+and C zero, zero, three.
+
+34
+00:02:23,970 --> 00:02:26,520
+Pause the video and have a go first.
+
+35
+00:02:27,960 --> 00:02:29,301
+Welcome back.
+
+36
+00:02:29,301 --> 00:02:32,497
+A B is negative one, two, zero.
+
+37
+00:02:32,497 --> 00:02:35,900
+A C is negative one, zero, three.
+
+38
+00:02:37,350 --> 00:02:40,270
+Their cross product is six, three, two.
+
+39
+00:02:41,740 --> 00:02:44,870
+Its length is seven, so the area is three and a half.
+
+40
+00:02:46,290 --> 00:02:47,570
+So, three things.
+
+41
+00:02:47,570 --> 00:02:50,808
+The cross product is perpendicular to both.
+
+42
+00:02:50,808 --> 00:02:52,465
+Its length is an area.
+
+43
+00:02:52,465 --> 00:02:53,820
+And order matters.
+
+44
+00:02:55,260 --> 00:02:57,450
+Next up is equations of lines.
+
+45
+00:02:58,910 --> 00:03:03,431
+And if you want more practice questions like these, the Show Your Working study
+
+46
+00:03:03,431 --> 00:03:05,606
+guide for your course is linked below.
+
+47
+00:03:05,606 --> 00:03:06,980
+See you in the next one.

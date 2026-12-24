@@ -1,0 +1,170 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene00.wav",
+  "duration": 21.1,
+  "beats": [
+   [
+    0.22,
+    6.72
+   ],
+   [
+    8.13,
+    11.01
+   ],
+   [
+    12.47,
+    19.73
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene01.wav",
+  "duration": 23.26,
+  "beats": [
+   [
+    1.38,
+    6.2
+   ],
+   [
+    7.59,
+    11.7
+   ],
+   [
+    13.2,
+    17.17
+   ],
+   [
+    18.63,
+    21.87
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene02.wav",
+  "duration": 25.36,
+  "beats": [
+   [
+    1.39,
+    6.67
+   ],
+   [
+    8.15,
+    14.75
+   ],
+   [
+    16.2,
+    23.99
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene03.wav",
+  "duration": 32.1,
+  "beats": [
+   [
+    1.38,
+    7.29
+   ],
+   [
+    8.74,
+    14.81
+   ],
+   [
+    16.27,
+    23.22
+   ],
+   [
+    24.68,
+    30.75
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene04.wav",
+  "duration": 16.03,
+  "beats": [
+   [
+    1.37,
+    5.38
+   ],
+   [
+    6.83,
+    11.2
+   ],
+   [
+    12.65,
+    14.67
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene05.wav",
+  "duration": 20.21,
+  "beats": [
+   [
+    1.38,
+    3.43
+   ],
+   [
+    4.87,
+    7.78
+   ],
+   [
+    9.22,
+    10.99
+   ],
+   [
+    12.44,
+    14.92
+   ],
+   [
+    16.35,
+    18.82
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene06.wav",
+  "duration": 35.64,
+  "beats": [
+   [
+    1.39,
+    11.94
+   ],
+   [
+    13.38,
+    15.93
+   ],
+   [
+    17.37,
+    25.31
+   ],
+   [
+    26.76,
+    29.68
+   ],
+   [
+    31.15,
+    34.28
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE08/vs/scene07.wav",
+  "duration": 22.1395,
+  "beats": [
+   [
+    1.36,
+    8.89
+   ],
+   [
+    10.33,
+    12.52
+   ],
+   [
+    13.98,
+    22.05
+   ]
+  ]
+ }
+]
