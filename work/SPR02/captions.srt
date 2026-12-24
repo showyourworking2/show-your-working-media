@@ -1,0 +1,223 @@
+1
+00:00:00,750 --> 00:00:06,905
+Put one, two, three, and so on into n squared minus n plus forty one.
+
+2
+00:00:06,905 --> 00:00:09,670
+Every answer seems to be prime.
+
+3
+00:00:11,140 --> 00:00:13,323
+It works forty times in a row.
+
+4
+00:00:13,323 --> 00:00:15,360
+So it's always prime, right?
+
+5
+00:00:16,800 --> 00:00:16,997
+No.
+
+6
+00:00:16,997 --> 00:00:18,443
+At forty one it fails.
+
+7
+00:00:18,443 --> 00:00:23,503
+By the end of this video you'll prove statements for every whole number using
+
+8
+00:00:23,503 --> 00:00:24,160
+induction.
+
+9
+00:00:25,580 --> 00:00:26,922
+Put in forty one.
+
+10
+00:00:26,922 --> 00:00:31,580
+You get forty one squared, minus forty one, plus forty one.
+
+11
+00:00:33,070 --> 00:00:35,810
+That's just forty one squared, which isn't prime.
+
+12
+00:00:37,280 --> 00:00:40,960
+Checking examples can never prove something for every n.
+
+13
+00:00:40,960 --> 00:00:41,880
+Induction can.
+
+14
+00:00:43,300 --> 00:00:45,021
+Step one, the base case.
+
+15
+00:00:45,021 --> 00:00:49,970
+Show the statement is true for the first value, usually n equals one.
+
+16
+00:00:51,340 --> 00:00:53,137
+Step two, the assumption.
+
+17
+00:00:53,137 --> 00:00:55,510
+Suppose it's true for n equals k.
+
+18
+00:00:56,940 --> 00:00:57,721
+Step three.
+
+19
+00:00:57,721 --> 00:01:01,340
+Use that to show it's true for n equals k plus one.
+
+20
+00:01:02,790 --> 00:01:07,810
+It's like dominoes: the first one falls, and each one knocks over the next.
+
+21
+00:01:09,230 --> 00:01:14,990
+Prove that one plus two, up to n, equals n times n plus one, on two.
+
+22
+00:01:16,470 --> 00:01:19,190
+For n equals one, both sides are one.
+
+23
+00:01:20,720 --> 00:01:25,180
+Assume the sum up to k is k times k plus one, on two.
+
+24
+00:01:26,660 --> 00:01:28,923
+Add the next term, k plus one.
+
+25
+00:01:28,923 --> 00:01:34,730
+Take out the common factor, and you get k plus one, times k plus two, on two.
+
+26
+00:01:36,150 --> 00:01:40,630
+Now prove seven to the n, minus one, is divisible by six.
+
+27
+00:01:42,080 --> 00:01:44,596
+For n equals one you get six.
+
+28
+00:01:44,596 --> 00:01:45,030
+True.
+
+29
+00:01:46,510 --> 00:01:52,290
+Assume seven to the k, minus one, equals six m, where m is a whole number.
+
+30
+00:01:53,750 --> 00:02:00,050
+Then seven to the k plus one, minus one, is seven times six m plus one, minus one.
+
+31
+00:02:01,530 --> 00:02:04,123
+That's six times seven m plus one.
+
+32
+00:02:04,123 --> 00:02:06,030
+So it's divisible by six.
+
+33
+00:02:07,450 --> 00:02:09,940
+Now, the mistakes that cost marks.
+
+34
+00:02:11,380 --> 00:02:12,247
+Mistake one.
+
+35
+00:02:12,247 --> 00:02:13,910
+Skipping the base case.
+
+36
+00:02:15,400 --> 00:02:17,980
+Without the first domino, nothing falls.
+
+37
+00:02:19,420 --> 00:02:20,213
+Mistake two.
+
+38
+00:02:20,213 --> 00:02:22,990
+Starting with what you're trying to prove.
+
+39
+00:02:24,320 --> 00:02:27,490
+Start from the assumption, and work towards the result.
+
+40
+00:02:28,910 --> 00:02:30,905
+Here's an exam style question.
+
+41
+00:02:30,905 --> 00:02:35,960
+Prove by induction that the sum of the first n odd numbers equals n squared.
+
+42
+00:02:37,420 --> 00:02:39,530
+Pause the video and have a go first.
+
+43
+00:02:40,980 --> 00:02:42,025
+Welcome back.
+
+44
+00:02:42,025 --> 00:02:45,320
+For n equals one, one equals one squared.
+
+45
+00:02:46,790 --> 00:02:50,080
+Assume the first k odd numbers add to k squared.
+
+46
+00:02:51,560 --> 00:02:54,773
+Add the next odd number, two k plus one.
+
+47
+00:02:54,773 --> 00:02:57,343
+You get k plus one, all squared.
+
+48
+00:02:57,343 --> 00:02:59,190
+So it's true for all n.
+
+49
+00:03:00,610 --> 00:03:01,947
+So, three things.
+
+50
+00:03:01,947 --> 00:03:03,520
+Prove the base case.
+
+51
+00:03:03,520 --> 00:03:04,779
+Assume it for k.
+
+52
+00:03:04,779 --> 00:03:07,060
+Then prove it for k plus one.
+
+53
+00:03:08,580 --> 00:03:10,510
+Next up is De Moivre's theorem.
+
+54
+00:03:12,000 --> 00:03:16,482
+And if you want more practice questions like these, the Show Your Working study
+
+55
+00:03:16,482 --> 00:03:18,638
+guide for your course is linked below.
+
+56
+00:03:18,638 --> 00:03:20,000
+See you in the next one.
