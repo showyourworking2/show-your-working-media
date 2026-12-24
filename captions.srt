@@ -1,0 +1,531 @@
+1
+00:00:00,750 --> 00:00:02,614
+Here's a quick challenge.
+
+2
+00:00:02,614 --> 00:00:08,652
+Draw a graph with five vertices, where the degrees are three, three, two, two and
+
+3
+00:00:08,652 --> 00:00:08,950
+one.
+
+4
+00:00:10,470 --> 00:00:11,445
+Go on, try it.
+
+5
+00:00:11,445 --> 00:00:16,180
+Most people start drawing, add an edge, rub it out, and add another.
+
+6
+00:00:17,720 --> 00:00:20,768
+But it can never work, no matter how clever you are.
+
+7
+00:00:20,768 --> 00:00:25,281
+There's a one-line reason, and by the end of this video you'll spot it in two
+
+8
+00:00:25,281 --> 00:00:25,750
+seconds.
+
+9
+00:00:27,170 --> 00:00:28,469
+First, the words.
+
+10
+00:00:28,469 --> 00:00:34,890
+A graph, or network, is a set of dots called vertices, joined by lines called edges.
+
+11
+00:00:36,360 --> 00:00:40,753
+The degree of a vertex is the number of edges that meet at it.
+
+12
+00:00:40,753 --> 00:00:43,375
+A has two edges, so A has degree two.
+
+13
+00:00:43,375 --> 00:00:44,650
+B has degree four.
+
+14
+00:00:46,150 --> 00:00:48,494
+Between B and D there are two edges.
+
+15
+00:00:48,494 --> 00:00:52,140
+These are called multiple edges, and both of them count.
+
+16
+00:00:53,630 --> 00:00:57,927
+At D there's an edge that starts and finishes at the same vertex.
+
+17
+00:00:57,927 --> 00:01:03,481
+That's a loop, and a loop adds two to the degree, because both of its ends are at D.
+
+18
+00:01:03,481 --> 00:01:06,390
+So D has degree two plus two, which is four.
+
+19
+00:01:07,880 --> 00:01:09,857
+And E has no edges at all.
+
+20
+00:01:09,857 --> 00:01:13,050
+It's an isolated vertex, with degree zero.
+
+21
+00:01:14,470 --> 00:01:16,650
+Now add up all the degrees.
+
+22
+00:01:16,650 --> 00:01:20,930
+Two plus four plus two plus four plus zero is twelve.
+
+23
+00:01:22,290 --> 00:01:23,708
+Count the edges.
+
+24
+00:01:23,708 --> 00:01:28,052
+A B, A C, B C, two between B and D, and the loop.
+
+25
+00:01:28,052 --> 00:01:29,559
+That's six edges.
+
+26
+00:01:29,559 --> 00:01:32,750
+And twelve is exactly two times six.
+
+27
+00:01:34,240 --> 00:01:35,631
+That's no accident.
+
+28
+00:01:35,631 --> 00:01:41,193
+Every edge has two ends, so every edge adds exactly two to the total degree.
+
+29
+00:01:41,193 --> 00:01:44,780
+A loop too: both its ends are at the same vertex.
+
+30
+00:01:46,240 --> 00:01:50,071
+So the sum of the degrees is always twice the number of edges.
+
+31
+00:01:50,071 --> 00:01:53,160
+Which means the sum of the degrees is always even.
+
+32
+00:01:54,580 --> 00:01:58,373
+Exam questions also expect you to name the type of graph.
+
+33
+00:01:58,373 --> 00:01:59,970
+Here are three you need.
+
+34
+00:02:01,410 --> 00:02:05,227
+A simple graph has no loops and no multiple edges.
+
+35
+00:02:05,227 --> 00:02:08,280
+At most one edge joins any two vertices.
+
+36
+00:02:09,770 --> 00:02:14,783
+A complete graph is a simple graph where every pair of vertices is joined.
+
+37
+00:02:14,783 --> 00:02:17,290
+With four vertices, that's six edges.
+
+38
+00:02:18,720 --> 00:02:24,405
+A bipartite graph splits its vertices into two groups, and every edge joins a vertex
+
+39
+00:02:24,405 --> 00:02:26,977
+in one group to a vertex in the other.
+
+40
+00:02:26,977 --> 00:02:28,940
+No edge stays inside a group.
+
+41
+00:02:30,450 --> 00:02:33,090
+For complete graphs there's a shortcut.
+
+42
+00:02:33,090 --> 00:02:38,573
+With n vertices, each one joins to n minus one others, but that counts every edge
+
+43
+00:02:38,573 --> 00:02:38,979
+twice.
+
+44
+00:02:38,979 --> 00:02:43,040
+So the number of edges is n times n minus one, all over two.
+
+45
+00:02:44,460 --> 00:02:45,254
+Example one.
+
+46
+00:02:45,254 --> 00:02:47,306
+Drawing a network from a table.
+
+47
+00:02:47,306 --> 00:02:51,807
+The table gives the road distances in kilometres between five towns.
+
+48
+00:02:51,807 --> 00:02:54,190
+A dash means there's no direct road.
+
+49
+00:02:55,450 --> 00:02:57,721
+Draw a vertex for each town.
+
+50
+00:02:57,721 --> 00:03:02,425
+Then each number in one half of the table becomes an edge.
+
+51
+00:03:02,425 --> 00:03:06,480
+P to Q is twelve, P to R is eight, Q to R is five.
+
+52
+00:03:07,780 --> 00:03:12,241
+Q to S is nine, R to T is fourteen, and S to T is six.
+
+53
+00:03:12,241 --> 00:03:18,684
+The table is symmetric, so read only one half of it, or you'll draw every road
+
+54
+00:03:18,684 --> 00:03:19,180
+twice.
+
+55
+00:03:20,720 --> 00:03:24,161
+A graph with numbers on its edges is a weighted graph.
+
+56
+00:03:24,161 --> 00:03:27,028
+The weights can be distances, times or costs.
+
+57
+00:03:27,028 --> 00:03:30,660
+The total length of these roads is fifty four kilometres.
+
+58
+00:03:32,200 --> 00:03:36,142
+And if some roads were one way, those edges would become arrows.
+
+59
+00:03:36,142 --> 00:03:38,360
+That's a directed graph, or digraph.
+
+60
+00:03:39,780 --> 00:03:40,576
+Example two.
+
+61
+00:03:40,576 --> 00:03:42,499
+Drawing a network from a map.
+
+62
+00:03:42,499 --> 00:03:47,872
+Each Australian state and territory is a vertex, and an edge joins two of them if
+
+63
+00:03:47,872 --> 00:03:49,530
+they share a land border.
+
+64
+00:03:51,020 --> 00:03:55,641
+Western Australia borders the Northern Territory and South Australia.
+
+65
+00:03:55,641 --> 00:04:00,129
+The Northern Territory also borders South Australia and Queensland.
+
+66
+00:04:00,129 --> 00:04:04,750
+South Australia borders Queensland, New South Wales and Victoria too.
+
+67
+00:04:06,190 --> 00:04:08,642
+Queensland borders New South Wales.
+
+68
+00:04:08,642 --> 00:04:13,686
+New South Wales borders Victoria, and it completely surrounds the A C T.
+
+69
+00:04:13,686 --> 00:04:17,890
+And Tasmania has no land border, so it's an isolated vertex.
+
+70
+00:04:19,350 --> 00:04:20,724
+That's ten edges.
+
+71
+00:04:20,724 --> 00:04:23,068
+Check it with the degree sum.
+
+72
+00:04:23,068 --> 00:04:29,695
+Two, three, five, three, four, two, one and zero add to twenty, which is two times
+
+73
+00:04:29,695 --> 00:04:30,018
+ten.
+
+74
+00:04:30,018 --> 00:04:31,150
+It checks out.
+
+75
+00:04:32,640 --> 00:04:36,115
+Notice the network doesn't care about shape or distance.
+
+76
+00:04:36,115 --> 00:04:38,660
+It only shows which places are connected.
+
+77
+00:04:40,080 --> 00:04:41,851
+Back to the challenge.
+
+78
+00:04:41,851 --> 00:04:46,520
+Five vertices with degrees three, three, two, two and one.
+
+79
+00:04:47,990 --> 00:04:49,297
+Add the degrees.
+
+80
+00:04:49,297 --> 00:04:53,710
+Three plus three plus two plus two plus one is eleven.
+
+81
+00:04:55,140 --> 00:05:00,605
+But the sum of the degrees must be twice the number of edges, so it must be even.
+
+82
+00:05:00,605 --> 00:05:01,550
+Eleven is odd.
+
+83
+00:05:02,980 --> 00:05:04,909
+So that graph is impossible.
+
+84
+00:05:04,909 --> 00:05:07,114
+There's no point drawing at all.
+
+85
+00:05:07,114 --> 00:05:12,833
+And here's the quick way to see it: a graph always has an even number of odd degree
+
+86
+00:05:12,833 --> 00:05:13,453
+vertices.
+
+87
+00:05:13,453 --> 00:05:17,173
+This list has three odd degrees, three, three and one.
+
+88
+00:05:17,173 --> 00:05:18,000
+So it's out.
+
+89
+00:05:19,360 --> 00:05:21,750
+Now, the mistakes that cost marks.
+
+90
+00:05:23,070 --> 00:05:23,972
+Mistake one.
+
+91
+00:05:23,972 --> 00:05:27,127
+Counting a loop as one towards the degree.
+
+92
+00:05:27,127 --> 00:05:31,486
+Think back to vertex D, with its loop and two other edges.
+
+93
+00:05:31,486 --> 00:05:33,890
+Students say D has degree three.
+
+94
+00:05:35,380 --> 00:05:39,667
+A loop has two ends, and both are at D, so it adds two.
+
+95
+00:05:39,667 --> 00:05:41,070
+D has degree four.
+
+96
+00:05:42,440 --> 00:05:43,268
+Mistake two.
+
+97
+00:05:43,268 --> 00:05:47,267
+Counting the edges of a complete graph with five vertices.
+
+98
+00:05:47,267 --> 00:05:52,577
+Each vertex joins to four others, so students write five times four, which is
+
+99
+00:05:52,577 --> 00:05:53,060
+twenty.
+
+100
+00:05:54,580 --> 00:05:58,616
+That counts every edge twice, once from each end.
+
+101
+00:05:58,616 --> 00:05:59,770
+Divide by two.
+
+102
+00:05:59,770 --> 00:06:02,900
+Five times four over two is ten edges.
+
+103
+00:06:04,320 --> 00:06:06,584
+Here's an exam style question.
+
+104
+00:06:06,584 --> 00:06:07,112
+Part a.
+
+105
+00:06:07,112 --> 00:06:09,677
+A complete graph has six vertices.
+
+106
+00:06:09,677 --> 00:06:11,790
+How many edges does it have?
+
+107
+00:06:11,790 --> 00:06:12,318
+Part b.
+
+108
+00:06:12,318 --> 00:06:14,884
+What is the degree of each vertex?
+
+109
+00:06:14,884 --> 00:06:15,412
+Part c.
+
+110
+00:06:15,412 --> 00:06:20,920
+Is it possible to draw a graph with seven vertices, each of degree three?
+
+111
+00:06:22,420 --> 00:06:24,680
+Pause the video and have a go first.
+
+112
+00:06:26,110 --> 00:06:27,278
+Welcome back.
+
+113
+00:06:27,278 --> 00:06:27,907
+Part a.
+
+114
+00:06:27,907 --> 00:06:32,849
+Use n times n minus one, over two, with n equal to six.
+
+115
+00:06:32,849 --> 00:06:38,510
+Six times five is thirty, and thirty over two is fifteen edges.
+
+116
+00:06:39,810 --> 00:06:40,348
+Part b.
+
+117
+00:06:40,348 --> 00:06:45,348
+In a complete graph, each vertex is joined to every other vertex.
+
+118
+00:06:45,348 --> 00:06:49,502
+There are five others, so each vertex has degree five.
+
+119
+00:06:49,502 --> 00:06:54,810
+Check: six vertices times five is thirty, which is two times fifteen.
+
+120
+00:06:56,140 --> 00:06:56,646
+Part c.
+
+121
+00:06:56,646 --> 00:07:02,354
+Seven vertices of degree three give a degree sum of seven times three, which is
+
+122
+00:07:02,354 --> 00:07:03,149
+twenty one.
+
+123
+00:07:03,149 --> 00:07:06,328
+That's odd, but the degree sum must be even.
+
+124
+00:07:06,328 --> 00:07:07,990
+So no, it's impossible.
+
+125
+00:07:09,410 --> 00:07:11,967
+So, the key terms in one line each.
+
+126
+00:07:11,967 --> 00:07:16,717
+The degree of a vertex counts its edges, and a loop counts twice.
+
+127
+00:07:16,717 --> 00:07:20,517
+The sum of the degrees is twice the number of edges.
+
+128
+00:07:20,517 --> 00:07:26,070
+And a complete graph with n vertices has n times n minus one over two edges.
+
+129
+00:07:27,610 --> 00:07:31,817
+Next up in the playlist is planar graphs and Euler's formula, where you'll find out
+
+130
+00:07:31,817 --> 00:07:34,300
+when a graph can be drawn with no edges crossing.
+
+131
+00:07:35,770 --> 00:07:40,039
+And if you want more practice questions like these, the Show Your Working study
+
+132
+00:07:40,039 --> 00:07:42,093
+guide for your course is linked below.
+
+133
+00:07:42,093 --> 00:07:43,390
+See you in the next one.
