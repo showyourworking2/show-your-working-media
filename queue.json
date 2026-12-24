@@ -11769,11 +11769,25 @@
     }
    ],
    "order": 195,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "LknYUZfANiY",
+   "publish_at": "2026-12-24T18:41:42+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The shortest route uses MORE roads #shorts",
+     "status": "live",
+     "yt_id": "yl9MiyqAqGY",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/06a9c3e0b7a87a0973289740bae348b916e99485/short0.mp4",
+     "ig_caption_file": "work/NET06/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Dijkstra's Algorithm: Shortest Path in 3 Steps",
+   "upload_sha": "06a9c3e0b7a87a0973289740bae348b916e99485"
   },
   {
    "id": "NET05",
