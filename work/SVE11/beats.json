@@ -1,0 +1,170 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene00.wav",
+  "duration": 20.27,
+  "beats": [
+   [
+    0.21,
+    5.76
+   ],
+   [
+    7.24,
+    8.28
+   ],
+   [
+    9.87,
+    18.89
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene01.wav",
+  "duration": 33.04,
+  "beats": [
+   [
+    1.38,
+    12.29
+   ],
+   [
+    13.71,
+    20.17
+   ],
+   [
+    21.57,
+    28.17
+   ],
+   [
+    29.61,
+    31.64
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene02.wav",
+  "duration": 17.72,
+  "beats": [
+   [
+    1.4,
+    5.33
+   ],
+   [
+    6.87,
+    10.69
+   ],
+   [
+    12.17,
+    16.33
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene03.wav",
+  "duration": 19.5,
+  "beats": [
+   [
+    1.4,
+    3.01
+   ],
+   [
+    4.48,
+    7.92
+   ],
+   [
+    9.36,
+    12.22
+   ],
+   [
+    13.68,
+    18.11
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene04.wav",
+  "duration": 32.63,
+  "beats": [
+   [
+    1.4,
+    11.72
+   ],
+   [
+    13.13,
+    23.14
+   ],
+   [
+    24.56,
+    31.24
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene05.wav",
+  "duration": 23.78,
+  "beats": [
+   [
+    1.39,
+    3.84
+   ],
+   [
+    5.29,
+    8.24
+   ],
+   [
+    9.72,
+    11.72
+   ],
+   [
+    13.19,
+    17.46
+   ],
+   [
+    18.94,
+    22.41
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene06.wav",
+  "duration": 45.48,
+  "beats": [
+   [
+    1.37,
+    17.99
+   ],
+   [
+    19.4,
+    21.79
+   ],
+   [
+    23.25,
+    28.66
+   ],
+   [
+    30.1,
+    36.51
+   ],
+   [
+    37.93,
+    44.12
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE11/vs/scene07.wav",
+  "duration": 24.794833333333333,
+  "beats": [
+   [
+    1.36,
+    11.88
+   ],
+   [
+    13.45,
+    15.69
+   ],
+   [
+    17.15,
+    24.75
+   ]
+  ]
+ }
+]
