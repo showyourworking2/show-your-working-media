@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-23T14:35:00+10:00",
-      "text": "Production run: VoiceStudio still ignores typing (script box unchanged after 3 methods, 5th time). ALG07 put back to scripted; nothing made."
-    },
-    {
       "at": "2026-12-23T15:44+10:00",
       "text": "Script run: buffer full (6 scripted), nothing to write"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-25T00:34",
       "text": "Interactive run: SPR02 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-25T00:43",
+      "text": "Interactive run: SCX04 and its Short published (public)"
     }
   ]
 }

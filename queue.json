@@ -13169,11 +13169,25 @@
     }
    ],
    "order": 214,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "cE6xjdYiZpc",
+   "publish_at": "2026-12-25T00:43:30+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "(1+i)^8 in one line #maths #shorts",
+     "status": "live",
+     "yt_id": "tGcUyKZ4q7Q",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f2b0d061d441e330430f34b8cc44f7766d7ae279/short0.mp4",
+     "ig_caption_file": "work/SCX04/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "De Moivre's Theorem: Powers of Complex Numbers",
+   "upload_sha": "f2b0d061d441e330430f34b8cc44f7766d7ae279"
   },
   {
    "id": "SVE07",
