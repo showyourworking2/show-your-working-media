@@ -1,0 +1,523 @@
+1
+00:00:00,750 --> 00:00:02,275
+Here's an exam question.
+
+2
+00:00:02,275 --> 00:00:06,151
+A connected planar graph has eight vertices and twelve edges.
+
+3
+00:00:06,151 --> 00:00:07,930
+How many faces does it have?
+
+4
+00:00:09,390 --> 00:00:12,374
+You could try to draw it and count the regions.
+
+5
+00:00:12,374 --> 00:00:14,850
+That's slow, and it's easy to miss one.
+
+6
+00:00:16,330 --> 00:00:19,850
+There's a famous formula that gives the answer in one line.
+
+7
+00:00:19,850 --> 00:00:24,803
+By the end of this video, you'll know it, you'll know why it works, and you'll know
+
+8
+00:00:24,803 --> 00:00:27,070
+the one face almost everybody forgets.
+
+9
+00:00:28,490 --> 00:00:30,481
+First, what does planar mean?
+
+10
+00:00:30,481 --> 00:00:35,630
+A graph is planar if it can be drawn on a flat page with no edges crossing.
+
+11
+00:00:37,080 --> 00:00:38,524
+Look at this graph.
+
+12
+00:00:38,524 --> 00:00:41,563
+Four vertices, and every pair is joined.
+
+13
+00:00:41,563 --> 00:00:44,754
+The edges A D and B C cross in the middle.
+
+14
+00:00:44,754 --> 00:00:45,970
+So is it planar?
+
+15
+00:00:47,510 --> 00:00:48,731
+The key word is can.
+
+16
+00:00:48,731 --> 00:00:53,067
+A graph is about which vertices are joined, not where you put the dots.
+
+17
+00:00:53,067 --> 00:00:56,120
+So you're allowed to move vertices and bend edges.
+
+18
+00:00:57,460 --> 00:01:00,889
+Move B into the middle of the triangle A, C, D.
+
+19
+00:01:00,889 --> 00:01:05,849
+Every vertex is still joined to every other one, the same six edges.
+
+20
+00:01:05,849 --> 00:01:07,600
+But now nothing crosses.
+
+21
+00:01:09,040 --> 00:01:10,620
+So this graph is planar.
+
+22
+00:01:10,620 --> 00:01:15,360
+If you can find just one drawing with no crossings, the graph is planar.
+
+23
+00:01:16,780 --> 00:01:21,596
+When a planar graph is drawn with no crossings, its edges split the page into
+
+24
+00:01:21,596 --> 00:01:22,910
+regions called faces.
+
+25
+00:01:24,420 --> 00:01:26,581
+This graph looks like a house.
+
+26
+00:01:26,581 --> 00:01:30,615
+Inside the square, the diagonal A C makes two triangles.
+
+27
+00:01:30,615 --> 00:01:31,839
+That's two faces.
+
+28
+00:01:31,839 --> 00:01:33,640
+The roof is a third face.
+
+29
+00:01:35,150 --> 00:01:35,511
+And here's the one people forget.
+
+30
+00:01:35,511 --> 00:01:36,245
+The region outside the graph, all the way around it, is a face too.
+
+31
+00:01:36,245 --> 00:01:36,760
+It's called the outside face, or infinite face.
+
+32
+00:01:38,270 --> 00:01:45,217
+So this graph has four faces.
+
+33
+00:01:45,217 --> 00:01:54,080
+It has five vertices and seven edges.
+
+34
+00:01:55,500 --> 00:01:56,663
+Now try this.
+
+35
+00:01:56,663 --> 00:01:59,527
+Vertices minus edges plus faces.
+
+36
+00:01:59,527 --> 00:02:02,570
+Five minus seven plus four is two.
+
+37
+00:02:04,030 --> 00:02:06,824
+Try the four vertex graph from before.
+
+38
+00:02:06,824 --> 00:02:12,266
+Four vertices, six edges, and four faces: three triangles and the outside.
+
+39
+00:02:12,266 --> 00:02:15,060
+Four minus six plus four is two again.
+
+40
+00:02:16,570 --> 00:02:18,341
+That's Euler's formula.
+
+41
+00:02:18,341 --> 00:02:22,960
+For any connected planar graph, v minus e plus f equals two.
+
+42
+00:02:24,480 --> 00:02:29,183
+Connected means you can get from any vertex to any other along the edges.
+
+43
+00:02:29,183 --> 00:02:31,116
+The graph is all in one piece.
+
+44
+00:02:31,116 --> 00:02:34,660
+And you count the faces in a drawing with no crossings.
+
+45
+00:02:36,160 --> 00:02:37,340
+Why does it work?
+
+46
+00:02:37,340 --> 00:02:42,616
+Start with a single vertex: one vertex, no edges, and one face, the outside.
+
+47
+00:02:42,616 --> 00:02:44,767
+One minus zero plus one is two.
+
+48
+00:02:44,767 --> 00:02:49,974
+Adding an edge that splits a face adds one edge and one face, which cancel.
+
+49
+00:02:49,974 --> 00:02:54,833
+Adding a new vertex on a new edge adds one of each, which also cancel.
+
+50
+00:02:54,833 --> 00:03:00,594
+Every connected planar graph can be built with these two moves, so the answer stays
+
+51
+00:03:00,594 --> 00:03:01,080
+at two.
+
+52
+00:03:02,500 --> 00:03:03,304
+Example one.
+
+53
+00:03:03,304 --> 00:03:07,190
+Show that this graph is planar, and check Euler's formula.
+
+54
+00:03:08,670 --> 00:03:15,407
+It has two triangles, A B C and D E F, and three edges joining them: A E, B D and C
+
+55
+00:03:15,407 --> 00:03:15,569
+F.
+
+56
+00:03:15,569 --> 00:03:18,410
+Right now, some of the edges cross.
+
+57
+00:03:19,860 --> 00:03:20,735
+Redraw it.
+
+58
+00:03:20,735 --> 00:03:27,734
+Put triangle A B C on the outside and triangle D E F inside it, with E near A, D
+
+59
+00:03:27,734 --> 00:03:29,571
+near B, and F near C.
+
+60
+00:03:29,571 --> 00:03:34,908
+Now A E, B D and C F go straight across, and nothing crosses.
+
+61
+00:03:34,908 --> 00:03:36,220
+So it's planar.
+
+62
+00:03:37,510 --> 00:03:38,699
+Count the faces.
+
+63
+00:03:38,699 --> 00:03:40,631
+The inner triangle is one.
+
+64
+00:03:40,631 --> 00:03:46,502
+Between the triangles there are three regions, one between each pair of joining
+
+65
+00:03:46,502 --> 00:03:46,948
+edges.
+
+66
+00:03:46,948 --> 00:03:48,582
+Plus the outside face.
+
+67
+00:03:48,582 --> 00:03:49,920
+That's five faces.
+
+68
+00:03:51,290 --> 00:03:54,474
+Six vertices, nine edges, five faces.
+
+69
+00:03:54,474 --> 00:03:57,227
+Six minus nine plus five is two.
+
+70
+00:03:57,227 --> 00:03:59,550
+Euler's formula checks out.
+
+71
+00:04:00,970 --> 00:04:01,885
+Example two.
+
+72
+00:04:01,885 --> 00:04:07,829
+A connected planar graph has ten vertices, and it divides the plane into seven
+
+73
+00:04:07,829 --> 00:04:08,286
+faces.
+
+74
+00:04:08,286 --> 00:04:10,420
+How many edges does it have?
+
+75
+00:04:11,830 --> 00:04:17,210
+Start with Euler's formula, v minus e plus f equals two.
+
+76
+00:04:17,210 --> 00:04:21,630
+Substitute: ten minus e plus seven equals two.
+
+77
+00:04:23,090 --> 00:04:25,851
+So seventeen minus e equals two.
+
+78
+00:04:25,851 --> 00:04:30,510
+That means e is seventeen minus two, which is fifteen.
+
+79
+00:04:31,960 --> 00:04:36,243
+Or rearrange first: e equals v plus f minus two.
+
+80
+00:04:36,243 --> 00:04:39,990
+Ten plus seven minus two is fifteen edges.
+
+81
+00:04:41,410 --> 00:04:42,515
+Back to the hook.
+
+82
+00:04:42,515 --> 00:04:46,545
+A connected planar graph with eight vertices and twelve edges.
+
+83
+00:04:46,545 --> 00:04:47,520
+How many faces?
+
+84
+00:04:48,950 --> 00:04:51,334
+Rearrange Euler's formula for f.
+
+85
+00:04:51,334 --> 00:04:53,420
+f equals two minus v plus e.
+
+86
+00:04:54,920 --> 00:04:57,888
+Two minus eight plus twelve is six.
+
+87
+00:04:57,888 --> 00:04:59,330
+It has six faces.
+
+88
+00:05:00,750 --> 00:05:04,850
+And here's one graph like that: a cube, squashed flat.
+
+89
+00:05:04,850 --> 00:05:09,481
+The inner square, four faces around it, and the outside face.
+
+90
+00:05:09,481 --> 00:05:11,910
+Six, just like the formula said.
+
+91
+00:05:13,330 --> 00:05:15,770
+Now, the mistakes that cost marks.
+
+92
+00:05:17,190 --> 00:05:17,998
+Mistake one.
+
+93
+00:05:17,998 --> 00:05:19,884
+Forgetting the outside face.
+
+94
+00:05:19,884 --> 00:05:25,204
+For the house, students count three faces, and get five minus seven plus three,
+
+95
+00:05:25,204 --> 00:05:26,080
+which is one.
+
+96
+00:05:27,530 --> 00:05:29,667
+Count the outside face as well.
+
+97
+00:05:29,667 --> 00:05:33,596
+That's four faces, and five minus seven plus four is two.
+
+98
+00:05:33,596 --> 00:05:37,870
+If you ever get one instead of two, look for the outside face.
+
+99
+00:05:39,280 --> 00:05:39,995
+Mistake two.
+
+100
+00:05:39,995 --> 00:05:44,760
+Saying a graph isn't planar because its edges cross in the drawing you're given.
+
+101
+00:05:46,240 --> 00:05:48,794
+A crossing in one drawing proves nothing.
+
+102
+00:05:48,794 --> 00:05:53,714
+Planar means it can be redrawn with no crossings, like the four vertex graph we
+
+103
+00:05:53,714 --> 00:05:54,150
+redrew.
+
+104
+00:05:55,473 --> 00:05:57,658
+Here's an exam style question.
+
+105
+00:05:57,658 --> 00:06:01,737
+A connected planar graph has eight edges and five faces.
+
+106
+00:06:01,737 --> 00:06:02,247
+Part a.
+
+107
+00:06:02,247 --> 00:06:04,504
+How many vertices does it have?
+
+108
+00:06:04,504 --> 00:06:05,014
+Part b.
+
+109
+00:06:05,014 --> 00:06:11,132
+One more edge is added, joining two of the existing vertices, and the graph is still
+
+110
+00:06:11,132 --> 00:06:11,642
+planar.
+
+111
+00:06:11,642 --> 00:06:13,973
+How many faces does it have now?
+
+112
+00:06:15,423 --> 00:06:17,573
+Pause the video and have a go first.
+
+113
+00:06:18,993 --> 00:06:20,038
+Welcome back.
+
+114
+00:06:20,038 --> 00:06:20,600
+Part a.
+
+115
+00:06:20,600 --> 00:06:23,172
+Rearrange Euler's formula for v.
+
+116
+00:06:23,172 --> 00:06:25,422
+v equals two plus e minus f.
+
+117
+00:06:25,422 --> 00:06:30,003
+That's two plus eight minus five, which is five vertices.
+
+118
+00:06:31,463 --> 00:06:31,965
+Part b.
+
+119
+00:06:31,965 --> 00:06:36,272
+There are still five vertices, and now there are nine edges.
+
+120
+00:06:36,272 --> 00:06:40,363
+So f equals two minus five plus nine, which is six faces.
+
+121
+00:06:41,733 --> 00:06:43,038
+That makes sense.
+
+122
+00:06:43,038 --> 00:06:48,103
+The new edge cuts one face into two, so you gain exactly one face.
+
+123
+00:06:49,523 --> 00:06:52,105
+So, planar graphs in one line each.
+
+124
+00:06:52,105 --> 00:06:55,941
+Planar means it can be drawn with no edges crossing.
+
+125
+00:06:55,941 --> 00:07:00,219
+Faces are the regions, and that includes the outside face.
+
+126
+00:07:00,219 --> 00:07:04,793
+And for a connected planar graph, v minus e plus f equals two.
+
+127
+00:07:06,263 --> 00:07:11,597
+Next up in the playlist is walks, trails, paths, circuits and cycles, the words exam
+
+128
+00:07:11,597 --> 00:07:15,153
+questions use for every kind of route through a network.
+
+129
+00:07:16,583 --> 00:07:20,869
+And if you want more practice questions like these, the Show Your Working study
+
+130
+00:07:20,869 --> 00:07:22,931
+guide for your course is linked below.
+
+131
+00:07:22,931 --> 00:07:24,233
+See you in the next one.
