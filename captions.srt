@@ -1,0 +1,187 @@
+1
+00:00:00,750 --> 00:00:03,880
+Work out one plus i, to the power of eight.
+
+2
+00:00:05,320 --> 00:00:07,420
+So you expand eight brackets, right?
+
+3
+00:00:08,780 --> 00:00:08,969
+No.
+
+4
+00:00:08,969 --> 00:00:11,802
+It takes one line, and the answer is sixteen.
+
+5
+00:00:11,802 --> 00:00:16,966
+By the end of this video you'll raise any complex number to any whole number power
+
+6
+00:00:16,966 --> 00:00:18,540
+with De Moivre's theorem.
+
+7
+00:00:19,960 --> 00:00:23,130
+Write the number in polar form, r cis theta.
+
+8
+00:00:24,600 --> 00:00:29,715
+Then to raise it to a whole number power n, raise the modulus to the power n, and
+
+9
+00:00:29,715 --> 00:00:31,420
+multiply the argument by n.
+
+10
+00:00:32,840 --> 00:00:36,860
+One plus i has modulus root two and argument pi on four.
+
+11
+00:00:38,380 --> 00:00:41,424
+Root two to the power eight is sixteen.
+
+12
+00:00:41,424 --> 00:00:44,000
+Eight times pi on four is two pi.
+
+13
+00:00:45,390 --> 00:00:48,190
+Sixteen cis two pi is just sixteen.
+
+14
+00:00:49,610 --> 00:00:50,694
+Why is it true?
+
+15
+00:00:50,694 --> 00:00:55,970
+Multiplying complex numbers multiplies the moduli and adds the arguments.
+
+16
+00:00:57,450 --> 00:01:01,297
+By induction: it is clearly true for n equals one.
+
+17
+00:01:01,297 --> 00:01:05,220
+If it works for k, multiply once more by cis theta.
+
+18
+00:01:06,750 --> 00:01:12,440
+The argument becomes k theta plus theta, which is k plus one, times theta.
+
+19
+00:01:13,860 --> 00:01:16,972
+De Moivre also builds trig identities.
+
+20
+00:01:16,972 --> 00:01:21,640
+Take cos theta plus i sine theta, and square it two ways.
+
+21
+00:01:23,120 --> 00:01:27,010
+De Moivre says it's cos two theta plus i sine two theta.
+
+22
+00:01:28,470 --> 00:01:34,100
+Expanding gives cos squared minus sine squared, plus two i sine cos.
+
+23
+00:01:35,500 --> 00:01:40,080
+Match the real and imaginary parts, and you have both double angle formulas.
+
+24
+00:01:41,500 --> 00:01:43,730
+Now, the mistakes that cost marks.
+
+25
+00:01:45,150 --> 00:01:45,992
+Mistake one.
+
+26
+00:01:45,992 --> 00:01:48,590
+Multiplying the modulus by the power.
+
+27
+00:01:50,080 --> 00:01:52,441
+The modulus is raised to the power.
+
+28
+00:01:52,441 --> 00:01:54,600
+Only the argument is multiplied.
+
+29
+00:01:56,050 --> 00:01:56,999
+Mistake two.
+
+30
+00:01:56,999 --> 00:01:59,370
+Powering each part separately.
+
+31
+00:02:00,830 --> 00:02:02,730
+Convert to polar form first.
+
+32
+00:02:04,150 --> 00:02:06,291
+Here's an exam style question.
+
+33
+00:02:06,291 --> 00:02:10,360
+Find one minus i, to the power of six, in Cartesian form.
+
+34
+00:02:11,810 --> 00:02:14,010
+Pause the video and have a go first.
+
+35
+00:02:15,480 --> 00:02:16,432
+Welcome back.
+
+36
+00:02:16,432 --> 00:02:21,120
+The modulus is root two and the argument is negative pi on four.
+
+37
+00:02:22,600 --> 00:02:24,702
+Root two to the six is eight.
+
+38
+00:02:24,702 --> 00:02:28,400
+Six times the argument is negative three pi on two.
+
+39
+00:02:29,900 --> 00:02:33,200
+That angle points straight up, so the answer is eight i.
+
+40
+00:02:34,620 --> 00:02:36,037
+So, three things.
+
+41
+00:02:36,037 --> 00:02:37,872
+Convert to polar form.
+
+42
+00:02:37,872 --> 00:02:39,372
+Power the modulus.
+
+43
+00:02:39,372 --> 00:02:41,540
+And multiply the argument.
+
+44
+00:02:43,030 --> 00:02:45,860
+Next up is vectors in three dimensions.
+
+45
+00:02:47,280 --> 00:02:51,549
+And if you want more practice questions like these, the Show Your Working study
+
+46
+00:02:51,549 --> 00:02:53,603
+guide for your course is linked below.
+
+47
+00:02:53,603 --> 00:02:54,900
+See you in the next one.
