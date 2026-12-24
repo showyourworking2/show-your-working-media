@@ -140,6 +140,14 @@ SCENES.append(dict(padtop=150, beats=[
   (0, "up",  '<div class="srow"><span class="eq mr">Aⁿ</span><span class="sm">technology, then interpret in context</span></div>', "for powers", ""),
   (1, "stamp", '<div class="tag gap">Next up: Communication and dominance matrices →</div>', None, ""),]))
 
+
+# fit-to-screen: shrink the contents of tall slides
+for _i, _z in {2: 84, 3: 90, 4: 74, 5: 72, 7: 90}.items():
+    _e = SCENES[_i]['els'][0]
+    SCENES[_i]['els'][0] = (_e[0], _e[1], _e[2] + '<i class="fit%d"></i><style>.scene .content:has(.fit%d) > * { zoom:%.2f }</style>' % (_z, _z, _z / 100)) + tuple(_e[3:])
+    SCENES[_i]['padtop'] = 0
+# end fit
+
 YT = dict(
     title="Matrix Costing: Every Total in 1 Multiplication",
     hook="How to use matrix multiplication for costing problems: total sales, revenue, cost and profit, and how to set up the matrices in the right order. Plus powers of matrices with technology and how to interpret the answer.",

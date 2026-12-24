@@ -129,6 +129,14 @@ SCENES.append(dict(padtop=170, beats=[
   (0, "up",  '<div class="srow"><span class="eq mr">' + frac("δy", "y") + '</span><span class="sm">× 100 for a percentage</span></div>', "for a percentage", ""),
   (1, "stamp", '<div class="tag gap">Next up: The second derivative →</div>', None, ""),]))
 
+
+# fit-to-screen: shrink the contents of tall slides
+for _i, _z in {3: 84, 4: 92, 7: 82, 8: 80}.items():
+    _e = SCENES[_i]['els'][0]
+    SCENES[_i]['els'][0] = (_e[0], _e[1], _e[2] + '<i class="fit%d"></i><style>.scene .content:has(.fit%d) > * { zoom:%.2f }</style>' % (_z, _z, _z / 100)) + tuple(_e[3:])
+    SCENES[_i]['padtop'] = 0
+# end fit
+
 YT = dict(
     title="Increments Formula: Estimate Any Small Change in 1 Step",
     hook="How to use the increments formula δy ≈ (dy/dx) × δx to estimate small changes, approximate values like √16.2, and find percentage changes and errors with derivatives.",
