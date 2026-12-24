@@ -12510,11 +12510,25 @@
     }
    ],
    "order": 206,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "8JXUhaqB1ag",
+   "publish_at": "2026-12-24T21:50:34+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "3 km + 4 km isn't 7 km #maths #shorts",
+     "status": "live",
+     "yt_id": "TwykNm9bq1k",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5680144a731c62e23d2e46af67cf92f9e1e50f20/short0.mp4",
+     "ig_caption_file": "work/SVE01/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vectors in 2D: Adding, Subtracting and Scaling",
+   "upload_sha": "5680144a731c62e23d2e46af67cf92f9e1e50f20"
   },
   {
    "id": "SVE02",
