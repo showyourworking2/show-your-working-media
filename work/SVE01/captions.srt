@@ -1,0 +1,251 @@
+1
+00:00:00,750 --> 00:00:04,220
+Walk three kilometres east, then four kilometres north.
+
+2
+00:00:05,620 --> 00:00:08,220
+So you're seven kilometres from where you started?
+
+3
+00:00:09,570 --> 00:00:10,551
+No, you're five.
+
+4
+00:00:10,551 --> 00:00:15,272
+By the end of this video you'll add, subtract and scale vectors, and know why
+
+5
+00:00:15,272 --> 00:00:17,050
+direction changes the answer.
+
+6
+00:00:18,470 --> 00:00:20,237
+A scalar has size only.
+
+7
+00:00:20,237 --> 00:00:23,540
+Distance, speed, mass and time are scalars.
+
+8
+00:00:25,020 --> 00:00:27,169
+A vector has size and direction.
+
+9
+00:00:27,169 --> 00:00:30,190
+Displacement, velocity and force are vectors.
+
+10
+00:00:31,660 --> 00:00:36,051
+We write a vector with a squiggle underneath, or in bold in print.
+
+11
+00:00:36,051 --> 00:00:39,910
+An arrow over two letters means from one point to another.
+
+12
+00:00:41,410 --> 00:00:44,970
+Its length is called the magnitude, written with bars.
+
+13
+00:00:44,970 --> 00:00:48,200
+The two walks give a resultant of magnitude five.
+
+14
+00:00:49,620 --> 00:00:52,454
+To add vectors, join them head to tail.
+
+15
+00:00:52,454 --> 00:00:54,270
+Start b where a finishes.
+
+16
+00:00:55,700 --> 00:00:58,460
+The sum runs from the start of a to the end of b.
+
+17
+00:00:59,960 --> 00:01:03,950
+The order doesn't matter: a plus b equals b plus a.
+
+18
+00:01:05,370 --> 00:01:08,040
+Multiplying a vector by a number stretches it.
+
+19
+00:01:09,520 --> 00:01:12,430
+Two a is twice as long, in the same direction.
+
+20
+00:01:13,900 --> 00:01:17,490
+Negative a has the same length, but points the opposite way.
+
+21
+00:01:18,900 --> 00:01:24,920
+So subtracting is just adding the negative: a minus b equals a plus negative b.
+
+22
+00:01:26,340 --> 00:01:27,468
+Back to the walk.
+
+23
+00:01:27,468 --> 00:01:31,050
+East and north are at right angles, so use Pythagoras.
+
+24
+00:01:32,520 --> 00:01:36,640
+The square root of three squared plus four squared is five kilometres.
+
+25
+00:01:38,100 --> 00:01:40,501
+For direction, measure from north.
+
+26
+00:01:40,501 --> 00:01:46,010
+Tan theta is three over four, so theta is about thirty six point nine degrees.
+
+27
+00:01:47,470 --> 00:01:52,560
+So the displacement is five kilometres, on a bearing of about zero three seven.
+
+28
+00:01:53,980 --> 00:01:59,508
+A car drives at twenty metres per second east, then turns and drives at twenty
+
+29
+00:01:59,508 --> 00:01:59,934
+north.
+
+30
+00:01:59,934 --> 00:02:02,060
+What's the change in velocity?
+
+31
+00:02:03,520 --> 00:02:06,860
+The speed hasn't changed, so is it zero?
+
+32
+00:02:06,860 --> 00:02:07,110
+No.
+
+33
+00:02:08,540 --> 00:02:13,830
+Change is final minus initial: north minus east, which is north plus west.
+
+34
+00:02:15,300 --> 00:02:20,625
+Its magnitude is twenty root two, about twenty eight point three metres per second,
+
+35
+00:02:20,625 --> 00:02:22,100
+towards the north west.
+
+36
+00:02:23,520 --> 00:02:25,700
+Now, the mistakes that cost marks.
+
+37
+00:02:27,120 --> 00:02:28,006
+Mistake one.
+
+38
+00:02:28,006 --> 00:02:29,630
+Adding the magnitudes.
+
+39
+00:02:31,100 --> 00:02:33,940
+That only works when both vectors point the same way.
+
+40
+00:02:35,390 --> 00:02:36,250
+Mistake two.
+
+41
+00:02:36,250 --> 00:02:38,470
+Subtracting in the wrong order.
+
+42
+00:02:39,940 --> 00:02:42,670
+A change is always final minus initial.
+
+43
+00:02:44,090 --> 00:02:46,233
+Here's an exam style question.
+
+44
+00:02:46,233 --> 00:02:52,092
+A force of twelve newtons east and a force of five newtons north act on an object.
+
+45
+00:02:52,092 --> 00:02:52,592
+Part a.
+
+46
+00:02:52,592 --> 00:02:53,949
+Find the resultant.
+
+47
+00:02:53,949 --> 00:02:54,449
+Part b.
+
+48
+00:02:54,449 --> 00:02:57,450
+What third force would keep it in balance?
+
+49
+00:02:58,840 --> 00:03:01,250
+Pause the video and have a go first.
+
+50
+00:03:02,710 --> 00:03:03,573
+Welcome back.
+
+51
+00:03:03,573 --> 00:03:08,683
+The forces are at right angles, so the magnitude is the square root of twelve
+
+52
+00:03:08,683 --> 00:03:12,200
+squared plus five squared, which is thirteen newtons.
+
+53
+00:03:13,670 --> 00:03:19,260
+Tan theta from north is twelve over five, so the bearing is about zero six seven.
+
+54
+00:03:20,700 --> 00:03:26,300
+To balance it, apply the negative: thirteen newtons on a bearing of about two four
+
+55
+00:03:26,300 --> 00:03:26,710
+seven.
+
+56
+00:03:28,130 --> 00:03:29,315
+So, three things.
+
+57
+00:03:29,315 --> 00:03:31,893
+A vector has magnitude and direction.
+
+58
+00:03:31,893 --> 00:03:33,427
+Add them head to tail.
+
+59
+00:03:33,427 --> 00:03:37,190
+And a change, or a difference, is adding the negative.
+
+60
+00:03:38,650 --> 00:03:41,320
+Next up is vector components and unit vectors.
+
+61
+00:03:42,770 --> 00:03:47,303
+And if you want more practice questions like these, the Show Your Working study
+
+62
+00:03:47,303 --> 00:03:49,483
+guide for your course is linked below.
+
+63
+00:03:49,483 --> 00:03:50,860
+See you in the next one.
