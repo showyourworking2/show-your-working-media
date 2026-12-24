@@ -1,0 +1,231 @@
+1
+00:00:00,750 --> 00:00:05,360
+A boat points straight across a river and drives at four metres per second.
+
+2
+00:00:05,360 --> 00:00:07,020
+The current flows at three.
+
+3
+00:00:08,410 --> 00:00:11,600
+So it goes straight across at four metres per second, right?
+
+4
+00:00:13,050 --> 00:00:13,240
+No.
+
+5
+00:00:13,240 --> 00:00:16,023
+It moves at five, and lands well downstream.
+
+6
+00:00:16,023 --> 00:00:21,210
+By the end of this video you'll solve river, wind and force problems with vectors.
+
+7
+00:00:22,630 --> 00:00:26,838
+The boat's velocity over the ground is its velocity through the water, plus the
+
+8
+00:00:26,838 --> 00:00:28,010
+velocity of the water.
+
+9
+00:00:29,460 --> 00:00:32,150
+Add them head to tail, just like any vectors.
+
+10
+00:00:33,630 --> 00:00:39,150
+The same idea works for a plane: airspeed plus wind gives ground velocity.
+
+11
+00:00:40,570 --> 00:00:42,890
+The river is one hundred metres wide.
+
+12
+00:00:42,890 --> 00:00:45,900
+Only the across part gets you to the other side.
+
+13
+00:00:47,370 --> 00:00:52,270
+So the time is one hundred divided by four, which is twenty five seconds.
+
+14
+00:00:53,710 --> 00:00:58,385
+In that time the current carries you three times twenty five, seventy five metres
+
+15
+00:00:58,385 --> 00:00:59,020
+downstream.
+
+16
+00:01:00,510 --> 00:01:04,600
+Your actual speed is the magnitude: five metres per second.
+
+17
+00:01:06,020 --> 00:01:10,690
+To land directly opposite, point upstream so your velocity cancels the current.
+
+18
+00:01:12,160 --> 00:01:17,378
+You need four sine theta to equal three, so theta is about forty eight point six
+
+19
+00:01:17,378 --> 00:01:19,270
+degrees from straight across.
+
+20
+00:01:20,710 --> 00:01:25,195
+Now your speed across is only root seven, and the trip takes about thirty seven
+
+21
+00:01:25,195 --> 00:01:26,330
+point eight seconds.
+
+22
+00:01:27,750 --> 00:01:31,145
+The velocity of A relative to B is what B sees.
+
+23
+00:01:31,145 --> 00:01:34,540
+It's the velocity of A minus the velocity of B.
+
+24
+00:01:35,990 --> 00:01:40,530
+Say car A goes east at sixty, and car B goes north at eighty.
+
+25
+00:01:41,980 --> 00:01:48,180
+Then A relative to B is sixty i minus eighty j, with a magnitude of one hundred.
+
+26
+00:01:49,600 --> 00:01:53,350
+If an object stays still, the forces on it add to zero.
+
+27
+00:01:54,820 --> 00:01:59,500
+A hundred newton sign hangs from two cables, each at forty five degrees to the
+
+28
+00:01:59,500 --> 00:02:00,160
+horizontal.
+
+29
+00:02:01,650 --> 00:02:07,100
+The upward parts must hold the weight: two T sine forty five equals one hundred.
+
+30
+00:02:08,550 --> 00:02:12,090
+So each tension is about seventy point seven newtons.
+
+31
+00:02:13,510 --> 00:02:15,620
+Now, the mistakes that cost marks.
+
+32
+00:02:17,060 --> 00:02:17,943
+Mistake one.
+
+33
+00:02:17,943 --> 00:02:20,520
+Adding the speeds as plain numbers.
+
+34
+00:02:21,960 --> 00:02:25,520
+These velocities are at right angles, so use Pythagoras.
+
+35
+00:02:26,980 --> 00:02:27,872
+Mistake two.
+
+36
+00:02:27,872 --> 00:02:30,250
+Subtracting the wrong way round.
+
+37
+00:02:31,730 --> 00:02:34,230
+A relative to B is A minus B.
+
+38
+00:02:35,650 --> 00:02:37,763
+Here's an exam style question.
+
+39
+00:02:37,763 --> 00:02:42,834
+A plane heads north with an airspeed of two hundred kilometres per hour.
+
+40
+00:02:42,834 --> 00:02:45,581
+A wind of fifty blows towards the east.
+
+41
+00:02:45,581 --> 00:02:46,074
+Part a.
+
+42
+00:02:46,074 --> 00:02:47,624
+Find the ground speed.
+
+43
+00:02:47,624 --> 00:02:48,117
+Part b.
+
+44
+00:02:48,117 --> 00:02:50,300
+Find the bearing it travels on.
+
+45
+00:02:51,770 --> 00:02:54,010
+Pause the video and have a go first.
+
+46
+00:02:55,530 --> 00:02:56,614
+Welcome back.
+
+47
+00:02:56,614 --> 00:03:00,200
+The velocity is fifty i plus two hundred j.
+
+48
+00:03:01,680 --> 00:03:05,780
+Its magnitude is about two hundred and six kilometres per hour.
+
+49
+00:03:07,250 --> 00:03:12,276
+Tan theta from north is fifty over two hundred, so the bearing is about zero one
+
+50
+00:03:12,276 --> 00:03:12,590
+four.
+
+51
+00:03:14,010 --> 00:03:15,358
+So, three things.
+
+52
+00:03:15,358 --> 00:03:17,419
+Velocities add as vectors.
+
+53
+00:03:17,419 --> 00:03:20,194
+Relative velocity is a subtraction.
+
+54
+00:03:20,194 --> 00:03:22,890
+And forces in balance add to zero.
+
+55
+00:03:24,370 --> 00:03:26,860
+Next up is vectors in three dimensions.
+
+56
+00:03:28,280 --> 00:03:32,247
+And if you want more practice questions like these, the Show Your Working study
+
+57
+00:03:32,247 --> 00:03:34,155
+guide for your course is linked below.
+
+58
+00:03:34,155 --> 00:03:35,360
+See you in the next one.

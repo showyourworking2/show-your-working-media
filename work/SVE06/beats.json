@@ -1,0 +1,188 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene00.wav",
+  "duration": 22.09,
+  "beats": [
+   [
+    0.21,
+    6.48
+   ],
+   [
+    7.87,
+    11.06
+   ],
+   [
+    12.51,
+    20.67
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene01.wav",
+  "duration": 19.33,
+  "beats": [
+   [
+    1.43,
+    6.81
+   ],
+   [
+    8.26,
+    10.95
+   ],
+   [
+    12.43,
+    17.95
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene02.wav",
+  "duration": 26.78,
+  "beats": [
+   [
+    1.38,
+    6.71
+   ],
+   [
+    8.18,
+    13.08
+   ],
+   [
+    14.52,
+    19.83
+   ],
+   [
+    21.32,
+    25.41
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene03.wav",
+  "duration": 23.1,
+  "beats": [
+   [
+    1.38,
+    6.05
+   ],
+   [
+    7.52,
+    14.63
+   ],
+   [
+    16.07,
+    21.69
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene04.wav",
+  "duration": 23.24,
+  "beats": [
+   [
+    1.43,
+    8.22
+   ],
+   [
+    9.67,
+    14.21
+   ],
+   [
+    15.66,
+    21.86
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene05.wav",
+  "duration": 25.23,
+  "beats": [
+   [
+    1.38,
+    5.13
+   ],
+   [
+    6.6,
+    11.94
+   ],
+   [
+    13.43,
+    18.88
+   ],
+   [
+    20.33,
+    23.87
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene06.wav",
+  "duration": 23.5,
+  "beats": [
+   [
+    1.38,
+    3.49
+   ],
+   [
+    4.93,
+    8.39
+   ],
+   [
+    9.83,
+    13.39
+   ],
+   [
+    14.85,
+    18.12
+   ],
+   [
+    19.6,
+    22.1
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene07.wav",
+  "duration": 39.71,
+  "beats": [
+   [
+    1.42,
+    16.07
+   ],
+   [
+    17.54,
+    19.78
+   ],
+   [
+    21.3,
+    25.97
+   ],
+   [
+    27.45,
+    31.55
+   ],
+   [
+    33.02,
+    38.36
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SVE06/vs/scene08.wav",
+  "duration": 22.770208333333333,
+  "beats": [
+   [
+    1.36,
+    10.24
+   ],
+   [
+    11.72,
+    14.21
+   ],
+   [
+    15.63,
+    22.71
+   ]
+  ]
+ }
+]
