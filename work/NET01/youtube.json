@@ -1,0 +1,42 @@
+{
+ "title": "Network Key Terms: Spot an Impossible Graph in 2 Seconds",
+ "description": "Graphs and networks key terms explained: vertices, edges, the degree of a vertex, loops and multiple edges, the sum of degrees rule, the number of edges in a complete graph, simple, bipartite, weighted and directed graphs, and how to draw a network from a table or a map.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can you draw this graph?\n0:26 Vertices, edges and degree\n1:14 The sum of the degrees\n1:54 Simple, complete and bipartite graphs\n2:44 Drawing a network from a table\n3:39 Drawing a network from a map\n4:39 Back to the hook: why it's impossible\n5:19 Common mistakes that cost marks\n6:04 Exam-style question\n7:09 Summary\n\nWhat's covered\n• Vertices, edges, degree, loops, multiple edges and isolated vertices\n• The sum of the degrees is twice the number of edges\n• Simple, complete and bipartite graphs; edges in a complete graph\n• Weighted and directed graphs\n• Drawing a network from a table of distances and from a map\n\nWho it's for\nSenior maths students in Australia: ACT Maths Applications, NSW Maths Standard, QCE General Maths, SACE General Maths, TASC General Maths, VCE General Maths, WACE Maths Applications. It assumes you know nothing beyond basic arithmetic.\n\nShow your working.\n\n#maths #networks #generalmaths",
+ "tags": [
+  "graphs and networks",
+  "network terminology",
+  "degree of a vertex",
+  "sum of degrees",
+  "complete graph",
+  "bipartite graph",
+  "simple graph",
+  "weighted graph",
+  "directed graph",
+  "networks general maths",
+  "general maths",
+  "ACT Maths Applications maths",
+  "NSW Maths Standard maths",
+  "QCE General Maths maths",
+  "SACE General Maths maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 Draw a graph with five vertices of degrees 3, 3, 2, 2 and 1.",
+  "2:44 Draw a weighted network from a table of road distances.",
+  "3:39 Draw a network of Australian states and territories that share a land border.",
+  "6:04 Find the edges and degrees of a complete graph with 6 vertices; can 7 vertices all have degree 3?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE General Maths Unit 4 — Investing & networking",
+  "VCE General Maths Unit 2",
+  "VCE General Maths Units 3 & 4",
+  "NSW Maths Standard Year 11",
+  "WACE Mathematics Applications ATAR Unit 3",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Applications Unit 3"
+ ]
+}
