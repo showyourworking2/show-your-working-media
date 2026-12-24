@@ -1,0 +1,335 @@
+1
+00:00:00,750 --> 00:00:05,425
+A town has two thousand people and grows by five percent a year.
+
+2
+00:00:05,425 --> 00:00:08,200
+What's the population in twenty years?
+
+3
+00:00:09,640 --> 00:00:15,320
+Many people say five percent times twenty is one hundred percent, so four thousand.
+
+4
+00:00:16,800 --> 00:00:19,834
+It's actually about five thousand three hundred.
+
+5
+00:00:19,834 --> 00:00:22,804
+Each year's growth is added on top of the last.
+
+6
+00:00:22,804 --> 00:00:26,660
+By the end of this video you'll see why, and how to model it.
+
+7
+00:00:28,080 --> 00:00:33,290
+An exponential model looks like y equals a times b to the power x.
+
+8
+00:00:34,800 --> 00:00:39,230
+The number a is the starting value, because b to the power zero is one.
+
+9
+00:00:40,730 --> 00:00:43,024
+The number b is the growth factor.
+
+10
+00:00:43,024 --> 00:00:46,600
+It's what you multiply by each time x goes up by one.
+
+11
+00:00:48,080 --> 00:00:51,464
+If b is bigger than one, the quantity grows.
+
+12
+00:00:51,464 --> 00:00:54,540
+If b is between zero and one, it decays.
+
+13
+00:00:55,960 --> 00:01:01,835
+Here's a graph of y equals two hundred times one point five to the power x, with x
+
+14
+00:01:01,835 --> 00:01:02,480
+in years.
+
+15
+00:01:03,930 --> 00:01:05,746
+It starts at two hundred.
+
+16
+00:01:05,746 --> 00:01:06,399
+That's a.
+
+17
+00:01:06,399 --> 00:01:12,210
+Each year, it's multiplied by one point five, which is a fifty percent increase.
+
+18
+00:01:13,700 --> 00:01:16,113
+So after one year, three hundred.
+
+19
+00:01:16,113 --> 00:01:19,039
+After two years, four hundred and fifty.
+
+20
+00:01:19,039 --> 00:01:22,110
+After three, six hundred and seventy five.
+
+21
+00:01:23,550 --> 00:01:25,911
+Notice the gaps get bigger each time.
+
+22
+00:01:25,911 --> 00:01:29,740
+That curving upward shape is the sign of exponential growth.
+
+23
+00:01:31,160 --> 00:01:31,804
+Now decay.
+
+24
+00:01:31,804 --> 00:01:37,020
+A car worth thirty thousand dollars loses fifteen percent of its value each year.
+
+25
+00:01:38,520 --> 00:01:42,323
+If it loses fifteen percent, it keeps eighty five percent.
+
+26
+00:01:42,323 --> 00:01:45,340
+So the growth factor is zero point eight five.
+
+27
+00:01:46,840 --> 00:01:52,500
+The model is V equals thirty thousand times zero point eight five to the power t.
+
+28
+00:01:54,000 --> 00:01:59,387
+After four years, V is thirty thousand times zero point eight five to the power
+
+29
+00:01:59,387 --> 00:02:03,410
+four, about fifteen thousand six hundred and sixty dollars.
+
+30
+00:02:04,830 --> 00:02:06,036
+Back to the town.
+
+31
+00:02:06,036 --> 00:02:11,785
+The starting value is two thousand, and five percent growth means a factor of one
+
+32
+00:02:11,785 --> 00:02:12,920
+point zero five.
+
+33
+00:02:14,350 --> 00:02:19,560
+So P equals two thousand times one point zero five to the power t.
+
+34
+00:02:21,060 --> 00:02:25,754
+After twenty years that's two thousand times one point zero five to the power
+
+35
+00:02:25,754 --> 00:02:29,350
+twenty, about five thousand three hundred and seven people.
+
+36
+00:02:30,850 --> 00:02:34,834
+Adding one hundred people every year would only give four thousand.
+
+37
+00:02:34,834 --> 00:02:39,650
+Exponential growth gets ahead because five percent of a bigger number is a bigger
+
+38
+00:02:39,650 --> 00:02:40,780
+increase each year.
+
+39
+00:02:42,200 --> 00:02:43,818
+Every model has limits.
+
+40
+00:02:43,818 --> 00:02:48,110
+Suppose bacteria double every hour, starting at five hundred.
+
+41
+00:02:49,610 --> 00:02:52,186
+After three hours there are four thousand.
+
+42
+00:02:52,186 --> 00:02:53,290
+That's reasonable.
+
+43
+00:02:54,780 --> 00:02:58,826
+After twenty four hours, the model says over eight billion.
+
+44
+00:02:58,826 --> 00:03:02,530
+In real life, food and space run out long before that.
+
+45
+00:03:04,010 --> 00:03:09,281
+So in an exam, if you're asked about a limitation, say the growth can't continue
+
+46
+00:03:09,281 --> 00:03:11,060
+forever, and name a reason.
+
+47
+00:03:12,480 --> 00:03:14,660
+Now, the mistakes that cost marks.
+
+48
+00:03:16,050 --> 00:03:16,861
+Mistake one.
+
+49
+00:03:16,861 --> 00:03:21,730
+Using zero point zero five as the growth factor for five percent growth.
+
+50
+00:03:23,170 --> 00:03:26,255
+That would shrink the town almost to nothing.
+
+51
+00:03:26,255 --> 00:03:30,780
+The factor is one point zero five: the original plus five percent.
+
+52
+00:03:32,200 --> 00:03:33,160
+Mistake two.
+
+53
+00:03:33,160 --> 00:03:37,240
+Working out two times three squared as six squared.
+
+54
+00:03:38,680 --> 00:03:40,376
+The power comes first.
+
+55
+00:03:40,376 --> 00:03:44,230
+Three squared is nine, then times two is eighteen.
+
+56
+00:03:45,650 --> 00:03:47,757
+Here's an exam style question.
+
+57
+00:03:47,757 --> 00:03:53,586
+The number of fish in a lake is modelled by N equals one thousand two hundred times
+
+58
+00:03:53,586 --> 00:03:56,957
+zero point nine to the power t, with t in years.
+
+59
+00:03:56,957 --> 00:03:57,449
+Part a.
+
+60
+00:03:57,449 --> 00:03:59,345
+How many fish at the start?
+
+61
+00:03:59,345 --> 00:03:59,837
+Part b.
+
+62
+00:03:59,837 --> 00:04:02,365
+What's the yearly percentage change?
+
+63
+00:04:02,365 --> 00:04:02,856
+Part c.
+
+64
+00:04:02,856 --> 00:04:07,000
+In which year does the number first fall below six hundred?
+
+65
+00:04:08,490 --> 00:04:10,800
+Pause the video and have a go first.
+
+66
+00:04:12,250 --> 00:04:13,300
+Welcome back.
+
+67
+00:04:13,300 --> 00:04:13,865
+Part a.
+
+68
+00:04:13,865 --> 00:04:18,550
+At t equals zero, there are one thousand two hundred fish.
+
+69
+00:04:19,940 --> 00:04:20,435
+Part b.
+
+70
+00:04:20,435 --> 00:04:24,533
+The factor is zero point nine, so it keeps ninety percent.
+
+71
+00:04:24,533 --> 00:04:27,360
+That's a ten percent decrease each year.
+
+72
+00:04:28,780 --> 00:04:29,275
+Part c.
+
+73
+00:04:29,275 --> 00:04:33,659
+At t equals six, there are about six hundred and thirty eight.
+
+74
+00:04:33,659 --> 00:04:37,548
+At t equals seven, about five hundred and seventy four.
+
+75
+00:04:37,548 --> 00:04:41,790
+So it first falls below six hundred during the seventh year.
+
+76
+00:04:43,210 --> 00:04:44,596
+So, three things.
+
+77
+00:04:44,596 --> 00:04:50,550
+In y equals a times b to the power x, a is the start and b is the factor.
+
+78
+00:04:50,550 --> 00:04:54,301
+Above one means growth, below one means decay.
+
+79
+00:04:54,301 --> 00:04:58,460
+And always ask whether the model still makes sense.
+
+80
+00:04:59,930 --> 00:05:04,565
+Next up in the playlist is quadratic models, where the graph is a parabola and we
+
+81
+00:05:04,565 --> 00:05:06,110
+hunt for the highest point.
+
+82
+00:05:07,580 --> 00:05:11,922
+And if you want more practice questions like these, the Show Your Working study
+
+83
+00:05:11,922 --> 00:05:14,011
+guide for your course is linked below.
+
+84
+00:05:14,011 --> 00:05:15,330
+See you in the next one.
