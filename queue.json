@@ -12120,7 +12120,7 @@
     }
    ],
    "order": 201,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -12142,7 +12142,7 @@
     }
    ],
    "order": 202,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -12234,7 +12234,7 @@
     }
    ],
    "order": 203,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
