@@ -51,7 +51,7 @@ SCENES.append(dict(padtop=110, beats=['Now, the mistakes that cost marks.', 'Mis
   (2, 'pen', '<div class="mrow"><div class="right">' + TICK + '<span class="pen">(z − 2 − 3i)</span></div></div>', 'whole root', ''),
   (3, 'up', '<div class="mono gap">Mistake 2 · the condition</div>', None, ''),
   (3, 'pen', '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen"><span class="strike">conjugates always pair up<i></i></span></span></div></div>', 'any polynomial', ''),
-  (4, 'pen', '<div class="mrow"><div class="right">' + TICK + '<span class="pen">only with real coefficients</span></div></div>', 'to be real', ''),]))
+  (4, 'pen', '<div class="mrow"><div class="right">' + TICK + '<span class="pen">only with real coefficients</span></div></div>', 'theorem needs', ''),]))
 SCENES.append(dict(padtop=40, beats=["Here's an exam style question. One plus two i is a root of z cubed minus four z squared plus nine z minus ten. Find all the roots and factorise fully.", 'Pause the video and have a go first.', 'Welcome back. The coefficients are real, so one minus two i is also a root.', 'Together they give z squared minus two z plus five.', 'The constant is negative ten, so the last factor is z minus two. The third root is two.'],
   label='Exam-style question', pause=1, els=[
   (0, 'up', '<div class="qbox"><span class="tag small">Exam-style</span><span class="qtext">1 + 2i is a root of z³ − 4z² + 9z − 10. Find all roots and factorise.</span></div>', None, ''),
