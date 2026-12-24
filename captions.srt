@@ -1,0 +1,383 @@
+1
+00:00:00,750 --> 00:00:05,387
+Can you draw this house without lifting your pen, and without going over any line
+
+2
+00:00:05,387 --> 00:00:05,730
+twice?
+
+3
+00:00:07,180 --> 00:00:11,407
+Most people start at the roof, E, get stuck, and try again.
+
+4
+00:00:11,407 --> 00:00:14,560
+From the roof you'll fail every single time.
+
+5
+00:00:16,010 --> 00:00:18,557
+Start at a bottom corner and it can be done.
+
+6
+00:00:18,557 --> 00:00:22,610
+By the end of this video you'll know where to start, just by counting.
+
+7
+00:00:24,030 --> 00:00:25,403
+Two names to learn.
+
+8
+00:00:25,403 --> 00:00:28,581
+An Euler trail uses every edge exactly once.
+
+9
+00:00:28,581 --> 00:00:33,060
+An Euler circuit does the same, and finishes where it started.
+
+10
+00:00:34,610 --> 00:00:39,095
+You may also see them written as Eulerian trail and Eulerian circuit.
+
+11
+00:00:39,095 --> 00:00:39,810
+Same thing.
+
+12
+00:00:41,300 --> 00:00:42,842
+The test uses degrees.
+
+13
+00:00:42,842 --> 00:00:47,960
+A vertex is odd if an odd number of edges meet there, and even otherwise.
+
+14
+00:00:49,380 --> 00:00:54,090
+In a connected graph, if every vertex is even, there's an Euler circuit.
+
+15
+00:00:55,570 --> 00:01:00,094
+If exactly two vertices are odd, there's an Euler trail but no circuit.
+
+16
+00:01:00,094 --> 00:01:03,280
+It starts at one odd vertex and ends at the other.
+
+17
+00:01:04,800 --> 00:01:07,680
+With more than two odd vertices, there's neither.
+
+18
+00:01:09,100 --> 00:01:09,878
+Here's why.
+
+19
+00:01:09,878 --> 00:01:15,747
+Every time a route passes through a vertex, it uses two edges there, one in and one
+
+20
+00:01:15,747 --> 00:01:16,030
+out.
+
+21
+00:01:17,490 --> 00:01:21,440
+So a vertex you only pass through must have an even number of edges.
+
+22
+00:01:22,860 --> 00:01:25,309
+Only the start and the finish can be odd.
+
+23
+00:01:25,309 --> 00:01:29,430
+And if you finish where you started, even that vertex comes out even.
+
+24
+00:01:30,850 --> 00:01:31,946
+Example one.
+
+25
+00:01:31,946 --> 00:01:37,700
+Here A has degree four, and B, C, D and E each have degree two.
+
+26
+00:01:37,700 --> 00:01:41,170
+All even, so there's an Euler circuit.
+
+27
+00:01:42,610 --> 00:01:46,566
+For instance A, B, C, A, D, E, A.
+
+28
+00:01:46,566 --> 00:01:51,840
+Six edges, each used once, ending back at A.
+
+29
+00:01:53,260 --> 00:01:57,277
+Example two is a famous one, the bridges of Koenigsberg.
+
+30
+00:01:57,277 --> 00:02:00,434
+Four areas of land, joined by seven bridges.
+
+31
+00:02:00,434 --> 00:02:03,590
+Can you walk over every bridge exactly once?
+
+32
+00:02:04,980 --> 00:02:06,764
+Count the degrees.
+
+33
+00:02:06,764 --> 00:02:09,143
+The island, I, has five.
+
+34
+00:02:09,143 --> 00:02:11,820
+N, S and E each have three.
+
+35
+00:02:13,310 --> 00:02:14,439
+All four are odd.
+
+36
+00:02:14,439 --> 00:02:18,623
+That's more than two, so there's no Euler trail and no circuit.
+
+37
+00:02:18,623 --> 00:02:20,150
+The walk is impossible.
+
+38
+00:02:21,570 --> 00:02:24,034
+Now switch from edges to vertices.
+
+39
+00:02:24,034 --> 00:02:27,803
+A Hamiltonian path visits every vertex exactly once.
+
+40
+00:02:27,803 --> 00:02:31,790
+A Hamiltonian cycle does that and returns to the start.
+
+41
+00:02:33,260 --> 00:02:36,486
+You don't need to use every edge.
+
+42
+00:02:36,486 --> 00:02:43,330
+Here, P, Q, R, S, T, U, P visits all six vertices once and comes home.
+
+43
+00:02:43,330 --> 00:02:45,970
+That's a Hamiltonian cycle.
+
+44
+00:02:47,430 --> 00:02:49,517
+There's no degree shortcut this time.
+
+45
+00:02:49,517 --> 00:02:51,210
+You find one by trying routes.
+
+46
+00:02:52,670 --> 00:02:57,371
+In context: a snow plough that must clear every road is an Euler problem.
+
+47
+00:02:57,371 --> 00:03:01,300
+A courier who must visit every town is a Hamiltonian problem.
+
+48
+00:03:02,720 --> 00:03:04,319
+Back to the house.
+
+49
+00:03:04,319 --> 00:03:05,918
+Count the degrees.
+
+50
+00:03:05,918 --> 00:03:07,606
+A and B have three.
+
+51
+00:03:07,606 --> 00:03:09,205
+C and D have four.
+
+52
+00:03:09,205 --> 00:03:11,070
+E, the roof, has two.
+
+53
+00:03:12,520 --> 00:03:14,616
+Exactly two odd vertices, A and B.
+
+54
+00:03:14,616 --> 00:03:19,610
+So there's an Euler trail, and it must start at one of them and end at the other.
+
+55
+00:03:21,000 --> 00:03:24,752
+Start at A: A, B, C, E, D, C, A, D, B.
+
+56
+00:03:24,752 --> 00:03:28,999
+All eight lines, once each, finishing at B.
+
+57
+00:03:28,999 --> 00:03:35,220
+The diagonals cross in the middle, but there's no vertex there.
+
+58
+00:03:36,640 --> 00:03:38,880
+Now, the mistakes that cost marks.
+
+59
+00:03:40,330 --> 00:03:41,120
+Mistake one.
+
+60
+00:03:41,120 --> 00:03:44,940
+Saying a graph with two odd vertices has an Euler circuit.
+
+61
+00:03:46,340 --> 00:03:48,557
+It has a trail, not a circuit.
+
+62
+00:03:48,557 --> 00:03:51,070
+A circuit needs every vertex even.
+
+63
+00:03:52,480 --> 00:03:53,315
+Mistake two.
+
+64
+00:03:53,315 --> 00:03:57,980
+Using the degree test to decide whether a Hamiltonian cycle exists.
+
+65
+00:03:59,520 --> 00:04:02,096
+The degree test is only for Euler.
+
+66
+00:04:02,096 --> 00:04:03,687
+Euler is about edges.
+
+67
+00:04:03,687 --> 00:04:05,960
+Hamiltonian is about vertices.
+
+68
+00:04:07,380 --> 00:04:09,582
+Here's an exam style question.
+
+69
+00:04:09,582 --> 00:04:13,105
+This network shows the roads between five towns.
+
+70
+00:04:13,105 --> 00:04:13,618
+Part a.
+
+71
+00:04:13,618 --> 00:04:17,361
+Is there a route that uses every road exactly once?
+
+72
+00:04:17,361 --> 00:04:17,875
+Part b.
+
+73
+00:04:17,875 --> 00:04:22,205
+An inspector must cover every road and return to the start.
+
+74
+00:04:22,205 --> 00:04:24,774
+Which road must be travelled twice?
+
+75
+00:04:24,774 --> 00:04:25,288
+Part c.
+
+76
+00:04:25,288 --> 00:04:28,150
+Find a Hamiltonian cycle starting at A.
+
+77
+00:04:29,620 --> 00:04:31,810
+Pause the video and have a go first.
+
+78
+00:04:33,250 --> 00:04:34,736
+Welcome back.
+
+79
+00:04:34,736 --> 00:04:35,536
+Part a.
+
+80
+00:04:35,536 --> 00:04:42,166
+The degrees are A two, B four, C two, D three and E three.
+
+81
+00:04:42,166 --> 00:04:48,109
+Exactly two odd, so yes, an Euler trail from D to E.
+
+82
+00:04:48,109 --> 00:04:52,110
+For example D, C, B, A, E, B, D, E.
+
+83
+00:04:53,380 --> 00:04:53,961
+Part b.
+
+84
+00:04:53,961 --> 00:04:56,370
+The odd vertices are D and E.
+
+85
+00:04:56,370 --> 00:05:01,770
+Repeating the road D E adds one to each, so every degree is even.
+
+86
+00:05:03,450 --> 00:05:04,306
+Part c.
+
+87
+00:05:04,306 --> 00:05:10,540
+A, B, C, D, E, A visits each town once and returns.
+
+88
+00:05:11,960 --> 00:05:13,406
+So, in three lines.
+
+89
+00:05:13,406 --> 00:05:15,537
+Euler means every edge once.
+
+90
+00:05:15,537 --> 00:05:19,495
+All even gives a circuit, and two odd gives a trail.
+
+91
+00:05:19,495 --> 00:05:24,290
+Hamiltonian means every vertex once, and you find it by trying.
+
+92
+00:05:25,770 --> 00:05:30,351
+Next up in the playlist is trees and minimum spanning trees, where you'll connect
+
+93
+00:05:30,351 --> 00:05:32,670
+every point using the least total length.
+
+94
+00:05:34,080 --> 00:05:38,579
+And if you want more practice questions like these, the Show Your Working study
+
+95
+00:05:38,579 --> 00:05:40,743
+guide for your course is linked below.
+
+96
+00:05:40,743 --> 00:05:42,110
+See you in the next one.
