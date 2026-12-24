@@ -11928,11 +11928,25 @@
     }
    ],
    "order": 198,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "82FFPlPqQ44",
+   "publish_at": "2026-12-24T19:44:57+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "5% a year for 20 years is not 100% #shorts",
+     "status": "live",
+     "yt_id": "Oo7V3PAMinE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/cbba3de0d5b483649102e64a62c9f5ab1de1c6a3/short0.mp4",
+     "ig_caption_file": "work/ALG11/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Exponential Models: Why 5% Growth Beats Your Guess",
+   "upload_sha": "cbba3de0d5b483649102e64a62c9f5ab1de1c6a3"
   },
   {
    "id": "ALG12",
