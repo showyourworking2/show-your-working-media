@@ -1,0 +1,39 @@
+{
+ "title": "Sampling Methods: 3 Ways to Sample and 3 Sources of Bias",
+ "description": "How to choose a sample: simple random, systematic and stratified sampling explained, with how to find k and how to work out a stratified sample in proportion. Plus self-selected samples, survey question design and the sources of bias examiners ask about.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The exam question\n0:33 Population, sample and bias\n1:13 Sampling methods\n2:10 Example 1: systematic sample\n2:54 Example 2: stratified sample\n3:50 Back to the exam question\n4:34 Sources of bias and good survey questions\n5:22 Common mistakes that cost marks\n6:09 Exam-style question\n7:42 Summary\n\nWhat's covered\n• Population, sample, census and what makes a sample representative\n• Simple random, systematic (every kth) and stratified sampling\n• Working out a stratified sample in proportion to each group\n• Self-selected samples and why they are biased\n• Selection, non-response and question bias, and writing neutral survey questions\n\nWho it's for\nSenior maths students in Australia: NSW Maths Standard, SACE General Maths. Also fits GCSE Maths, A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know fractions and percentages.\n\nShow your working.\n\n#maths #statistics #sampling",
+ "tags": [
+  "sampling methods",
+  "stratified sampling",
+  "systematic sampling",
+  "simple random sample",
+  "self-selected sample",
+  "bias in statistics",
+  "sources of bias",
+  "questionnaire design",
+  "stratified sample how to calculate",
+  "NSW Maths Standard maths",
+  "SACE General Maths maths",
+  "gcse maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "show your working"
+ ],
+ "problems": [
+  "2:10 A list of 600 workers: choose a systematic sample of 40.",
+  "2:54 A gym has 210, 154 and 86 members in three age groups. Find a stratified sample of 30.",
+  "3:51 1200 students, 480 boarders: how many boarders in a stratified sample of 50?",
+  "6:09 8000 residents in four age groups: stratified sample of 200, and the bias in an online poll."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Standard Year 11",
+  "SACE General Maths Stage 1 (SA & NT)",
+  "GCSE Maths: Topic by Topic (AQA, Edexcel, OCR)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
