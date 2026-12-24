@@ -11002,11 +11002,25 @@
     }
    ],
    "order": 184,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "kjPQclSucc0",
+   "publish_at": "2026-12-24T13:55:16+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "This tank holds 2400 litres, not 2.4 #shorts",
+     "status": "live",
+     "yt_id": "8PARZ-1dpTw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/4e4067fcad46c4b0c215127e3348dbc39a2555df/short0.mp4",
+     "ig_caption_file": "work/MEA01/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Units, Scientific Notation and Sig Figs: 3 Skills Explained",
+   "upload_sha": "4e4067fcad46c4b0c215127e3348dbc39a2555df"
   },
   {
    "id": "STA02",
