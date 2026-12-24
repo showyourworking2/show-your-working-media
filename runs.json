@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T09:55:15+10:00",
-      "text": "Script run: wrote and checked MEA04–MEA07 (sympy + fresh review passed) → scripted"
-    },
-    {
       "at": "2026-12-21T10:21:00+10:00",
       "text": "Production run: no scripts ready (MEA04–MEA07 already claimed narrating at 09:57 by another run), nothing made"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T16:41",
       "text": "Interactive run: MAT03 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T16:56",
+      "text": "Interactive run: NET01 and its Short published (public)"
     }
   ]
 }

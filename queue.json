@@ -11542,11 +11542,25 @@
     }
    ],
    "order": 192,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "5ymwsA2nqo8",
+   "publish_at": "2026-12-24T16:56:14+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Why this graph can never be drawn #shorts",
+     "status": "live",
+     "yt_id": "Wx7UCrBdazM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/882cfe219b5829ad3a7f36b85ea13f57681fe31e/short0.mp4",
+     "ig_caption_file": "work/NET01/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Network Key Terms: Spot an Impossible Graph in 2 Seconds",
+   "upload_sha": "882cfe219b5829ad3a7f36b85ea13f57681fe31e"
   },
   {
    "id": "NET03",
