@@ -12751,11 +12751,25 @@
     }
    ],
    "order": 209,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "MipSXE9yZz8",
+   "publish_at": "2026-12-24T23:06:01+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Your 100 N pull is only 86.6 N #maths #shorts",
+     "status": "live",
+     "yt_id": "FMtvT1svlKc",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/e5b6ee4abc090ab2219af28e8363c2a8fcf7279d/short0.mp4",
+     "ig_caption_file": "work/SVE04/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Vector Projections: Scalar and Vector Resolutes",
+   "upload_sha": "e5b6ee4abc090ab2219af28e8363c2a8fcf7279d"
   },
   {
    "id": "SVE06",
