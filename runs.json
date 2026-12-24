@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T05:39",
-      "text": "Interactive run: PRB08 and its Short published (public)"
-    },
-    {
       "at": "2026-12-21T05:44",
       "text": "Interactive run: PRB10 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T12:12",
       "text": "Interactive run: CAL03 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T12:24",
+      "text": "Interactive run: CAL07 and its Short published (public)"
     }
   ]
 }
