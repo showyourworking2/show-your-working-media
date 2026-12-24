@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-21T08:20",
-      "text": "Production run: no scripts ready (FIN08, FIN09, FIN18, MEA02, MEA03 already claimed narrating at 08:11), nothing made"
-    },
-    {
       "at": "2026-12-21T08:30",
       "text": "Script run: FIN09, FIN18, MEA02, MEA03 scripted (sympy check + fresh review passed)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T16:02",
       "text": "Interactive run: TRG06 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T16:12",
+      "text": "Interactive run: CAL16 and its Short published (public)"
     }
   ]
 }

@@ -11301,11 +11301,25 @@
     }
    ],
    "order": 189,
-   "status": "scripted",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "pGRLAKZEOFI",
+   "publish_at": "2026-12-24T16:12:52+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Estimate the change without a calculator #shorts",
+     "status": "live",
+     "yt_id": "XwvO8-gt9ho",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b5d80a08d0da6482f4f18fc8aea3737fcf525014/short0.mp4",
+     "ig_caption_file": "work/CAL16/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Increments Formula: Estimate Any Small Change in 1 Step",
+   "upload_sha": "b5d80a08d0da6482f4f18fc8aea3737fcf525014"
   },
   {
    "id": "INT06",
