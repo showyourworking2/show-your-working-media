@@ -13339,11 +13339,25 @@
     }
    ],
    "order": 216,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "Nv8RYJmvldI",
+   "publish_at": "2026-12-25T01:06:02+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Perpendicular in one line #maths #shorts",
+     "status": "live",
+     "yt_id": "EVK0oTg7kyI",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5069603a827712d9a35fb4e3fa28d82ebf16ac78/short0.mp4",
+     "ig_caption_file": "work/SVE08/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "The Cross Product: Perpendicular Vectors and Areas",
+   "upload_sha": "5069603a827712d9a35fb4e3fa28d82ebf16ac78"
   },
   {
    "id": "SVE09",
