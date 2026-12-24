@@ -1,0 +1,431 @@
+1
+00:00:00,750 --> 00:00:05,993
+A theatre has twenty seats in the front row, and every row has three more seats than
+
+2
+00:00:05,993 --> 00:00:07,055
+the row in front.
+
+3
+00:00:07,055 --> 00:00:08,740
+There are twenty five rows.
+
+4
+00:00:10,190 --> 00:00:11,820
+How many seats altogether?
+
+5
+00:00:11,820 --> 00:00:16,210
+You could add twenty five numbers one by one, and hope you don't slip.
+
+6
+00:00:17,700 --> 00:00:19,314
+Or you can do it in one line.
+
+7
+00:00:19,314 --> 00:00:20,871
+It's fourteen hundred seats.
+
+8
+00:00:20,871 --> 00:00:22,930
+Here's the trick that gets you there.
+
+9
+00:00:24,350 --> 00:00:25,981
+Start with a famous one.
+
+10
+00:00:25,981 --> 00:00:29,990
+Add up one plus two plus three, all the way to one hundred.
+
+11
+00:00:31,440 --> 00:00:34,820
+Write the sum forwards, then backwards underneath.
+
+12
+00:00:36,210 --> 00:00:39,006
+Each column adds to one hundred and one.
+
+13
+00:00:39,006 --> 00:00:42,780
+One plus one hundred, two plus ninety nine, and so on.
+
+14
+00:00:44,260 --> 00:00:47,991
+There are one hundred columns, but that's the sum twice.
+
+15
+00:00:47,991 --> 00:00:52,121
+So the sum is one hundred times one hundred and one, over two.
+
+16
+00:00:52,121 --> 00:00:53,720
+Five thousand and fifty.
+
+17
+00:00:55,140 --> 00:00:58,376
+The same trick works for any arithmetic series.
+
+18
+00:00:58,376 --> 00:01:03,470
+The sum of n terms is n over two, times the first term plus the last term.
+
+19
+00:01:04,980 --> 00:01:10,344
+If you don't know the last term, swap it for the formula for the nth term, a plus n
+
+20
+00:01:10,344 --> 00:01:11,120
+minus one d.
+
+21
+00:01:12,600 --> 00:01:18,210
+That gives S n equals n over two, times two a plus n minus one d.
+
+22
+00:01:19,680 --> 00:01:21,070
+Know the last term?
+
+23
+00:01:21,070 --> 00:01:22,387
+Use the first one.
+
+24
+00:01:22,387 --> 00:01:24,363
+Know the common difference?
+
+25
+00:01:24,363 --> 00:01:25,460
+Use the second.
+
+26
+00:01:26,880 --> 00:01:27,786
+Example one.
+
+27
+00:01:27,786 --> 00:01:33,980
+Find the sum of the first thirty terms of five plus nine plus thirteen, and so on.
+
+28
+00:01:35,460 --> 00:01:40,708
+The first term a is five and the common difference d is four.
+
+29
+00:01:40,708 --> 00:01:41,740
+n is thirty.
+
+30
+00:01:43,220 --> 00:01:49,320
+S thirty equals thirty over two, times two times five plus twenty nine times four.
+
+31
+00:01:50,720 --> 00:01:55,700
+That's fifteen lots of ten plus one hundred and sixteen, which is fifteen times one
+
+32
+00:01:55,700 --> 00:01:57,080
+hundred and twenty six.
+
+33
+00:01:58,460 --> 00:02:01,950
+So the sum is one thousand eight hundred and ninety.
+
+34
+00:02:03,370 --> 00:02:04,326
+Example two.
+
+35
+00:02:04,326 --> 00:02:10,542
+Find the sum seven plus eleven plus fifteen, all the way up to two hundred and
+
+36
+00:02:10,542 --> 00:02:11,020
+three.
+
+37
+00:02:12,480 --> 00:02:16,544
+We know the last term, but not how many terms there are.
+
+38
+00:02:16,544 --> 00:02:17,488
+Find n first.
+
+39
+00:02:17,488 --> 00:02:22,060
+Seven plus n minus one times four equals two hundred and three.
+
+40
+00:02:23,540 --> 00:02:28,366
+So n minus one times four is one hundred and ninety six.
+
+41
+00:02:28,366 --> 00:02:31,900
+n minus one is forty nine, so n is fifty.
+
+42
+00:02:33,340 --> 00:02:36,182
+Now use the first and last terms.
+
+43
+00:02:36,182 --> 00:02:42,210
+S fifty equals fifty over two, times seven plus two hundred and three.
+
+44
+00:02:43,680 --> 00:02:49,047
+That's twenty five times two hundred and ten, which is five thousand two hundred and
+
+45
+00:02:49,047 --> 00:02:49,430
+fifty.
+
+46
+00:02:50,850 --> 00:02:52,965
+Example three works backwards.
+
+47
+00:02:52,965 --> 00:02:58,745
+How many terms of three plus seven plus eleven, and so on, add to four hundred and
+
+48
+00:02:58,745 --> 00:02:59,520
+sixty five?
+
+49
+00:03:00,930 --> 00:03:03,147
+Here a is three and d is four.
+
+50
+00:03:03,147 --> 00:03:07,360
+Set the sum formula equal to four hundred and sixty five.
+
+51
+00:03:08,820 --> 00:03:16,169
+n over two, times six plus four n minus four, simplifies to n over two times four n
+
+52
+00:03:16,169 --> 00:03:19,710
+plus two, which is two n squared plus n.
+
+53
+00:03:21,180 --> 00:03:27,313
+So two n squared plus n minus four hundred and sixty five equals zero.
+
+54
+00:03:27,313 --> 00:03:32,920
+That factorises to two n plus thirty one, times n minus fifteen.
+
+55
+00:03:34,310 --> 00:03:38,828
+n can't be negative or a fraction, it counts terms.
+
+56
+00:03:38,828 --> 00:03:40,600
+So n equals fifteen.
+
+57
+00:03:42,020 --> 00:03:43,314
+Back to the theatre.
+
+58
+00:03:43,314 --> 00:03:47,780
+Twenty seats in the front row, three more each row, twenty five rows.
+
+59
+00:03:49,220 --> 00:03:53,670
+So a is twenty, d is three and n is twenty five.
+
+60
+00:03:55,130 --> 00:04:01,304
+S twenty five equals twenty five over two, times two times twenty plus twenty four
+
+61
+00:04:01,304 --> 00:04:02,208
+times three.
+
+62
+00:04:02,208 --> 00:04:06,500
+That's twenty five over two times one hundred and twelve.
+
+63
+00:04:07,930 --> 00:04:09,712
+Fourteen hundred seats.
+
+64
+00:04:09,712 --> 00:04:11,650
+One line, no long adding.
+
+65
+00:04:13,070 --> 00:04:15,400
+Now, the mistakes that cost marks.
+
+66
+00:04:16,810 --> 00:04:17,716
+Mistake one.
+
+67
+00:04:17,716 --> 00:04:21,267
+Using n times d instead of n minus one times d.
+
+68
+00:04:21,267 --> 00:04:26,630
+The first term has no jumps added, so there are only n minus one jumps.
+
+69
+00:04:28,140 --> 00:04:29,060
+Mistake two.
+
+70
+00:04:29,060 --> 00:04:31,207
+Halving only the first part.
+
+71
+00:04:31,207 --> 00:04:34,580
+The n over two multiplies the whole bracket.
+
+72
+00:04:35,960 --> 00:04:36,898
+Mistake three.
+
+73
+00:04:36,898 --> 00:04:39,844
+Keeping a negative or fraction answer for n.
+
+74
+00:04:39,844 --> 00:04:43,460
+n counts terms, so it must be a positive whole number.
+
+75
+00:04:44,880 --> 00:04:46,934
+Here's an exam style question.
+
+76
+00:04:46,934 --> 00:04:52,618
+Mia saves fifty dollars in week one, and each week she saves five dollars more than
+
+77
+00:04:52,618 --> 00:04:53,714
+the week before.
+
+78
+00:04:53,714 --> 00:04:54,194
+Part a.
+
+79
+00:04:54,194 --> 00:04:56,796
+How much does she save in week twenty?
+
+80
+00:04:56,796 --> 00:04:57,275
+Part b.
+
+81
+00:04:57,275 --> 00:05:00,768
+How much has she saved in total after twenty weeks?
+
+82
+00:05:00,768 --> 00:05:01,247
+Part c.
+
+83
+00:05:01,247 --> 00:05:05,630
+In which week does her total first reach three thousand dollars?
+
+84
+00:05:07,070 --> 00:05:09,140
+Pause the video and have a go first.
+
+85
+00:05:10,630 --> 00:05:11,669
+Welcome back.
+
+86
+00:05:11,669 --> 00:05:12,228
+Part a.
+
+87
+00:05:12,228 --> 00:05:17,740
+Fifty plus nineteen times five is one hundred and forty five dollars.
+
+88
+00:05:19,290 --> 00:05:19,790
+Part b.
+
+89
+00:05:19,790 --> 00:05:25,652
+Twenty over two, times fifty plus one hundred and forty five, is one thousand nine
+
+90
+00:05:25,652 --> 00:05:27,510
+hundred and fifty dollars.
+
+91
+00:05:28,960 --> 00:05:29,590
+Part c.
+
+92
+00:05:29,590 --> 00:05:36,520
+Set n over two, times one hundred plus five times n minus one, equal to three
+
+93
+00:05:36,520 --> 00:05:37,330
+thousand.
+
+94
+00:05:37,330 --> 00:05:43,720
+Multiply by two: five n squared plus ninety five n equals six thousand.
+
+95
+00:05:43,720 --> 00:05:50,470
+Divide by five: n squared plus nineteen n minus twelve hundred equals zero.
+
+96
+00:05:51,940 --> 00:05:56,573
+The quadratic formula gives n is about twenty six point four, and we drop the
+
+97
+00:05:56,573 --> 00:05:57,416
+negative root.
+
+98
+00:05:57,416 --> 00:06:02,290
+After twenty six weeks she has two thousand nine hundred and twenty five dollars,
+
+99
+00:06:02,290 --> 00:06:03,193
+not enough yet.
+
+100
+00:06:03,193 --> 00:06:07,645
+After twenty seven weeks it's three thousand one hundred and five dollars.
+
+101
+00:06:07,645 --> 00:06:09,210
+So it's week twenty seven.
+
+102
+00:06:10,571 --> 00:06:16,606
+So, to sum an arithmetic series, use n over two times first plus last, or n over two
+
+103
+00:06:16,606 --> 00:06:18,833
+times two a plus n minus one d.
+
+104
+00:06:18,833 --> 00:06:24,508
+And when the question gives the sum, solve for n and keep only a positive whole
+
+105
+00:06:24,508 --> 00:06:25,011
+number.
+
+106
+00:06:26,501 --> 00:06:31,054
+If you want more practice questions like these, the Show Your Working study guide
+
+107
+00:06:31,054 --> 00:06:32,852
+for your course is linked below.
+
+108
+00:06:32,852 --> 00:06:34,201
+See you in the next one.
