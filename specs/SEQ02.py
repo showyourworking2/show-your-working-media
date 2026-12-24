@@ -106,8 +106,8 @@ SCENES.append(dict(padtop=110, beats=[
   (0, "up",  MH, None, ""),
   (1, "pen", wrong("2a + nd"), "n times d", ""),
   (1, "pen", right("2a + (n − 1)d"), "n minus one jumps", ""),
-  (2, "pen", wrong(frac("n", "2") + " × 2a + (n − 1)d"), "Halving only the first part", ""),
-  (2, "pen", right(frac("n", "2") + "(2a + (n − 1)d)"), "the whole bracket", ""),
+  (2, "pen", wrong("(n ÷ 2) × 2a + (n − 1)d"), "Halving only the first part", ""),
+  (2, "pen", right("(n ÷ 2) × (2a + (n − 1)d)"), "the whole bracket", ""),
   (3, "pen", wrong("n = −15.5"), "negative or fraction", ""),
   (3, "pen", right("n = 15"), "positive whole number", ""),]))
 SCENES.append(dict(padtop=0, beats=[

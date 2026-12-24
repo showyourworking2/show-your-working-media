@@ -75,7 +75,7 @@ SCENES.append(dict(padtop=80, beats=[
   (1, "up",  big(SINF), "The limiting sum is", ""),
   (2, "stamp", tag("only if |r| &lt; 1"), "only exists", ""),
   (3, "pen", P("12 − 6 + 3 − 1.5 + …,  r = −½", "pen"), "Example three", ""),
-  (4, "pen", P("S<sub>∞</sub> = " + frac("12", "1 − (−½)") + " = " + frac("12", "3/2") + " = " + hl("8"), "pen"), "which is eight", ""),]))
+  (4, "pen", P("S<sub>∞</sub> = " + frac("12", "1 − (−½)") + " = " + frac("12", "3/2") + " = " + hl("8"), "pen"), "So the limiting", ""),]))
 SCENES.append(dict(padtop=90, beats=[
     "Limiting sums turn recurring decimals into fractions. Take zero point two seven, two seven, repeating.",
     "Split it up. Zero point two seven, plus zero point zero zero two seven, and so on. Each term is one hundredth of the last.",
@@ -103,10 +103,10 @@ SCENES.append(dict(padtop=110, beats=[
     "Mistake three. Mixing up the formulas. The nth term uses r to the n minus one. The sum of n terms uses r to the n."],
   label="Mistakes that cost marks", layout="mistakes", els=[
   (0, "up",  MH, None, ""),
-  (1, "pen", wrong("S<sub>∞</sub> = " + frac("3", "1 − 2") + " = −3"), "no limiting sum", ""),
+  (1, "pen", wrong("S<sub>∞</sub> = 3 ÷ (1 − 2) = −3"), "no limiting sum", ""),
   (1, "pen", right("|r| = 2 ≥ 1: no S<sub>∞</sub>"), "keeps growing", ""),
-  (2, "pen", wrong(frac("12", "1 − ½") + " = 24"), "Dropping the negative", ""),
-  (2, "pen", right(frac("12", "1 + ½") + " = 8"), "one and a half, not a half", ""),
+  (2, "pen", wrong("12 ÷ (1 − ½) = 24"), "Dropping the negative", ""),
+  (2, "pen", right("12 ÷ (1 + ½) = 8"), "one and a half, not a half", ""),
   (3, "pen", wrong("S<sub>n</sub> with r<sup>n−1</sup>"), "Mixing up the formulas", ""),
   (3, "pen", right("T<sub>n</sub> = ar<sup>n−1</sup>, S<sub>n</sub> uses r<sup>n</sup>"), "The sum of n terms uses", ""),]))
 SCENES.append(dict(padtop=0, beats=[

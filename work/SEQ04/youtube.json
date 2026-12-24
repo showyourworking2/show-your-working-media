@@ -1,0 +1,45 @@
+{
+ "title": "Geometric Series and Limiting Sums: Why 0.999… = 1",
+ "description": "How to find the sum of a geometric series, Sn = a(1 − rⁿ)/(1 − r), and the limiting sum (sum to infinity) S∞ = a/(1 − r) when |r| is less than 1. Includes recurring decimals as fractions and the bouncing ball problem.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Is 0.999… equal to 1?\n0:21 The sum of n terms\n1:09 Example 1: sum of n terms\n1:44 Example 2: find n\n2:26 The limiting sum (sum to infinity)\n3:11 Recurring decimals as fractions\n3:55 Back to 0.999…\n4:27 Common mistakes that cost marks\n5:00 Exam-style question: the bouncing ball\n6:07 Summary\n\nWhat's covered\n• Sum of a geometric series\n• Finding n\n• Limiting sum (sum to infinity)\n• When a limiting sum exists\n• Recurring decimals\n• Bouncing ball problem\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, SACE Maths, TASC General Maths, VCE Specialist Maths, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know Geometric sequences (the nth term) and basic logarithms.\n\nShow your working.\n\n#maths #sequences #geometricseries",
+ "tags": [
+  "geometric series",
+  "limiting sum",
+  "sum to infinity",
+  "sum of geometric series",
+  "recurring decimals",
+  "0.999 equals 1",
+  "bouncing ball problem",
+  "sequences and series",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "SACE Maths maths",
+  "TASC General Maths maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:09 Find the sum of the first 10 terms of 3 + 6 + 12 + …",
+  "1:44 How many terms of 2 + 6 + 18 + … add to 2186?",
+  "2:27 Find the limiting sum of 12 − 6 + 3 − 1.5 + …",
+  "3:11 Write 0.272727… as a fraction.",
+  "3:56 Show that 0.999… = 1.",
+  "5:00 A ball dropped from 10 m rebounds to 60% each time: height and total distance."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "TASC General Maths Level 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "VCE Specialist Maths Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
