@@ -1,0 +1,231 @@
+1
+00:00:00,750 --> 00:00:05,562
+You pull a sled with a force of one hundred newtons, on a rope at thirty degrees to
+
+2
+00:00:05,562 --> 00:00:06,200
+the ground.
+
+3
+00:00:07,590 --> 00:00:10,550
+So a hundred newtons is dragging it forward, right?
+
+4
+00:00:12,080 --> 00:00:12,295
+No.
+
+5
+00:00:12,295 --> 00:00:14,299
+Only about eighty seven are.
+
+6
+00:00:14,299 --> 00:00:20,170
+By the end of this video you'll split any vector along, and across, any direction.
+
+7
+00:00:21,590 --> 00:00:23,760
+Think of the shadow that a casts on b.
+
+8
+00:00:25,290 --> 00:00:28,690
+Its signed length is called the scalar resolute of a onto b.
+
+9
+00:00:30,160 --> 00:00:34,050
+It's vector a, dot the unit vector in the direction of b.
+
+10
+00:00:34,050 --> 00:00:37,190
+If it's negative, the shadow points backwards.
+
+11
+00:00:38,610 --> 00:00:41,651
+The vector resolute is the shadow as a vector.
+
+12
+00:00:41,651 --> 00:00:45,420
+Take that length and multiply by the unit vector along b.
+
+13
+00:00:46,950 --> 00:00:52,600
+A tidy version avoids square roots: a dot b, over b dot b, times b.
+
+14
+00:00:54,020 --> 00:01:00,600
+Split a, two i plus four j, along and across b, which is three i plus j.
+
+15
+00:01:02,080 --> 00:01:05,272
+a dot b is ten, and b dot b is ten.
+
+16
+00:01:05,272 --> 00:01:08,100
+So the resolute is one times b.
+
+17
+00:01:09,620 --> 00:01:16,035
+The perpendicular part is what's left: a minus that, which is negative i plus three
+
+18
+00:01:16,035 --> 00:01:16,190
+j.
+
+19
+00:01:17,620 --> 00:01:18,349
+Check it.
+
+20
+00:01:18,349 --> 00:01:20,860
+Its dot product with b is zero.
+
+21
+00:01:22,280 --> 00:01:23,293
+Back to the sled.
+
+22
+00:01:23,293 --> 00:01:25,320
+Project the force onto the ground.
+
+23
+00:01:26,780 --> 00:01:31,450
+That's one hundred times cos thirty, about eighty six point six newtons.
+
+24
+00:01:32,920 --> 00:01:38,230
+The other component, fifty newtons, lifts upward, at right angles to the ground.
+
+25
+00:01:39,650 --> 00:01:42,331
+Projections also give shortest distances.
+
+26
+00:01:42,331 --> 00:01:47,824
+How far is the point with coordinates two, four, from the line through the origin in
+
+27
+00:01:47,824 --> 00:01:49,720
+the direction three i plus j?
+
+28
+00:01:51,200 --> 00:01:55,817
+The closest point is where the shadow lands, so the distance is the length of the
+
+29
+00:01:55,817 --> 00:01:56,900
+perpendicular part.
+
+30
+00:01:58,360 --> 00:02:05,398
+That's the magnitude of negative i plus three j: root ten, about three point one
+
+31
+00:02:05,398 --> 00:02:05,750
+six.
+
+32
+00:02:07,170 --> 00:02:09,430
+Now, the mistakes that cost marks.
+
+33
+00:02:10,780 --> 00:02:11,675
+Mistake one.
+
+34
+00:02:11,675 --> 00:02:14,060
+Dividing by the wrong magnitude.
+
+35
+00:02:15,560 --> 00:02:19,230
+Projecting onto b, everything you divide by comes from b.
+
+36
+00:02:20,640 --> 00:02:21,476
+Mistake two.
+
+37
+00:02:21,476 --> 00:02:24,470
+Giving a number when a vector is asked for.
+
+38
+00:02:25,920 --> 00:02:28,760
+Multiply the length by the unit vector along b.
+
+39
+00:02:30,180 --> 00:02:32,813
+Here's an exam style question.
+
+40
+00:02:32,813 --> 00:02:37,553
+a is five i plus five j, and b is three i plus four j.
+
+41
+00:02:37,553 --> 00:02:38,168
+Part a.
+
+42
+00:02:38,168 --> 00:02:41,416
+Find the scalar resolute of a onto b.
+
+43
+00:02:41,416 --> 00:02:42,030
+Part b.
+
+44
+00:02:42,030 --> 00:02:47,560
+Find the vector resolute, and the part of a perpendicular to b.
+
+45
+00:02:48,960 --> 00:02:51,380
+Pause the video and have a go first.
+
+46
+00:02:52,850 --> 00:02:53,851
+Welcome back.
+
+47
+00:02:53,851 --> 00:03:00,088
+a dot b is thirty five, and the magnitude of b is five, so the scalar resolute is
+
+48
+00:03:00,088 --> 00:03:00,550
+seven.
+
+49
+00:03:01,930 --> 00:03:07,070
+Seven times the unit vector gives four point two i plus five point six j.
+
+50
+00:03:08,520 --> 00:03:14,140
+Subtract that from a: zero point eight i minus zero point six j.
+
+51
+00:03:15,560 --> 00:03:16,760
+So, three things.
+
+52
+00:03:16,760 --> 00:03:20,429
+The scalar resolute is a signed length, a dot b hat.
+
+53
+00:03:20,429 --> 00:03:22,899
+The vector resolute points along b.
+
+54
+00:03:22,899 --> 00:03:25,580
+And what's left over is perpendicular.
+
+55
+00:03:27,060 --> 00:03:31,550
+Next up is vectors in context: forces and relative velocity.
+
+56
+00:03:32,980 --> 00:03:37,177
+And if you want more practice questions like these, the Show Your Working study
+
+57
+00:03:37,177 --> 00:03:39,195
+guide for your course is linked below.
+
+58
+00:03:39,195 --> 00:03:40,470
+See you in the next one.
