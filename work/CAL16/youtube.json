@@ -1,0 +1,35 @@
+{
+ "title": "Increments Formula: Estimate Any Small Change in 1 Step",
+ "description": "How to use the increments formula δy ≈ (dy/dx) × δx to estimate small changes, approximate values like √16.2, and find percentage changes and errors with derivatives.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How much does the area grow?\n0:27 The idea: curve ≈ tangent\n1:17 Example 1: estimate a change\n2:04 Example 2: estimate √16.2\n3:00 Back to the hook: the circle\n3:39 Percentage changes\n4:40 Common mistakes that cost marks\n5:25 Exam-style question: error in a cube\n6:38 Summary\n\nWhat's covered\n• Why δy ≈ (dy/dx) × δx: the tangent approximates the curve close to a point\n• Estimating a small change in y\n• Approximating a value such as √16.2\n• Percentage changes and percentage errors\n• The two mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, TASC Maths Methods, WACE Maths Methods. It assumes you know differentiating powers of x.\n\nShow your working.\n\n#maths #calculus #derivatives",
+ "tags": [
+  "increments formula",
+  "small changes calculus",
+  "delta y approx dy/dx delta x",
+  "linear approximation",
+  "percentage error calculus",
+  "small changes derivative",
+  "methods calculus",
+  "differentiation applications",
+  "calculus",
+  "ACT Maths Methods maths",
+  "TASC Maths Methods maths",
+  "WACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 A circle's radius grows from 10 cm to 10.1 cm. Estimate the increase in area.",
+  "1:17 For y = x³, estimate the change in y when x goes from 2 to 2.01.",
+  "2:05 Use the increments formula to estimate √16.2.",
+  "3:39 A sphere's radius increases by 2%. Estimate the percentage change in its volume.",
+  "5:25 A cube's side is 20 cm with an error of 0.1 cm. Estimate the error and percentage error in the volume."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "WACE Mathematics Methods ATAR Unit 3",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 3"
+ ]
+}

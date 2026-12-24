@@ -158,6 +158,6 @@ YT = dict(
 )
 THUMB = dict(title_a="SMALL ", title_b="CHANGES", pen="δy ≈ (dy/dx) δx",
              head="ONE <span class=\"hlwrap\">MULTIPLY<b></b></span>",
-             stamp_big="δy", stamp_small="≈ 2π cm²")
+             stamp_big="2π", stamp_small="cm² more")
 SHORTS = [dict(title="Estimate the change without a calculator", scenes=[0, 4],
                caption_hook="Don't recalculate it. Use the derivative.")]

@@ -1,0 +1,443 @@
+1
+00:00:00,750 --> 00:00:06,139
+A circle's radius grows from ten centimetres to ten point one centimetres.
+
+2
+00:00:06,139 --> 00:00:08,760
+Roughly how much does its area grow?
+
+3
+00:00:10,280 --> 00:00:14,535
+You could square ten point one, subtract, and multiply by pi.
+
+4
+00:00:14,535 --> 00:00:18,650
+That's slow, and it gets much worse with messier functions.
+
+5
+00:00:20,050 --> 00:00:22,398
+There's a shortcut that uses the derivative.
+
+6
+00:00:22,398 --> 00:00:26,400
+One multiplication, and by the end of this video you'll do it in your head.
+
+7
+00:00:27,820 --> 00:00:28,783
+Here's the idea.
+
+8
+00:00:28,783 --> 00:00:33,778
+Zoom in close to a point on a smooth curve, and the curve looks almost exactly like
+
+9
+00:00:33,778 --> 00:00:34,500
+its tangent.
+
+10
+00:00:36,020 --> 00:00:38,720
+Now let x change by a small amount.
+
+11
+00:00:38,720 --> 00:00:40,186
+We call it delta x.
+
+12
+00:00:40,186 --> 00:00:43,580
+The Greek letter delta means a small change.
+
+13
+00:00:45,110 --> 00:00:47,245
+The change in y is delta y.
+
+14
+00:00:47,245 --> 00:00:53,730
+Along the tangent, rise over run is the gradient, so delta y over delta x is close
+
+15
+00:00:53,730 --> 00:00:54,600
+to d y d x.
+
+16
+00:00:56,040 --> 00:00:58,773
+Multiply both sides by delta x.
+
+17
+00:00:58,773 --> 00:01:03,005
+Delta y is approximately d y d x, times delta x.
+
+18
+00:01:03,005 --> 00:01:05,650
+That's the increments formula.
+
+19
+00:01:07,240 --> 00:01:12,695
+It's an estimate, not an exact answer, and it gets better the smaller delta x is.
+
+20
+00:01:12,695 --> 00:01:16,130
+Always work out d y d x at the starting value of x.
+
+21
+00:01:17,550 --> 00:01:18,694
+Let's try one.
+
+22
+00:01:18,694 --> 00:01:20,084
+y equals x cubed.
+
+23
+00:01:20,084 --> 00:01:26,050
+Estimate the change in y when x increases from two to two point zero one.
+
+24
+00:01:27,540 --> 00:01:29,407
+First, the derivative.
+
+25
+00:01:29,407 --> 00:01:32,038
+d y d x equals three x squared.
+
+26
+00:01:32,038 --> 00:01:36,960
+At x equals two, that's three times four, which is twelve.
+
+27
+00:01:38,400 --> 00:01:40,334
+Next, the small change.
+
+28
+00:01:40,334 --> 00:01:46,220
+Delta x is two point zero one minus two, which is zero point zero one.
+
+29
+00:01:47,690 --> 00:01:53,023
+So delta y is approximately twelve times zero point zero one, which is zero point
+
+30
+00:01:53,023 --> 00:01:53,550
+one two.
+
+31
+00:01:55,050 --> 00:02:01,303
+The exact change is two point zero one cubed, minus eight, which is zero point one
+
+32
+00:02:01,303 --> 00:02:02,981
+two zero six zero one.
+
+33
+00:02:02,981 --> 00:02:03,820
+Very close.
+
+34
+00:02:05,240 --> 00:02:07,788
+You can also use it to estimate a value.
+
+35
+00:02:07,788 --> 00:02:12,120
+Estimate the square root of sixteen point two, without a calculator.
+
+36
+00:02:13,680 --> 00:02:16,553
+Pick a nearby value you know exactly.
+
+37
+00:02:16,553 --> 00:02:19,270
+The square root of sixteen is four.
+
+38
+00:02:19,270 --> 00:02:24,550
+So y equals root x, x equals sixteen, and delta x is zero point two.
+
+39
+00:02:26,030 --> 00:02:32,141
+y equals x to the power of a half, so d y d x is one over two root x.
+
+40
+00:02:32,141 --> 00:02:35,950
+At x equals sixteen, that's one over eight.
+
+41
+00:02:37,410 --> 00:02:43,447
+Delta y is approximately one eighth times zero point two, which is zero point zero
+
+42
+00:02:43,447 --> 00:02:44,110
+two five.
+
+43
+00:02:45,520 --> 00:02:51,426
+So the square root of sixteen point two is about four plus zero point zero two five,
+
+44
+00:02:51,426 --> 00:02:53,817
+which is four point zero two five.
+
+45
+00:02:53,817 --> 00:02:58,950
+A calculator gives four point zero two four nine, to four decimal places.
+
+46
+00:03:00,370 --> 00:03:02,294
+Back to the circle.
+
+47
+00:03:02,294 --> 00:03:06,850
+Area is pi r squared, so d A d r is two pi r.
+
+48
+00:03:08,340 --> 00:03:11,474
+At r equals ten, that's twenty pi.
+
+49
+00:03:11,474 --> 00:03:14,240
+And delta r is zero point one.
+
+50
+00:03:15,660 --> 00:03:21,344
+So delta A is approximately twenty pi times zero point one, which is two pi.
+
+51
+00:03:21,344 --> 00:03:24,710
+About six point two eight square centimetres.
+
+52
+00:03:26,220 --> 00:03:31,645
+The exact increase is pi times ten point one squared minus a hundred, which is two
+
+53
+00:03:31,645 --> 00:03:34,622
+point zero one pi, about six point three one.
+
+54
+00:03:34,622 --> 00:03:37,930
+One multiplication got us within a few hundredths.
+
+55
+00:03:39,350 --> 00:03:42,151
+Exam questions love percentage changes.
+
+56
+00:03:42,151 --> 00:03:45,598
+The radius of a sphere increases by two percent.
+
+57
+00:03:45,598 --> 00:03:48,830
+Estimate the percentage change in its volume.
+
+58
+00:03:50,250 --> 00:03:56,530
+V equals four thirds pi r cubed, so d V d r is four pi r squared.
+
+59
+00:03:58,010 --> 00:04:02,898
+A two percent increase means delta r is zero point zero two r.
+
+60
+00:04:02,898 --> 00:04:06,130
+We don't know r, so leave it as a letter.
+
+61
+00:04:07,600 --> 00:04:13,765
+Delta V is approximately four pi r squared, times zero point zero two r.
+
+62
+00:04:13,765 --> 00:04:17,190
+That's zero point zero eight pi r cubed.
+
+63
+00:04:18,660 --> 00:04:21,439
+For the percentage, divide by V.
+
+64
+00:04:21,439 --> 00:04:26,824
+Zero point zero eight pi r cubed, over four thirds pi r cubed.
+
+65
+00:04:26,824 --> 00:04:31,340
+The pi r cubed cancels, leaving zero point zero six.
+
+66
+00:04:32,690 --> 00:04:35,417
+So the volume increases by about six percent.
+
+67
+00:04:35,417 --> 00:04:39,780
+Notice that it's three times two percent, because of the power of three.
+
+68
+00:04:41,200 --> 00:04:43,470
+Now, the mistakes that cost marks.
+
+69
+00:04:44,880 --> 00:04:45,715
+Mistake one.
+
+70
+00:04:45,715 --> 00:04:49,610
+Multiplying by the new value of x instead of the change.
+
+71
+00:04:49,610 --> 00:04:55,244
+For x going from two to two point zero one, students write twelve times two point
+
+72
+00:04:55,244 --> 00:04:55,870
+zero one.
+
+73
+00:04:57,350 --> 00:05:01,157
+Delta x is the change, the new value minus the old one.
+
+74
+00:05:01,157 --> 00:05:06,763
+Here that's zero point zero one, so delta y is about twelve times zero point zero
+
+75
+00:05:06,763 --> 00:05:07,040
+one.
+
+76
+00:05:08,510 --> 00:05:09,262
+Mistake two.
+
+77
+00:05:09,262 --> 00:05:14,211
+Saying a two percent increase in the radius means a two percent increase in the
+
+78
+00:05:14,211 --> 00:05:14,650
+volume.
+
+79
+00:05:16,080 --> 00:05:17,327
+Use the formula.
+
+80
+00:05:17,327 --> 00:05:23,718
+Delta r is zero point zero two r, and the volume changes by about six percent, not
+
+81
+00:05:23,718 --> 00:05:24,030
+two.
+
+82
+00:05:25,428 --> 00:05:27,253
+Here's an exam style question.
+
+83
+00:05:27,253 --> 00:05:32,362
+The side of a cube is measured as twenty centimetres, with a possible error of point
+
+84
+00:05:32,362 --> 00:05:33,579
+one of a centimetre.
+
+85
+00:05:33,579 --> 00:05:38,384
+Use the increments formula to estimate the maximum error in the volume, and the
+
+86
+00:05:38,384 --> 00:05:39,418
+percentage error.
+
+87
+00:05:40,848 --> 00:05:42,958
+Pause the video and have a go first.
+
+88
+00:05:44,398 --> 00:05:45,664
+Welcome back.
+
+89
+00:05:45,664 --> 00:05:50,338
+V equals x cubed, so d V d x is three x squared.
+
+90
+00:05:51,818 --> 00:05:56,298
+At x equals twenty, that's three times four hundred, which is twelve hundred.
+
+91
+00:05:57,778 --> 00:06:01,102
+The error in x is delta x equals zero point one.
+
+92
+00:06:01,102 --> 00:06:06,850
+So delta V is approximately twelve hundred times zero point one, which is a hundred
+
+93
+00:06:06,850 --> 00:06:08,858
+and twenty cubic centimetres.
+
+94
+00:06:10,328 --> 00:06:13,555
+For the percentage error, divide by the volume.
+
+95
+00:06:13,555 --> 00:06:17,125
+The volume is twenty cubed, which is eight thousand.
+
+96
+00:06:17,125 --> 00:06:22,755
+A hundred and twenty over eight thousand is zero point zero one five, or one point
+
+97
+00:06:22,755 --> 00:06:23,648
+five percent.
+
+98
+00:06:25,078 --> 00:06:25,883
+Quick check.
+
+99
+00:06:25,883 --> 00:06:31,115
+The side's percentage error is point one over twenty, which is half a percent.
+
+100
+00:06:31,115 --> 00:06:36,414
+The volume has a power of three, so it's about three times that, one point five
+
+101
+00:06:36,414 --> 00:06:36,950
+percent.
+
+102
+00:06:36,950 --> 00:06:37,688
+It matches.
+
+103
+00:06:39,108 --> 00:06:41,991
+So, the increments formula in one line.
+
+104
+00:06:41,991 --> 00:06:45,539
+Delta y is approximately d y d x, times delta x.
+
+105
+00:06:45,539 --> 00:06:51,749
+Work out the derivative at the starting value, multiply by the small change, and for
+
+106
+00:06:51,749 --> 00:06:54,928
+a percentage, divide by the original value.
+
+107
+00:06:56,468 --> 00:07:00,829
+Next up in the playlist is the second derivative, where you'll use the gradient of
+
+108
+00:07:00,829 --> 00:07:03,808
+the gradient to find concavity and points of inflection.
+
+109
+00:07:05,278 --> 00:07:09,665
+And if you want more practice questions like these, the Show Your Working study
+
+110
+00:07:09,665 --> 00:07:11,775
+guide for your course is linked below.
+
+111
+00:07:11,775 --> 00:07:13,108
+See you in the next one.
