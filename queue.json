@@ -12049,11 +12049,25 @@
     }
    ],
    "order": 200,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "yJbjbcx6X5I",
+   "publish_at": "2026-12-24T20:02:09+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "$100 a month for 10 years isn't $12,000 #shorts",
+     "status": "live",
+     "yt_id": "HumQX9TcIlM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/7a0f0d67601ade5c9a3cf3edaffce02613bba63b/short0.mp4",
+     "ig_caption_file": "work/FIN13/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Future Value of an Annuity: $100 a Month Becomes What?",
+   "upload_sha": "7a0f0d67601ade5c9a3cf3edaffce02613bba63b"
   },
   {
    "id": "FIN14",

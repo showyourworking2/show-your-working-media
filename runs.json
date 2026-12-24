@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-22T05:44:53+10:00",
-      "text": "Script run: 6 scripts already waiting (buffer full), none written. SEQ01 stale claim reset to queued; it is next."
-    },
-    {
       "at": "2026-12-22T09:46:06+10:00",
       "text": "Script run: 6 scripts already waiting (buffer full), none written."
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-24T19:54",
       "text": "Interactive run: ALG12 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-24T20:02",
+      "text": "Interactive run: FIN13 and its Short published (public)"
     }
   ]
 }
