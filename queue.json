@@ -12893,11 +12893,25 @@
     }
    ],
    "order": 211,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "RMw7Y0N3rP4",
+   "publish_at": "2026-12-25T00:03:58+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "8 has three cube roots #maths #shorts",
+     "status": "live",
+     "yt_id": "oe5GO0sCG70",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c7416271e3d702b79857a1c6597a3d07f753f8a3/short0.mp4",
+     "ig_caption_file": "work/SCX05/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Roots of Complex Numbers and Roots of Unity",
+   "upload_sha": "c7416271e3d702b79857a1c6597a3d07f753f8a3"
   },
   {
    "id": "SCX07",
