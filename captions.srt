@@ -1,0 +1,187 @@
+1
+00:00:00,750 --> 00:00:04,253
+You are looking for one name in a sorted list of a thousand.
+
+2
+00:00:04,253 --> 00:00:06,530
+How many names might you need to check?
+
+3
+00:00:07,960 --> 00:00:09,970
+A thousand, if you are unlucky?
+
+4
+00:00:11,360 --> 00:00:12,276
+Ten is enough.
+
+5
+00:00:12,276 --> 00:00:16,660
+By the end of this video you will read, write and trace pseudocode.
+
+6
+00:00:18,080 --> 00:00:22,000
+An algorithm is a finite list of clear steps that solves a problem.
+
+7
+00:00:23,440 --> 00:00:25,458
+Sequence means steps in order.
+
+8
+00:00:25,458 --> 00:00:27,880
+Selection means choosing with an if.
+
+9
+00:00:29,280 --> 00:00:32,000
+Repetition means looping with for or while.
+
+10
+00:00:33,420 --> 00:00:35,045
+Here is some pseudocode.
+
+11
+00:00:35,045 --> 00:00:38,700
+Total starts at zero, then we loop i from one to four.
+
+12
+00:00:40,230 --> 00:00:42,400
+Each time we add i to the total.
+
+13
+00:00:43,870 --> 00:00:46,883
+A trace table records the values.
+
+14
+00:00:46,883 --> 00:00:50,170
+The total goes one, three, six, ten.
+
+15
+00:00:51,590 --> 00:00:54,240
+To find the largest number, start with the first one.
+
+16
+00:00:55,770 --> 00:00:57,351
+Check each other number.
+
+17
+00:00:57,351 --> 00:01:00,250
+If it is bigger, it becomes the new maximum.
+
+18
+00:01:01,690 --> 00:01:04,380
+At the end, max holds the largest value.
+
+19
+00:01:05,800 --> 00:01:08,600
+Binary search checks the middle of a sorted list.
+
+20
+00:01:10,120 --> 00:01:13,130
+Then it throws away the half that cannot contain the name.
+
+21
+00:01:14,540 --> 00:01:20,097
+Halving a thousand reaches one item quickly, because two to the ten is one thousand
+
+22
+00:01:20,097 --> 00:01:21,168
+and twenty four.
+
+23
+00:01:21,168 --> 00:01:22,440
+At most ten checks.
+
+24
+00:01:23,860 --> 00:01:25,800
+Now, the mistakes that cost marks.
+
+25
+00:01:27,260 --> 00:01:28,116
+Mistake one.
+
+26
+00:01:28,116 --> 00:01:30,900
+Not giving a variable a starting value.
+
+27
+00:01:32,380 --> 00:01:34,590
+Set the total to zero before the loop.
+
+28
+00:01:36,030 --> 00:01:37,020
+Mistake two.
+
+29
+00:01:37,020 --> 00:01:39,000
+Stopping one step early.
+
+30
+00:01:40,480 --> 00:01:43,170
+To include n, use less than or equal.
+
+31
+00:01:44,590 --> 00:01:47,001
+Here is an exam style question.
+
+32
+00:01:47,001 --> 00:01:49,023
+Set a to one and b to one.
+
+33
+00:01:49,023 --> 00:01:54,777
+Repeat four times: c becomes a plus b, then a becomes b, then b becomes c.
+
+34
+00:01:54,777 --> 00:01:56,410
+What is b at the end?
+
+35
+00:01:57,860 --> 00:02:00,080
+Pause the video and have a go first.
+
+36
+00:02:01,560 --> 00:02:02,715
+Welcome back.
+
+37
+00:02:02,715 --> 00:02:05,470
+After the first pass, b is two.
+
+38
+00:02:07,010 --> 00:02:09,850
+Then b is three, then five.
+
+39
+00:02:11,320 --> 00:02:13,700
+After the fourth pass, b is eight.
+
+40
+00:02:15,120 --> 00:02:16,404
+So, three things.
+
+41
+00:02:16,404 --> 00:02:20,180
+Algorithms use sequence, selection and repetition.
+
+42
+00:02:20,180 --> 00:02:21,993
+Trace them with a table.
+
+43
+00:02:21,993 --> 00:02:24,410
+And halving makes a search fast.
+
+44
+00:02:25,890 --> 00:02:27,840
+Next up is partial fractions.
+
+45
+00:02:29,320 --> 00:02:33,813
+And if you want more practice questions like these, the Show Your Working study
+
+46
+00:02:33,813 --> 00:02:35,975
+guide for your course is linked below.
+
+47
+00:02:35,975 --> 00:02:37,340
+See you in the next one.
