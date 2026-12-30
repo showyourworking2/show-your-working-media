@@ -1,0 +1,379 @@
+1
+00:00:00,750 --> 00:00:04,737
+Sketch y equals one over x squared minus four.
+
+2
+00:00:04,737 --> 00:00:05,950
+No calculator.
+
+3
+00:00:07,430 --> 00:00:09,738
+Most students start plotting points.
+
+4
+00:00:09,738 --> 00:00:12,560
+It takes ages, and you still miss the shape.
+
+5
+00:00:14,040 --> 00:00:16,448
+You only need the graph on the bottom.
+
+6
+00:00:16,448 --> 00:00:20,250
+Flip it, and the whole sketch falls out in about four steps.
+
+7
+00:00:21,670 --> 00:00:23,430
+Here's how flipping works.
+
+8
+00:00:23,430 --> 00:00:27,560
+Take any graph, y equals f of x, and think about one over it.
+
+9
+00:00:29,040 --> 00:00:31,975
+Where f is zero, you'd be dividing by zero.
+
+10
+00:00:31,975 --> 00:00:35,320
+So the reciprocal has a vertical asymptote there.
+
+11
+00:00:36,790 --> 00:00:39,755
+Where f is huge, one over it is tiny.
+
+12
+00:00:39,755 --> 00:00:43,200
+So the reciprocal heads towards the x axis.
+
+13
+00:00:44,620 --> 00:00:48,145
+Where f is one or negative one, nothing changes.
+
+14
+00:00:48,145 --> 00:00:49,760
+Those points stay put.
+
+15
+00:00:51,180 --> 00:00:53,009
+The sign never changes.
+
+16
+00:00:53,009 --> 00:00:59,611
+And, as long as f isn't zero there, a minimum of f turns into a maximum of one over
+
+17
+00:00:59,611 --> 00:00:59,770
+f.
+
+18
+00:01:01,190 --> 00:01:02,654
+So let's sketch it.
+
+19
+00:01:02,654 --> 00:01:05,350
+The bottom is x squared minus four.
+
+20
+00:01:05,350 --> 00:01:08,970
+A parabola, with zeros at negative two and two.
+
+21
+00:01:10,410 --> 00:01:12,842
+Zeros become vertical asymptotes.
+
+22
+00:01:12,842 --> 00:01:15,790
+x equals negative two, and x equals two.
+
+23
+00:01:17,310 --> 00:01:20,880
+The parabola's lowest point is at zero, negative four.
+
+24
+00:01:20,880 --> 00:01:25,310
+Flip it, and you get a highest point at zero, negative one quarter.
+
+25
+00:01:26,800 --> 00:01:32,450
+Between the asymptotes, the parabola is negative, so our graph is below the axis.
+
+26
+00:01:32,450 --> 00:01:35,450
+Outside them, it's positive, so it's above.
+
+27
+00:01:36,890 --> 00:01:43,183
+And far out, the parabola is huge, so our graph flattens onto y equals zero.
+
+28
+00:01:43,183 --> 00:01:45,170
+That's the whole sketch!
+
+29
+00:01:46,590 --> 00:01:49,850
+Now a fraction with x on the top as well.
+
+30
+00:01:49,850 --> 00:01:53,190
+y equals two x plus one, over x minus one.
+
+31
+00:01:54,620 --> 00:01:57,123
+Rewrite the top using the bottom.
+
+32
+00:01:57,123 --> 00:02:01,220
+Two x plus one is two lots of x minus one, plus three.
+
+33
+00:02:02,710 --> 00:02:06,387
+So y equals two, plus three over x minus one.
+
+34
+00:02:06,387 --> 00:02:09,900
+That's a hyperbola you already know, moved.
+
+35
+00:02:11,350 --> 00:02:16,706
+The bottom is zero at one, so x equals one is a vertical asymptote.
+
+36
+00:02:16,706 --> 00:02:23,260
+As x gets huge, the fraction dies away, so y equals two is a horizontal asymptote.
+
+37
+00:02:24,710 --> 00:02:29,326
+For the intercepts, x equals zero gives y equals negative one.
+
+38
+00:02:29,326 --> 00:02:32,900
+And the top is zero when x is negative one half.
+
+39
+00:02:34,320 --> 00:02:37,238
+What if the top has a higher degree?
+
+40
+00:02:37,238 --> 00:02:41,940
+y equals x squared minus two x plus two, over x minus one.
+
+41
+00:02:43,280 --> 00:02:44,172
+Same trick.
+
+42
+00:02:44,172 --> 00:02:47,900
+The top is x minus one, all squared, plus one.
+
+43
+00:02:49,320 --> 00:02:54,730
+Divide, and y equals x minus one, plus one over x minus one.
+
+44
+00:02:56,250 --> 00:02:59,149
+Far out, the fraction dies away again.
+
+45
+00:02:59,149 --> 00:03:02,507
+But this time what's left is a sloping line.
+
+46
+00:03:02,507 --> 00:03:05,940
+y equals x minus one is an oblique asymptote.
+
+47
+00:03:07,470 --> 00:03:10,810
+There's still a vertical asymptote at x equals one.
+
+48
+00:03:10,810 --> 00:03:16,115
+On the right, one over x minus one is positive, so the graph sits above the line.
+
+49
+00:03:16,115 --> 00:03:18,800
+On the left it's negative, so it's below.
+
+50
+00:03:20,290 --> 00:03:22,402
+The y intercept is negative two.
+
+51
+00:03:22,402 --> 00:03:25,900
+And the top is never zero, so there's no x intercept.
+
+52
+00:03:27,217 --> 00:03:29,477
+Now, the mistakes that cost marks.
+
+53
+00:03:30,807 --> 00:03:31,727
+Mistake one.
+
+54
+00:03:31,727 --> 00:03:35,254
+Calling every zero of the bottom an asymptote.
+
+55
+00:03:35,254 --> 00:03:38,857
+Look at x minus two, over x squared minus four.
+
+56
+00:03:40,317 --> 00:03:43,970
+The bottom is x minus two, times x plus two.
+
+57
+00:03:43,970 --> 00:03:48,620
+So the x minus two cancels, leaving one over x plus two.
+
+58
+00:03:48,620 --> 00:03:51,609
+At x equals two there's only a hole.
+
+59
+00:03:51,609 --> 00:03:55,927
+The one vertical asymptote is x equals negative two.
+
+60
+00:03:57,397 --> 00:03:58,195
+Mistake two.
+
+61
+00:03:58,195 --> 00:04:01,787
+Saying a graph can never cross a horizontal asymptote.
+
+62
+00:04:03,277 --> 00:04:03,816
+It can.
+
+63
+00:04:03,816 --> 00:04:10,057
+y equals x over x squared plus one goes straight through the origin, and y equals
+
+64
+00:04:10,057 --> 00:04:11,752
+zero is its asymptote.
+
+65
+00:04:11,752 --> 00:04:16,297
+A horizontal asymptote only describes what happens far out.
+
+66
+00:04:17,717 --> 00:04:19,894
+Here's an exam style question.
+
+67
+00:04:19,894 --> 00:04:25,700
+Sketch y equals two x squared minus eight, over x squared minus one, showing all
+
+68
+00:04:25,700 --> 00:04:27,587
+asymptotes and intercepts.
+
+69
+00:04:29,037 --> 00:04:31,217
+Pause the video and have a go first.
+
+70
+00:04:32,677 --> 00:04:33,591
+Welcome back.
+
+71
+00:04:33,591 --> 00:04:35,420
+Vertical asymptotes first.
+
+72
+00:04:35,420 --> 00:04:41,187
+The bottom is zero at x equals one and negative one, and the top isn't zero there.
+
+73
+00:04:42,667 --> 00:04:46,618
+The degrees are equal, so divide the leading coefficients.
+
+74
+00:04:46,618 --> 00:04:47,504
+Two over one.
+
+75
+00:04:47,504 --> 00:04:50,297
+The horizontal asymptote is y equals two.
+
+76
+00:04:51,817 --> 00:04:56,950
+The top is zero when x squared is four, so the x intercepts are negative two and
+
+77
+00:04:56,950 --> 00:04:57,207
+two.
+
+78
+00:04:58,727 --> 00:05:03,077
+At x equals zero, negative eight over negative one is eight.
+
+79
+00:05:03,077 --> 00:05:05,107
+So the y intercept is eight.
+
+80
+00:05:06,457 --> 00:05:10,847
+Divide, and y equals two, minus six over x squared minus one.
+
+81
+00:05:10,847 --> 00:05:16,101
+Outside, we're taking away something positive, so the graph is under two.
+
+82
+00:05:16,101 --> 00:05:22,003
+In the middle, x squared minus one is negative, so it's above two, and lowest at x
+
+83
+00:05:22,003 --> 00:05:22,867
+equals zero.
+
+84
+00:05:24,407 --> 00:05:25,451
+Now join it up.
+
+85
+00:05:25,451 --> 00:05:28,445
+The middle piece is a cup sitting on eight.
+
+86
+00:05:28,445 --> 00:05:32,622
+The outside pieces cross the x axis at two and negative two.
+
+87
+00:05:32,622 --> 00:05:37,287
+Moving outwards, they climb, and level off just under y equals two.
+
+88
+00:05:38,707 --> 00:05:40,807
+So, for any rational function.
+
+89
+00:05:40,807 --> 00:05:45,357
+Zeros of the bottom give vertical asymptotes, unless they cancel.
+
+90
+00:05:45,357 --> 00:05:47,807
+Divide to find what's left far out.
+
+91
+00:05:47,807 --> 00:05:50,607
+Then add the intercepts, and join it up.
+
+92
+00:05:52,067 --> 00:05:56,927
+Next up is graphs with absolute values, where part of the graph folds over.
+
+93
+00:05:58,417 --> 00:06:02,888
+And if you want more practice questions like these, the Show Your Working study
+
+94
+00:06:02,888 --> 00:06:05,039
+guide for your course is linked below.
+
+95
+00:06:05,039 --> 00:06:06,397
+See you in the next one.

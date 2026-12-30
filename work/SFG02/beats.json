@@ -1,0 +1,210 @@
+[
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene00.wav",
+  "duration": 20.99,
+  "beats": [
+   [
+    0.14,
+    5.34
+   ],
+   [
+    6.82,
+    11.95
+   ],
+   [
+    13.43,
+    19.64
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene01.wav",
+  "duration": 40.81,
+  "beats": [
+   [
+    1.35,
+    7.24
+   ],
+   [
+    8.72,
+    15.0
+   ],
+   [
+    16.47,
+    22.88
+   ],
+   [
+    24.3,
+    29.44
+   ],
+   [
+    30.86,
+    39.45
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene02.wav",
+  "duration": 46.68,
+  "beats": [
+   [
+    1.36,
+    9.14
+   ],
+   [
+    10.58,
+    15.96
+   ],
+   [
+    17.48,
+    25.48
+   ],
+   [
+    26.97,
+    35.62
+   ],
+   [
+    37.06,
+    45.34
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene03.wav",
+  "duration": 49.02,
+  "beats": [
+   [
+    1.35,
+    7.95
+   ],
+   [
+    9.38,
+    15.98
+   ],
+   [
+    17.47,
+    24.66
+   ],
+   [
+    26.11,
+    38.02
+   ],
+   [
+    39.47,
+    47.66
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene04.wav",
+  "duration": 52.966791666666666,
+  "beats": [
+   [
+    1.37,
+    8.99
+   ],
+   [
+    10.33,
+    14.95
+   ],
+   [
+    16.37,
+    21.78
+   ],
+   [
+    23.3,
+    32.99
+   ],
+   [
+    34.52,
+    45.85
+   ],
+   [
+    47.34,
+    52.95
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene05.wav",
+  "duration": 50.67,
+  "beats": [
+   [
+    0.22,
+    2.48
+   ],
+   [
+    3.81,
+    11.86
+   ],
+   [
+    13.32,
+    28.93
+   ],
+   [
+    30.4,
+    34.79
+   ],
+   [
+    36.28,
+    49.3
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene06.wav",
+  "duration": 82.37,
+  "beats": [
+   [
+    1.39,
+    11.26
+   ],
+   [
+    12.71,
+    14.89
+   ],
+   [
+    16.35,
+    24.86
+   ],
+   [
+    26.34,
+    33.97
+   ],
+   [
+    35.49,
+    40.88
+   ],
+   [
+    42.4,
+    48.78
+   ],
+   [
+    50.13,
+    66.54
+   ],
+   [
+    68.08,
+    80.96
+   ]
+  ]
+ },
+ {
+  "file": "/home/claude/show-your-working-media/work/SFG02/vs/scene07.wav",
+  "duration": 29.18775,
+  "beats": [
+   [
+    1.42,
+    13.32
+   ],
+   [
+    14.78,
+    19.64
+   ],
+   [
+    21.13,
+    29.11
+   ]
+  ]
+ }
+]

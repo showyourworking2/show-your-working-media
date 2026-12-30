@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-23T22:14",
-   "text": "Interactive run: STA07 and its Short published (public)"
-  },
-  {
    "at": "2026-12-23T23:04",
    "text": "Interactive run: STA14 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-30T20:38",
    "text": "Made 'Partial Fractions: The Quick Way to Find A and B' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-30T20:46",
+   "text": "Made 'Rational Functions: Sketch 1/f(x) in 4 Steps' (+ Short): ready for the next upload"
   }
  ]
 }
