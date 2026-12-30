@@ -43,6 +43,25 @@ then `get_artifact` for the slug above and `publish_files` with `files: [{as: "v
 `mode: "patch"`, `base_version` from get_artifact (publish_files can only read files under the working folder, not /home/claude/syw).
 Only vd.json is published; never touch the Command Centre's index.html. Where the steps below say "republish the page", this is that.
 
+## Live tracker (30 Dec 2026, Yushan: "live tracker graphic of what's being done")
+
+The Command Centre's Overview opens with a live tracker. It reads one database document per video, `live/<ID>`, in the same
+artifact (slug `c5678a2a-7822-4aa2-aa23-a1cc4f075736`). Script, production and upload runs write to it with the claude-artifacts
+`db_write` tool as each step STARTS. The page updates by itself, so nothing is published for this.
+```
+db_write slug=<slug> ops=[{op:"merge", path:"live/SFG01", ifVersion:<n>, data:{title:"Partial fractions", stage:"voice",
+  state:"working", note:"", updated:"<now>", at:{voice:"<now>"}}}]
+```
+- `<now>` = `date -u +%FT%TZ`. `ifVersion` = the version your last write or `db_get` of that document returned; leave it out only if the
+  document doesn't exist yet. `title` is the plain queue title.
+- `stage`: `script` (steps 2-3), `voice` (4), `build` (5-6), `short` (7-8), `upload` (9), `live`.
+- `state`: `working` while you do that step; `waiting` when the video is parked for a later run (after scripting: stage `voice`, waiting;
+  after 10a: stage `upload`, waiting); `stopped` with a plain one-line `note` if the run stops or fails; `done` with stage `live` and
+  `yt_id` once the video is public. A scheduled upload is stage `upload`, `waiting`, until it is public.
+- `note` is optional, one short plain line Yushan would understand ("Take 1 of 2"). Clear it with "" at the next step. In a step over 30 minutes,
+  write `updated` again, because the tracker says "may have paused" after 45 minutes without one.
+- It is only a display: if a write fails, carry on. `queue.json` stays the source of truth.
+
 Hard rules
 - Publish straight to public (Yushan, 6 Dec 2026: "No videos need to be private first, all go straight to
   public including the shorts and reels"), via the daily upload run's scheduled evening slots (7 Dec 2026). There is no review window, so the maths check and the fresh review
