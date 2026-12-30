@@ -96,7 +96,7 @@
      "status": "live",
      "yt_id": "O1EfJ4o0IM4",
      "publish_at": "2026-12-06T22:30:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "posted",
      "ig_posted_at": "2026-12-07T12:25:02+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/097d2cb640fd46f958d2fafad123bee34833608c/short0.mp4",
@@ -196,7 +196,7 @@
      "status": "live",
      "yt_id": "tRst05Hihxc",
      "publish_at": "2026-12-07T00:44:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "posted",
      "ig_posted_at": "2026-12-14T19:25:37+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9568c97f912960363242e002b34a401f3f0aa289/short0.mp4",
@@ -301,7 +301,7 @@
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/d0fa39d4efde0b754715999695cf6562dcb7c74a/short0.mp4",
      "ig_caption_file": "work/FUN04/short0.json",
      "title": "Find k without solving the quadratic",
-     "related": "pending",
+     "related": "done",
      "ig_permalink": "https://www.instagram.com/reel/Dg6X4fWhX_r/"
     }
    ],
@@ -355,7 +355,7 @@
      "status": "live",
      "yt_id": "WE7TpMPkYCw",
      "publish_at": "2026-12-14T17:35:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "posted",
      "ig_posted_at": "2026-12-15T12:25:07+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b66f450fe171bb61d48729c37bd6acd638059904/short0.mp4",
@@ -421,7 +421,7 @@
      "status": "live",
      "yt_id": "-SHGpfyNsqo",
      "publish_at": "2026-12-14T18:35:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "posted",
      "ig_posted_at": "2026-12-15T19:25:27+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/75ec96985dd6d95ac1e50ca3ec5f5ab56d8b5c0e/short0.mp4",
@@ -2635,7 +2635,7 @@
      "status": "live",
      "yt_id": "t6JYspaGGm4",
      "publish_at": "2026-12-15T15:14:54+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "queued",
      "ig_posted_at": null,
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/16dd349f6b8e45f880996e0142f494d928aed8b6/short0.mp4",
@@ -2725,12 +2725,26 @@
     }
    ],
    "order": 91,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "NteUWm2VNG0",
+   "publish_at": "2026-12-21T19:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Mutually exclusive is NOT independent. Here's why #shorts",
+     "status": "live",
+     "yt_id": "RxGq8AXlWz8",
+     "publish_at": "2026-12-21T19:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/3e5e5ce266bf509b6bf7ff1b9b7aee6b09c830af/short0.mp4",
+     "ig_caption_file": "work/PRB04/short0.json"
+    }
+   ],
    "notes": "",
-   "upload_sha": "3e5e5ce266bf509b6bf7ff1b9b7aee6b09c830af"
+   "upload_sha": "3e5e5ce266bf509b6bf7ff1b9b7aee6b09c830af",
+   "yt_title": "Independent Events: The One-Line Test (+ 3 Examples)"
   },
   {
    "id": "PRB05",
@@ -6175,12 +6189,26 @@
     }
    ],
    "order": 129,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "qAR4nCD-D18",
+   "publish_at": "2026-12-21T20:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't write 'it goes up' for a scatterplot #shorts",
+     "status": "live",
+     "yt_id": "5khzbe1_TLY",
+     "publish_at": "2026-12-21T20:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b9dcfc0fe3fdf96a8dbe36b8b3bd8b00ba606f8e/short0.mp4",
+     "ig_caption_file": "work/STA09/short0.json"
+    }
+   ],
    "notes": "",
-   "upload_sha": "b9dcfc0fe3fdf96a8dbe36b8b3bd8b00ba606f8e"
+   "upload_sha": "b9dcfc0fe3fdf96a8dbe36b8b3bd8b00ba606f8e",
+   "yt_title": "Scatterplots: Direction, Form and Strength in 3 Steps"
   },
   {
    "id": "STA10",
@@ -6721,12 +6749,26 @@
     }
    ],
    "order": 136,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "Y_EHP3zSguo",
+   "publish_at": "2026-12-22T17:30:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Why 54 bookings beats 105 #shorts",
+     "status": "live",
+     "yt_id": "YX7ps2Mw74Y",
+     "publish_at": "2026-12-22T17:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/bfdacce1d59b6a6034877806ed2c4f90bd17a77f/short0.mp4",
+     "ig_caption_file": "work/STA17/short0.json"
+    }
+   ],
    "notes": "",
-   "upload_sha": "bfdacce1d59b6a6034877806ed2c4f90bd17a77f"
+   "upload_sha": "bfdacce1d59b6a6034877806ed2c4f90bd17a77f",
+   "yt_title": "Seasonal Indices: When 54 Beats 105"
   },
   {
    "id": "SEQ01",
@@ -13889,11 +13931,12 @@
     }
    ],
    "order": 225,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-30T10:05:25.826380+00:00"
   },
   {
    "id": "SFG02",
@@ -13960,11 +14003,12 @@
     }
    ],
    "order": 226,
-   "status": "queued",
+   "status": "scripting",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-30T10:05:25.826397+00:00"
   },
   {
    "id": "STR03",

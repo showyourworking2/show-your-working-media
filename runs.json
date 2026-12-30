@@ -76,14 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-23T21:02",
-   "text": "Interactive run: MAT04 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-23T21:21",
-   "text": "Interactive run: MAT05 and its Short published (public)"
-  },
-  {
    "at": "2026-12-23T21:59",
    "text": "Interactive run: MAT06 and its Short published (public)"
   },
@@ -318,6 +310,10 @@
   {
    "at": "2026-12-30T19:25",
    "text": "Reel posted: Arc length: why 6 × 40 = 240 cm is wrong"
+  },
+  {
+   "at": "2026-12-30T20:05",
+   "text": "Queue corrected: PRB04, STA09 and STA17 were already on YouTube (uploaded 21 Dec); marked live so they are not uploaded twice"
   }
  ]
 }
