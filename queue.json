@@ -13789,11 +13789,25 @@
     }
    ],
    "order": 223,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "3CKJSa7GFYA",
+   "publish_at": "2026-12-30T20:02:30+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Wet ground does not prove rain #maths #shorts",
+     "status": "live",
+     "yt_id": "W9HicefLGSw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f8cd56ee5971d0bf823c8beaaeecfe911dcd30c9/short0.mp4",
+     "ig_caption_file": "work/SPR05/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Logic: Truth Tables, Boolean Algebra and Karnaugh Maps",
+   "upload_sha": "f8cd56ee5971d0bf823c8beaaeecfe911dcd30c9"
   },
   {
    "id": "SPR06",
