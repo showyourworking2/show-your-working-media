@@ -72,5 +72,5 @@ YT = dict(title='Algorithms and Pseudocode: Write and Trace Them',
     problems=[(0, 'How many checks to find a name in a sorted list of 1000?'), (6, 'Trace the loop and find the final value of b.')],
     tags=['algorithms', 'pseudocode', 'trace table', 'binary search', 'selection and repetition', 'specialist maths', 'vce'],
     hashtags=['maths', 'specialistmaths', 'algorithms'])
-THUMB = dict(title_a='PSEUDO', title_b='CODE', pen='sorted list: 1000', head='ONLY <span class="hlwrap">10 CHECKS<b></b></span>', stamp_big='10', stamp_small='checks')
+THUMB = dict(title_a='BINARY ', title_b='SEARCH', pen='sorted list: 1000', head='ONLY <span class="hlwrap">10 CHECKS<b></b></span>', stamp_big='10', stamp_small='checks')
 SHORTS = [dict(title='1000 sorted names, 10 checks #maths', scenes=[0, 1, 4], caption_hook='Halve it.')]

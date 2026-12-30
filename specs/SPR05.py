@@ -71,5 +71,5 @@ YT = dict(title='Logic: Truth Tables, Boolean Algebra and Karnaugh Maps',
     problems=[(0, 'If it rains the ground is wet. The ground is wet. Did it rain?'), (6, 'Simplify ab + ab′ + a′b.')],
     tags=['logic', 'truth tables', 'boolean algebra', 'logic gates', 'karnaugh map', 'specialist maths', 'vce'],
     hashtags=['maths', 'specialistmaths', 'logic'])
-THUMB = dict(title_a='TRUTH ', title_b='TABLES', pen='p → q, q true', head='SO IS <span class="hlwrap">p?<b></b></span>', stamp_big='p→q', stamp_small='logic')
+THUMB = dict(title_a='TRUTH ', title_b='TABLES', pen='p → q, q true', head='SO IS <span class="hlwrap">p?<b></b></span>', stamp_big='p?', stamp_small='logic')
 SHORTS = [dict(title='Wet ground does not prove rain #maths', scenes=[0, 1, 2], caption_hook='Check the table.')]
