@@ -13753,11 +13753,25 @@
     }
    ],
    "order": 222,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "2dkcb4rmS0w",
+   "publish_at": "2026-12-30T19:52:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "This handshake party is impossible #maths #shorts",
+     "status": "live",
+     "yt_id": "dD7arZqDc54",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/712c051e3f786c379ea2cb520918d2d5302f59b6/short0.mp4",
+     "ig_caption_file": "work/SPR08/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Graph Theory Proofs: Handshaking, Trees, Planar Graphs",
+   "upload_sha": "712c051e3f786c379ea2cb520918d2d5302f59b6"
   },
   {
    "id": "SPR05",
