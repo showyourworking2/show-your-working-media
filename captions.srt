@@ -1,0 +1,431 @@
+1
+00:00:00,750 --> 00:00:04,473
+Five x minus one, over x squared minus x minus two.
+
+2
+00:00:04,473 --> 00:00:06,590
+How would you integrate that?
+
+3
+00:00:08,040 --> 00:00:10,102
+As one fraction, you're stuck.
+
+4
+00:00:10,102 --> 00:00:11,890
+There's no rule that fits.
+
+5
+00:00:13,380 --> 00:00:17,887
+But split it into two simple fractions, and each one takes a single line.
+
+6
+00:00:17,887 --> 00:00:22,640
+That's partial fractions, and there's a quick way to find the numbers on top.
+
+7
+00:00:24,060 --> 00:00:26,190
+You already know how to do this backwards.
+
+8
+00:00:27,620 --> 00:00:31,497
+Three over x minus two, plus two over x plus one.
+
+9
+00:00:31,497 --> 00:00:34,820
+To add them, you use a common denominator.
+
+10
+00:00:36,290 --> 00:00:41,223
+The top becomes three lots of x plus one, plus two lots of x minus two.
+
+11
+00:00:41,223 --> 00:00:42,890
+That's five x minus one.
+
+12
+00:00:44,400 --> 00:00:47,719
+Partial fractions is that same addition, in reverse.
+
+13
+00:00:47,719 --> 00:00:52,060
+We start with the single fraction, and find the pieces it came from.
+
+14
+00:00:53,480 --> 00:00:55,304
+First, factorise the bottom.
+
+15
+00:00:55,304 --> 00:00:58,430
+The factors tell you which pieces to write down.
+
+16
+00:00:59,890 --> 00:01:04,480
+For each different linear factor, you write one constant over that factor.
+
+17
+00:01:05,970 --> 00:01:11,170
+For a repeated factor, like x plus two squared, you need two pieces.
+
+18
+00:01:11,170 --> 00:01:15,300
+One over x plus two, and one over x plus two, squared.
+
+19
+00:01:16,780 --> 00:01:23,451
+And for a quadratic that won't factorise, like x squared plus one, the top has to be
+
+20
+00:01:23,451 --> 00:01:24,006
+linear.
+
+21
+00:01:24,006 --> 00:01:24,880
+B x plus C.
+
+22
+00:01:26,360 --> 00:01:30,053
+All of this works when the top has a lower degree than the bottom.
+
+23
+00:01:30,053 --> 00:01:31,620
+If it doesn't, divide first.
+
+24
+00:01:33,040 --> 00:01:35,149
+Back to the opening question.
+
+25
+00:01:35,149 --> 00:01:39,150
+The bottom factorises to x minus two, times x plus one.
+
+26
+00:01:40,640 --> 00:01:46,640
+Two different factors, so we write A over x minus two, plus B over x plus one.
+
+27
+00:01:48,040 --> 00:01:51,390
+Multiply both sides by the whole bottom.
+
+28
+00:01:51,390 --> 00:01:57,170
+Five x minus one equals A times x plus one, plus B times x minus two.
+
+29
+00:01:58,680 --> 00:01:59,902
+Now the quick part.
+
+30
+00:01:59,902 --> 00:02:04,210
+This is true for every x, so choose an x that makes a bracket zero.
+
+31
+00:02:05,700 --> 00:02:07,086
+Let x equal two.
+
+32
+00:02:07,086 --> 00:02:11,157
+The B term disappears, and nine equals three A.
+
+33
+00:02:11,157 --> 00:02:12,370
+So A is three.
+
+34
+00:02:13,880 --> 00:02:16,088
+Let x equal negative one.
+
+35
+00:02:16,088 --> 00:02:21,740
+The A term disappears, and negative six equals negative three B.
+
+36
+00:02:21,740 --> 00:02:22,800
+So B is two.
+
+37
+00:02:24,280 --> 00:02:28,663
+Three over x minus two, plus two over x plus one.
+
+38
+00:02:28,663 --> 00:02:29,110
+Done!
+
+39
+00:02:30,530 --> 00:02:32,650
+Next, a repeated factor.
+
+40
+00:02:32,650 --> 00:02:39,363
+Three x squared plus three x plus three, over x minus one, times x plus two,
+
+41
+00:02:39,363 --> 00:02:40,070
+squared.
+
+42
+00:02:41,550 --> 00:02:43,639
+That needs three pieces.
+
+43
+00:02:43,639 --> 00:02:49,730
+A over x minus one, B over x plus two, and C over x plus two, squared.
+
+44
+00:02:51,140 --> 00:02:53,711
+Multiply through by the bottom.
+
+45
+00:02:53,711 --> 00:02:55,950
+A gets x plus two, squared.
+
+46
+00:02:55,950 --> 00:02:59,018
+B gets x minus one, times x plus two.
+
+47
+00:02:59,018 --> 00:03:01,340
+And C gets just x minus one.
+
+48
+00:03:02,820 --> 00:03:04,393
+Let x equal one.
+
+49
+00:03:04,393 --> 00:03:07,540
+Nine equals nine A, so A is one.
+
+50
+00:03:08,990 --> 00:03:11,025
+Let x equal negative two.
+
+51
+00:03:11,025 --> 00:03:15,340
+Nine equals negative three C, so C is negative three.
+
+52
+00:03:16,840 --> 00:03:19,642
+No value of x gives B by itself.
+
+53
+00:03:19,642 --> 00:03:22,356
+So compare the x squared terms.
+
+54
+00:03:22,356 --> 00:03:25,420
+Three equals A plus B, so B is two.
+
+55
+00:03:26,910 --> 00:03:33,542
+So the answer is one over x minus one, plus two over x plus two, minus three over x
+
+56
+00:03:33,542 --> 00:03:34,980
+plus two, squared.
+
+57
+00:03:36,347 --> 00:03:38,390
+Now a quadratic factor.
+
+58
+00:03:38,390 --> 00:03:45,587
+Three x squared plus two x minus one, over x minus one, times x squared plus one.
+
+59
+00:03:47,067 --> 00:03:52,547
+x squared plus one has no real factors, so its top is B x plus C.
+
+60
+00:03:53,997 --> 00:03:55,415
+Multiply through.
+
+61
+00:03:55,415 --> 00:04:00,337
+A gets x squared plus one, and B x plus C gets x minus one.
+
+62
+00:04:01,877 --> 00:04:03,668
+Let x equal one.
+
+63
+00:04:03,668 --> 00:04:07,137
+Four equals two A, so A is two.
+
+64
+00:04:08,607 --> 00:04:11,220
+Compare the x squared terms.
+
+65
+00:04:11,220 --> 00:04:14,487
+Three equals A plus B, so B is one.
+
+66
+00:04:15,977 --> 00:04:17,842
+Compare the constants.
+
+67
+00:04:17,842 --> 00:04:21,657
+Negative one equals A minus C, so C is three.
+
+68
+00:04:23,107 --> 00:04:29,187
+So the answer is two over x minus one, plus x plus three, over x squared plus one.
+
+69
+00:04:30,607 --> 00:04:32,967
+Now, the mistakes that cost marks.
+
+70
+00:04:34,387 --> 00:04:35,273
+Mistake one.
+
+71
+00:04:35,273 --> 00:04:38,447
+Using only one piece for a repeated factor.
+
+72
+00:04:39,887 --> 00:04:42,879
+x plus two, squared, needs both.
+
+73
+00:04:42,879 --> 00:04:47,927
+One over x plus two, and one over x plus two, squared.
+
+74
+00:04:49,307 --> 00:04:49,991
+Mistake two.
+
+75
+00:04:49,991 --> 00:04:54,377
+Splitting straight away when the top's degree is not lower than the bottom's.
+
+76
+00:04:55,847 --> 00:05:00,931
+x squared plus one, over x squared minus one, has equal degrees.
+
+77
+00:05:00,931 --> 00:05:01,964
+Divide first.
+
+78
+00:05:01,964 --> 00:05:05,460
+It's one, plus two over x squared minus one.
+
+79
+00:05:05,460 --> 00:05:07,287
+Then split what's left.
+
+80
+00:05:08,707 --> 00:05:11,046
+Here's an exam style question.
+
+81
+00:05:11,046 --> 00:05:17,360
+Find the exact value of the integral, from three to four, of x plus seven, over x
+
+82
+00:05:17,360 --> 00:05:19,387
+squared minus x minus two.
+
+83
+00:05:20,847 --> 00:05:22,977
+Pause the video and have a go first.
+
+84
+00:05:24,417 --> 00:05:25,564
+Welcome back.
+
+85
+00:05:25,564 --> 00:05:32,800
+The bottom is x minus two, times x plus one, so x plus seven equals A times x plus
+
+86
+00:05:32,800 --> 00:05:35,447
+one, plus B times x minus two.
+
+87
+00:05:36,987 --> 00:05:38,526
+Let x equal two.
+
+88
+00:05:38,526 --> 00:05:41,893
+Nine equals three A, so A is three.
+
+89
+00:05:41,893 --> 00:05:44,297
+Let x equal negative one.
+
+90
+00:05:44,297 --> 00:05:49,107
+Six equals negative three B, so B is negative two.
+
+91
+00:05:50,557 --> 00:05:53,134
+Now each piece integrates to a log.
+
+92
+00:05:53,134 --> 00:05:58,877
+Three log of x minus two, take away two log of x plus one, from three to four.
+
+93
+00:06:00,367 --> 00:06:04,178
+At four, that's three log two, minus two log five.
+
+94
+00:06:04,178 --> 00:06:09,057
+At three, it's three log one, which is zero, minus two log four.
+
+95
+00:06:10,387 --> 00:06:11,107
+Subtract.
+
+96
+00:06:11,107 --> 00:06:15,347
+Three log two, plus two log four, minus two log five.
+
+97
+00:06:15,347 --> 00:06:19,987
+That's log eight, plus log sixteen, minus log twenty five.
+
+98
+00:06:21,417 --> 00:06:25,977
+As one log, that's log of one hundred and twenty eight over twenty five.
+
+99
+00:06:27,397 --> 00:06:29,915
+So, partial fractions in three steps.
+
+100
+00:06:29,915 --> 00:06:31,345
+Factorise the bottom.
+
+101
+00:06:31,345 --> 00:06:35,837
+Write one piece for each factor, with an extra piece for a repeat.
+
+102
+00:06:35,837 --> 00:06:41,487
+Then choose x values that make brackets zero, and compare coefficients for anything
+
+103
+00:06:41,487 --> 00:06:41,827
+left.
+
+104
+00:06:43,267 --> 00:06:47,828
+Next up is graphing rational functions, where the bottom of the fraction tells you
+
+105
+00:06:47,828 --> 00:06:49,107
+where the graph breaks.
+
+106
+00:06:50,577 --> 00:06:54,746
+And if you want more practice questions like these, the Show Your Working study
+
+107
+00:06:54,746 --> 00:06:56,751
+guide for your course is linked below.
+
+108
+00:06:56,751 --> 00:06:58,017
+See you in the next one.
