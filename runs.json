@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-23T23:04",
-   "text": "Interactive run: STA14 and its Short published (public)"
-  },
-  {
    "at": "2026-12-23T23:32",
    "text": "Interactive run: FIN12 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-30T20:46",
    "text": "Made 'Rational Functions: Sketch 1/f(x) in 4 Steps' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T05:51",
+   "text": "Scripts ready: Regions and loci in the complex plane, Implicit differentiation, Derivatives of inverse trig functions"
   }
  ]
 }

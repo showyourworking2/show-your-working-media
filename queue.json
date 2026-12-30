@@ -14311,7 +14311,7 @@
     }
    ],
    "order": 230,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -14375,7 +14375,7 @@
     }
    ],
    "order": 231,
-   "status": "queued",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
@@ -14439,7 +14439,7 @@
     }
    ],
    "order": 232,
-   "status": "queued",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],

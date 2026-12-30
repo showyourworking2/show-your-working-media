@@ -170,3 +170,46 @@ def plot(gid, w, h, xr, yr, points=(), lines=(), xt=(), yt=(), xlab="", ylab="",
         out.append(f'<text x="{X(tx):.1f}" y="{Y(ty):.1f}" class="glab pop" text-anchor="{anc}">{s}</text>')
     out.append("</svg>")
     return "".join(out)
+
+def argand(gid, w, h, xr, yr, curves=(), polys=(), points=(), opens=(), dashed=(), labels=(), axes=("Re", "Im")):
+    """Argand diagram with the SAME scale on both axes (so circles are round and 45 degree rays look right).
+    curves / dashed: [([(x, y), ...], "ink"|"blue"|"maroon")] polylines, drawn solid / dashed (dashed = boundary not included).
+    polys: [[(x, y), ...]] shaded yellow regions. points: filled dots, opens: open dots (excluded points).
+    labels: [(x, y, text, anchor)] at data coordinates. Use circ(), ray() below to make the point lists."""
+    (a, b), (c, d) = xr, yr
+    s = min((w - 60) / (b - a), (h - 60) / (d - c))
+    ox, oy = (w - s * (b - a)) / 2, (h - s * (d - c)) / 2
+    X = lambda x: ox + (x - a) * s
+    Y = lambda y: h - oy - (y - c) * s
+    path = lambda ps: "M" + " L".join(f"{X(x):.1f},{Y(y):.1f}" for x, y in ps)
+    out = [f'<svg id="{gid}" class="graph" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="18" class="gbox"/>']
+    for ps in polys:
+        out.append(f'<path d="{path(ps)} Z" fill="#F6D96B" fill-opacity=".6" stroke="none"/>')
+    if c <= 0 <= d:
+        out.append(f'<line x1="{X(a):.1f}" y1="{Y(0):.1f}" x2="{X(b):.1f}" y2="{Y(0):.1f}" class="axis"/>')
+        out.append(f'<text x="{X(b):.1f}" y="{Y(0)-12:.1f}" class="glab" text-anchor="end">{axes[0]}</text>')
+    if a <= 0 <= b:
+        out.append(f'<line x1="{X(0):.1f}" y1="{Y(c):.1f}" x2="{X(0):.1f}" y2="{Y(d):.1f}" class="axis"/>')
+        out.append(f'<text x="{X(0)+12:.1f}" y="{Y(d)+18:.1f}" class="glab">{axes[1]}</text>')
+    for ps, cls in dashed:
+        out.append(f'<path d="{path(ps)}" class="curve {cls}" style="stroke-dasharray:16 14;stroke-dashoffset:0;stroke-width:5"/>')
+    for ps, cls in curves:
+        out.append(f'<path d="{path(ps)}" class="curve {cls} draw" pathLength="1"/>')
+    for x, y in points:
+        out.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="10" class="pt pop"/>')
+    for x, y in opens:
+        out.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="10" class="pop" style="fill:#F7F6F1;stroke:#7A1F3D;stroke-width:5"/>')
+    for x, y, t, anc in labels:
+        out.append(f'<text x="{X(x):.1f}" y="{Y(y):.1f}" class="glab pop" text-anchor="{anc}">{t}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+def circ(cx, cy, r, t0=0.0, t1=360.0, ry=None):
+    """Points on a circle (or an ellipse, semi-axes r and ry), from angle t0 to t1 in degrees."""
+    import math
+    return [(cx + r * math.cos(math.radians(t0 + (t1 - t0) * i / 120)), cy + (ry or r) * math.sin(math.radians(t0 + (t1 - t0) * i / 120))) for i in range(121)]
+
+def ray(x, y, deg, length):
+    import math
+    return [(x, y), (x + length * math.cos(math.radians(deg)), y + length * math.sin(math.radians(deg)))]
