@@ -13945,12 +13945,13 @@
     }
    ],
    "order": 225,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-30T10:05:25.826380+00:00"
+   "claimed_at": "2026-12-30T10:05:25.826380+00:00",
+   "upload_sha": "3a4730b8858973eaadd8710bcc5280ac7d65a279"
   },
   {
    "id": "SFG02",

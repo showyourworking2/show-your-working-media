@@ -3,10 +3,11 @@ from lib import graph, TICK, CROSS, hl, strike, frac, num
 
 def L(n, t, c="wl"): return '<div class="%s">' % c + num(n) + '<span class="pen">' + t + '</span></div>'
 def mono(t, c=""): return '<div class="mono %s">%s</div>' % (c, t)
-def bad(t): return '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen">' + strike(t) + '</span></div></div>'
-def good(t): return '<div class="mrow"><div class="right">' + TICK + '<span class="pen">' + t + '</span></div></div>'
+def bad(t): return '<div class="mrow"><div class="wrong">' + CROSS + '<span class="pen" style="font-size:52px">' + strike(t) + '</span></div></div>'
+def good(t): return '<div class="mrow"><div class="right">' + TICK + '<span class="pen" style="font-size:52px">' + t + '</span></div></div>'
 def srow(a, b, c=""): return '<div class="srow"><span class="eq %s">%s</span><span class="sm">%s</span></div>' % (c, a, b)
 def res(t, c="res"): return '<div class="%s">' % c + TICK + '<span class="sm">' + t + '</span></div>'
+def fin(t): return '<div class="res s">' + TICK + '<span class="pen" style="font-size:50px">' + t + '</span></div>'
 SIGN = "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."
 
 ID = "SFG01"
@@ -14,7 +15,7 @@ TITLE = "Partial fractions"
 FOOTER = "Functions & algebra"
 
 SCENES = []
-SCENES.append(dict(padtop=70, beats=[
+SCENES.append(dict(padtop=130, beats=[
   "Five x minus one, over x squared minus x minus two. How would you integrate that?",
   "As one fraction, you're stuck. There's no rule that fits.",
   "But split it into two simple fractions, and each one takes a single line. That's partial fractions, and there's a quick way to find the numbers on top."],
@@ -60,7 +61,7 @@ SCENES.append(dict(padtop=30, beats=[
   (2, "pen", L(3, '5x − 1 = A(x + 1) + B(x − 2)', "wl s"), "Five x minus one equals", ""),
   (4, "pen", L(4, 'x = 2: &nbsp;9 = 3A ⇒ A = 3', "wl s"), "nine equals", ""),
   (5, "pen", L(5, 'x = −1: &nbsp;−6 = −3B ⇒ B = 2', "wl s"), "negative six", ""),
-  (6, "pen", L(6, hl(frac("3", "x − 2") + ' + ' + frac("2", "x + 1")), "wl s"), "Three over", ""),]))
+  (6, "pen", fin(frac("3", "x − 2") + ' + ' + frac("2", "x + 1")), "Three over", ""),]))
 SCENES.append(dict(padtop=20, beats=[
   "Next, a repeated factor. Three x squared plus three x plus three, over x minus one, times x plus two, squared.",
   "That needs three pieces. A over x minus one, B over x plus two, and C over x plus two, squared.",
@@ -76,7 +77,7 @@ SCENES.append(dict(padtop=20, beats=[
   (3, "pen", L(4, 'x = 1: &nbsp;9 = 9A ⇒ A = 1', "wl s"), "Nine equals", ""),
   (4, "pen", L(5, 'x = −2: &nbsp;9 = −3C ⇒ C = −3', "wl s"), "Nine equals", ""),
   (5, "pen", L(6, 'x² terms: &nbsp;3 = A + B ⇒ B = 2', "wl s"), "Three equals", ""),
-  (6, "pen", L(7, hl(frac("1", "x − 1") + ' + ' + frac("2", "x + 2") + ' − ' + frac("3", "(x + 2)²")), "wl s"), "one over", ""),]))
+  (6, "pen", fin(frac("1", "x − 1") + ' + ' + frac("2", "x + 2") + ' − ' + frac("3", "(x + 2)²")), "one over", ""),]))
 SCENES.append(dict(padtop=20, beats=[
   "Now a quadratic factor. Three x squared plus two x minus one, over x minus one, times x squared plus one.",
   "x squared plus one has no real factors, so its top is B x plus C.",
@@ -91,8 +92,8 @@ SCENES.append(dict(padtop=20, beats=[
   (3, "pen", L(3, 'x = 1: &nbsp;4 = 2A ⇒ A = 2', "wl s"), "Four equals", ""),
   (4, "pen", L(4, 'x² terms: &nbsp;3 = A + B ⇒ B = 1', "wl s"), "Three equals", ""),
   (5, "pen", L(5, 'constants: &nbsp;−1 = A − C ⇒ C = 3', "wl s"), "Negative one", ""),
-  (6, "pen", L(6, hl(frac("2", "x − 1") + ' + ' + frac("x + 3", "x² + 1")), "wl s"), "two over", ""),]))
-SCENES.append(dict(padtop=40, beats=[
+  (6, "pen", fin(frac("2", "x − 1") + ' + ' + frac("x + 3", "x² + 1")), "two over", ""),]))
+SCENES.append(dict(padtop=0, beats=[
   "Now, the mistakes that cost marks.",
   "Mistake one. Using only one piece for a repeated factor.",
   "x plus two, squared, needs both. One over x plus two, and one over x plus two, squared.",
@@ -122,7 +123,7 @@ SCENES.append(dict(padtop=0, beats=[
   (4, "pen", L(3, '[ 3 ln|x − 2| − 2 ln|x + 1| ]₃⁴', "wl s"), "Three log", ""),
   (5, "pen", '<div class="wl s">' + num(4) + '<span class="pen" style="white-space:nowrap">(3 ln 2 − 2 ln 5) − (0 − 2 ln 4)</span></div>', "At four", ""),
   (6, "pen", L(5, '= ln 8 + ln 16 − ln 25', "wl s"), "log eight", ""),
-  (7, "pen", L(6, '= ' + hl('ln ' + frac("128", "25")), "wl s"), "As one log", ""),]))
+  (7, "pen", fin('ln ' + frac("128", "25")), "As one log", ""),]))
 SCENES.append(dict(padtop=100, beats=[
   "So, partial fractions in three steps. Factorise the bottom. Write one piece for each factor, with an extra piece for a repeat. Then choose x values that make brackets zero, and compare coefficients for anything left.",
   "Next up is graphing rational functions, where the bottom of the fraction tells you where the graph breaks.",

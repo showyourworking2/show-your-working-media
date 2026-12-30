@@ -1,0 +1,41 @@
+{
+ "title": "Partial Fractions: The Quick Way to Find A and B",
+ "description": "How to do partial fractions step by step: linear factors, repeated factors and irreducible quadratic factors, finding A and B by substitution, then using partial fractions to integrate.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can you integrate this?\n0:23 Where partial fractions come from\n0:53 Choosing the pieces\n1:32 Example 1: linear factors\n2:30 Example 2: repeated factor\n3:36 Example 3: quadratic factor\n4:30 Common mistakes that cost marks\n5:08 Exam-style integral\n6:27 Summary\n\nWhat's covered\n• Splitting a rational function into partial fractions\n• Finding the constants by substituting x values\n• Comparing coefficients for repeated and quadratic factors\n• Dividing first when the fraction is improper\n• Integrating with partial fractions to get logs\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 2, QCE Specialist Maths, SACE Specialist Maths, VCE Specialist Maths. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know factorising quadratics (and basic log integrals for the last question).\n\nShow your working.\n\n#maths #partialfractions #calculus",
+ "tags": [
+  "partial fractions",
+  "partial fraction decomposition",
+  "how to do partial fractions",
+  "partial fractions repeated factors",
+  "partial fractions quadratic factor",
+  "integration by partial fractions",
+  "specialist maths",
+  "maths extension 2",
+  "a level maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "VCE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:33 Write (5x − 1)/(x² − x − 2) in partial fractions.",
+  "2:30 Write (3x² + 3x + 3)/((x − 1)(x + 2)²) in partial fractions.",
+  "3:36 Write (3x² + 2x − 1)/((x − 1)(x² + 1)) in partial fractions.",
+  "5:08 Find the exact value of the integral of (x + 7)/(x² − x − 2) from 3 to 4."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Unit 2",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
