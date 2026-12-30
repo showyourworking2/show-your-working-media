@@ -13867,11 +13867,25 @@
     }
    ],
    "order": 224,
-   "status": "rendered",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
-   "notes": ""
+   "status": "live",
+   "yt_id": "afkUeX38Bw4",
+   "publish_at": "2026-12-30T20:12:37+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "1000 sorted names, 10 checks #maths #shorts",
+     "status": "live",
+     "yt_id": "gKjV0zbpfOs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/ac118421fc9fae3b244d040aad760914b205e622/short0.mp4",
+     "ig_caption_file": "work/SPR06/short0.json"
+    }
+   ],
+   "notes": "",
+   "yt_title": "Algorithms and Pseudocode: Write and Trace Them",
+   "upload_sha": "ac118421fc9fae3b244d040aad760914b205e622"
   },
   {
    "id": "SFG01",
