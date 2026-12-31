@@ -14132,13 +14132,26 @@
     }
    ],
    "order": 227,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "A16e1bzTZGg",
+   "publish_at": "2026-12-31T14:25:55+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "This trig equation has no solutions #maths #shorts",
+     "status": "live",
+     "yt_id": "hWtEh12Ba8g",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/fbb847d20c531d2dde69a5aacc0663cc42b65151/short0.mp4",
+     "ig_caption_file": "work/STR03/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-31T03:36:50.262971+00:00",
-   "upload_sha": "fbb847d20c531d2dde69a5aacc0663cc42b65151"
+   "upload_sha": "fbb847d20c531d2dde69a5aacc0663cc42b65151",
+   "yt_title": "Sec, Cosec and Cot: Asymptotes and Identities"
   },
   {
    "id": "STR04",
