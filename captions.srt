@@ -1,0 +1,535 @@
+1
+00:00:00,750 --> 00:00:03,430
+Differentiate inverse sine of three x.
+
+2
+00:00:05,070 --> 00:00:09,941
+The answer I'd bet on seeing is one, over the square root of one minus three x
+
+3
+00:00:09,941 --> 00:00:10,440
+squared.
+
+4
+00:00:10,440 --> 00:00:13,500
+It looks right, but there are two mistakes in it.
+
+5
+00:00:14,990 --> 00:00:19,694
+By the end of this video you'll spot both of them straight away, and you'll know
+
+6
+00:00:19,694 --> 00:00:21,694
+where these derivatives come from.
+
+7
+00:00:21,694 --> 00:00:22,870
+No blind memorising.
+
+8
+00:00:24,290 --> 00:00:26,792
+Start with y equals inverse sine of x.
+
+9
+00:00:26,792 --> 00:00:29,690
+We don't know how to differentiate that yet.
+
+10
+00:00:31,100 --> 00:00:32,806
+But flip it around.
+
+11
+00:00:32,806 --> 00:00:34,244
+x equals sine y.
+
+12
+00:00:34,244 --> 00:00:35,950
+That one we can do.
+
+13
+00:00:37,330 --> 00:00:42,095
+Differentiate x with respect to y, and you get cos y.
+
+14
+00:00:42,095 --> 00:00:44,792
+Then d y d x is one over that.
+
+15
+00:00:44,792 --> 00:00:46,140
+One over cos y.
+
+16
+00:00:47,690 --> 00:00:50,254
+We want the answer in terms of x.
+
+17
+00:00:50,254 --> 00:00:56,702
+Sine squared plus cos squared is one, so cos y is the square root of one minus sine
+
+18
+00:00:56,702 --> 00:00:57,479
+squared y.
+
+19
+00:00:57,479 --> 00:00:59,110
+And sine y is just x.
+
+20
+00:01:00,570 --> 00:01:02,029
+Why the positive root?
+
+21
+00:01:02,029 --> 00:01:07,599
+Because inverse sine only gives angles from negative pi on two to pi on two, and cos
+
+22
+00:01:07,599 --> 00:01:09,190
+is never negative there.
+
+23
+00:01:10,640 --> 00:01:16,117
+So the derivative of inverse sine of x is one over the square root of one minus x
+
+24
+00:01:16,117 --> 00:01:16,658
+squared.
+
+25
+00:01:16,658 --> 00:01:18,146
+The trig has vanished.
+
+26
+00:01:18,146 --> 00:01:21,730
+It works for x strictly between negative one and one.
+
+27
+00:01:23,150 --> 00:01:25,060
+The same flip works for all three.
+
+28
+00:01:26,610 --> 00:01:31,545
+Inverse sine gives one over the square root of one minus x squared.
+
+29
+00:01:31,545 --> 00:01:35,670
+The graph always goes up, so the derivative is positive.
+
+30
+00:01:37,150 --> 00:01:41,288
+Inverse cos gives exactly the same thing, with a minus sign.
+
+31
+00:01:41,288 --> 00:01:43,150
+Its graph always goes down.
+
+32
+00:01:44,670 --> 00:01:51,240
+For inverse tan, x equals tan y, and that differentiates to sec squared y, which is
+
+33
+00:01:51,240 --> 00:01:53,061
+one plus tan squared y.
+
+34
+00:01:53,061 --> 00:01:56,227
+So you get one over, one plus x squared.
+
+35
+00:01:56,227 --> 00:02:00,660
+No square root this time, and it works for every real x.
+
+36
+00:02:02,120 --> 00:02:04,553
+So one picture helps with the sign.
+
+37
+00:02:04,553 --> 00:02:07,680
+Going up is positive, going down is negative.
+
+38
+00:02:09,100 --> 00:02:10,141
+Example one.
+
+39
+00:02:10,141 --> 00:02:13,610
+Differentiate inverse tan of x over two.
+
+40
+00:02:15,110 --> 00:02:19,623
+It's a function inside a function, so use the chain rule.
+
+41
+00:02:19,623 --> 00:02:21,206
+Let u be x over two.
+
+42
+00:02:21,206 --> 00:02:23,740
+The derivative of u is one half.
+
+43
+00:02:25,170 --> 00:02:30,364
+The derivative of inverse tan of u is one over, one plus u squared.
+
+44
+00:02:30,364 --> 00:02:32,380
+Then multiply by one half.
+
+45
+00:02:33,940 --> 00:02:37,074
+Put u back, and square the whole of it.
+
+46
+00:02:37,074 --> 00:02:40,610
+x over two, squared, is x squared over four.
+
+47
+00:02:42,070 --> 00:02:43,033
+Now tidy up.
+
+48
+00:02:43,033 --> 00:02:48,812
+Two times, one plus x squared over four, is two plus x squared over two.
+
+49
+00:02:48,812 --> 00:02:54,350
+Double the top and bottom, and you get two over, four plus x squared.
+
+50
+00:02:55,810 --> 00:03:01,046
+In general, the derivative of inverse tan of x over a is a over, a squared plus x
+
+51
+00:03:01,046 --> 00:03:01,563
+squared.
+
+52
+00:03:01,563 --> 00:03:06,929
+And for inverse sine of x over a, with a positive, it's one over the square root of
+
+53
+00:03:06,929 --> 00:03:08,610
+a squared minus x squared.
+
+54
+00:03:08,610 --> 00:03:12,230
+Check your formula sheet, because it may give you these.
+
+55
+00:03:13,595 --> 00:03:14,693
+Example two.
+
+56
+00:03:14,693 --> 00:03:17,806
+y equals x times inverse cos of x.
+
+57
+00:03:17,806 --> 00:03:21,925
+Find the exact gradient at x equals one half.
+
+58
+00:03:23,355 --> 00:03:24,482
+It's a product.
+
+59
+00:03:24,482 --> 00:03:28,313
+The derivative of x is one, times inverse cos of x.
+
+60
+00:03:28,313 --> 00:03:33,045
+Plus x, times the derivative of inverse cos, which is negative.
+
+61
+00:03:34,435 --> 00:03:41,055
+So d y d x is inverse cos of x, minus x over the square root of one minus x squared.
+
+62
+00:03:42,515 --> 00:03:43,942
+Now put in one half.
+
+63
+00:03:43,942 --> 00:03:46,725
+Inverse cos of one half is pi on three.
+
+64
+00:03:48,185 --> 00:03:52,035
+The square root of one minus a quarter is root three over two.
+
+65
+00:03:52,035 --> 00:03:55,015
+One half divided by that is one over root three.
+
+66
+00:03:56,505 --> 00:04:01,121
+So the exact gradient is pi on three, minus one over root three.
+
+67
+00:04:01,121 --> 00:04:03,645
+That's about zero point four seven.
+
+68
+00:04:05,065 --> 00:04:06,113
+Example three.
+
+69
+00:04:06,113 --> 00:04:08,359
+That flip isn't only for trig.
+
+70
+00:04:08,359 --> 00:04:10,905
+It works for any inverse function.
+
+71
+00:04:12,305 --> 00:04:15,090
+Say f of x equals x cubed plus x.
+
+72
+00:04:15,090 --> 00:04:18,635
+Find the derivative of its inverse at ten.
+
+73
+00:04:20,145 --> 00:04:23,197
+You can't easily find a formula for the inverse.
+
+74
+00:04:23,197 --> 00:04:24,405
+You don't need one.
+
+75
+00:04:25,865 --> 00:04:28,787
+Let y be the inverse of f, at x.
+
+76
+00:04:28,787 --> 00:04:31,435
+Then x equals y cubed plus y.
+
+77
+00:04:31,435 --> 00:04:37,735
+So d x d y is three y squared plus one, and d y d x is one over that.
+
+78
+00:04:39,155 --> 00:04:41,268
+Now find y when x is ten.
+
+79
+00:04:41,268 --> 00:04:43,466
+y cubed plus y equals ten.
+
+80
+00:04:43,466 --> 00:04:46,933
+Two works, because eight plus two is ten.
+
+81
+00:04:46,933 --> 00:04:51,075
+And f is always increasing, so it's the only one.
+
+82
+00:04:52,565 --> 00:04:54,123
+Put in y equals two.
+
+83
+00:04:54,123 --> 00:04:57,238
+Three times four, plus one, is thirteen.
+
+84
+00:04:57,238 --> 00:05:00,275
+So the derivative is one over thirteen.
+
+85
+00:05:01,715 --> 00:05:05,279
+The classic slip is to put ten into f dash.
+
+86
+00:05:05,279 --> 00:05:07,765
+Use the y value, two, not ten.
+
+87
+00:05:09,185 --> 00:05:11,863
+Back to inverse sine of three x.
+
+88
+00:05:11,863 --> 00:05:13,285
+Let u be three x.
+
+89
+00:05:14,685 --> 00:05:15,643
+First mistake.
+
+90
+00:05:15,643 --> 00:05:16,670
+The chain rule.
+
+91
+00:05:16,670 --> 00:05:20,915
+The derivative of three x is three, and that has to go on top.
+
+92
+00:05:22,135 --> 00:05:23,219
+Second mistake.
+
+93
+00:05:23,219 --> 00:05:24,014
+The square.
+
+94
+00:05:24,014 --> 00:05:27,267
+It's u squared, so you square all of three x.
+
+95
+00:05:27,267 --> 00:05:30,665
+That gives nine x squared, not three x squared.
+
+96
+00:05:32,115 --> 00:05:36,885
+So the derivative is three, over the square root of one minus nine x squared.
+
+97
+00:05:38,365 --> 00:05:43,934
+And it needs three x between negative one and one, so x is strictly between negative
+
+98
+00:05:43,934 --> 00:05:45,525
+one third and one third.
+
+99
+00:05:46,945 --> 00:05:49,535
+Now, two more mistakes that cost marks.
+
+100
+00:05:51,025 --> 00:05:51,877
+Mistake one.
+
+101
+00:05:51,877 --> 00:05:54,504
+Losing the minus sign on inverse cos.
+
+102
+00:05:54,504 --> 00:06:00,183
+For inverse cos of five x, students write five over the square root of one minus
+
+103
+00:06:00,183 --> 00:06:01,745
+twenty five x squared.
+
+104
+00:06:03,205 --> 00:06:08,283
+Inverse cos always goes down, so for five x the derivative has to be negative.
+
+105
+00:06:08,283 --> 00:06:12,905
+Negative five, over the square root of one minus twenty five x squared.
+
+106
+00:06:14,355 --> 00:06:15,173
+Mistake two.
+
+107
+00:06:15,173 --> 00:06:20,765
+Treating the negative one as a power, and differentiating one over sine x instead.
+
+108
+00:06:22,165 --> 00:06:24,402
+Inverse sine is not one over sine.
+
+109
+00:06:24,402 --> 00:06:27,033
+Its derivative has no trig in it at all.
+
+110
+00:06:27,033 --> 00:06:31,375
+If you've got cos and sine in your answer here, go back and check.
+
+111
+00:06:32,685 --> 00:06:34,900
+Here's an exam style question.
+
+112
+00:06:34,900 --> 00:06:40,733
+Find the equation of the tangent to y equals inverse tan of two x, at the point
+
+113
+00:06:40,733 --> 00:06:42,505
+where x equals one half.
+
+114
+00:06:43,985 --> 00:06:46,135
+Pause the video and have a go first.
+
+115
+00:06:47,595 --> 00:06:48,630
+Welcome back.
+
+116
+00:06:48,630 --> 00:06:49,984
+First, the point.
+
+117
+00:06:49,984 --> 00:06:55,955
+Inverse tan of two times a half is inverse tan of one, which is pi on four.
+
+118
+00:06:57,425 --> 00:06:58,887
+Next, the derivative.
+
+119
+00:06:58,887 --> 00:07:02,855
+By the chain rule it's two over, one plus four x squared.
+
+120
+00:07:04,355 --> 00:07:07,587
+At x equals one half, four x squared is one.
+
+121
+00:07:07,587 --> 00:07:10,965
+So the gradient is two over two, which is one.
+
+122
+00:07:12,465 --> 00:07:13,662
+Now the line.
+
+123
+00:07:13,662 --> 00:07:18,725
+y minus pi on four, equals one times, x minus one half.
+
+124
+00:07:20,105 --> 00:07:23,489
+So y equals x, minus one half, plus pi on four.
+
+125
+00:07:23,489 --> 00:07:27,665
+Leave it exact, because a decimal could cost you the mark.
+
+126
+00:07:29,085 --> 00:07:30,629
+So, three derivatives.
+
+127
+00:07:30,629 --> 00:07:35,330
+Inverse sine gives one over the square root of one minus x squared.
+
+128
+00:07:35,330 --> 00:07:37,927
+Inverse cos is the same with a minus.
+
+129
+00:07:37,927 --> 00:07:41,225
+Inverse tan gives one over, one plus x squared.
+
+130
+00:07:41,225 --> 00:07:45,505
+Then square the whole inside, and multiply by its derivative.
+
+131
+00:07:46,915 --> 00:07:51,895
+Next up is integration by substitution, which is the chain rule run backwards.
+
+132
+00:07:53,345 --> 00:07:57,872
+And if you want more practice questions like these, the Show Your Working study
+
+133
+00:07:57,872 --> 00:08:00,050
+guide for your course is linked below.
+
+134
+00:08:00,050 --> 00:08:01,425
+See you in the next one.
