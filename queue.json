@@ -15086,7 +15086,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "edbdbc57a77f1366c10343800bc908b9c9145594",
-   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SFG06",
@@ -15131,7 +15131,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "fb225f6084a85e2824f649fe8f73f35df2bbebcc",
-   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SFG05",
@@ -15169,7 +15169,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "06431eb038188832604df89ef1c9a1d006ed69a2",
-   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SCA18",
@@ -15214,7 +15214,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "0c40642fb645d2dab51bab4992e54a77f17ff5a3",
-   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SPR03",
@@ -15239,12 +15239,13 @@
     }
    ],
    "order": 243,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "dd25fc3a2433743ae4af7cf96c97a60645e06842"
+   "upload_sha": "dd25fc3a2433743ae4af7cf96c97a60645e06842",
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SVE05",
@@ -15304,12 +15305,13 @@
     }
    ],
    "order": 244,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "2b15cca16c1a45439a93da9d79a25d066e7a57cf"
+   "upload_sha": "2b15cca16c1a45439a93da9d79a25d066e7a57cf",
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SCX02",
@@ -15376,12 +15378,13 @@
     }
    ],
    "order": 245,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "2e199f890c979ac4b565329ebbf3ea030d877246"
+   "upload_sha": "2e199f890c979ac4b565329ebbf3ea030d877246",
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SCX08",
@@ -15406,12 +15409,13 @@
     }
    ],
    "order": 246,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "105b7841fc13d6b1456c4441d6fa75a2aa745df3"
+   "upload_sha": "105b7841fc13d6b1456c4441d6fa75a2aa745df3",
+   "claimed_at": "2026-12-31T08:42:56.060321+00:00"
   },
   {
    "id": "SPR07",
