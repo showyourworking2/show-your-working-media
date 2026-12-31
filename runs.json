@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T16:02",
-   "text": "Interactive run: TRG06 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T16:12",
    "text": "Interactive run: CAL16 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T15:11",
    "text": "Made 'Integrals That Give Inverse Trig: Spot Them in 3 Checks' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart' (+ Short): ready for the next upload"
   }
  ]
 }

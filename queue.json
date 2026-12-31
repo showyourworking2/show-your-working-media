@@ -14915,11 +14915,12 @@
     }
    ],
    "order": 238,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3"
   },
   {
    "id": "SFG04",

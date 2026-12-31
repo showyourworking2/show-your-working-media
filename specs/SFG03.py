@@ -167,5 +167,5 @@ YT = dict(title="Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart",
           "extension 1", "specialist maths", "functions"],
     hashtags=["maths", "graphs", "functions"])
 THUMB = dict(title_a="ABS VALUE", title_b="GRAPHS", pen="|f(x)| vs f(|x|)",
-    head='FLIP OR<br><span class="hlwrap">MIRROR?<b></b></span>', stamp_big="| |", stamp_small="in or out")
+    head='FLIP OR<br><span class="hlwrap">MIRROR?<b></b></span>', stamp_big="|x|", stamp_small="in or out")
 SHORTS = [dict(title="|f(x)| and f(|x|) are not the same", scenes=[0, 6], caption_hook="Outside flips up. Inside mirrors across.")]

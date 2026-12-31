@@ -1,0 +1,33 @@
+{
+ "title": "Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart",
+ "description": "How to sketch y = |f(x)| and y = f(|x|) from the graph of f(x), how they differ, and how to sketch sums of functions by adding heights, with domains and ranges.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Two graphs that look the same\n0:25 What the absolute value acts on\n1:07 Side by side\n1:49 Example 1: sketching |f(x)|\n2:38 Example 2: sketching f(|x|)\n3:33 Example 3: adding two graphs\n4:42 The one-point test\n5:26 Common mistakes that cost marks\n6:11 Exam-style question: number of solutions\n7:42 Summary\n\nWhat's covered\n• Reflecting the part of a graph below the x-axis\n• Mirroring the right hand side in the y-axis\n• Domain and range of each graph\n• Sketching f(x) + g(x) by adding heights\n• Counting solutions with a horizontal line\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 1. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know sketching parabolas and absolute value.\n\nShow your working.\n\n#maths #graphs #functions",
+ "tags": [
+  "graph of |f(x)|",
+  "graph of f(|x|)",
+  "absolute value graphs",
+  "modulus graphs",
+  "graph transformations",
+  "addition of ordinates",
+  "x + 1/x graph",
+  "extension 1",
+  "specialist maths",
+  "functions",
+  "NSW Maths Extension 1 maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:49 Sketch y = |x² − 4x + 3| and state its range.",
+  "2:38 Sketch y = x² − 4|x| + 3 and state its range.",
+  "3:33 Sketch y = x + 1/x.",
+  "6:11 If f(x) = x² − 2x − 3, for which k does |f(x)| = k have exactly 4 solutions? Solve f(|x|) = −3."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 1 Year 11",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
