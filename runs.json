@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T12:24",
-   "text": "Interactive run: CAL07 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T12:27",
    "text": "Reel posted: Sketch a cubic without expanding it"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T13:38",
    "text": "Made 'Integrating sin²x and Trig Powers: 2 Rules' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:49",
+   "text": "Scripts ready: Integration with partial fractions, Integration by parts, Integrals giving inverse trig functions, Graphs of |f(x)| and f(|x|)"
   }
  ]
 }
