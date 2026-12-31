@@ -1,0 +1,42 @@
+{
+ "title": "Integrals That Give Inverse Trig: Spot Them in 3 Checks",
+ "description": "How to integrate 1/√(a² − x²) and 1/(a² + x²) to get inverse sine and inverse tan, including coefficients on x² and completing the square first.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The integral that isn't a log\n0:26 The two standard integrals\n1:10 How to spot the type\n1:42 Example 1: straight from the rule\n2:26 Example 2: a coefficient on x²\n3:06 Example 3: completing the square\n3:58 Back to the opening integral\n4:34 Common mistakes that cost marks\n5:14 Exam-style question: a log and an inverse tan\n6:18 Summary\n\nWhat's covered\n• Integrals that give inverse sine and inverse tan\n• When you need the 1/a factor\n• Handling a coefficient on x²\n• Completing the square before integrating\n• Splitting a fraction into a log and an inverse tan\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the derivatives of inverse trig functions and completing the square.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "inverse trig integrals",
+  "integral of 1/(a^2+x^2)",
+  "integral of 1/sqrt(a^2-x^2)",
+  "arctan integral",
+  "arcsin integral",
+  "completing the square integration",
+  "specialist maths",
+  "extension 1",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:43 Find the integral of 1/√(25 − x²), and of 6/(4 + x²).",
+  "2:26 Find the integral of 1/√(9 − 4x²).",
+  "3:06 Find the integral of 1/√(5 + 4x − x²).",
+  "3:59 Find the integral of 1/(x² + 4x + 13).",
+  "5:14 Find the exact value of the integral of (x + 3)/(x² + 9) from 0 to 3."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 1 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

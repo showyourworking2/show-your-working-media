@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T16:20",
-   "text": "Script run: NET01, NET03, NET04 scripted (sympy/networkx checks + fresh review passed)"
-  },
-  {
    "at": "2026-12-24T16:02",
    "text": "Interactive run: TRG06 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T15:11",
    "text": "Made 'Integration by Parts: LIATE and 5 Worked Examples' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Integrals That Give Inverse Trig: Spot Them in 3 Checks' (+ Short): ready for the next upload"
   }
  ]
 }

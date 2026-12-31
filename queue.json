@@ -14885,11 +14885,12 @@
     }
    ],
    "order": 237,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "69b108481cc15c00b459f30dab88f95863776807"
   },
   {
    "id": "SFG03",

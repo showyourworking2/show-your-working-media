@@ -148,6 +148,6 @@ YT = dict(title="Integrals That Give Inverse Trig: Spot Them in 3 Checks",
     tags=["inverse trig integrals", "integral of 1/(a^2+x^2)", "integral of 1/sqrt(a^2-x^2)", "arctan integral", "arcsin integral", "completing the square integration",
           "specialist maths", "extension 1", "calculus"],
     hashtags=["maths", "calculus", "integration"])
-THUMB = dict(title_a="INVERSE TRIG", title_b="∫", pen="1/(x² + 4x + 13)",
+THUMB = dict(title_a="INVERSE TRIG", title_b="INTEGRALS", pen="1/(x² + 4x + 13)",
     head='NOT <span class="strike">LOG<b></b></span><br><span class="hlwrap">SPOT IT<b></b></span>', stamp_big="tan⁻¹", stamp_small="a = 3")
 SHORTS = [dict(title="It looks like a log. It isn't", scenes=[0, 6], caption_hook="This is not a log.")]
