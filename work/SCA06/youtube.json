@@ -1,0 +1,40 @@
+{
+ "title": "Integration by Parts: LIATE and 5 Worked Examples",
+ "description": "How to do integration by parts: the formula, how to choose u with LIATE, integrating ln x, using parts twice, and definite integrals with exact values.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Why you can't integrate piece by piece\n0:25 The formula from the product rule\n1:09 Choosing u with LIATE\n1:50 Example 1: x and an exponential\n2:37 Example 2: the integral of ln x\n3:18 Example 3: parts twice\n4:12 Back to x cos x\n4:55 Common mistakes that cost marks\n5:40 Exam-style definite integral\n6:58 Summary\n\nWhat's covered\n• Where the integration by parts formula comes from\n• Choosing u and dv with LIATE\n• The integral of ln x\n• Using integration by parts twice\n• Definite integrals by parts\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 2, QCE Specialist Maths, VCE Specialist Maths. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the product rule and basic integrals.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "integration by parts",
+  "LIATE",
+  "integral of ln x",
+  "integral of x cos x",
+  "integral of x^2 e^x",
+  "definite integral by parts",
+  "product rule",
+  "specialist maths",
+  "extension 2",
+  "calculus",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "VCE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:50 Find the integral of x e^(2x).",
+  "2:37 Find the integral of ln x.",
+  "3:18 Find the integral of x² e^x.",
+  "4:13 Find the integral of x cos x.",
+  "5:41 Find the exact value of the integral of x ln x from 1 to e."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

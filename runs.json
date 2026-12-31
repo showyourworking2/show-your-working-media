@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T15:09",
-   "text": "Interactive run: ALG09 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T16:20",
    "text": "Script run: NET01, NET03, NET04 scripted (sympy/networkx checks + fresh review passed)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T15:11",
    "text": "Made 'Integration by Partial Fractions: 3 Cases Explained' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Integration by Parts: LIATE and 5 Worked Examples' (+ Short): ready for the next upload"
   }
  ]
 }

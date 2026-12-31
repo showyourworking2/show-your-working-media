@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:02,980
+Integrate x times cos x.
+
+2
+00:00:04,410 --> 00:00:08,066
+A lot of people integrate each part and multiply.
+
+3
+00:00:08,066 --> 00:00:10,528
+x squared over two, times sine x.
+
+4
+00:00:10,528 --> 00:00:13,662
+It feels right, and it's completely wrong.
+
+5
+00:00:13,662 --> 00:00:17,020
+You can't integrate a product piece by piece.
+
+6
+00:00:18,470 --> 00:00:22,197
+There's a proper way, and it comes straight from the product rule.
+
+7
+00:00:22,197 --> 00:00:24,060
+It's called integration by parts.
+
+8
+00:00:25,480 --> 00:00:28,412
+Start with the product rule.
+
+9
+00:00:28,412 --> 00:00:34,380
+The derivative of u times v is u d v d x, plus v d u d x.
+
+10
+00:00:35,790 --> 00:00:37,579
+Integrate both sides.
+
+11
+00:00:37,579 --> 00:00:40,475
+The left side just gives back u v.
+
+12
+00:00:40,475 --> 00:00:44,990
+And we write d v as shorthand for d v d x, times d x.
+
+13
+00:00:46,400 --> 00:00:47,763
+Now rearrange.
+
+14
+00:00:47,763 --> 00:00:53,800
+The integral of u d v equals u v, minus the integral of v d u.
+
+15
+00:00:55,260 --> 00:00:57,623
+So we swap one integral for another.
+
+16
+00:00:57,623 --> 00:01:00,380
+It's only useful if the new one is easier.
+
+17
+00:01:01,870 --> 00:01:05,574
+You choose one part to be u, which you differentiate.
+
+18
+00:01:05,574 --> 00:01:08,580
+The other part is d v, which you integrate.
+
+19
+00:01:10,000 --> 00:01:11,743
+So which part is u?
+
+20
+00:01:11,743 --> 00:01:14,863
+There's a handy order to remember.
+
+21
+00:01:14,863 --> 00:01:15,780
+L I A T E.
+
+22
+00:01:17,110 --> 00:01:17,602
+Logs.
+
+23
+00:01:17,602 --> 00:01:18,882
+Inverse trig.
+
+24
+00:01:18,882 --> 00:01:21,736
+Algebra, meaning powers of x.
+
+25
+00:01:21,736 --> 00:01:22,228
+Trig.
+
+26
+00:01:22,228 --> 00:01:24,000
+Then exponentials.
+
+27
+00:01:25,440 --> 00:01:29,268
+Whichever type comes first in that list is your u.
+
+28
+00:01:29,268 --> 00:01:32,100
+The other part, with the d x, is d v.
+
+29
+00:01:33,590 --> 00:01:38,384
+It works because logs and inverse trig are hard to integrate, so you want to
+
+30
+00:01:38,384 --> 00:01:39,583
+differentiate them.
+
+31
+00:01:39,583 --> 00:01:42,800
+And powers of x get simpler when you differentiate.
+
+32
+00:01:44,230 --> 00:01:48,676
+It's a guide, not a law, but it works for nearly every question you'll see at
+
+33
+00:01:48,676 --> 00:01:49,080
+school.
+
+34
+00:01:50,500 --> 00:01:51,601
+Example one.
+
+35
+00:01:51,601 --> 00:01:54,720
+The integral of x, e to the two x.
+
+36
+00:01:56,190 --> 00:01:59,457
+x is algebra, e is exponential.
+
+37
+00:01:59,457 --> 00:02:02,724
+Algebra comes first, so u is x.
+
+38
+00:02:02,724 --> 00:02:05,570
+d v is e to the two x, d x.
+
+39
+00:02:07,060 --> 00:02:08,447
+Then d u is d x.
+
+40
+00:02:08,447 --> 00:02:11,307
+And v is one half e to the two x.
+
+41
+00:02:11,307 --> 00:02:13,300
+Don't forget that half.
+
+42
+00:02:14,680 --> 00:02:15,947
+Now the formula.
+
+43
+00:02:15,947 --> 00:02:18,559
+u v is one half x e to the two x.
+
+44
+00:02:18,559 --> 00:02:22,200
+Minus the integral of one half e to the two x.
+
+45
+00:02:23,670 --> 00:02:25,952
+And that last integral is easy.
+
+46
+00:02:25,952 --> 00:02:27,940
+One quarter e to the two x.
+
+47
+00:02:29,390 --> 00:02:36,096
+So the answer is one half x e to the two x, minus one quarter e to the two x, plus
+
+48
+00:02:36,096 --> 00:02:36,260
+c.
+
+49
+00:02:37,680 --> 00:02:39,709
+Example two looks strange.
+
+50
+00:02:39,709 --> 00:02:41,427
+The integral of log x.
+
+51
+00:02:41,427 --> 00:02:43,300
+There's no product here.
+
+52
+00:02:44,820 --> 00:02:46,172
+But there is.
+
+53
+00:02:46,172 --> 00:02:48,461
+It's log x, times one.
+
+54
+00:02:48,461 --> 00:02:53,870
+Logs come first, so u is log x, and d v is just d x.
+
+55
+00:02:55,330 --> 00:02:58,855
+Then d u is one over x, d x.
+
+56
+00:02:58,855 --> 00:03:00,240
+And v is x.
+
+57
+00:03:01,640 --> 00:03:06,585
+So we get x log x, minus the integral of x times one over x.
+
+58
+00:03:06,585 --> 00:03:09,470
+And x times one over x is just one.
+
+59
+00:03:10,930 --> 00:03:15,347
+So the integral of log x is x log x, minus x, plus c.
+
+60
+00:03:15,347 --> 00:03:17,430
+That one's worth knowing.
+
+61
+00:03:18,850 --> 00:03:20,092
+Example three.
+
+62
+00:03:20,092 --> 00:03:22,044
+x squared, e to the x.
+
+63
+00:03:22,044 --> 00:03:24,440
+This one needs parts twice.
+
+64
+00:03:25,800 --> 00:03:27,019
+First time.
+
+65
+00:03:27,019 --> 00:03:31,228
+u is x squared, d v is e to the x d x.
+
+66
+00:03:31,228 --> 00:03:35,770
+So d u is two x d x, and v is e to the x.
+
+67
+00:03:37,230 --> 00:03:42,290
+That gives x squared e to the x, minus the integral of two x e to the x.
+
+68
+00:03:43,760 --> 00:03:46,858
+The power has dropped from two to one.
+
+69
+00:03:46,858 --> 00:03:47,837
+So go again.
+
+70
+00:03:47,837 --> 00:03:52,240
+For two x e to the x, u is two x, and v is e to the x.
+
+71
+00:03:53,720 --> 00:03:58,750
+That integral is two x e to the x, minus two e to the x.
+
+72
+00:04:00,270 --> 00:04:03,148
+Now subtract the whole thing.
+
+73
+00:04:03,148 --> 00:04:04,537
+Use a bracket.
+
+74
+00:04:04,537 --> 00:04:11,880
+x squared e to the x, minus two x e to the x, plus two e to the x, plus c.
+
+75
+00:04:13,219 --> 00:04:14,794
+Back to x cos x.
+
+76
+00:04:14,794 --> 00:04:19,520
+The formula is u v, minus the integral of v d u.
+
+77
+00:04:19,520 --> 00:04:25,329
+Algebra comes before trig, so u is x, and d v is cos x d x.
+
+78
+00:04:26,819 --> 00:04:30,669
+Then d u is d x, and v is sine x.
+
+79
+00:04:32,139 --> 00:04:36,139
+So it's x sine x, minus the integral of sine x.
+
+80
+00:04:37,629 --> 00:04:40,903
+The integral of sine x is negative cos x.
+
+81
+00:04:40,903 --> 00:04:43,059
+Minus a negative is a plus.
+
+82
+00:04:44,389 --> 00:04:46,774
+x sine x, plus cos x, plus c.
+
+83
+00:04:46,774 --> 00:04:53,681
+And if you differentiate that, the sine x terms cancel, and you're left with exactly
+
+84
+00:04:53,681 --> 00:04:54,339
+x cos x.
+
+85
+00:04:55,759 --> 00:04:57,889
+Now, the mistakes that cost marks.
+
+86
+00:04:59,379 --> 00:05:00,420
+Mistake one.
+
+87
+00:05:00,420 --> 00:05:03,890
+Choosing u and d v the wrong way around.
+
+88
+00:05:03,890 --> 00:05:09,529
+For x e to the x, students let u be e to the x, and d v be x d x.
+
+89
+00:05:10,999 --> 00:05:15,327
+Then v is x squared over two, and the new integral has x squared in it.
+
+90
+00:05:15,327 --> 00:05:18,679
+That's harder than what you started with, so swap them.
+
+91
+00:05:20,049 --> 00:05:21,262
+Mistake two.
+
+92
+00:05:21,262 --> 00:05:22,677
+Losing a sign.
+
+93
+00:05:22,677 --> 00:05:26,113
+For x sine x, v is negative cos x.
+
+94
+00:05:26,113 --> 00:05:29,549
+Students end up with minus sine x.
+
+95
+00:05:31,049 --> 00:05:36,658
+Minus the integral of negative cos x is plus the integral of cos x.
+
+96
+00:05:36,658 --> 00:05:39,839
+So it's negative x cos x, plus sine x.
+
+97
+00:05:41,259 --> 00:05:43,533
+Here's an exam style question.
+
+98
+00:05:43,533 --> 00:05:48,309
+Find the exact value of the integral from one to e, of x log x.
+
+99
+00:05:49,749 --> 00:05:52,019
+Pause the video and have a go first.
+
+100
+00:05:53,469 --> 00:05:54,751
+Welcome back.
+
+101
+00:05:54,751 --> 00:05:59,584
+Logs come first, so u is log x, and d v is x d x.
+
+102
+00:05:59,584 --> 00:06:05,009
+So d u is one over x, d x, and v is x squared over two.
+
+103
+00:06:06,479 --> 00:06:07,861
+Apply the formula.
+
+104
+00:06:07,861 --> 00:06:12,082
+x squared over two, times log x, with limits one and e.
+
+105
+00:06:12,082 --> 00:06:18,222
+Minus the integral of x squared over two, times one over x, which is just x over
+
+106
+00:06:18,222 --> 00:06:18,529
+two.
+
+107
+00:06:19,999 --> 00:06:21,794
+Do the bracket first.
+
+108
+00:06:21,794 --> 00:06:25,642
+At e, log is one, so it's e squared over two.
+
+109
+00:06:25,642 --> 00:06:28,549
+At one, log is zero, so it's zero.
+
+110
+00:06:30,039 --> 00:06:34,248
+The integral of x over two is x squared over four.
+
+111
+00:06:34,248 --> 00:06:38,709
+From one to e, that's e squared minus one, over four.
+
+112
+00:06:40,139 --> 00:06:44,439
+So it's e squared over two, take away the whole of that fraction.
+
+113
+00:06:44,439 --> 00:06:46,093
+Put everything over four.
+
+114
+00:06:46,093 --> 00:06:51,584
+The minus flips the sign of the one, so we get two e squared, minus e squared, plus
+
+115
+00:06:51,584 --> 00:06:51,849
+one.
+
+116
+00:06:53,339 --> 00:06:57,499
+The exact value is e squared plus one, all over four.
+
+117
+00:06:58,919 --> 00:07:01,021
+So, integration by parts.
+
+118
+00:07:01,021 --> 00:07:05,899
+The integral of u d v is u v, minus the integral of v d u.
+
+119
+00:07:05,899 --> 00:07:07,749
+Use LIATE to choose u.
+
+120
+00:07:07,749 --> 00:07:11,281
+If there's still a product left, go again.
+
+121
+00:07:11,281 --> 00:07:14,309
+And bracket everything you subtract.
+
+122
+00:07:15,709 --> 00:07:19,189
+Next up is integrals that give inverse trig functions.
+
+123
+00:07:20,609 --> 00:07:25,125
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:25,125 --> 00:07:27,297
+guide for your course is linked below.
+
+125
+00:07:27,297 --> 00:07:28,669
+See you in the next one.
