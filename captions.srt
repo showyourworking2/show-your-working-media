@@ -1,0 +1,475 @@
+1
+00:00:00,750 --> 00:00:02,364
+Integrate sine squared x.
+
+2
+00:00:02,364 --> 00:00:04,560
+Quick, what's your first instinct?
+
+3
+00:00:06,040 --> 00:00:09,679
+If you said sine cubed over three, you're in good company.
+
+4
+00:00:09,679 --> 00:00:10,620
+And it's wrong.
+
+5
+00:00:12,110 --> 00:00:16,049
+Differentiate it and you get sine squared x, times cos x.
+
+6
+00:00:16,049 --> 00:00:17,500
+There's an extra cos.
+
+7
+00:00:17,500 --> 00:00:20,126
+You can't integrate this one directly.
+
+8
+00:00:20,126 --> 00:00:22,130
+You have to rewrite it first.
+
+9
+00:00:23,550 --> 00:00:25,277
+The problem is the square.
+
+10
+00:00:25,277 --> 00:00:28,068
+So we use an identity that gets rid of it.
+
+11
+00:00:28,068 --> 00:00:30,260
+The double angle formula for cos.
+
+12
+00:00:31,720 --> 00:00:35,276
+Cos two x equals one minus two sine squared x.
+
+13
+00:00:35,276 --> 00:00:37,750
+Rearrange that for sine squared.
+
+14
+00:00:39,210 --> 00:00:43,640
+Sine squared x is one half, times one minus cos two x.
+
+15
+00:00:45,110 --> 00:00:49,772
+Cos two x also equals two cos squared x, minus one.
+
+16
+00:00:49,772 --> 00:00:54,800
+So cos squared x is one half, times one plus cos two x.
+
+17
+00:00:56,220 --> 00:01:00,431
+No squares on the right hand side, so we can integrate both.
+
+18
+00:01:00,431 --> 00:01:02,466
+The graph shows why it works.
+
+19
+00:01:02,466 --> 00:01:08,080
+Sine squared is just a cos wave, flipped, squashed, and sitting around one half.
+
+20
+00:01:09,500 --> 00:01:12,197
+Before any working, look at the powers.
+
+21
+00:01:12,197 --> 00:01:14,410
+They tell you which tool to use.
+
+22
+00:01:15,870 --> 00:01:19,390
+If every power is even, use the double angle identities.
+
+23
+00:01:20,840 --> 00:01:26,690
+If there's an odd power, peel one factor off, and turn the rest into the other
+
+24
+00:01:26,690 --> 00:01:30,890
+function using sine squared plus cos squared equals one.
+
+25
+00:01:30,890 --> 00:01:32,090
+Then substitute.
+
+26
+00:01:33,530 --> 00:01:38,983
+And for tan squared, use tan squared equals sec squared minus one.
+
+27
+00:01:38,983 --> 00:01:42,370
+That integrates to tan x minus x, plus c.
+
+28
+00:01:43,790 --> 00:01:44,795
+Example one.
+
+29
+00:01:44,795 --> 00:01:48,060
+The integral of cos squared of three x.
+
+30
+00:01:49,530 --> 00:01:53,493
+The power is even, so use the double angle identity.
+
+31
+00:01:53,493 --> 00:01:54,789
+Here's the catch.
+
+32
+00:01:54,789 --> 00:01:56,161
+The angle doubles.
+
+33
+00:01:56,161 --> 00:01:57,990
+Double three x is six x.
+
+34
+00:01:59,430 --> 00:02:04,610
+So cos squared three x is one half, times one plus cos six x.
+
+35
+00:02:06,080 --> 00:02:07,524
+Now integrate.
+
+36
+00:02:07,524 --> 00:02:08,763
+One gives x.
+
+37
+00:02:08,763 --> 00:02:12,580
+Cos six x gives sine six x, over six.
+
+38
+00:02:13,930 --> 00:02:16,382
+Multiply through by the half.
+
+39
+00:02:16,382 --> 00:02:20,440
+x over two, plus sine six x over twelve, plus c.
+
+40
+00:02:21,860 --> 00:02:22,891
+Example two.
+
+41
+00:02:22,891 --> 00:02:25,381
+The integral of sine cubed x.
+
+42
+00:02:25,381 --> 00:02:27,700
+Odd power, so peel one off.
+
+43
+00:02:29,040 --> 00:02:32,006
+Write it as sine squared x, times sine x.
+
+44
+00:02:32,006 --> 00:02:35,550
+Then swap sine squared for one minus cos squared.
+
+45
+00:02:37,030 --> 00:02:44,350
+Now everything is in cos, except for one sine x, which is ready to be the d u.
+
+46
+00:02:44,350 --> 00:02:45,758
+Let u be cos x.
+
+47
+00:02:45,758 --> 00:02:51,670
+Then d u is negative sine x d x, so sine x d x is negative d u.
+
+48
+00:02:53,110 --> 00:02:57,375
+So we have negative the integral of one minus u squared.
+
+49
+00:02:57,375 --> 00:03:00,650
+That's negative u, plus u cubed over three.
+
+50
+00:03:02,110 --> 00:03:03,264
+Put cos back.
+
+51
+00:03:03,264 --> 00:03:07,880
+Negative cos x, plus cos cubed x over three, plus c.
+
+52
+00:03:09,300 --> 00:03:10,485
+Example three.
+
+53
+00:03:10,485 --> 00:03:13,363
+Sine squared x, times cos cubed x.
+
+54
+00:03:13,363 --> 00:03:14,887
+One even, one odd.
+
+55
+00:03:14,887 --> 00:03:17,680
+The odd one tells you what to do.
+
+56
+00:03:19,100 --> 00:03:20,327
+Peel off one cos.
+
+57
+00:03:20,327 --> 00:03:24,440
+That leaves cos squared, which is one minus sine squared.
+
+58
+00:03:25,950 --> 00:03:30,409
+Everything else is in sine now, so let u be sine x.
+
+59
+00:03:30,409 --> 00:03:32,332
+Then d u is cos x d x.
+
+60
+00:03:32,332 --> 00:03:34,430
+No minus sign this time.
+
+61
+00:03:35,920 --> 00:03:40,637
+We get the integral of u squared, times one minus u squared.
+
+62
+00:03:40,637 --> 00:03:41,423
+Expand it.
+
+63
+00:03:41,423 --> 00:03:43,860
+u squared, minus u to the four.
+
+64
+00:03:45,330 --> 00:03:52,193
+So the answer is sine cubed x over three, minus sine to the five x over five, plus
+
+65
+00:03:52,193 --> 00:03:52,360
+c.
+
+66
+00:03:53,749 --> 00:03:56,530
+Back to the integral of sine squared x.
+
+67
+00:03:56,530 --> 00:03:59,739
+Even power, so use the double angle identity.
+
+68
+00:04:01,139 --> 00:04:05,839
+Sine squared x is one half, times one minus cos two x.
+
+69
+00:04:07,279 --> 00:04:09,506
+Integrate inside the bracket.
+
+70
+00:04:09,506 --> 00:04:10,428
+One gives x.
+
+71
+00:04:10,428 --> 00:04:13,269
+Cos two x gives sine two x, over two.
+
+72
+00:04:14,759 --> 00:04:17,017
+Then multiply by the half.
+
+73
+00:04:17,017 --> 00:04:21,099
+x over two, minus sine two x over four, plus c.
+
+74
+00:04:22,529 --> 00:04:23,274
+Check it.
+
+75
+00:04:23,274 --> 00:04:27,663
+The derivative is one half, minus one half cos two x.
+
+76
+00:04:27,663 --> 00:04:29,899
+And that is sine squared x.
+
+77
+00:04:31,319 --> 00:04:33,559
+Now, the mistakes that cost marks.
+
+78
+00:04:34,979 --> 00:04:35,917
+Mistake one.
+
+79
+00:04:35,917 --> 00:04:38,340
+Forgetting to double the angle.
+
+80
+00:04:38,340 --> 00:04:44,749
+For sine squared of three x, students write one half, times one minus cos three x.
+
+81
+00:04:46,229 --> 00:04:49,468
+The identity doubles whatever angle you've got.
+
+82
+00:04:49,468 --> 00:04:50,709
+So it's cos six x.
+
+83
+00:04:52,089 --> 00:04:53,002
+Mistake two.
+
+84
+00:04:53,002 --> 00:04:54,524
+Mixing up the signs.
+
+85
+00:04:54,524 --> 00:04:57,719
+Students write sine squared x with a plus.
+
+86
+00:04:59,169 --> 00:05:01,068
+Test it at x equals zero.
+
+87
+00:05:01,068 --> 00:05:05,626
+Sine of zero is zero, so the right hand side has to be zero.
+
+88
+00:05:05,626 --> 00:05:07,145
+One minus one works.
+
+89
+00:05:07,145 --> 00:05:08,740
+One plus one doesn't.
+
+90
+00:05:08,740 --> 00:05:11,019
+So sine squared has the minus.
+
+91
+00:05:12,439 --> 00:05:14,508
+Here's an exam style question.
+
+92
+00:05:14,508 --> 00:05:20,231
+Find the exact value of the integral of sine squared x, cos squared x, from zero to
+
+93
+00:05:20,231 --> 00:05:20,989
+pi on four.
+
+94
+00:05:22,429 --> 00:05:24,759
+Pause the video and have a go first.
+
+95
+00:05:26,109 --> 00:05:27,140
+Welcome back.
+
+96
+00:05:27,140 --> 00:05:30,631
+Both powers are even, so it's double angles.
+
+97
+00:05:30,631 --> 00:05:33,010
+But there's a neat first step.
+
+98
+00:05:33,010 --> 00:05:35,469
+Sine two x is two sine x cos x.
+
+99
+00:05:35,469 --> 00:05:39,039
+So sine x times cos x is one half sine two x.
+
+100
+00:05:40,499 --> 00:05:41,896
+Square both sides.
+
+101
+00:05:41,896 --> 00:05:47,719
+Sine squared x, cos squared x, is one quarter, times sine squared of two x.
+
+102
+00:05:49,209 --> 00:05:52,524
+Now use the identity on sine squared of two x.
+
+103
+00:05:52,524 --> 00:05:55,047
+The angle doubles again, to four x.
+
+104
+00:05:55,047 --> 00:06:00,885
+One quarter times one half is one eighth, so it's one eighth, times one minus cos
+
+105
+00:06:00,885 --> 00:06:01,389
+four x.
+
+106
+00:06:02,819 --> 00:06:03,636
+Integrate.
+
+107
+00:06:03,636 --> 00:06:09,599
+One eighth, times x minus sine four x over four, from zero to pi on four.
+
+108
+00:06:11,079 --> 00:06:16,019
+At pi on four, sine four x is sine pi, which is zero.
+
+109
+00:06:16,019 --> 00:06:18,629
+At zero, everything is zero.
+
+110
+00:06:20,069 --> 00:06:23,530
+So all that's left is one eighth of pi on four.
+
+111
+00:06:23,530 --> 00:06:26,329
+The exact value is pi over thirty two.
+
+112
+00:06:27,749 --> 00:06:29,839
+So, look at the powers first.
+
+113
+00:06:29,839 --> 00:06:32,867
+All even, use the double angle identities.
+
+114
+00:06:32,867 --> 00:06:35,895
+One odd, peel a factor off and substitute.
+
+115
+00:06:35,895 --> 00:06:41,229
+And whenever you use a double angle, double the angle you've actually got.
+
+116
+00:06:42,659 --> 00:06:45,659
+Next up is integration with partial fractions.
+
+117
+00:06:47,129 --> 00:06:51,348
+And if you want more practice questions like these, the Show Your Working study
+
+118
+00:06:51,348 --> 00:06:53,377
+guide for your course is linked below.
+
+119
+00:06:53,377 --> 00:06:54,659
+See you in the next one.
