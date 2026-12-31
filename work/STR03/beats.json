@@ -1,157 +1,157 @@
 [
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene00.wav",
-  "duration": 20.47,
+  "duration": 20.13,
   "beats": [
    [
-    0.17,
-    5.24
+    0.2,
+    5.0
    ],
    [
-    6.69,
-    8.98
+    6.46,
+    8.79
    ],
    [
-    10.46,
-    19.16
+    10.24,
+    18.83
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene01.wav",
-  "duration": 15.68,
+  "duration": 14.91,
   "beats": [
    [
-    1.32,
-    9.07
+    1.33,
+    8.89
    ],
    [
-    10.55,
-    14.33
+    10.31,
+    13.54
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene02.wav",
-  "duration": 22.5,
+  "duration": 22.29,
   "beats": [
    [
     1.37,
-    7.79
+    7.56
    ],
    [
-    9.24,
-    15.2
+    8.88,
+    14.79
    ],
    [
-    16.61,
-    21.14
+    16.23,
+    20.94
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene03.wav",
-  "duration": 21.58,
+  "duration": 20.96,
   "beats": [
    [
-    1.41,
-    5.12
+    1.36,
+    4.72
    ],
    [
-    6.58,
-    12.93
+    6.19,
+    12.42
    ],
    [
-    14.31,
-    20.24
+    13.83,
+    19.59
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene04.wav",
-  "duration": 21.67,
+  "duration": 22.74,
   "beats": [
    [
-    1.35,
-    4.79
+    1.37,
+    5.11
    ],
    [
-    6.24,
-    9.69
+    6.54,
+    10.03
    ],
    [
-    11.14,
-    20.28
+    11.4,
+    21.32
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene05.wav",
-  "duration": 21.37,
+  "duration": 22.08,
   "beats": [
    [
-    1.4,
-    3.47
+    1.44,
+    3.77
    ],
    [
-    4.89,
-    7.41
+    5.2,
+    7.96
    ],
    [
-    8.82,
-    10.27
+    9.33,
+    10.79
    ],
    [
-    11.71,
-    14.84
+    12.17,
+    15.63
    ],
    [
-    16.28,
-    19.98
+    17.06,
+    20.7
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene06.wav",
-  "duration": 38.12,
+  "duration": 36.93,
   "beats": [
    [
-    1.39,
-    9.24
+    1.37,
+    9.01
    ],
    [
-    10.71,
-    13.04
+    10.45,
+    12.5
    ],
    [
-    14.5,
-    23.81
+    14.13,
+    22.94
    ],
    [
-    25.35,
-    29.2
+    24.39,
+    28.47
    ],
    [
-    30.66,
-    36.82
+    29.89,
+    35.55
    ]
   ]
  },
  {
   "file": "/home/claude/show-your-working-media/work/STR03/vs/scene07.wav",
-  "duration": 23.8975,
+  "duration": 25.289666666666665,
   "beats": [
    [
-    1.3,
-    10.86
+    1.39,
+    11.96
    ],
    [
-    12.35,
-    14.84
+    13.42,
+    15.96
    ],
    [
-    16.3,
-    23.84
+    17.44,
+    25.24
    ]
   ]
  }

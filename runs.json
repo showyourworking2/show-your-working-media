@@ -76,14 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T01:58",
-   "text": "Interactive run: ALG10 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-24T02:12",
-   "text": "Interactive run: TRI01 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T05:54",
    "text": "Script run: TRI06, TRI03, SEQ02, SEQ04 scripted (sympy check + fresh review passed)"
   },
@@ -318,6 +310,10 @@
   {
    "at": "2026-12-31T12:27",
    "text": "Reel posted: cos 5π/4 without a calculator"
+  },
+  {
+   "at": "2026-12-31T12:38",
+   "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
   }
  ]
 }
