@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T11:52:33+10:00",
-   "text": "Script run: STA02, ALG09 scripted (sympy check + fresh review passed); buffer full (6)"
-  },
-  {
    "at": "2026-12-24T12:12",
    "text": "Interactive run: CAL03 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T13:38",
    "text": "Made 'Derivatives of Inverse Trig: 2 Mistakes to Avoid' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Integration by Substitution in 4 Easy Steps' (+ Short): ready for the next upload"
   }
  ]
 }

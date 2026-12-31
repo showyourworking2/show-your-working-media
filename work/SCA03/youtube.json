@@ -1,0 +1,46 @@
+{
+ "title": "Integration by Substitution in 4 Easy Steps",
+ "description": "How to do integration by substitution (u-substitution): how to choose u, find du, fix constants, change the limits of a definite integral, and handle a leftover x.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The integral you shouldn't expand\n0:27 The chain rule backwards\n1:07 How to choose u\n1:42 Example 1: fixing a constant\n2:32 Example 2: changing the limits\n3:27 Example 3: a leftover x\n4:15 Back to the opening integral\n4:53 Common mistakes that cost marks\n5:39 Exam-style question: integral of tan x\n6:50 Summary\n\nWhat's covered\n• Recognising a function multiplied by the derivative of its inside\n• Choosing u and finding du\n• Changing the limits in a definite integral\n• What to do when an x is left over\n• The integral of tan x\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, NSW Maths Extension 2, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the chain rule and basic integrals.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "integration by substitution",
+  "u substitution",
+  "how to choose u",
+  "change of limits",
+  "integral of tan x",
+  "reverse chain rule",
+  "definite integral substitution",
+  "specialist maths",
+  "extension 1",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:43 Find the integral of x e^(x²).",
+  "2:33 Evaluate the integral of 3x²√(x³ + 1) from 0 to 2.",
+  "3:27 Find the integral of x√(x + 1).",
+  "4:16 Find the integral of 2x(x² + 1)⁵.",
+  "5:39 Find the exact value of the integral of tan x from 0 to π/3."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 1 Year 12",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

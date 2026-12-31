@@ -1,0 +1,499 @@
+1
+00:00:00,750 --> 00:00:05,830
+Integrate two x, times x squared plus one, to the power of five.
+
+2
+00:00:07,290 --> 00:00:09,544
+You could expand that bracket.
+
+3
+00:00:09,544 --> 00:00:14,653
+Six terms, then multiply them all by two x, then integrate each one.
+
+4
+00:00:14,653 --> 00:00:15,630
+Please don't.
+
+5
+00:00:17,160 --> 00:00:19,865
+Look at the two x sitting out the front.
+
+6
+00:00:19,865 --> 00:00:21,218
+It's not in the way.
+
+7
+00:00:21,218 --> 00:00:23,855
+It's the reason this takes three lines.
+
+8
+00:00:23,855 --> 00:00:26,290
+This is integration by substitution.
+
+9
+00:00:27,710 --> 00:00:29,483
+Think about the chain rule.
+
+10
+00:00:29,483 --> 00:00:34,603
+If you differentiate x squared plus one, all to the six, you get six times the
+
+11
+00:00:34,603 --> 00:00:36,770
+bracket to the five, times two x.
+
+12
+00:00:38,230 --> 00:00:42,050
+The derivative of the inside always gets left behind as a factor.
+
+13
+00:00:43,500 --> 00:00:44,478
+So go backwards.
+
+14
+00:00:44,478 --> 00:00:49,551
+If you see a function of something, multiplied by the derivative of that something,
+
+15
+00:00:49,551 --> 00:00:51,140
+it came from a chain rule.
+
+16
+00:00:52,490 --> 00:00:54,039
+Call the inside u.
+
+17
+00:00:54,039 --> 00:01:01,268
+Then d u d x is the derivative of the inside, so we replace g dash of x, d x, with d
+
+18
+00:01:01,268 --> 00:01:01,440
+u.
+
+19
+00:01:02,970 --> 00:01:06,450
+And the whole thing collapses into a simple integral in u.
+
+20
+00:01:07,870 --> 00:01:09,504
+So how do you choose u?
+
+21
+00:01:09,504 --> 00:01:11,849
+Look for the inside of something.
+
+22
+00:01:11,849 --> 00:01:15,900
+Inside a bracket, a root, a power of e, or a denominator.
+
+23
+00:01:17,380 --> 00:01:20,076
+Then check that its derivative is also there.
+
+24
+00:01:20,076 --> 00:01:23,610
+A constant multiple is fine, because you can fix constants.
+
+25
+00:01:25,080 --> 00:01:28,120
+Then it's always the same four steps.
+
+26
+00:01:28,120 --> 00:01:30,010
+Choose u, and find d u.
+
+27
+00:01:31,440 --> 00:01:32,777
+Swap everything.
+
+28
+00:01:32,777 --> 00:01:35,450
+Every x, and the d x, has to go.
+
+29
+00:01:36,920 --> 00:01:38,125
+Integrate in u.
+
+30
+00:01:38,125 --> 00:01:41,660
+Then for an indefinite integral, put x back.
+
+31
+00:01:43,080 --> 00:01:44,004
+Example one.
+
+32
+00:01:44,004 --> 00:01:47,390
+The integral of x, times e to the x squared.
+
+33
+00:01:48,810 --> 00:01:52,852
+The inside is x squared, up in the power.
+
+34
+00:01:52,852 --> 00:01:55,021
+So let u be x squared.
+
+35
+00:01:55,021 --> 00:01:57,190
+Then d u d x is two x.
+
+36
+00:01:58,750 --> 00:02:01,780
+That means d u is two x d x.
+
+37
+00:02:01,780 --> 00:02:06,109
+We only have x d x, so halve both sides.
+
+38
+00:02:06,109 --> 00:02:08,490
+x d x is one half d u.
+
+39
+00:02:10,010 --> 00:02:10,760
+Now swap.
+
+40
+00:02:10,760 --> 00:02:15,340
+We get one half, times the integral of e to the u, d u.
+
+41
+00:02:16,820 --> 00:02:20,058
+Which is one half e to the u, plus c.
+
+42
+00:02:20,058 --> 00:02:21,020
+Put x back.
+
+43
+00:02:21,020 --> 00:02:24,170
+One half e to the x squared, plus c.
+
+44
+00:02:25,650 --> 00:02:27,254
+And you can always check.
+
+45
+00:02:27,254 --> 00:02:31,680
+Differentiate it, and the two x from the chain rule cancels the half.
+
+46
+00:02:33,100 --> 00:02:34,738
+Example two has limits.
+
+47
+00:02:34,738 --> 00:02:40,649
+The integral from zero to two, of three x squared, times the square root of x cubed
+
+48
+00:02:40,649 --> 00:02:41,290
+plus one.
+
+49
+00:02:42,790 --> 00:02:44,844
+Let u be x cubed plus one.
+
+50
+00:02:44,844 --> 00:02:49,980
+Then d u is three x squared d x, which is exactly what we've got.
+
+51
+00:02:51,370 --> 00:02:52,692
+Now the limits.
+
+52
+00:02:52,692 --> 00:02:54,982
+Zero and two are x values.
+
+53
+00:02:54,982 --> 00:02:57,185
+When x is zero, u is one.
+
+54
+00:02:57,185 --> 00:03:01,590
+When x is two, u is eight plus one, which is nine.
+
+55
+00:03:03,050 --> 00:03:07,750
+So it's the integral from one to nine, of u to the power of one half.
+
+56
+00:03:09,220 --> 00:03:13,418
+That integrates to two thirds, u to the three on two.
+
+57
+00:03:13,418 --> 00:03:16,507
+At nine, that power gives twenty seven.
+
+58
+00:03:16,507 --> 00:03:18,170
+At one, it gives one.
+
+59
+00:03:19,660 --> 00:03:22,604
+Two thirds of twenty six is fifty two over three.
+
+60
+00:03:22,604 --> 00:03:26,450
+And because we changed the limits, we never had to go back to x.
+
+61
+00:03:27,800 --> 00:03:28,810
+Example three.
+
+62
+00:03:28,810 --> 00:03:32,780
+The integral of x, times the square root of x plus one.
+
+63
+00:03:32,780 --> 00:03:38,120
+This time the derivative of the inside is just one, so the x is left over.
+
+64
+00:03:39,600 --> 00:03:40,984
+Try it anyway.
+
+65
+00:03:40,984 --> 00:03:44,840
+Let u be x plus one, so d u equals d x.
+
+66
+00:03:46,220 --> 00:03:49,348
+For the leftover x, rearrange.
+
+67
+00:03:49,348 --> 00:03:51,120
+x is u minus one.
+
+68
+00:03:52,550 --> 00:03:56,480
+So we have u minus one, times u to the one half.
+
+69
+00:03:56,480 --> 00:03:57,462
+Expand that.
+
+70
+00:03:57,462 --> 00:04:01,310
+u to the three on two, minus u to the one half.
+
+71
+00:04:02,720 --> 00:04:04,344
+Integrate each term.
+
+72
+00:04:04,344 --> 00:04:11,000
+Two fifths, u to the five on two, minus two thirds, u to the three on two, plus c.
+
+73
+00:04:12,490 --> 00:04:14,610
+Then put x plus one back in for u.
+
+74
+00:04:16,030 --> 00:04:19,740
+Back to two x, times x squared plus one, to the five.
+
+75
+00:04:21,200 --> 00:04:24,073
+Let u be x squared plus one.
+
+76
+00:04:24,073 --> 00:04:26,330
+Then d u is two x d x.
+
+77
+00:04:26,330 --> 00:04:28,280
+There's that two x.
+
+78
+00:04:29,720 --> 00:04:33,590
+So the whole integral is just u to the five, d u.
+
+79
+00:04:35,030 --> 00:04:39,104
+Add one to the power, and divide by the new power.
+
+80
+00:04:39,104 --> 00:04:41,630
+u to the six, over six, plus c.
+
+81
+00:04:43,090 --> 00:04:44,178
+Put x back.
+
+82
+00:04:44,178 --> 00:04:49,422
+x squared plus one, all to the six, over six, plus c.
+
+83
+00:04:49,422 --> 00:04:52,390
+Three lines, and no expanding.
+
+84
+00:04:53,810 --> 00:04:56,130
+Now, the mistakes that cost marks.
+
+85
+00:04:57,580 --> 00:04:58,487
+Mistake one.
+
+86
+00:04:58,487 --> 00:05:00,225
+Keeping the old limits.
+
+87
+00:05:00,225 --> 00:05:06,496
+Take the integral from zero to two, of two x, times the bracket x squared plus one,
+
+88
+00:05:06,496 --> 00:05:07,252
+all cubed.
+
+89
+00:05:07,252 --> 00:05:10,350
+Students write u cubed, from zero to two.
+
+90
+00:05:11,860 --> 00:05:13,662
+But those are x values.
+
+91
+00:05:13,662 --> 00:05:18,910
+With u equal to x squared plus one, the limits become one and five.
+
+92
+00:05:20,470 --> 00:05:21,452
+Mistake two.
+
+93
+00:05:21,452 --> 00:05:23,907
+Swapping d x for d u for free.
+
+94
+00:05:23,907 --> 00:05:29,800
+For x times cos of x squared, students write the integral of cos u, d u.
+
+95
+00:05:31,280 --> 00:05:35,301
+But d u is two x d x, and we only have x d x.
+
+96
+00:05:35,301 --> 00:05:38,250
+So you need a half out the front.
+
+97
+00:05:39,670 --> 00:05:41,772
+Here's an exam style question.
+
+98
+00:05:41,772 --> 00:05:47,518
+Use the substitution u equals cos x to find the exact value of the integral of tan
+
+99
+00:05:47,518 --> 00:05:49,480
+x, from zero to pi on three.
+
+100
+00:05:50,940 --> 00:05:53,100
+Pause the video and have a go first.
+
+101
+00:05:54,560 --> 00:05:55,769
+Welcome back.
+
+102
+00:05:55,769 --> 00:05:59,490
+First, write tan x as sine x over cos x.
+
+103
+00:06:00,970 --> 00:06:06,232
+With u equal to cos x, d u is negative sine x d x.
+
+104
+00:06:06,232 --> 00:06:09,390
+So sine x d x is negative d u.
+
+105
+00:06:10,810 --> 00:06:12,100
+Now the limits.
+
+106
+00:06:12,100 --> 00:06:13,734
+Cos of zero is one.
+
+107
+00:06:13,734 --> 00:06:16,400
+Cos of pi on three is one half.
+
+108
+00:06:17,820 --> 00:06:21,713
+So we have negative one over u, integrated from one to one half.
+
+109
+00:06:21,713 --> 00:06:25,850
+Keep the limits in that order, even though the bottom one is bigger.
+
+110
+00:06:27,370 --> 00:06:30,884
+That's negative log u, using the natural log.
+
+111
+00:06:30,884 --> 00:06:35,413
+u is positive here, so we don't need absolute value signs.
+
+112
+00:06:35,413 --> 00:06:38,614
+At one half, it's negative log of a half.
+
+113
+00:06:38,614 --> 00:06:40,020
+At one, it's zero.
+
+114
+00:06:41,510 --> 00:06:46,439
+Log of a half is negative log two, so negative log of a half is log two.
+
+115
+00:06:46,439 --> 00:06:49,520
+So the exact value is the natural log of two.
+
+116
+00:06:50,940 --> 00:06:53,043
+So, substitution in one line.
+
+117
+00:06:53,043 --> 00:06:56,235
+Choose the inside as u, and swap everything.
+
+118
+00:06:56,235 --> 00:06:57,468
+Fix any constant.
+
+119
+00:06:57,468 --> 00:07:00,151
+If there are limits, change them too.
+
+120
+00:07:00,151 --> 00:07:02,980
+If there aren't, put x back at the end.
+
+121
+00:07:04,470 --> 00:07:09,528
+Next up is integrating powers of trig functions, where substitution does half the
+
+122
+00:07:09,528 --> 00:07:09,840
+work.
+
+123
+00:07:11,280 --> 00:07:15,336
+And if you want more practice questions like these, the Show Your Working study
+
+124
+00:07:15,336 --> 00:07:17,288
+guide for your course is linked below.
+
+125
+00:07:17,288 --> 00:07:18,520
+See you in the next one.
