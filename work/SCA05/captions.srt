@@ -1,0 +1,511 @@
+1
+00:00:00,750 --> 00:00:04,000
+Integrate two, over x squared minus one.
+
+2
+00:00:05,510 --> 00:00:08,790
+The tempting answer is two log of x squared minus one.
+
+3
+00:00:08,790 --> 00:00:13,650
+But log only works like that when the derivative of the bottom is sitting on the
+
+4
+00:00:13,650 --> 00:00:13,893
+top.
+
+5
+00:00:13,893 --> 00:00:14,440
+It isn't.
+
+6
+00:00:15,850 --> 00:00:17,237
+So don't integrate it.
+
+7
+00:00:17,237 --> 00:00:17,804
+Split it.
+
+8
+00:00:17,804 --> 00:00:22,470
+One fraction you can't integrate becomes two that you can do in your head.
+
+9
+00:00:23,890 --> 00:00:26,639
+Here's the integral you already know.
+
+10
+00:00:26,639 --> 00:00:32,804
+One over a x plus b integrates to one over a, times the natural log of the absolute
+
+11
+00:00:32,804 --> 00:00:34,290
+value of a x plus b.
+
+12
+00:00:35,760 --> 00:00:39,447
+So if the bottom is a single linear factor, it's easy.
+
+13
+00:00:39,447 --> 00:00:42,110
+If it's a product of factors, it's not.
+
+14
+00:00:43,500 --> 00:00:47,550
+Partial fractions turns the product back into a sum of single factors.
+
+15
+00:00:48,950 --> 00:00:55,266
+For example, two over, x minus one times x plus one, is the same as one over x minus
+
+16
+00:00:55,266 --> 00:00:57,597
+one, minus one over x plus one.
+
+17
+00:00:57,597 --> 00:01:02,560
+Put those back over a common denominator, and you'll see it works.
+
+18
+00:01:04,000 --> 00:01:06,344
+Each piece integrates to a log.
+
+19
+00:01:06,344 --> 00:01:07,553
+That's the plan.
+
+20
+00:01:07,553 --> 00:01:10,880
+Factorise, split, then integrate each piece.
+
+21
+00:01:12,300 --> 00:01:15,367
+The bottom of the fraction tells you what to write.
+
+22
+00:01:15,367 --> 00:01:16,690
+There are three cases.
+
+23
+00:01:17,960 --> 00:01:19,683
+Different linear factors.
+
+24
+00:01:19,683 --> 00:01:21,130
+One letter over each.
+
+25
+00:01:22,600 --> 00:01:23,729
+A repeated factor.
+
+26
+00:01:23,729 --> 00:01:27,930
+You need one fraction for the single power, and one for the square.
+
+27
+00:01:29,440 --> 00:01:33,761
+And a quadratic that won't factorise, like x squared plus four.
+
+28
+00:01:33,761 --> 00:01:36,230
+That one gets B x plus C on the top.
+
+29
+00:01:37,810 --> 00:01:41,341
+Not every course has the last two, so check yours.
+
+30
+00:01:41,341 --> 00:01:42,472
+And one warning.
+
+31
+00:01:42,472 --> 00:01:45,932
+The top must have a lower degree than the bottom.
+
+32
+00:01:45,932 --> 00:01:47,910
+If it doesn't, divide first.
+
+33
+00:01:49,330 --> 00:01:50,517
+Example one.
+
+34
+00:01:50,517 --> 00:01:55,560
+Five x plus one, over x minus one times x plus two.
+
+35
+00:01:57,080 --> 00:02:02,910
+Two different factors, so A over x minus one, plus B over x plus two.
+
+36
+00:02:04,380 --> 00:02:06,901
+Multiply through by the bottom.
+
+37
+00:02:06,901 --> 00:02:12,430
+Five x plus one equals A times x plus two, plus B times x minus one.
+
+38
+00:02:13,960 --> 00:02:17,059
+Now pick x values that kill a letter.
+
+39
+00:02:17,059 --> 00:02:21,330
+x equals one gives six equals three A, so A is two.
+
+40
+00:02:22,820 --> 00:02:28,780
+x equals negative two gives negative nine equals negative three B, so B is three.
+
+41
+00:02:30,160 --> 00:02:31,869
+Integrate each piece.
+
+42
+00:02:31,869 --> 00:02:36,345
+Two log x minus one, plus three log x plus two, plus c.
+
+43
+00:02:36,345 --> 00:02:39,030
+Absolute values inside both logs.
+
+44
+00:02:40,450 --> 00:02:43,249
+Example two has a repeated factor.
+
+45
+00:02:43,249 --> 00:02:47,200
+Three x plus one, over x minus one, all squared.
+
+46
+00:02:48,610 --> 00:02:53,270
+So it's A over x minus one, plus B over x minus one squared.
+
+47
+00:02:54,720 --> 00:02:56,230
+Multiply through.
+
+48
+00:02:56,230 --> 00:03:00,850
+Three x plus one equals A times x minus one, plus B.
+
+49
+00:03:02,300 --> 00:03:05,525
+Put x equal to one, and B is four.
+
+50
+00:03:05,525 --> 00:03:07,707
+Then match the x terms.
+
+51
+00:03:07,707 --> 00:03:08,750
+A is three.
+
+52
+00:03:10,220 --> 00:03:11,302
+Now be careful.
+
+53
+00:03:11,302 --> 00:03:13,105
+The first piece is a log.
+
+54
+00:03:13,105 --> 00:03:14,619
+The second one isn't.
+
+55
+00:03:14,619 --> 00:03:20,244
+It's four times x minus one, to the power of negative two, so it integrates to
+
+56
+00:03:20,244 --> 00:03:22,480
+negative four over x minus one.
+
+57
+00:03:23,950 --> 00:03:28,650
+Three log x minus one, minus four over x minus one, plus c.
+
+58
+00:03:30,015 --> 00:03:32,577
+Example three mixes everything.
+
+59
+00:03:32,577 --> 00:03:39,435
+Three x squared plus three x plus four, over x minus one times x squared plus four.
+
+60
+00:03:40,885 --> 00:03:45,455
+x squared plus four doesn't factorise, so it gets B x plus C.
+
+61
+00:03:46,925 --> 00:03:48,485
+Multiply through.
+
+62
+00:03:48,485 --> 00:03:55,735
+The top equals A times x squared plus four, plus B x plus C, times x minus one.
+
+63
+00:03:57,205 --> 00:04:02,452
+x equals one gives ten equals five A, so A is two.
+
+64
+00:04:02,452 --> 00:04:04,131
+Match x squared.
+
+65
+00:04:04,131 --> 00:04:07,384
+A plus B is three, so B is one.
+
+66
+00:04:07,384 --> 00:04:09,062
+Match constants.
+
+67
+00:04:09,062 --> 00:04:12,945
+Four A minus C is four, so C is four.
+
+68
+00:04:14,465 --> 00:04:17,040
+Now split the second fraction again.
+
+69
+00:04:17,040 --> 00:04:21,475
+x over x squared plus four, and four over x squared plus four.
+
+70
+00:04:22,875 --> 00:04:28,312
+x over x squared plus four is one half log of x squared plus four, because the top
+
+71
+00:04:28,312 --> 00:04:30,765
+is half the derivative of the bottom.
+
+72
+00:04:32,255 --> 00:04:38,736
+For the last one, a over a squared plus x squared integrates to inverse tan of x
+
+73
+00:04:38,736 --> 00:04:39,303
+over a.
+
+74
+00:04:39,303 --> 00:04:42,624
+Here a is two, and four is two times two.
+
+75
+00:04:42,624 --> 00:04:45,865
+So we get two inverse tan of x over two.
+
+76
+00:04:45,865 --> 00:04:49,915
+So one question gives two logs and an inverse tan.
+
+77
+00:04:51,335 --> 00:04:54,938
+Back to two over x squared minus one.
+
+78
+00:04:54,938 --> 00:04:56,594
+First, factorise.
+
+79
+00:04:56,594 --> 00:04:59,515
+x minus one, times x plus one.
+
+80
+00:05:01,025 --> 00:05:07,345
+So two equals A times x plus one, plus B times x minus one.
+
+81
+00:05:08,765 --> 00:05:11,528
+x equals one gives A equals one.
+
+82
+00:05:11,528 --> 00:05:15,845
+x equals negative one gives B equals negative one.
+
+83
+00:05:17,305 --> 00:05:18,086
+Integrate.
+
+84
+00:05:18,086 --> 00:05:21,525
+Log of x minus one, minus log of x plus one.
+
+85
+00:05:23,035 --> 00:05:26,515
+And a difference of logs is the log of a quotient.
+
+86
+00:05:26,515 --> 00:05:30,344
+So it's the log of x minus one over x plus one, plus c.
+
+87
+00:05:30,344 --> 00:05:33,685
+No two out the front, and no x squared in sight.
+
+88
+00:05:35,105 --> 00:05:37,465
+Now, the mistakes that cost marks.
+
+89
+00:05:38,795 --> 00:05:39,686
+Mistake one.
+
+90
+00:05:39,686 --> 00:05:43,026
+Forgetting to divide by the coefficient of x.
+
+91
+00:05:43,026 --> 00:05:47,925
+For one over two x plus one, students write log of two x plus one.
+
+92
+00:05:49,345 --> 00:05:52,036
+Differentiate that and you get an extra two.
+
+93
+00:05:52,036 --> 00:05:54,055
+So you need a half out the front.
+
+94
+00:05:55,455 --> 00:05:56,324
+Mistake two.
+
+95
+00:05:56,324 --> 00:05:58,788
+Splitting when the top is too big.
+
+96
+00:05:58,788 --> 00:06:04,005
+For x squared over x squared minus one, students go straight to A and B.
+
+97
+00:06:05,465 --> 00:06:08,481
+The degrees are the same, so divide first.
+
+98
+00:06:08,481 --> 00:06:11,640
+It's one, plus one over x squared minus one.
+
+99
+00:06:11,640 --> 00:06:14,225
+Then split the fraction that's left.
+
+100
+00:06:15,645 --> 00:06:17,913
+Here's an exam style question.
+
+101
+00:06:17,913 --> 00:06:24,190
+Find the integral from two to four, of x plus five over x squared plus x minus two.
+
+102
+00:06:24,190 --> 00:06:26,685
+Give your answer as a single log.
+
+103
+00:06:28,165 --> 00:06:30,485
+Pause the video and have a go first.
+
+104
+00:06:31,925 --> 00:06:33,062
+Welcome back.
+
+105
+00:06:33,062 --> 00:06:34,898
+Factorise the bottom.
+
+106
+00:06:34,898 --> 00:06:40,145
+x squared plus x minus two is x minus one, times x plus two.
+
+107
+00:06:41,605 --> 00:06:48,125
+So x plus five equals A times x plus two, plus B times x minus one.
+
+108
+00:06:49,615 --> 00:06:53,757
+x equals one gives six equals three A, so A is two.
+
+109
+00:06:53,757 --> 00:07:00,255
+x equals negative two gives three equals negative three B, so B is negative one.
+
+110
+00:07:01,585 --> 00:07:02,287
+Integrate.
+
+111
+00:07:02,287 --> 00:07:05,657
+Two log of x minus one, minus log of x plus two.
+
+112
+00:07:05,657 --> 00:07:11,555
+Between two and four both brackets are positive, so we can drop the absolute values.
+
+113
+00:07:12,995 --> 00:07:16,323
+At four, that's two log three, minus log six.
+
+114
+00:07:16,323 --> 00:07:21,795
+At two, it's two log one, minus log four, which is just negative log four.
+
+115
+00:07:23,115 --> 00:07:23,845
+Subtract.
+
+116
+00:07:23,845 --> 00:07:27,411
+Two log three, minus log six, plus log four.
+
+117
+00:07:27,411 --> 00:07:30,978
+That's the log of nine times four, over six.
+
+118
+00:07:30,978 --> 00:07:33,005
+So the answer is log six.
+
+119
+00:07:34,360 --> 00:07:35,623
+So, three steps.
+
+120
+00:07:35,623 --> 00:07:37,280
+Factorise the bottom.
+
+121
+00:07:37,280 --> 00:07:39,805
+Split it into partial fractions.
+
+122
+00:07:39,805 --> 00:07:41,857
+Then integrate each piece.
+
+123
+00:07:41,857 --> 00:07:48,170
+Linear pieces give logs, squared pieces give powers, and x squared plus a number
+
+124
+00:07:48,170 --> 00:07:49,590
+gives inverse tan.
+
+125
+00:07:51,090 --> 00:07:55,080
+Next up is integration by parts, for products that won't split.
+
+126
+00:07:56,510 --> 00:08:00,891
+And if you want more practice questions like these, the Show Your Working study
+
+127
+00:08:00,891 --> 00:08:02,999
+guide for your course is linked below.
+
+128
+00:08:02,999 --> 00:08:04,330
+See you in the next one.

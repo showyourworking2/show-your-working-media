@@ -14762,11 +14762,12 @@
     }
    ],
    "order": 235,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "28329968913e65561b6c6381592d9d48acba4659"
   },
   {
    "id": "SCA06",

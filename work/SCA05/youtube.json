@@ -1,0 +1,44 @@
+{
+ "title": "Integration by Partial Fractions: 3 Cases Explained",
+ "description": "How to integrate using partial fractions: split a rational function into linear, repeated and quadratic factors, then integrate each piece to get logs, powers and inverse tan.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Why 2 ln|x² − 1| is wrong\n0:23 Factorise, split, integrate\n1:12 The three cases\n1:49 Example 1: two linear factors\n2:40 Example 2: a repeated factor\n3:29 Example 3: logs and inverse tan\n4:51 Back to the opening integral\n5:34 Common mistakes that cost marks\n6:15 Exam-style question: a single log\n7:34 Summary\n\nWhat's covered\n• Integrating 1/(ax + b)\n• Partial fractions with different linear factors\n• Repeated linear factors\n• Quadratic factors that give inverse tan\n• Definite integrals written as a single logarithm\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know partial fractions, log laws and the inverse tan integral.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "integration by partial fractions",
+  "partial fractions",
+  "integrating rational functions",
+  "repeated linear factor",
+  "integral of 1/(x^2-1)",
+  "inverse tan integral",
+  "specialist maths",
+  "extension 2",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:49 Find the integral of (5x + 1)/((x − 1)(x + 2)).",
+  "2:40 Find the integral of (3x + 1)/(x − 1)².",
+  "3:30 Find the integral of (3x² + 3x + 4)/((x − 1)(x² + 4)).",
+  "4:51 Find the integral of 2/(x² − 1).",
+  "6:15 Find the integral of (x + 5)/(x² + x − 2) from 2 to 4 as a single logarithm."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

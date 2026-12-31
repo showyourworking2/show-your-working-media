@@ -155,6 +155,6 @@ YT = dict(title="Integration by Partial Fractions: 3 Cases Explained",
     tags=["integration by partial fractions", "partial fractions", "integrating rational functions", "repeated linear factor", "integral of 1/(x^2-1)", "inverse tan integral",
           "specialist maths", "extension 2", "calculus"],
     hashtags=["maths", "calculus", "integration"])
-THUMB = dict(title_a="PARTIAL FRACTION", title_b="∫", pen="∫ 2/(x² − 1) dx",
+THUMB = dict(title_a="PARTIAL", title_b="FRACTIONS", pen="∫ 2/(x² − 1) dx",
     head='<span class="strike">2 ln<b></b></span><br><span class="hlwrap">SPLIT IT<b></b></span>', stamp_big="A + B", stamp_small="2 pieces")
 SHORTS = [dict(title="Don't log it yet. Split it first", scenes=[0, 6], caption_hook="Split it before you integrate.")]
