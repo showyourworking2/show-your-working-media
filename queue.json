@@ -14197,13 +14197,26 @@
     }
    ],
    "order": 228,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "fSSsS97WzAg",
+   "publish_at": "2026-12-31T14:41:21+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "These do not cancel #maths #shorts",
+     "status": "live",
+     "yt_id": "7o7F5AcHEFo",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/16aa55d155c48b1ce71bfcdfc6671a421b7c930e/short0.mp4",
+     "ig_caption_file": "work/STR04/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-31T03:36:50.262972+00:00",
-   "upload_sha": "16aa55d155c48b1ce71bfcdfc6671a421b7c930e"
+   "upload_sha": "16aa55d155c48b1ce71bfcdfc6671a421b7c930e",
+   "yt_title": "Inverse Trig Functions: Domains, Ranges and Values"
   },
   {
    "id": "SCX03",
