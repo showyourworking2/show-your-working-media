@@ -77,10 +77,6 @@
  "log": [
   {
    "at": "2026-12-31T13:38",
-   "text": "Made 'Implicit Differentiation: 3 Steps to dy/dx' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T13:38",
    "text": "Made 'Derivatives of Inverse Trig: 2 Mistakes to Avoid' (+ Short): ready for the next upload"
   },
   {
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T22:00",
    "text": "Interactive run: STR02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T22:21",
+   "text": "Interactive run: STR05 and its Short published (public)"
   }
  ]
 }
