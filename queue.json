@@ -15910,13 +15910,26 @@
     }
    ],
    "order": 251,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "zPcAt_Z1TB4",
+   "publish_at": "2026-12-31T22:38:32+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Read any 2×2 matrix in 5 seconds #shorts",
+     "status": "live",
+     "yt_id": "m7TcW0kgTcs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/edc1eb428d07c3d4a8f10723739624f638fb5d6a/short0.mp4",
+     "ig_caption_file": "work/SMA02/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "edc1eb428d07c3d4a8f10723739624f638fb5d6a",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:21:16.106384+00:00",
+   "yt_title": "Transformation Matrices: Read Any 2×2 in 5 Seconds"
   },
   {
    "id": "EXP01",
@@ -16003,7 +16016,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "5f6acdffcb6362edef2049679bd7c055f829a45f",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
   },
   {
    "id": "EXP02",
@@ -16083,7 +16096,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "16b1d80b3ff21c5f107aaa8b3bf5177b547a3a85",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
   },
   {
    "id": "EXP03",
@@ -16177,7 +16190,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "5023040fa4308b07947c339848ac07d4f2efc9fe",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
   },
   {
    "id": "EXP05",
@@ -16278,7 +16291,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "839ba7eb5a4748a5bd599a327da96e3d4273a763",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
   },
   {
    "id": "EXP07",
@@ -16386,7 +16399,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868",
-   "claimed_at": "2026-12-31T12:21:16.106384+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
   },
   {
    "id": "CAL02",
