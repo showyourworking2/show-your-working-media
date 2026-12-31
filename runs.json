@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T12:38",
-   "text": "Made 'Polar Form of Complex Numbers: Multiply and Divide' (+ Short): ready for the next upload"
-  },
-  {
    "at": "2026-12-31T13:37",
    "text": "Made 'Loci in the Complex Plane: 3 Shapes to Know' (+ Short): ready for the next upload"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T21:25",
    "text": "Interactive run: SPR07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T21:43",
+   "text": "Interactive run: STR01 and its Short published (public)"
   }
  ]
 }
