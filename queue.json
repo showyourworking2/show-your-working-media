@@ -16967,13 +16967,26 @@
     }
    ],
    "order": 262,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "9925k8uSALU",
+   "publish_at": "2027-01-01T01:31:11+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Average dart distance: it's NOT half way #shorts",
+     "status": "live",
+     "yt_id": "TEiE-2dIGJg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/3976fe118484082624bd46a01ecc8ad2d76a5ddd/short0.mp4",
+     "ig_caption_file": "work/PRB12/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd",
-   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
+   "claimed_at": "2026-12-31T15:12:00.475880+00:00",
+   "yt_title": "Mean, Variance and Median of a PDF in 3 Integrals"
   },
   {
    "id": "PRB13",
@@ -17060,7 +17073,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
-   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
+   "claimed_at": "2026-12-31T15:31:11.044290+00:00"
   },
   {
    "id": "PRB14",
@@ -17147,7 +17160,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
-   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
+   "claimed_at": "2026-12-31T15:31:11.044290+00:00"
   },
   {
    "id": "PRB15",
