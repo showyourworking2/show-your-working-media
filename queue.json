@@ -16324,13 +16324,26 @@
     }
    ],
    "order": 255,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "3dTAThNy6jY",
+   "publish_at": "2026-12-31T23:51:06+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "This graph is 10 km long and 20 cm high #shorts",
+     "status": "live",
+     "yt_id": "x4rWBWhIXoE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/839ba7eb5a4748a5bd599a327da96e3d4273a763/short0.mp4",
+     "ig_caption_file": "work/EXP05/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "839ba7eb5a4748a5bd599a327da96e3d4273a763",
-   "claimed_at": "2026-12-31T13:33:03.065419+00:00"
+   "claimed_at": "2026-12-31T13:33:03.065419+00:00",
+   "yt_title": "Log Graphs: Sketch Any Logarithm in 3 Steps"
   },
   {
    "id": "EXP07",
@@ -16438,7 +16451,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868",
-   "claimed_at": "2026-12-31T13:33:03.065419+00:00"
+   "claimed_at": "2026-12-31T13:51:06.270452+00:00"
   },
   {
    "id": "CAL02",
