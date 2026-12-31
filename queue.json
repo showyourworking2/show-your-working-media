@@ -15046,11 +15046,12 @@
     }
    ],
    "order": 240,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "fb225f6084a85e2824f649fe8f73f35df2bbebcc"
   },
   {
    "id": "SFG05",

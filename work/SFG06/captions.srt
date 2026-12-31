@@ -1,0 +1,419 @@
+1
+00:00:00,750 --> 00:00:06,840
+Solve x plus one, over x minus two, is greater than or equal to two.
+
+2
+00:00:08,330 --> 00:00:14,325
+Multiply both sides by x minus two, tidy up, and you get x is at most five.
+
+3
+00:00:14,325 --> 00:00:14,725
+Easy.
+
+4
+00:00:14,725 --> 00:00:16,484
+But try x equals zero.
+
+5
+00:00:16,484 --> 00:00:19,282
+The left side is negative one half.
+
+6
+00:00:19,282 --> 00:00:21,440
+That's not bigger than two.
+
+7
+00:00:22,900 --> 00:00:27,998
+So that answer is wrong, and it's the most common mistake in this whole topic.
+
+8
+00:00:27,998 --> 00:00:29,370
+Here's how to fix it.
+
+9
+00:00:30,790 --> 00:00:35,470
+When you multiply an inequality by a negative number, the sign flips.
+
+10
+00:00:35,470 --> 00:00:36,420
+You know that.
+
+11
+00:00:37,900 --> 00:00:42,219
+The problem is, x minus two might be positive, or it might be negative.
+
+12
+00:00:42,219 --> 00:00:45,260
+You don't know, so you don't know whether to flip.
+
+13
+00:00:46,690 --> 00:00:50,328
+The fix is to multiply by something that can't be negative.
+
+14
+00:00:50,328 --> 00:00:51,870
+The square of the bottom.
+
+15
+00:00:53,330 --> 00:00:58,391
+x minus two, squared, is always positive, as long as x isn't two.
+
+16
+00:00:58,391 --> 00:01:00,260
+So the sign never flips.
+
+17
+00:01:01,750 --> 00:01:06,602
+Then get everything on one side, factorise, and read the answer off a sketch.
+
+18
+00:01:06,602 --> 00:01:10,950
+That sketch is how you'll finish every cubic and rational inequality.
+
+19
+00:01:12,370 --> 00:01:13,420
+Example one.
+
+20
+00:01:13,420 --> 00:01:18,670
+x cubed, minus x squared, minus six x, is greater than zero.
+
+21
+00:01:20,210 --> 00:01:22,228
+It's already on one side.
+
+22
+00:01:22,228 --> 00:01:23,036
+Factorise.
+
+23
+00:01:23,036 --> 00:01:29,010
+Take out x, and the quadratic splits into x minus three, times x plus two.
+
+24
+00:01:30,460 --> 00:01:34,910
+So the cubic crosses the axis at negative two, zero and three.
+
+25
+00:01:36,450 --> 00:01:39,876
+It's a positive cubic, so it comes up from the bottom left.
+
+26
+00:01:39,876 --> 00:01:41,850
+We want where it's above the axis.
+
+27
+00:01:43,260 --> 00:01:47,569
+That's between negative two and zero, and again to the right of three.
+
+28
+00:01:47,569 --> 00:01:50,400
+Strictly greater, so the ends aren't included.
+
+29
+00:01:51,820 --> 00:01:52,725
+Example two.
+
+30
+00:01:52,725 --> 00:01:57,100
+The absolute value of two x minus three is less than five.
+
+31
+00:01:58,490 --> 00:02:01,116
+Absolute value means distance from zero.
+
+32
+00:02:01,116 --> 00:02:06,499
+If the distance is less than five, then two x minus three is between negative five
+
+33
+00:02:06,499 --> 00:02:07,090
+and five.
+
+34
+00:02:08,530 --> 00:02:10,338
+Add three to every part.
+
+35
+00:02:10,338 --> 00:02:13,350
+Two x is between negative two and eight.
+
+36
+00:02:14,740 --> 00:02:15,992
+Halve every part.
+
+37
+00:02:15,992 --> 00:02:18,570
+x is between negative one and four.
+
+38
+00:02:19,990 --> 00:02:21,559
+Now flip the question.
+
+39
+00:02:21,559 --> 00:02:23,484
+What if it's at least five?
+
+40
+00:02:23,484 --> 00:02:28,189
+Then two x minus three is at least five, or at most negative five.
+
+41
+00:02:28,189 --> 00:02:31,540
+So x is at least four, or at most negative one.
+
+42
+00:02:33,000 --> 00:02:35,311
+Less than gives one piece in the middle.
+
+43
+00:02:35,311 --> 00:02:37,910
+Greater than gives two pieces on the outside.
+
+44
+00:02:39,330 --> 00:02:40,422
+Example three.
+
+45
+00:02:40,422 --> 00:02:45,178
+The absolute value of x minus one is at most half x plus one.
+
+46
+00:02:45,178 --> 00:02:48,920
+There's an x on both sides, so draw both graphs.
+
+47
+00:02:50,360 --> 00:02:53,808
+The left side is a V, with its point at x equals one.
+
+48
+00:02:53,808 --> 00:02:56,020
+The right side is a straight line.
+
+49
+00:02:57,500 --> 00:02:59,233
+Find where they meet.
+
+50
+00:02:59,233 --> 00:03:04,349
+On the right arm of the V, x minus one equals half x plus one.
+
+51
+00:03:04,349 --> 00:03:06,990
+So half x is two, and x is four.
+
+52
+00:03:08,490 --> 00:03:13,434
+On the left arm, one minus x equals half x plus one.
+
+53
+00:03:13,434 --> 00:03:14,670
+So x is zero.
+
+54
+00:03:16,120 --> 00:03:18,975
+We want the V to be at or below the line.
+
+55
+00:03:18,975 --> 00:03:21,413
+That's between the crossing points.
+
+56
+00:03:21,413 --> 00:03:23,990
+So x is from zero to four, inclusive.
+
+57
+00:03:25,299 --> 00:03:29,512
+Back to x plus one, over x minus two, at least two.
+
+58
+00:03:29,512 --> 00:03:31,329
+First, x can't be two.
+
+59
+00:03:32,789 --> 00:03:39,051
+x minus two could be negative, which would flip the sign, but its square can't be.
+
+60
+00:03:39,051 --> 00:03:42,640
+So multiply both sides by x minus two, squared.
+
+61
+00:03:42,640 --> 00:03:45,084
+On the left, one factor cancels.
+
+62
+00:03:45,084 --> 00:03:50,659
+x plus one, times x minus two, is at least two times x minus two squared.
+
+63
+00:03:52,129 --> 00:03:53,069
+Don't expand.
+
+64
+00:03:53,069 --> 00:03:56,469
+Bring it to one side, and take out x minus two.
+
+65
+00:03:57,949 --> 00:04:03,815
+x minus two, times, x plus one minus two times x minus two.
+
+66
+00:04:03,815 --> 00:04:06,699
+That bracket is five minus x.
+
+67
+00:04:08,129 --> 00:04:11,954
+So x minus two, times five minus x, is at least zero.
+
+68
+00:04:11,954 --> 00:04:17,439
+That's an upside down parabola, so it's above the axis between two and five.
+
+69
+00:04:18,909 --> 00:04:20,408
+But x can't be two.
+
+70
+00:04:20,408 --> 00:04:23,799
+So x is greater than two, and at most five.
+
+71
+00:04:25,219 --> 00:04:27,389
+Now, the mistakes that cost marks.
+
+72
+00:04:28,839 --> 00:04:29,659
+Mistake one.
+
+73
+00:04:29,659 --> 00:04:32,732
+Including a value that makes the bottom zero.
+
+74
+00:04:32,732 --> 00:04:38,059
+In that last question, students write x from two to five, including both ends.
+
+75
+00:04:39,579 --> 00:04:42,697
+At x equals two you'd be dividing by zero.
+
+76
+00:04:42,697 --> 00:04:46,409
+So two is always out, even with an or equals sign.
+
+77
+00:04:47,829 --> 00:04:48,742
+Mistake two.
+
+78
+00:04:48,742 --> 00:04:51,784
+Assuming the sign changes at every root.
+
+79
+00:04:51,784 --> 00:04:57,869
+For x minus one squared, times x minus four, greater than zero, students write x
+
+80
+00:04:57,869 --> 00:05:00,759
+less than one, or x greater than four.
+
+81
+00:05:02,279 --> 00:05:07,653
+But the squared factor is never negative, so the graph touches at one and doesn't
+
+82
+00:05:07,653 --> 00:05:08,051
+cross.
+
+83
+00:05:08,051 --> 00:05:10,639
+The only answer is x greater than four.
+
+84
+00:05:12,059 --> 00:05:14,263
+Here's an exam style question.
+
+85
+00:05:14,263 --> 00:05:18,229
+Solve six over x plus one, is less than or equal to x.
+
+86
+00:05:19,649 --> 00:05:22,019
+Pause the video and have a go first.
+
+87
+00:05:23,529 --> 00:05:24,599
+Welcome back.
+
+88
+00:05:24,599 --> 00:05:27,149
+First, x can't be negative one.
+
+89
+00:05:27,149 --> 00:05:31,099
+Then multiply both sides by x plus one, squared.
+
+90
+00:05:32,529 --> 00:05:37,229
+Six times x plus one, is at most x times x plus one squared.
+
+91
+00:05:38,729 --> 00:05:44,314
+Bring everything to the right hand side, and take out x plus one.
+
+92
+00:05:44,314 --> 00:05:50,329
+So x plus one, times, x times x plus one, minus six, is at least zero.
+
+93
+00:05:51,739 --> 00:05:58,685
+That bracket is x squared plus x minus six, which factorises to x plus three, times
+
+94
+00:05:58,685 --> 00:05:59,689
+x minus two.
+
+95
+00:06:01,179 --> 00:06:06,378
+So it's a positive cubic, with roots at negative three, negative one and two.
+
+96
+00:06:06,378 --> 00:06:12,049
+It's at or above zero between negative three and negative one, and from two onwards.
+
+97
+00:06:13,479 --> 00:06:15,085
+Leave out negative one.
+
+98
+00:06:15,085 --> 00:06:20,739
+So x is at least negative three and less than negative one, or x is at least two.
+
+99
+00:06:22,159 --> 00:06:26,942
+So, for a cubic, get everything on one side, factorise, and sketch.
+
+100
+00:06:26,942 --> 00:06:32,866
+With x on the bottom, multiply by the square of the bottom, and leave out any zero.
+
+101
+00:06:32,866 --> 00:06:37,149
+With an absolute value, think distance, or draw both graphs.
+
+102
+00:06:38,579 --> 00:06:42,929
+Next up is sums and products of roots, where that touching root comes back.
+
+103
+00:06:44,379 --> 00:06:48,716
+And if you want more practice questions like these, the Show Your Working study
+
+104
+00:06:48,716 --> 00:06:50,802
+guide for your course is linked below.
+
+105
+00:06:50,802 --> 00:06:52,119
+See you in the next one.

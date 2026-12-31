@@ -1,0 +1,36 @@
+{
+ "title": "Rational Inequalities: Why x ≤ 5 Is Wrong",
+ "description": "How to solve rational, cubic and absolute value inequalities: multiply by the square of the denominator, factorise, and read the answer from a sketch.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The answer that fails\n0:30 Why you can't just multiply\n1:12 Example 1: a cubic inequality\n1:51 Example 2: an absolute value inequality\n2:39 Example 3: using two graphs\n3:24 Back to the rational inequality\n4:24 Common mistakes that cost marks\n5:11 Exam-style question\n6:21 Summary\n\nWhat's covered\n• Solving cubic inequalities from a sketch\n• Absolute value inequalities of the form |ax + b|\n• Solving inequalities graphically\n• Rational inequalities and excluded values\n• What happens at a repeated root\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know factorising cubics and sketching their graphs.\n\nShow your working.\n\n#maths #inequalities #algebra",
+ "tags": [
+  "rational inequalities",
+  "cubic inequalities",
+  "absolute value inequalities",
+  "solving inequalities",
+  "inequalities with x in the denominator",
+  "modulus inequalities",
+  "extension 1",
+  "specialist maths",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "WACE Maths Specialist maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:12 Solve x³ − x² − 6x greater than 0.",
+  "1:51 Solve |2x − 3| less than 5.",
+  "2:39 Solve |x − 1| ≤ x/2 + 1.",
+  "3:25 Solve (x + 1)/(x − 2) ≥ 2.",
+  "5:12 Solve 6/(x + 1) ≤ x."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 1 Year 11",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "ACT BSSS Specialist Mathematics Unit 3",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

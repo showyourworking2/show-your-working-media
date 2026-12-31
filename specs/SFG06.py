@@ -86,7 +86,7 @@ SCENES.append(dict(padtop=30, label="Back to the hook", beats=[
   "x minus two, times, x plus one minus two times x minus two. That bracket is five minus x.",
   "So x minus two, times five minus x, is at least zero. That's an upside down parabola, so it's above the axis between two and five.",
   "But x can't be two. So x is greater than two, and at most five."],
-  right=graph("g3", 560, 480, (0.5, 6.5), (-3, 3.2), [(lambda x: (x - 2) * (5 - x), "blue")], points=[(5, 0)], shade=[(2, 5)], opens=[(2, 0)], labels=[(2, "2"), (5, "5")]), right_beat=4, right_at="upside down parabola", els=[
+  right=graph("g3", 560, 480, (0.5, 6.5), (-3, 3.2), [(lambda x: (x - 2) * (5 - x), "blue")], points=[(5, 0)], shade=[(2, 5)], opens=[(2, 0)], labels=[(2, "2"), (4.4, "5")]), right_beat=4, right_at="upside down parabola", els=[
   (0, "pen", '<div class="pen">' + frac("x + 1", "x − 2") + " ≥ 2, &nbsp;" + hl("x ≠ 2") + '</div>', "x plus one", ""),
   (1, "pen", L(1, "(x + 1)(x − 2) ≥ 2(x − 2)²", "wl s"), "x plus one, times", ""),
   (2, "pen", L(2, "(x + 1)(x − 2) − 2(x − 2)² ≥ 0", "wl s"), "Bring it to", ""),
