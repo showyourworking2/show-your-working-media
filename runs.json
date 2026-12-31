@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T00:06",
-   "text": "Interactive run: FIN16 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T00:29",
    "text": "Interactive run: ALG05 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T11:47",
    "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T11:47",
+   "text": "Made 'Inverse Trig Functions: Domains, Ranges and Values' (+ Short): ready for the next upload"
   }
  ]
 }

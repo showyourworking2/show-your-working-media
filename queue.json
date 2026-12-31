@@ -14157,12 +14157,13 @@
     }
    ],
    "order": 228,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T01:23:24.504100+00:00"
+   "claimed_at": "2026-12-31T01:23:24.504100+00:00",
+   "upload_sha": "16aa55d155c48b1ce71bfcdfc6671a421b7c930e"
   },
   {
    "id": "SCX03",

@@ -1,0 +1,195 @@
+1
+00:00:00,750 --> 00:00:04,010
+What is inverse sine of sine of five pi on six?
+
+2
+00:00:05,400 --> 00:00:08,820
+Surely the two cancel, and you get five pi on six.
+
+3
+00:00:10,300 --> 00:00:11,060
+They do not.
+
+4
+00:00:11,060 --> 00:00:16,190
+By the end of this video you will know why, and you will handle all three inverse
+
+5
+00:00:16,190 --> 00:00:17,140
+trig functions.
+
+6
+00:00:18,560 --> 00:00:22,169
+A function needs to be one to one to have an inverse.
+
+7
+00:00:22,169 --> 00:00:24,960
+Sine repeats, so we keep only part of it.
+
+8
+00:00:26,380 --> 00:00:29,690
+Sine keeps negative pi on two to pi on two.
+
+9
+00:00:31,130 --> 00:00:32,802
+Cos keeps zero to pi.
+
+10
+00:00:32,802 --> 00:00:37,580
+Tan keeps negative pi on two to pi on two, without the ends.
+
+11
+00:00:39,000 --> 00:00:40,583
+Domain and range swap.
+
+12
+00:00:40,583 --> 00:00:46,485
+Inverse sine takes inputs from negative one to one, and gives angles from negative
+
+13
+00:00:46,485 --> 00:00:48,140
+pi on two to pi on two.
+
+14
+00:00:49,620 --> 00:00:53,940
+Inverse cos takes the same inputs, and gives angles from zero to pi.
+
+15
+00:00:55,430 --> 00:01:01,071
+Inverse tan takes any real number, and gives angles strictly between negative pi on
+
+16
+00:01:01,071 --> 00:01:02,294
+two and pi on two.
+
+17
+00:01:02,294 --> 00:01:06,100
+Its graph has horizontal asymptotes at those two values.
+
+18
+00:01:07,520 --> 00:01:10,300
+Sine of five pi on six is one half.
+
+19
+00:01:11,740 --> 00:01:17,169
+Inverse sine must answer between negative pi on two and pi on two.
+
+20
+00:01:17,169 --> 00:01:19,390
+So the answer is pi on six.
+
+21
+00:01:20,830 --> 00:01:25,740
+In the same way, inverse cos of negative one half is two pi on three.
+
+22
+00:01:27,160 --> 00:01:33,584
+For y equals two inverse sine of x minus one, the input x minus one stays between
+
+23
+00:01:33,584 --> 00:01:35,250
+negative one and one.
+
+24
+00:01:36,710 --> 00:01:41,920
+So x runs from zero to two, and y runs from negative pi to pi.
+
+25
+00:01:43,390 --> 00:01:49,078
+To find cos of inverse sine of three fifths, draw a triangle with opposite three and
+
+26
+00:01:49,078 --> 00:01:50,161
+hypotenuse five.
+
+27
+00:01:50,161 --> 00:01:53,750
+The other side is four, so the answer is four fifths.
+
+28
+00:01:55,170 --> 00:01:57,470
+Now, the mistakes that cost marks.
+
+29
+00:01:58,900 --> 00:01:59,682
+Mistake one.
+
+30
+00:01:59,682 --> 00:02:02,030
+Reading the negative one as a power.
+
+31
+00:02:03,500 --> 00:02:06,440
+One on sine is cosec, not inverse sine.
+
+32
+00:02:07,880 --> 00:02:08,853
+Mistake two.
+
+33
+00:02:08,853 --> 00:02:11,530
+A negative angle for inverse cos.
+
+34
+00:02:13,000 --> 00:02:16,170
+Inverse cos only gives angles from zero to pi.
+
+35
+00:02:17,590 --> 00:02:19,770
+Here is an exam style question.
+
+36
+00:02:19,770 --> 00:02:24,410
+State the domain and range of y equals three inverse cos of two x.
+
+37
+00:02:25,860 --> 00:02:28,140
+Pause the video and have a go first.
+
+38
+00:02:29,560 --> 00:02:30,506
+Welcome back.
+
+39
+00:02:30,506 --> 00:02:33,710
+Two x must lie between negative one and one.
+
+40
+00:02:35,140 --> 00:02:38,500
+So x lies between negative one half and one half.
+
+41
+00:02:39,980 --> 00:02:45,310
+Inverse cos runs from zero to pi, so y runs from zero to three pi.
+
+42
+00:02:46,730 --> 00:02:47,924
+So, three things.
+
+43
+00:02:47,924 --> 00:02:49,820
+Restrict before you invert.
+
+44
+00:02:49,820 --> 00:02:52,278
+Every answer must sit in the range.
+
+45
+00:02:52,278 --> 00:02:55,860
+And the negative one means inverse, not reciprocal.
+
+46
+00:02:57,310 --> 00:02:59,050
+Next up is polar form.
+
+47
+00:03:00,560 --> 00:03:04,902
+And if you want more practice questions like these, the Show Your Working study
+
+48
+00:03:04,902 --> 00:03:06,991
+guide for your course is linked below.
+
+49
+00:03:06,991 --> 00:03:08,310
+See you in the next one.
