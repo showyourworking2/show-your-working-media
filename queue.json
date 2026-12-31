@@ -14383,12 +14383,13 @@
     }
    ],
    "order": 230,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "df27c3e931f8ae0eb79e7cb82de585c4c74b9699"
+   "upload_sha": "df27c3e931f8ae0eb79e7cb82de585c4c74b9699",
+   "claimed_at": "2026-12-31T04:57:03.233942+00:00"
   },
   {
    "id": "SCA01",
@@ -14448,12 +14449,13 @@
     }
    ],
    "order": 231,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "c8e9709414db7960c92ba81ab9173919bbc5c0c3"
+   "upload_sha": "c8e9709414db7960c92ba81ab9173919bbc5c0c3",
+   "claimed_at": "2026-12-31T04:57:03.233985+00:00"
   },
   {
    "id": "SCA02",
@@ -14513,12 +14515,13 @@
     }
    ],
    "order": 232,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "eeefc69ed9585cde5e7b622cc0530de30ba7f636"
+   "upload_sha": "eeefc69ed9585cde5e7b622cc0530de30ba7f636",
+   "claimed_at": "2026-12-31T04:57:03.233991+00:00"
   },
   {
    "id": "SCA03",
@@ -14599,12 +14602,13 @@
     }
    ],
    "order": 233,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "9ba26417efd3874a7f1694ec0c590e6809ef6c09"
+   "upload_sha": "9ba26417efd3874a7f1694ec0c590e6809ef6c09",
+   "claimed_at": "2026-12-31T04:57:03.233995+00:00"
   },
   {
    "id": "SCA04",
@@ -14678,12 +14682,13 @@
     }
    ],
    "order": 234,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "a7b149f35194b0a2317f036c4a261537a939611c"
+   "upload_sha": "a7b149f35194b0a2317f036c4a261537a939611c",
+   "claimed_at": "2026-12-31T04:57:03.233998+00:00"
   },
   {
    "id": "SCA05",
