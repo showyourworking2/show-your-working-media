@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T16:47",
-   "text": "Upload run: nothing to upload. All 7 finished videos (SCA02-SCA07, SFG03) were already being uploaded by the interactive run."
-  },
-  {
    "at": "2026-12-31T16:55",
    "text": "Interactive run: SCA02 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2027-01-01T01:48",
    "text": "Interactive run: PRB13 and its Short published (public)"
+  },
+  {
+   "at": "2027-01-01T02:06",
+   "text": "Interactive run: PRB14 and its Short published (public)"
   }
  ]
 }
