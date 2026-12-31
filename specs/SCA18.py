@@ -95,11 +95,11 @@ SCENES.append(dict(padtop=70, label="Back to the hook", beats=[
   "So d y d x is two t over two, which is just t. At t equals three, the gradient is three.",
   "Let's prove it. Get rid of t. t is x over two, so y is x squared over four, and its derivative is x over two.",
   "When t is three, x is six. Half of six is three. Same answer."],
-  right=argand("g3", 520, 600, (-2.5, 9), (-2, 12), axes=XY, curves=[(par(lambda t: 2 * t, lambda t: t * t, -1.2, 3.4), "blue"), ([(2.7, -0.9), (6.9, 11.7)], "maroon")], points=[(6, 9)], labels=[(6.4, 8.6, "t = 3", "start")]), right_beat=2, right_at="the gradient is three", els=[
+  right=argand("g3", 500, 450, (-2.5, 9), (-2, 12), axes=XY, curves=[(par(lambda t: 2 * t, lambda t: t * t, -1.2, 3.4), "blue"), ([(2.7, -0.9), (6.9, 11.7)], "maroon")], points=[(6, 9)], labels=[(6.4, 8.6, "t = 3", "start")]), right_beat=2, right_at="the gradient is three", els=[
   (0, "pen", P("x = 2t, &nbsp;y = t²", "pen big2"), "x equals two", ""),
-  (1, "pen", L(1, DX + " = 2, &nbsp;" + DT + " = 2t"), "d x d t is", ""),
-  (2, "pen", L(2, DY + " = " + frac("2t", "2") + " = t = " + hl("3")), "So d y d x", ""),
-  (3, "pen", L(3, "check: y = x²/4, &nbsp;dy/dx = x/2"), "so y is x squared", ""),
+  (1, "pen", L(1, DX + " = 2, &nbsp;" + DT + " = 2t", "wl s"), "d x d t is", ""),
+  (2, "pen", L(2, DY + " = " + frac("2t", "2") + " = t = " + hl("3"), "wl s"), "So d y d x", ""),
+  (3, "pen", L(3, "check: y = x²/4, &nbsp;dy/dx = x/2", "wl s"), "so y is x squared", ""),
   (4, "up", res("x = 6: &nbsp;6/2 = 3"), "Half of six", ""),]))
 SCENES.append(dict(padtop=80, label="Mistakes that cost marks", layout="mistakes", beats=[
   "Now, the mistakes that cost marks.",

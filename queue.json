@@ -15127,11 +15127,12 @@
     }
    ],
    "order": 242,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "0c40642fb645d2dab51bab4992e54a77f17ff5a3"
   },
   {
    "id": "SPR03",

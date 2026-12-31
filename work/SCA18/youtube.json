@@ -1,0 +1,38 @@
+{
+ "title": "Parametric Differentiation: The Gradient Is 3, Not 6",
+ "description": "How to differentiate parametric equations: find dy/dx from dy/dt and dx/dt, then use it for tangents, normals, and horizontal and vertical tangents, including curves with trig.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The gradient trap\n0:33 dy/dx from dy/dt and dx/dt\n1:15 Example 1: equation of a tangent\n2:12 Example 2: horizontal and vertical tangents\n3:06 Example 3: a normal with trig\n4:12 Back to the opening question\n4:51 Common mistakes that cost marks\n5:30 Exam-style question: tangents to a parabola\n6:57 Summary\n\nWhat's covered\n• Finding dy/dx for a parametric curve\n• Equations of tangents and normals\n• Horizontal and vertical tangents\n• Curves given with sin and cos\n• The tangent to a parabola at a general point\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 1, SACE Specialist Maths. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the chain rule and parametric equations.\n\nShow your working.\n\n#maths #calculus #parametricequations",
+ "tags": [
+  "parametric differentiation",
+  "dy/dx parametric",
+  "parametric equations tangent",
+  "parametric normal",
+  "vertical tangent",
+  "horizontal tangent",
+  "tangent to a parabola",
+  "extension 1",
+  "specialist maths",
+  "calculus",
+  "NSW Maths Extension 1 maths",
+  "SACE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:15 Find the tangent to x = t² + 1, y = t³ − 3t at t = 2.",
+  "2:12 Where does that curve have horizontal and vertical tangents?",
+  "3:06 Find the normal to x = 4 cos θ, y = 3 sin θ at θ = π/4.",
+  "4:12 Find the gradient of x = 2t, y = t² at t = 3.",
+  "5:30 Show the tangent to x = 4t, y = 2t² at t = p is y = px − 2p², and find where the tangents at t = 1 and t = 3 meet."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 1 Year 12",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
