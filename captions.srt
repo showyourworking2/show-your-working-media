@@ -1,0 +1,519 @@
+1
+00:00:00,750 --> 00:00:03,874
+A complex number z satisfies this equation.
+
+2
+00:00:03,874 --> 00:00:07,943
+The modulus of z, minus three, minus four i, equals two.
+
+3
+00:00:07,943 --> 00:00:11,430
+What's the biggest that the modulus of z can be?
+
+4
+00:00:12,910 --> 00:00:18,110
+Most students let z equal x plus i y, and disappear into a page of algebra.
+
+5
+00:00:19,670 --> 00:00:21,377
+You don't need any of it.
+
+6
+00:00:21,377 --> 00:00:25,269
+One sketch, one line of working, and the answer is seven.
+
+7
+00:00:25,269 --> 00:00:27,590
+Let me show you how to read these.
+
+8
+00:00:29,010 --> 00:00:31,968
+Here's the one idea behind this whole topic.
+
+9
+00:00:31,968 --> 00:00:35,530
+The modulus of z minus a is the distance from z to a.
+
+10
+00:00:36,990 --> 00:00:43,287
+So z minus three minus four i, is really z minus, in brackets, three plus four i.
+
+11
+00:00:43,287 --> 00:00:47,640
+It's the distance from z to the point three plus four i.
+
+12
+00:00:49,080 --> 00:00:50,916
+And watch the plus signs.
+
+13
+00:00:50,916 --> 00:00:56,940
+z plus two is z minus negative two, so that's the distance from z to negative two.
+
+14
+00:00:58,420 --> 00:01:02,615
+A locus is just the set of all the points z that obey the rule.
+
+15
+00:01:02,615 --> 00:01:07,010
+So turn the equation into a sentence about distance, then draw it.
+
+16
+00:01:08,430 --> 00:01:10,510
+Three shapes cover most questions.
+
+17
+00:01:11,970 --> 00:01:12,294
+One.
+
+18
+00:01:12,294 --> 00:01:15,450
+The distance from z to a is fixed at r.
+
+19
+00:01:15,450 --> 00:01:19,010
+That's a circle, with centre a and radius r.
+
+20
+00:01:20,340 --> 00:01:20,621
+Two.
+
+21
+00:01:20,621 --> 00:01:23,857
+z is the same distance from a as it is from b.
+
+22
+00:01:23,857 --> 00:01:28,780
+That's the perpendicular bisector of the line segment joining a and b.
+
+23
+00:01:30,260 --> 00:01:30,678
+Three.
+
+24
+00:01:30,678 --> 00:01:33,393
+The argument of z minus a equals theta.
+
+25
+00:01:33,393 --> 00:01:34,298
+That's a ray.
+
+26
+00:01:34,298 --> 00:01:39,729
+It starts at a, and heads off at angle theta from the positive real direction.
+
+27
+00:01:39,729 --> 00:01:45,230
+The point a itself is not included, because the argument of zero isn't defined.
+
+28
+00:01:46,710 --> 00:01:51,523
+Now change the equals sign to an inequality, and you get a region.
+
+29
+00:01:51,523 --> 00:01:54,148
+Less than r means inside the circle.
+
+30
+00:01:54,148 --> 00:01:59,180
+Draw a solid boundary if it's included, and a dashed one if it's not.
+
+31
+00:02:00,600 --> 00:02:01,451
+Example one.
+
+32
+00:02:01,451 --> 00:02:07,264
+Find the Cartesian equation of the locus where the modulus of z minus four, equals
+
+33
+00:02:07,264 --> 00:02:09,320
+the modulus of z minus two i.
+
+34
+00:02:10,790 --> 00:02:15,416
+In words, z is the same distance from four as it is from two i.
+
+35
+00:02:15,416 --> 00:02:18,060
+So we want a perpendicular bisector.
+
+36
+00:02:19,550 --> 00:02:23,023
+The midpoint of four and two i is two plus i.
+
+37
+00:02:23,023 --> 00:02:25,030
+That's the point two, one.
+
+38
+00:02:26,490 --> 00:02:32,125
+The segment goes down two and across four, so its gradient is negative one half.
+
+39
+00:02:32,125 --> 00:02:34,520
+The perpendicular gradient is two.
+
+40
+00:02:35,960 --> 00:02:39,849
+So y minus one equals two, times x minus two.
+
+41
+00:02:39,849 --> 00:02:43,220
+Which gives y equals two x minus three.
+
+42
+00:02:44,640 --> 00:02:45,562
+Example two.
+
+43
+00:02:45,562 --> 00:02:52,018
+Sketch the argument of z plus two minus i, equals pi on four, and give its Cartesian
+
+44
+00:02:52,018 --> 00:02:52,710
+equation.
+
+45
+00:02:54,100 --> 00:02:56,340
+Find the starting point first.
+
+46
+00:02:56,340 --> 00:03:01,120
+z plus two minus i is z minus, in brackets, negative two plus i.
+
+47
+00:03:01,120 --> 00:03:05,750
+So the ray starts at negative two plus i, with an open circle.
+
+48
+00:03:07,230 --> 00:03:11,480
+The angle is pi on four, so it goes up to the right with gradient one.
+
+49
+00:03:12,840 --> 00:03:19,560
+So y minus one equals x plus two, which gives y equals x plus three.
+
+50
+00:03:20,980 --> 00:03:23,237
+But it's a ray, not a whole line.
+
+51
+00:03:23,237 --> 00:03:25,426
+So you must add the restriction.
+
+52
+00:03:25,426 --> 00:03:27,547
+x is greater than negative two.
+
+53
+00:03:27,547 --> 00:03:31,720
+Leave that off, and you've described the wrong set of points.
+
+54
+00:03:33,073 --> 00:03:36,876
+Example three is less common, and some courses skip it.
+
+55
+00:03:36,876 --> 00:03:42,063
+The modulus of z minus three, plus the modulus of z plus three, equals ten.
+
+56
+00:03:43,543 --> 00:03:49,462
+In words, the distance from z to three, plus the distance from z to negative three,
+
+57
+00:03:49,462 --> 00:03:50,461
+is always ten.
+
+58
+00:03:50,461 --> 00:03:53,385
+Picture a loop of string around two pins.
+
+59
+00:03:53,385 --> 00:03:57,093
+That's an ellipse, and the pins are called the foci.
+
+60
+00:03:58,623 --> 00:04:05,706
+At the right hand end, at x equals a, the two distances are a minus three and a plus
+
+61
+00:04:05,706 --> 00:04:06,211
+three.
+
+62
+00:04:06,211 --> 00:04:07,729
+They add to two a.
+
+63
+00:04:07,729 --> 00:04:10,343
+So two a is ten, and a is five.
+
+64
+00:04:11,833 --> 00:04:16,863
+At the very top, both distances are equal, so each one is five.
+
+65
+00:04:16,863 --> 00:04:22,052
+The top point, the origin and a pin make a right angled triangle.
+
+66
+00:04:22,052 --> 00:04:26,283
+Hypotenuse five, base three, so the height b is four.
+
+67
+00:04:27,703 --> 00:04:33,621
+So the ellipse is x squared over twenty five, plus y squared over sixteen, equals
+
+68
+00:04:33,621 --> 00:04:33,913
+one.
+
+69
+00:04:35,333 --> 00:04:37,529
+Back to the opening question.
+
+70
+00:04:37,529 --> 00:04:41,769
+The modulus of z, minus three, minus four i, equals two.
+
+71
+00:04:41,769 --> 00:04:45,404
+So z is always two units from three plus four i.
+
+72
+00:04:45,404 --> 00:04:47,903
+That's a circle, with radius two.
+
+73
+00:04:49,503 --> 00:04:51,349
+Now, what is the modulus of z?
+
+74
+00:04:51,349 --> 00:04:53,750
+It's the distance from z to the origin.
+
+75
+00:04:53,750 --> 00:04:57,873
+So we want the point on the circle that's furthest from the origin.
+
+76
+00:04:59,353 --> 00:05:04,293
+The centre is five from the origin, because three squared plus four squared is
+
+77
+00:05:04,293 --> 00:05:05,053
+twenty five.
+
+78
+00:05:06,473 --> 00:05:11,112
+The furthest point is on the line from the origin through the centre.
+
+79
+00:05:11,112 --> 00:05:13,801
+Five to reach the centre, then two more.
+
+80
+00:05:13,801 --> 00:05:15,683
+The greatest value is seven.
+
+81
+00:05:17,123 --> 00:05:20,235
+And the closest point is five minus two.
+
+82
+00:05:20,235 --> 00:05:22,413
+So the least value is three.
+
+83
+00:05:23,833 --> 00:05:26,293
+Now, the mistakes that cost marks.
+
+84
+00:05:27,683 --> 00:05:28,519
+Mistake one.
+
+85
+00:05:28,519 --> 00:05:31,377
+Reading the centre straight off the page.
+
+86
+00:05:31,377 --> 00:05:37,023
+For the modulus of z plus one minus two i, students write centre one minus two i.
+
+87
+00:05:38,533 --> 00:05:41,726
+Rewrite it as z minus something first.
+
+88
+00:05:41,726 --> 00:05:44,919
+The centre is negative one plus two i.
+
+89
+00:05:44,919 --> 00:05:46,263
+Both signs flip.
+
+90
+00:05:47,683 --> 00:05:48,587
+Mistake two.
+
+91
+00:05:48,587 --> 00:05:51,223
+Writing an argument as a full line.
+
+92
+00:05:51,223 --> 00:05:55,893
+If the argument of z is pi on four, students write y equals x.
+
+93
+00:05:57,453 --> 00:06:03,227
+But y equals x also runs through the third quadrant, where the argument is negative
+
+94
+00:06:03,227 --> 00:06:04,409
+three pi on four.
+
+95
+00:06:04,409 --> 00:06:06,983
+You need x greater than zero as well.
+
+96
+00:06:08,370 --> 00:06:10,589
+Here's an exam style question.
+
+97
+00:06:10,589 --> 00:06:16,654
+Shade the region where the modulus of z minus two is at most two, and the argument
+
+98
+00:06:16,654 --> 00:06:20,131
+of z is between zero and pi on four, inclusive.
+
+99
+00:06:20,131 --> 00:06:21,980
+Then find its exact area.
+
+100
+00:06:23,440 --> 00:06:25,600
+Pause the video and have a go first.
+
+101
+00:06:27,140 --> 00:06:28,047
+Welcome back.
+
+102
+00:06:28,047 --> 00:06:30,140
+The first condition is a disc.
+
+103
+00:06:30,140 --> 00:06:33,070
+Centre two, radius two, boundary included.
+
+104
+00:06:33,070 --> 00:06:35,860
+So the circle passes through the origin.
+
+105
+00:06:37,320 --> 00:06:42,499
+The second condition is a wedge, between the positive real axis and the line y
+
+106
+00:06:42,499 --> 00:06:43,097
+equals x.
+
+107
+00:06:43,097 --> 00:06:44,757
+We want the part in both.
+
+108
+00:06:44,757 --> 00:06:49,670
+The origin itself is left out, because the argument of zero isn't defined.
+
+109
+00:06:51,180 --> 00:06:54,354
+Where does y equals x meet the circle?
+
+110
+00:06:54,354 --> 00:06:55,607
+Put x in for y.
+
+111
+00:06:55,607 --> 00:06:59,784
+x minus two, squared, plus x squared, equals four.
+
+112
+00:06:59,784 --> 00:07:05,714
+That gives two x squared minus four x equals zero, so x is zero or two.
+
+113
+00:07:05,714 --> 00:07:09,640
+They meet at the origin, and at two plus two i.
+
+114
+00:07:11,140 --> 00:07:13,959
+That point is directly above the centre.
+
+115
+00:07:13,959 --> 00:07:15,791
+So split the region there.
+
+116
+00:07:15,791 --> 00:07:20,653
+On the left is a right angled triangle, with base two and height two.
+
+117
+00:07:20,653 --> 00:07:21,780
+Its area is two.
+
+118
+00:07:23,260 --> 00:07:25,700
+On the right is a quarter of the circle.
+
+119
+00:07:25,700 --> 00:07:28,690
+One quarter of pi times two squared, which is pi.
+
+120
+00:07:30,160 --> 00:07:33,394
+So the total area is pi plus two square units.
+
+121
+00:07:33,394 --> 00:07:36,980
+Leaving out a single point doesn't change the area.
+
+122
+00:07:38,400 --> 00:07:39,929
+So, loci in one line.
+
+123
+00:07:39,929 --> 00:07:43,788
+Modulus means distance, and argument means direction.
+
+124
+00:07:43,788 --> 00:07:46,045
+One fixed distance is a circle.
+
+125
+00:07:46,045 --> 00:07:49,539
+Two equal distances is a perpendicular bisector.
+
+126
+00:07:49,539 --> 00:07:52,670
+And an argument is a ray, with an open end.
+
+127
+00:07:54,150 --> 00:07:59,430
+Next up is the Argand plane, where we make modulus and argument rock solid.
+
+128
+00:08:00,900 --> 00:08:05,125
+And if you want more practice questions like these, the Show Your Working study
+
+129
+00:08:05,125 --> 00:08:07,157
+guide for your course is linked below.
+
+130
+00:08:07,157 --> 00:08:08,440
+See you in the next one.
