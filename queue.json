@@ -16933,11 +16933,12 @@
     }
    ],
    "order": 263,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1"
   },
   {
    "id": "PRB14",

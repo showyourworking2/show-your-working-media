@@ -1,0 +1,45 @@
+{
+ "title": "Normal Distribution: 3 Examples, With and Without Tech",
+ "description": "The normal distribution explained: the notation, z-scores, finding probabilities with technology, symmetry without a calculator, and conditional and binomial questions.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 How rare is 210 cm?\n0:34 The bell curve\n1:19 z-scores and the standard normal\n2:16 Example 1: using technology\n3:09 Example 2: symmetry, no calculator\n3:55 Example 3: conditional probability\n4:46 Back to the tall men\n5:39 Common mistakes that cost marks\n6:20 Exam-style question\n7:42 Summary\n\nWhat's covered\n• The notation N(μ, σ²)\n• z-scores and the standard normal distribution\n• Normal probabilities with technology\n• Symmetry and tail areas\n• Conditional and binomial questions with a normal distribution\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know what a pdf is, and conditional probability.\n\nShow your working.\n\n#maths #probability #mathsmethods",
+ "tags": [
+  "normal distribution",
+  "z scores",
+  "standard normal distribution",
+  "normalcdf",
+  "bell curve",
+  "probability",
+  "standard deviation",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:17 X is normal with mean 250 and variance 16. Find the probability that X is between 245 and 256.",
+  "3:09 The area to the left of a is 0.9 for the standard normal. Find four other areas without a calculator.",
+  "3:56 X is normal with mean 250 and standard deviation 4. Given that X is more than 250, find the probability that it is more than 256.",
+  "6:20 Apple masses are normal with mean 150 g and standard deviation 20 g. Find tail areas, and the chance that none of 5 apples is rejected."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
