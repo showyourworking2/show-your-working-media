@@ -17067,13 +17067,26 @@
     }
    ],
    "order": 263,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "FXAPmMnncy4",
+   "publish_at": "2027-01-01T01:48:56+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "10 cm taller, 300 times rarer #shorts",
+     "status": "live",
+     "yt_id": "lL1S_08hqwA",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c30b30318856c9aa02a56a827f1b8d61041c37b1/short0.mp4",
+     "ig_caption_file": "work/PRB13/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
-   "claimed_at": "2026-12-31T15:31:11.044290+00:00"
+   "claimed_at": "2026-12-31T15:31:11.044290+00:00",
+   "yt_title": "Normal Distribution: 3 Examples, With and Without Tech"
   },
   {
    "id": "PRB14",
@@ -17160,7 +17173,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
-   "claimed_at": "2026-12-31T15:31:11.044290+00:00"
+   "claimed_at": "2026-12-31T15:48:56.973884+00:00"
   },
   {
    "id": "PRB15",
