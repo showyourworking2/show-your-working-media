@@ -1,0 +1,45 @@
+{
+ "title": "Auxiliary Angle: Why the Max of 3 sin x + 4 cos x Is 5",
+ "description": "How to write a sin x + b cos x as a single sine or cosine using the auxiliary angle method, then use it to find maximum and minimum values and solve trig equations.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Why the maximum isn't 7\n0:24 Two waves become one\n1:19 Example 1: R sin(x + α)\n1:57 Example 2: R cos(x + α)\n2:43 Example 3: solving an equation\n3:34 Back to 3 sin x + 4 cos x\n4:17 Common mistakes that cost marks\n5:04 Exam-style question\n6:32 Summary\n\nWhat's covered\n• Writing a sin x + b cos x as R sin(x + α)\n• Using the cos form R cos(x + α)\n• Finding maximum and minimum values\n• Solving equations with sin and cos together\n• Shifting the domain so you don't lose solutions\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know compound angle formulas and solving basic trig equations.\n\nShow your working.\n\n#maths #trigonometry #auxiliaryangle",
+ "tags": [
+  "auxiliary angle",
+  "auxiliary angle method",
+  "R sin(x + a)",
+  "harmonic form",
+  "a sin x + b cos x",
+  "R formula",
+  "trig equations",
+  "maximum of a sin x + b cos x",
+  "specialist maths",
+  "extension 1",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:19 Write √3 sin x + cos x in the form R sin(x + α).",
+  "1:57 Write cos x − sin x in the form R cos(x + α).",
+  "2:43 Solve √3 sin x + cos x = 1 for x from 0 to 2π.",
+  "3:34 Find the maximum value of 3 sin x + 4 cos x.",
+  "5:05 Write sin x − √3 cos x as R sin(x − α), with R positive and α acute, and find the maximum of 6/(4 + sin x − √3 cos x)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "NSW Maths Extension 1 Year 11",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

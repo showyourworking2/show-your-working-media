@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-25T00:34",
-   "text": "Interactive run: SPR02 and its Short published (public)"
-  },
-  {
    "at": "2026-12-25T00:43",
    "text": "Interactive run: SCX04 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T19:02",
    "text": "Made 'Double Angle Formulas: Why sin 2θ Isn't 2 sin θ' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T19:02",
+   "text": "Made 'Auxiliary Angle: Why the Max of 3 sin x + 4 cos x Is 5' (+ Short): ready for the next upload"
   }
  ]
 }
