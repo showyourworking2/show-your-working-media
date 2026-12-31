@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T10:30",
-   "text": "Production run: SEQ02 not narrated - VoiceStudio script box wouldn't accept background typing (unconfirmed, text unchanged); stopped cleanly, SEQ02 back to scripted"
-  },
-  {
    "at": "2026-12-24T11:52:33+10:00",
    "text": "Script run: STA02, ALG09 scripted (sympy check + fresh review passed); buffer full (6)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T13:38",
    "text": "Made 'Implicit Differentiation: 3 Steps to dy/dx' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Derivatives of Inverse Trig: 2 Mistakes to Avoid' (+ Short): ready for the next upload"
   }
  ]
 }

@@ -1,0 +1,42 @@
+{
+ "title": "Derivatives of Inverse Trig: 2 Mistakes to Avoid",
+ "description": "How to differentiate inverse trig functions: the derivatives of sin⁻¹x, cos⁻¹x and tan⁻¹x, where they come from, and how to use them with the chain rule, the product rule and tangents.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Spot the two mistakes\n0:23 Where the derivative comes from\n1:22 The three derivatives\n2:08 Example 1: chain rule with tan⁻¹(x/2)\n3:13 Example 2: product rule, exact gradient\n4:04 Example 3: derivative of any inverse function\n5:08 Back to sin⁻¹(3x)\n5:46 Common mistakes that cost marks\n6:32 Exam-style tangent question\n7:28 Summary\n\nWhat's covered\n• Deriving the derivative of sin⁻¹x from x = sin y\n• The derivatives of sin⁻¹x, cos⁻¹x and tan⁻¹x\n• Using the chain rule and the product rule with inverse trig\n• The derivative of an inverse function using dy/dx = 1 ÷ (dx/dy)\n• Tangents and exact values\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the chain rule and inverse trig functions.\n\nShow your working.\n\n#maths #calculus #specialistmaths",
+ "tags": [
+  "derivatives of inverse trig functions",
+  "derivative of arcsin",
+  "derivative of arccos",
+  "derivative of arctan",
+  "inverse trig differentiation",
+  "derivative of an inverse function",
+  "chain rule",
+  "specialist maths",
+  "extension 1",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "TASC Maths Specialised maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:09 Differentiate tan⁻¹(x/2).",
+  "3:13 Find the exact gradient of y = x cos⁻¹x at x = 1/2.",
+  "4:05 If f(x) = x³ + x, find the derivative of f⁻¹ at x = 10.",
+  "5:09 Differentiate sin⁻¹(3x).",
+  "6:32 Find the tangent to y = tan⁻¹(2x) at x = 1/2."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 1 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
