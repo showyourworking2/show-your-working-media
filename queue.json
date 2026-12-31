@@ -16745,13 +16745,26 @@
     }
    ],
    "order": 259,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "Svm97QBDvbU",
+   "publish_at": "2027-01-01T01:12:00+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Derivative = 0 doesn't mean max or min #shorts",
+     "status": "live",
+     "yt_id": "_iu5qsPo_8A",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/588aed326d1d7955841de1bec8ef7763f5866da7/short0.mp4",
+     "ig_caption_file": "work/CAL05/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7",
-   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
+   "claimed_at": "2026-12-31T14:54:07.856866+00:00",
+   "yt_title": "Stationary Points: Find and Classify Any in 3 Steps"
   },
   {
    "id": "INT07",
@@ -16960,7 +16973,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd",
-   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
+   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
   },
   {
    "id": "PRB13",
@@ -17047,7 +17060,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
-   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
+   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
   },
   {
    "id": "PRB14",
@@ -17134,7 +17147,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
-   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
+   "claimed_at": "2026-12-31T15:12:00.475880+00:00"
   },
   {
    "id": "PRB15",

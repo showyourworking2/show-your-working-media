@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T15:19",
-   "text": "Script run: Parametric equations, Harder inequalities, Sums and products of roots and Parametric differentiation scripted and checked."
-  },
-  {
    "at": "2026-12-31T15:30",
    "text": "Interactive run: SCA01 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2027-01-01T00:54",
    "text": "Interactive run: CAL04 and its Short published (public)"
+  },
+  {
+   "at": "2027-01-01T01:12",
+   "text": "Interactive run: CAL05 and its Short published (public)"
   }
  ]
 }
