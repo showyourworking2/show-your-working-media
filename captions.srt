@@ -1,0 +1,479 @@
+1
+00:00:00,750 --> 00:00:05,260
+What's the biggest value of three sine x plus four cos x?
+
+2
+00:00:06,630 --> 00:00:08,183
+Sine goes up to one.
+
+3
+00:00:08,183 --> 00:00:09,658
+Cos goes up to one.
+
+4
+00:00:09,658 --> 00:00:11,832
+So three plus four is seven?
+
+5
+00:00:11,832 --> 00:00:12,065
+No.
+
+6
+00:00:12,065 --> 00:00:15,870
+Sine and cos are never both one at the same time.
+
+7
+00:00:17,350 --> 00:00:18,985
+The real maximum is five.
+
+8
+00:00:18,985 --> 00:00:23,760
+And you can see it straight away, once you squash the two waves into one.
+
+9
+00:00:25,180 --> 00:00:30,909
+Add a sine wave and a cos wave with the same period, and you get one single wave.
+
+10
+00:00:30,909 --> 00:00:35,790
+It has a new height, R, and it's shifted sideways by an angle, alpha.
+
+11
+00:00:37,260 --> 00:00:44,029
+To find R and alpha, expand R sine of x plus alpha, using the compound angle
+
+12
+00:00:44,029 --> 00:00:44,741
+formula.
+
+13
+00:00:44,741 --> 00:00:48,660
+R sine x cos alpha, plus R cos x sine alpha.
+
+14
+00:00:50,140 --> 00:00:53,155
+Now match it with a sine x plus b cos x.
+
+15
+00:00:53,155 --> 00:00:57,528
+The number in front of sine x is R cos alpha, so that's a.
+
+16
+00:00:57,528 --> 00:01:01,900
+The number in front of cos x is R sine alpha, so that's b.
+
+17
+00:01:03,210 --> 00:01:04,416
+Square and add.
+
+18
+00:01:04,416 --> 00:01:10,770
+Sine squared plus cos squared is one, so R squared is a squared plus b squared.
+
+19
+00:01:12,250 --> 00:01:12,874
+Divide.
+
+20
+00:01:12,874 --> 00:01:14,834
+Tan alpha is b over a.
+
+21
+00:01:14,834 --> 00:01:18,130
+For positive a and b, alpha is acute.
+
+22
+00:01:19,550 --> 00:01:20,593
+Example one.
+
+23
+00:01:20,593 --> 00:01:26,680
+Write root three sine x plus cos x in the form R sine of x plus alpha.
+
+24
+00:01:28,140 --> 00:01:30,890
+a is root three, and b is one.
+
+25
+00:01:32,380 --> 00:01:35,258
+R is the square root of three plus one.
+
+26
+00:01:35,258 --> 00:01:36,070
+That's two.
+
+27
+00:01:37,550 --> 00:01:42,190
+Tan alpha is one over root three, so alpha is pi on six.
+
+28
+00:01:43,670 --> 00:01:46,475
+So it's two sine of x plus pi on six.
+
+29
+00:01:46,475 --> 00:01:48,446
+Check it at x equals zero.
+
+30
+00:01:48,446 --> 00:01:52,008
+The original gives zero plus one, which is one.
+
+31
+00:01:52,008 --> 00:01:55,950
+Ours gives two sine of pi on six, which is also one.
+
+32
+00:01:57,370 --> 00:01:58,445
+Example two.
+
+33
+00:01:58,445 --> 00:02:03,730
+Write cos x minus sine x in the form R cos of x plus alpha.
+
+34
+00:02:05,180 --> 00:02:07,867
+Different form, so expand again.
+
+35
+00:02:07,867 --> 00:02:10,722
+Don't just reuse the last formula.
+
+36
+00:02:10,722 --> 00:02:16,600
+R cos of x plus alpha is R cos x cos alpha, minus R sine x sine alpha.
+
+37
+00:02:17,950 --> 00:02:19,699
+Match the cos x terms.
+
+38
+00:02:19,699 --> 00:02:21,209
+R cos alpha is one.
+
+39
+00:02:21,209 --> 00:02:23,037
+Match the sine x terms.
+
+40
+00:02:23,037 --> 00:02:27,330
+There's a minus on both sides, so R sine alpha is one.
+
+41
+00:02:28,710 --> 00:02:29,812
+R is root two.
+
+42
+00:02:29,812 --> 00:02:36,346
+Tan alpha is one, and both sine alpha and cos alpha are positive, so alpha is pi on
+
+43
+00:02:36,346 --> 00:02:36,740
+four.
+
+44
+00:02:38,220 --> 00:02:41,930
+So it's root two, cos of x plus pi on four.
+
+45
+00:02:43,350 --> 00:02:44,494
+Example three.
+
+46
+00:02:44,494 --> 00:02:50,460
+Solve root three sine x plus cos x equals one, for x from zero to two pi.
+
+47
+00:02:51,940 --> 00:02:54,936
+Two different trig functions is hard.
+
+48
+00:02:54,936 --> 00:02:55,908
+One is easy.
+
+49
+00:02:55,908 --> 00:03:01,090
+From example one, the left side is two sine of x plus pi on six.
+
+50
+00:03:02,510 --> 00:03:05,680
+So sine of x plus pi on six is one half.
+
+51
+00:03:07,010 --> 00:03:09,074
+Shift the domain as well.
+
+52
+00:03:09,074 --> 00:03:15,842
+x goes from zero to two pi, so x plus pi on six goes from pi on six to thirteen pi
+
+53
+00:03:15,842 --> 00:03:16,420
+on six.
+
+54
+00:03:17,830 --> 00:03:24,098
+Sine is a half at pi on six, at five pi on six, and again at thirteen pi on six,
+
+55
+00:03:24,098 --> 00:03:26,370
+which is one full turn later.
+
+56
+00:03:27,840 --> 00:03:30,307
+Take off pi on six from each.
+
+57
+00:03:30,307 --> 00:03:33,540
+x is zero, two pi on three, or two pi.
+
+58
+00:03:34,960 --> 00:03:37,807
+Back to three sine x plus four cos x.
+
+59
+00:03:37,807 --> 00:03:41,347
+Turn it into one wave, R sine of x plus alpha.
+
+60
+00:03:41,347 --> 00:03:45,657
+R is the square root of three squared plus four squared.
+
+61
+00:03:45,657 --> 00:03:46,580
+That's five.
+
+62
+00:03:48,020 --> 00:03:53,550
+Tan alpha is four thirds, so alpha is about zero point nine three radians.
+
+63
+00:03:54,960 --> 00:03:58,631
+So it's five sine of x plus zero point nine three.
+
+64
+00:03:58,631 --> 00:04:02,007
+A sine is at most one, so the maximum is five.
+
+65
+00:04:02,007 --> 00:04:04,430
+And the minimum is negative five.
+
+66
+00:04:05,900 --> 00:04:09,203
+It peaks when x plus alpha is pi on two.
+
+67
+00:04:09,203 --> 00:04:12,011
+So x is about zero point six four.
+
+68
+00:04:12,011 --> 00:04:14,323
+You can see it on the graph.
+
+69
+00:04:14,323 --> 00:04:16,140
+One wave, height five.
+
+70
+00:04:17,451 --> 00:04:19,551
+Now, the mistakes that cost marks.
+
+71
+00:04:20,991 --> 00:04:21,952
+Mistake one.
+
+72
+00:04:21,952 --> 00:04:23,713
+Tan alpha upside down.
+
+73
+00:04:23,713 --> 00:04:30,439
+For three sine x plus four cos x as R sine of x plus alpha, students write tan alpha
+
+74
+00:04:30,439 --> 00:04:32,281
+equals three over four.
+
+75
+00:04:33,731 --> 00:04:35,515
+Expand it every time.
+
+76
+00:04:35,515 --> 00:04:39,508
+R cos alpha is three, and R sine alpha is four.
+
+77
+00:04:39,508 --> 00:04:41,292
+Tan is sine over cos.
+
+78
+00:04:41,292 --> 00:04:42,651
+Four over three.
+
+79
+00:04:44,161 --> 00:04:45,083
+Mistake two.
+
+80
+00:04:45,083 --> 00:04:46,926
+Not shifting the domain.
+
+81
+00:04:46,926 --> 00:04:53,226
+For sine of x plus pi on six equals a half, students take pi on six and five pi on
+
+82
+00:04:53,226 --> 00:04:54,301
+six, and stop.
+
+83
+00:04:55,811 --> 00:05:00,572
+The angle runs all the way up to thirteen pi on six, so there's a third one.
+
+84
+00:05:00,572 --> 00:05:03,641
+Write the new domain first, then list the angles.
+
+85
+00:05:05,061 --> 00:05:07,437
+Here's an exam style question.
+
+86
+00:05:07,437 --> 00:05:07,991
+Part a.
+
+87
+00:05:07,991 --> 00:05:14,246
+Write sine x minus root three cos x in the form R sine of x minus alpha, with R
+
+88
+00:05:14,246 --> 00:05:16,226
+positive and alpha acute.
+
+89
+00:05:16,226 --> 00:05:16,780
+Part b.
+
+90
+00:05:16,780 --> 00:05:23,432
+Find the maximum value of six over, four plus sine x minus root three cos x, and the
+
+91
+00:05:23,432 --> 00:05:26,441
+first x from zero up where it happens.
+
+92
+00:05:27,901 --> 00:05:30,301
+Pause the video and have a go first.
+
+93
+00:05:31,741 --> 00:05:33,098
+Welcome back.
+
+94
+00:05:33,098 --> 00:05:33,828
+Part a.
+
+95
+00:05:33,828 --> 00:05:34,559
+Expand.
+
+96
+00:05:34,559 --> 00:05:39,255
+R sine x cos alpha, minus R cos x sine alpha.
+
+97
+00:05:39,255 --> 00:05:44,891
+So R cos alpha is one, and R sine alpha is root three.
+
+98
+00:05:46,371 --> 00:05:49,326
+R is the square root of one plus three.
+
+99
+00:05:49,326 --> 00:05:49,629
+Two.
+
+100
+00:05:49,629 --> 00:05:53,341
+Tan alpha is root three, so alpha is pi on three.
+
+101
+00:05:54,761 --> 00:05:57,401
+So it's two sine of x minus pi on three.
+
+102
+00:05:58,771 --> 00:05:59,231
+Part b.
+
+103
+00:05:59,231 --> 00:06:02,644
+The fraction is biggest when the bottom is smallest.
+
+104
+00:06:02,644 --> 00:06:06,977
+The wave goes down to negative two, so the bottom is at least two.
+
+105
+00:06:06,977 --> 00:06:08,421
+Six over two is three.
+
+106
+00:06:09,921 --> 00:06:14,687
+That happens when sine of x minus pi on three is negative one.
+
+107
+00:06:14,687 --> 00:06:20,221
+x starts at zero, so x minus pi on three starts at negative pi on three.
+
+108
+00:06:20,221 --> 00:06:22,911
+The first place is three pi on two.
+
+109
+00:06:24,381 --> 00:06:25,972
+Add pi on three.
+
+110
+00:06:25,972 --> 00:06:29,353
+Nine pi on six plus two pi on six.
+
+111
+00:06:29,353 --> 00:06:31,541
+x is eleven pi on six.
+
+112
+00:06:32,961 --> 00:06:34,766
+So, two waves become one.
+
+113
+00:06:34,766 --> 00:06:39,388
+Expand the form they give you, and match the sine and cos terms.
+
+114
+00:06:39,388 --> 00:06:42,133
+R is Pythagoras, and it's the maximum.
+
+115
+00:06:42,133 --> 00:06:44,299
+Tan alpha comes from dividing.
+
+116
+00:06:44,299 --> 00:06:47,621
+And if you're solving, shift the domain first.
+
+117
+00:06:49,091 --> 00:06:53,751
+Next up is proving trig identities and solving harder trig equations.
+
+118
+00:06:55,171 --> 00:06:59,463
+And if you want more practice questions like these, the Show Your Working study
+
+119
+00:06:59,463 --> 00:07:01,527
+guide for your course is linked below.
+
+120
+00:07:01,527 --> 00:07:02,831
+See you in the next one.
