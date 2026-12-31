@@ -15507,7 +15507,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "105b7841fc13d6b1456c4441d6fa75a2aa745df3",
-   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
   },
   {
    "id": "SPR07",
@@ -15546,12 +15546,13 @@
     }
    ],
    "order": 247,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "afa9e2a8462147816ad063c2faa0208b73167354"
+   "upload_sha": "afa9e2a8462147816ad063c2faa0208b73167354",
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
   },
   {
    "id": "STR01",
@@ -15632,12 +15633,13 @@
     }
    ],
    "order": 248,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "0ef8745b3a0f5d24c84985f17061e0059eb3541b"
+   "upload_sha": "0ef8745b3a0f5d24c84985f17061e0059eb3541b",
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
   },
   {
    "id": "STR02",
@@ -15711,12 +15713,13 @@
     }
    ],
    "order": 249,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "9039d823b2073ad689040853ba5e310024d758b6"
+   "upload_sha": "9039d823b2073ad689040853ba5e310024d758b6",
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
   },
   {
    "id": "STR05",
@@ -15783,12 +15786,13 @@
     }
    ],
    "order": 250,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6"
+   "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6",
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
   },
   {
    "id": "SMA02",
