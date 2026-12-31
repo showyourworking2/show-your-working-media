@@ -29,7 +29,7 @@ SCENES.append(dict(padtop=40, label="The hook", beats=[
   "This curve goes flat in two places. The derivative is zero at both of them.",
   "One is the bottom of a valley. But the other one isn't a top or a bottom at all.",
   "So if the derivative is zero at both, how do you tell them apart without a graph? You check one thing. The sign of the gradient, on each side."],
-  right=G4("g0", [(0, 0, "flat"), (1.6, -30, "flat")]), right_beat=0, right_at="This curve goes", els=[
+  right=G4("g0", [(0, 1.3, "flat"), (1.6, -30, "flat")]), right_beat=0, right_at="This curve goes", els=[
   (0, "up", mono("Calculus · stationary points"), None, ""),
   (0, "pen", '<div class="pen big2">y = x⁴ − 4x³</div>', "This curve goes", ""),
   (0, "up", '<div class="mid gap">y′ = 0, twice</div>', "The derivative is zero", ""),
@@ -90,7 +90,7 @@ SCENES.append(dict(padtop=40, label="Back to the hook", beats=[
   "Either side of zero, the derivative is negative both times. The curve goes down, flattens out, and keeps going down. So zero is a stationary point of inflection.",
   "Either side of three, it changes from negative to positive. Down, then up. That's the minimum, at three, negative twenty seven.",
   "So a zero derivative only tells you it's flat. The signs tell you what it is."],
-  right=G4("g5", [(0, 0, "inflection"), (1.6, -30, "min")]), right_beat=3, right_at="The curve goes", els=[
+  right=G4("g5", [(0, 1.3, "inflection"), (1.6, -30, "min")]), right_beat=3, right_at="The curve goes", els=[
   (0, "pen", '<div class="pen">y = x⁴ − 4x³</div>', "y equals x to", ""),
   (1, "pen", L(1, "y′ = 4x²(x − 3)", "wl s"), "Four x squared, times", ""),
   (3, "pen", L(2, "x = 0: &nbsp;− 0 − &nbsp;inflection", "wl s"), "So zero is", ""),

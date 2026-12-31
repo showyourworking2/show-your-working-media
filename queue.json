@@ -16639,11 +16639,12 @@
     }
    ],
    "order": 259,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7"
   },
   {
    "id": "INT07",

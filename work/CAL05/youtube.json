@@ -1,0 +1,45 @@
+{
+ "title": "Stationary Points: Find and Classify Any in 3 Steps",
+ "description": "How to find stationary points, decide their nature with the first derivative test, sketch a cubic, and find the greatest value on a closed interval.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Flat in two places\n0:23 Maximum, minimum or inflection\n1:06 Example 1: find and classify\n2:05 Example 2: sketch a cubic\n3:14 Example 3: find the constants\n4:09 Back to the mystery curve\n5:07 Common mistakes that cost marks\n5:54 Exam-style question\n7:35 Summary\n\nWhat's covered\n• Finding stationary points\n• The first derivative test\n• Increasing and decreasing functions\n• Sketching polynomials\n• Greatest value on a closed interval\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule and factorising quadratics.\n\nShow your working.\n\n#maths #calculus #mathsmethods",
+ "tags": [
+  "stationary points",
+  "first derivative test",
+  "local maximum and minimum",
+  "sketching cubics",
+  "point of inflection",
+  "calculus",
+  "curve sketching",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:06 Find and classify the stationary points of y = x³ − 3x² − 9x + 5.",
+  "2:06 Sketch y = x³ − 3x + 2.",
+  "3:14 y = x³ + ax² + bx has a stationary point at (2, −20). Find a and b.",
+  "5:54 f(x) = 2x³ − 3x² − 12x + 5. Find the stationary points, when f(x) = k has three solutions, and the greatest value from x = −2 to x = 4."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
