@@ -247,3 +247,48 @@ def bell(gid, w, h, shade=(), ticks=(), notes=(), axis="x", lines=()):
     for z, t, s in notes:
         out.append(f'<text x="{X(z):.1f}" y="{Y(t):.1f}" class="glab pop" text-anchor="middle">{s}</text>')
     return "".join(out) + "</svg>"
+
+
+INK = "#1F3A7A"
+MAROON = "#7A1F3D"
+def net(gid, w, h, pos, edges, directed=False, loops=(), r=38, hot=(), dashed=()):
+    """Network diagram. pos = {name: (x, y)}; edges = [(a, b)], [(a, b, bend)] or [(a, b, bend, weight)]
+    (bend curves the edge, for multiple edges); loops = [(name, dx, dy)] draws a loop on that side of the vertex;
+    hot = edges (a, b) drawn in maroon; dashed = edges (a, b) drawn dashed (e.g. a removed bridge)."""
+    import math
+    out = [f'<svg id="{gid}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<defs><marker id="{gid}a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="35" markerHeight="35" markerUnits="userSpaceOnUse" orient="auto">'
+           f'<path d="M0,0 L10,5 L0,10 z" fill="{INK}"/></marker><marker id="{gid}h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="38" markerHeight="38" markerUnits="userSpaceOnUse" orient="auto">'
+           f'<path d="M0,0 L10,5 L0,10 z" fill="{MAROON}"/></marker></defs>']
+    labs = []
+    for e in edges:
+        a, b = e[0], e[1]; bend = e[2] if len(e) > 2 else 0; wt = e[3] if len(e) > 3 else None
+        col = MAROON if ((a, b) in hot or (b, a) in hot) else INK
+        sw = 8 if col == MAROON else 5
+        m = f' marker-end="url(#{gid}{"h" if col == MAROON else "a"})"' if directed else ""
+        da = ' stroke-dasharray="14 12"' if ((a, b) in dashed or (b, a) in dashed) else ""
+        (x1, y1), (x2, y2) = pos[a], pos[b]
+        d = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / d, (y2 - y1) / d
+        re = r + 4 if directed else r
+        if not bend:
+            out.append(f'<line x1="{x1 + ux*r:.0f}" y1="{y1 + uy*r:.0f}" x2="{x2 - ux*re:.0f}" y2="{y2 - uy*re:.0f}" stroke="{col}" stroke-width="{sw}"{da}{m}/>')
+            mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        else:
+            cx, cy = (x1 + x2) / 2 - uy * bend, (y1 + y2) / 2 + ux * bend
+            d1 = math.hypot(cx - x1, cy - y1); d2 = math.hypot(x2 - cx, y2 - cy)
+            sx, sy = x1 + (cx - x1) / d1 * r, y1 + (cy - y1) / d1 * r
+            ex, ey = x2 - (x2 - cx) / d2 * re, y2 - (y2 - cy) / d2 * re
+            out.append(f'<path d="M{sx:.0f},{sy:.0f} Q{cx:.0f},{cy:.0f} {ex:.0f},{ey:.0f}" fill="none" stroke="{col}" stroke-width="{sw}"{da}{m}/>')
+            mx, my = 0.25 * x1 + 0.5 * cx + 0.25 * x2, 0.25 * y1 + 0.5 * cy + 0.25 * y2
+        if wt is not None:
+            tw = 22 * len(str(wt)) + 18
+            labs.append(f'<rect x="{mx - tw/2:.0f}" y="{my - 24:.0f}" width="{tw}" height="46" rx="10" fill="#FFFDF5" stroke="{MAROON}" stroke-width="3"/>'
+                        f'<text x="{mx:.0f}" y="{my + 12:.0f}" text-anchor="middle" font-size="34" font-weight="700" fill="{MAROON}">{wt}</text>')
+    for n, dx, dy in loops:
+        x, y = pos[n]; L = math.hypot(dx, dy)
+        out.append(f'<circle cx="{x + dx/L*(r + 16):.0f}" cy="{y + dy/L*(r + 16):.0f}" r="28" fill="none" stroke="{INK}" stroke-width="5"/>')
+    for n, (x, y) in pos.items():
+        fs = 40 if len(n) == 1 else (32 if len(n) == 2 else 24)
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#FFFDF5" stroke="{INK}" stroke-width="5"/>'
+                   f'<text x="{x}" y="{y + fs*0.35:.0f}" text-anchor="middle" font-size="{fs}" font-weight="700" fill="{INK}">{n}</text>')
+    return "".join(out) + "".join(labs) + "</svg>"
