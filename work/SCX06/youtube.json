@@ -1,0 +1,44 @@
+{
+ "title": "Loci in the Complex Plane: 3 Shapes to Know",
+ "description": "How to sketch loci and regions in the complex plane: circles, lines, rays and ellipses from |z − a| and arg(z − a), and how to find the greatest and least value of |z| without expanding.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The greatest value of |z|\n0:28 Modulus means distance\n1:08 Three shapes: circle, line, ray\n2:00 Example 1: perpendicular bisector\n2:44 Example 2: an argument ray\n3:32 Example 3: an ellipse\n4:35 Back to the greatest value of |z|\n5:23 Common mistakes that cost marks\n6:08 Exam-style shaded region\n7:38 Summary\n\nWhat's covered\n• Reading |z − a| as the distance from z to a\n• Circles, perpendicular bisectors and rays on the Argand diagram\n• Ellipses from a sum of two distances\n• Shading regions, with solid and dashed boundaries\n• Greatest and least values of |z| on a circle\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know modulus and argument.\n\nShow your working.\n\n#maths #complexnumbers #specialistmaths",
+ "tags": [
+  "loci in the complex plane",
+  "complex loci",
+  "regions in the complex plane",
+  "argand diagram",
+  "complex numbers",
+  "locus of z",
+  "greatest value of |z|",
+  "perpendicular bisector complex numbers",
+  "specialist maths",
+  "extension 2",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:00 Find the Cartesian equation of |z − 4| = |z − 2i|.",
+  "2:44 Sketch arg(z + 2 − i) = π/4 and give its Cartesian equation.",
+  "3:33 Find the Cartesian equation of |z − 3| + |z + 3| = 10.",
+  "4:35 If |z − 3 − 4i| = 2, find the greatest and least values of |z|.",
+  "6:08 Shade |z − 2| ≤ 2 and 0 ≤ arg z ≤ π/4, and find its area."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 3",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 3",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

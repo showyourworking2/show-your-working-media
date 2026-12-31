@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T07:44",
-   "text": "Script run: CAL03, CAL07 scripted (sympy check + fresh review passed); buffer full (6)"
-  },
-  {
    "at": "2026-12-24T09:44",
    "text": "Script run: FIN05, MEA01 scripted (sympy check + fresh review passed); buffer full (6)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T12:38",
    "text": "Made 'Polar Form of Complex Numbers: Multiply and Divide' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:37",
+   "text": "Made 'Loci in the Complex Plane: 3 Shapes to Know' (+ Short): ready for the next upload"
   }
  ]
 }

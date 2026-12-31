@@ -14318,11 +14318,12 @@
     }
    ],
    "order": 230,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "df27c3e931f8ae0eb79e7cb82de585c4c74b9699"
   },
   {
    "id": "SCA01",
