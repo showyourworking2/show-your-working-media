@@ -15467,11 +15467,12 @@
     }
    ],
    "order": 247,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "afa9e2a8462147816ad063c2faa0208b73167354"
   },
   {
    "id": "STR01",

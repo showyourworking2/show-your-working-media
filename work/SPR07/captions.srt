@@ -1,0 +1,511 @@
+1
+00:00:00,750 --> 00:00:03,988
+Take two points on a circle, A and B.
+
+2
+00:00:03,988 --> 00:00:09,590
+Now pick a third point, P, up here, and measure the angle A P B.
+
+3
+00:00:10,900 --> 00:00:12,329
+Slide P along the arc.
+
+4
+00:00:12,329 --> 00:00:17,720
+The lines swing around, the triangle changes shape, and the angle doesn't change at
+
+5
+00:00:17,720 --> 00:00:17,980
+all.
+
+6
+00:00:19,480 --> 00:00:21,016
+That's not a coincidence.
+
+7
+00:00:21,016 --> 00:00:25,933
+One proof explains it, and that same proof gives you most of circle geometry for
+
+8
+00:00:25,933 --> 00:00:26,240
+free.
+
+9
+00:00:27,660 --> 00:00:31,060
+Every proof here leans on two facts you already know.
+
+10
+00:00:32,680 --> 00:00:32,978
+One.
+
+11
+00:00:32,978 --> 00:00:34,465
+All radii are equal.
+
+12
+00:00:34,465 --> 00:00:40,565
+So if you join two radii with a chord, you get an isosceles triangle, and its base
+
+13
+00:00:40,565 --> 00:00:41,830
+angles are equal.
+
+14
+00:00:43,260 --> 00:00:43,549
+Two.
+
+15
+00:00:43,549 --> 00:00:49,620
+The exterior angle of a triangle equals the sum of the two opposite interior angles.
+
+16
+00:00:51,100 --> 00:00:53,869
+So when you're stuck, draw in the radii.
+
+17
+00:00:53,869 --> 00:00:57,400
+It makes isosceles triangles, and they do the work.
+
+18
+00:00:58,820 --> 00:01:00,004
+Here's the big one.
+
+19
+00:01:00,004 --> 00:01:04,989
+The angle at the centre is twice the angle at the circumference, standing on the
+
+20
+00:01:04,989 --> 00:01:05,550
+same arc.
+
+21
+00:01:07,010 --> 00:01:11,442
+Draw the line from P through the centre O, and out to Q.
+
+22
+00:01:11,442 --> 00:01:14,845
+That splits the angle at P into two pieces.
+
+23
+00:01:14,845 --> 00:01:16,270
+Call them x and y.
+
+24
+00:01:17,770 --> 00:01:20,147
+O A and O P are both radii.
+
+25
+00:01:20,147 --> 00:01:25,780
+So triangle O A P is isosceles, and the angle at A is x as well.
+
+26
+00:01:27,340 --> 00:01:32,230
+Angle A O Q is an exterior angle of that triangle.
+
+27
+00:01:32,230 --> 00:01:33,893
+So it's x plus x.
+
+28
+00:01:33,893 --> 00:01:34,480
+Two x.
+
+29
+00:01:35,900 --> 00:01:38,750
+The other side works the same way.
+
+30
+00:01:38,750 --> 00:01:40,510
+Angle B O Q is two y.
+
+31
+00:01:41,970 --> 00:01:42,827
+Add them.
+
+32
+00:01:42,827 --> 00:01:48,252
+Angle A O B is two x plus two y, which is twice x plus y.
+
+33
+00:01:48,252 --> 00:01:51,774
+And x plus y is the whole angle at P.
+
+34
+00:01:51,774 --> 00:01:52,250
+Done.
+
+35
+00:01:53,740 --> 00:01:58,750
+If the centre falls outside the angle at P, you subtract instead of add, but the
+
+36
+00:01:58,750 --> 00:01:59,940
+result is the same.
+
+37
+00:02:01,360 --> 00:02:02,860
+Now watch what comes free.
+
+38
+00:02:04,380 --> 00:02:09,017
+If A B is a diameter, the angle at the centre is a straight line.
+
+39
+00:02:09,017 --> 00:02:11,228
+One hundred and eighty degrees.
+
+40
+00:02:11,228 --> 00:02:12,869
+Half of that is ninety.
+
+41
+00:02:12,869 --> 00:02:16,150
+So the angle in a semicircle is a right angle.
+
+42
+00:02:17,590 --> 00:02:20,017
+Take two points on the same side of A B.
+
+43
+00:02:20,017 --> 00:02:23,233
+Both angles are half of the same angle at the centre.
+
+44
+00:02:23,233 --> 00:02:25,660
+So angles in the same segment are equal.
+
+45
+00:02:27,130 --> 00:02:29,143
+Now four points on the circle.
+
+46
+00:02:29,143 --> 00:02:31,156
+That's a cyclic quadrilateral.
+
+47
+00:02:31,156 --> 00:02:36,456
+The two angles at the centre make a full turn, three hundred and sixty degrees.
+
+48
+00:02:36,456 --> 00:02:39,072
+Half of that is one hundred and eighty.
+
+49
+00:02:39,072 --> 00:02:42,360
+So opposite angles add to one hundred and eighty.
+
+50
+00:02:43,780 --> 00:02:44,737
+Next, tangents.
+
+51
+00:02:44,737 --> 00:02:49,777
+A tangent touches the circle once, and it's perpendicular to the radius at that
+
+52
+00:02:49,777 --> 00:02:50,160
+point.
+
+53
+00:02:50,160 --> 00:02:52,010
+We'll take that one as known.
+
+54
+00:02:53,500 --> 00:02:59,458
+Now draw two tangents from the same outside point T, touching at A and B.
+
+55
+00:02:59,458 --> 00:03:01,580
+Prove that T A equals T B.
+
+56
+00:03:03,100 --> 00:03:06,758
+Draw the radii O A and O B, and join O T.
+
+57
+00:03:06,758 --> 00:03:09,880
+You get two right angled triangles.
+
+58
+00:03:11,410 --> 00:03:14,167
+They share the hypotenuse, O T.
+
+59
+00:03:14,167 --> 00:03:17,903
+And O A equals O B, because they're radii.
+
+60
+00:03:17,903 --> 00:03:20,660
+So they're congruent, by R H S.
+
+61
+00:03:22,130 --> 00:03:25,044
+So the matching sides are equal.
+
+62
+00:03:25,044 --> 00:03:26,410
+T A equals T B.
+
+63
+00:03:27,970 --> 00:03:33,523
+The same R H S idea proves that a line from the centre, perpendicular to a chord,
+
+64
+00:03:33,523 --> 00:03:35,100
+cuts the chord in half.
+
+65
+00:03:36,407 --> 00:03:37,672
+Let's use them.
+
+66
+00:03:37,672 --> 00:03:44,588
+The tangents from T touch the circle at A and B, and angle A T B is fifty degrees.
+
+67
+00:03:44,588 --> 00:03:46,443
+C is on the major arc.
+
+68
+00:03:46,443 --> 00:03:47,877
+Find angle A C B.
+
+69
+00:03:49,367 --> 00:03:52,187
+There's nothing linking T and C directly.
+
+70
+00:03:52,187 --> 00:03:53,907
+So go through the centre.
+
+71
+00:03:55,457 --> 00:03:57,779
+Look at the quadrilateral O A T B.
+
+72
+00:03:57,779 --> 00:04:03,037
+It has two right angles, because each tangent is perpendicular to its radius.
+
+73
+00:04:04,507 --> 00:04:08,068
+The four angles add to three hundred and sixty.
+
+74
+00:04:08,068 --> 00:04:13,448
+So angle A O B is three sixty, minus ninety, minus ninety, minus fifty.
+
+75
+00:04:13,448 --> 00:04:15,797
+One hundred and thirty degrees.
+
+76
+00:04:17,257 --> 00:04:20,407
+The angle at C stands on the same arc A B.
+
+77
+00:04:20,407 --> 00:04:21,982
+So it's half of that.
+
+78
+00:04:21,982 --> 00:04:23,407
+Sixty five degrees.
+
+79
+00:04:24,827 --> 00:04:26,725
+Back to the sliding point P.
+
+80
+00:04:26,725 --> 00:04:28,487
+Draw the radii to A and B.
+
+81
+00:04:29,977 --> 00:04:34,064
+The angle A O B, at the centre, depends only on A and B.
+
+82
+00:04:34,064 --> 00:04:36,837
+They don't move, so it doesn't change.
+
+83
+00:04:38,307 --> 00:04:42,535
+And the angle at P is always half of the angle at the centre.
+
+84
+00:04:42,535 --> 00:04:46,208
+Join P to O and extend it, just like the first proof.
+
+85
+00:04:46,208 --> 00:04:51,892
+You get two isosceles triangles, and the exterior angles at the centre are exactly
+
+86
+00:04:51,892 --> 00:04:52,377
+double.
+
+87
+00:04:53,837 --> 00:04:55,942
+Half of something fixed is fixed.
+
+88
+00:04:55,942 --> 00:04:59,387
+So wherever P goes on that arc, the angle is the same.
+
+89
+00:05:00,807 --> 00:05:02,967
+Now, the mistakes that cost marks.
+
+90
+00:05:04,307 --> 00:05:05,240
+Mistake one.
+
+91
+00:05:05,240 --> 00:05:06,795
+Using the wrong arc.
+
+92
+00:05:06,795 --> 00:05:12,860
+Angle A O B is one hundred degrees, and P is on the short arc between A and B.
+
+93
+00:05:12,860 --> 00:05:15,737
+Students say the angle at P is fifty.
+
+94
+00:05:17,337 --> 00:05:21,252
+But P is on the other side, so it stands on the long way round.
+
+95
+00:05:21,252 --> 00:05:24,421
+That's two hundred and sixty degrees at the centre.
+
+96
+00:05:24,421 --> 00:05:26,347
+Half is one hundred and thirty.
+
+97
+00:05:27,767 --> 00:05:28,748
+Mistake two.
+
+98
+00:05:28,748 --> 00:05:30,384
+Leaving out reasons.
+
+99
+00:05:30,384 --> 00:05:35,617
+A line like angle A C B equals sixty five degrees isn't a proof.
+
+100
+00:05:37,057 --> 00:05:39,384
+Every line needs a reason in brackets.
+
+101
+00:05:39,384 --> 00:05:41,467
+The name of the theorem is enough.
+
+102
+00:05:42,887 --> 00:05:45,323
+Here's an exam style question.
+
+103
+00:05:45,323 --> 00:05:48,816
+The line T A is a tangent to a circle at A.
+
+104
+00:05:48,816 --> 00:05:55,150
+A B is a chord, and C is on the circle, on the other side of the chord from T.
+
+105
+00:05:55,150 --> 00:05:56,856
+Angle T A B is acute.
+
+106
+00:05:56,856 --> 00:06:00,267
+Prove that angle T A B equals angle A C B.
+
+107
+00:06:01,757 --> 00:06:04,037
+Pause the video and have a go first.
+
+108
+00:06:05,487 --> 00:06:06,470
+Welcome back.
+
+109
+00:06:06,470 --> 00:06:09,874
+This is called the alternate segment theorem.
+
+110
+00:06:09,874 --> 00:06:14,867
+Start by drawing the radii, O A and O B, and let angle T A B be x.
+
+111
+00:06:16,327 --> 00:06:19,795
+The tangent is perpendicular to the radius.
+
+112
+00:06:19,795 --> 00:06:22,457
+So angle O A B is ninety minus x.
+
+113
+00:06:23,937 --> 00:06:31,723
+O A equals O B, so triangle O A B is isosceles, and angle O B A is ninety minus x
+
+114
+00:06:31,723 --> 00:06:32,107
+too.
+
+115
+00:06:33,617 --> 00:06:37,172
+The angles in the triangle add to one eighty.
+
+116
+00:06:37,172 --> 00:06:42,150
+So angle A O B is one eighty, minus two lots of ninety minus x.
+
+117
+00:06:42,150 --> 00:06:43,177
+That's two x.
+
+118
+00:06:44,647 --> 00:06:48,504
+The angle at C is half the angle at the centre.
+
+119
+00:06:48,504 --> 00:06:51,377
+So it's x, the same as angle T A B.
+
+120
+00:06:52,797 --> 00:06:56,315
+So, draw the radii and look for isosceles triangles.
+
+121
+00:06:56,315 --> 00:07:01,931
+The angle at the centre is twice the angle at the circumference, and that gives you
+
+122
+00:07:01,931 --> 00:07:05,990
+the semicircle, the same segment, and cyclic quadrilaterals.
+
+123
+00:07:05,990 --> 00:07:08,764
+For tangents, start with the right angle.
+
+124
+00:07:08,764 --> 00:07:10,997
+And give a reason for every line.
+
+125
+00:07:12,487 --> 00:07:16,247
+Next up is compound and double angle formulas.
+
+126
+00:07:17,767 --> 00:07:22,081
+And if you want more practice questions like these, the Show Your Working study
+
+127
+00:07:22,081 --> 00:07:24,156
+guide for your course is linked below.
+
+128
+00:07:24,156 --> 00:07:25,467
+See you in the next one.

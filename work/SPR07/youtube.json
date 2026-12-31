@@ -1,0 +1,36 @@
+{
+ "title": "Circle Geometry Theorems: 1 Proof Gives You 4",
+ "description": "Circle geometry theorems with full proofs: the angle at the centre, angles in a semicircle and the same segment, cyclic quadrilaterals, tangents, and the alternate segment theorem.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The angle that never changes\n0:27 Two facts to start with\n0:58 Proof: angle at the centre\n2:01 Semicircle, same segment, cyclic quadrilaterals\n2:43 Tangents and chords\n3:36 Example: tangents and an angle\n4:24 Back to the moving point\n5:00 Common mistakes that cost marks\n5:42 Exam-style question: alternate segment theorem\n6:52 Summary\n\nWhat's covered\n• Proving the angle at the centre theorem\n• Angles in a semicircle and in the same segment\n• Opposite angles of a cyclic quadrilateral\n• Tangents from an external point\n• Proving the alternate segment theorem\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, QCE Specialist Maths, SACE Maths, WACE Maths Specialist. It assumes you know angles in triangles and congruent triangles.\n\nShow your working.\n\n#maths #geometry #circletheorems",
+ "tags": [
+  "circle geometry",
+  "circle theorems",
+  "circle theorems proof",
+  "angle at the centre",
+  "cyclic quadrilateral",
+  "alternate segment theorem",
+  "tangent to a circle",
+  "geometric proof",
+  "specialist maths",
+  "ACT Specialist Maths maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "WACE Maths Specialist maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:58 Prove that the angle at the centre is twice the angle at the circumference.",
+  "2:43 Prove that two tangents from the same point are equal in length.",
+  "3:36 Tangents from T touch a circle at A and B, and angle ATB is 50°. C is on the major arc. Find angle ACB.",
+  "5:42 Prove the alternate segment theorem."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "WACE Mathematics Specialist ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "ACT BSSS Specialist Mathematics Unit 1"
+ ]
+}
