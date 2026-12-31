@@ -1,0 +1,563 @@
+1
+00:00:00,750 --> 00:00:04,600
+What's log base two of eight, plus log base two of four?
+
+2
+00:00:06,100 --> 00:00:11,029
+Loads of students add the numbers and say log base two of twelve.
+
+3
+00:00:11,029 --> 00:00:12,773
+It looks so reasonable.
+
+4
+00:00:12,773 --> 00:00:13,910
+And it's wrong.
+
+5
+00:00:15,400 --> 00:00:18,477
+The answer is log base two of thirty two.
+
+6
+00:00:18,477 --> 00:00:20,878
+When you add logs, you multiply.
+
+7
+00:00:20,878 --> 00:00:24,030
+Let me show you why it has to be that way.
+
+8
+00:00:25,450 --> 00:00:26,787
+A log is a power.
+
+9
+00:00:26,787 --> 00:00:28,516
+That's the whole idea.
+
+10
+00:00:28,516 --> 00:00:33,076
+Log base two of eight asks, two to what power gives eight?
+
+11
+00:00:33,076 --> 00:00:33,548
+Three.
+
+12
+00:00:33,548 --> 00:00:35,120
+So the log is three.
+
+13
+00:00:36,640 --> 00:00:42,473
+In general, log base b of x equals n means exactly the same thing as b to the n
+
+14
+00:00:42,473 --> 00:00:43,137
+equals x.
+
+15
+00:00:43,137 --> 00:00:44,909
+The base stays the base.
+
+16
+00:00:44,909 --> 00:00:46,460
+The log is the power.
+
+17
+00:00:47,940 --> 00:00:50,375
+The base has to be positive and not one.
+
+18
+00:00:50,375 --> 00:00:55,062
+And you can only take the log of a positive number, because b to any power is
+
+19
+00:00:55,062 --> 00:00:55,610
+positive.
+
+20
+00:00:57,060 --> 00:00:58,363
+Two to remember.
+
+21
+00:00:58,363 --> 00:01:02,922
+Log of one is always zero, because b to the zero is one.
+
+22
+00:01:02,922 --> 00:01:05,120
+And log base b of b is one.
+
+23
+00:01:06,540 --> 00:01:07,512
+Example one.
+
+24
+00:01:07,512 --> 00:01:10,345
+Find each log without a calculator.
+
+25
+00:01:10,345 --> 00:01:13,260
+First, log base three of eighty one.
+
+26
+00:01:14,690 --> 00:01:16,971
+Three to what power is eighty one?
+
+27
+00:01:16,971 --> 00:01:18,178
+Three to the four.
+
+28
+00:01:18,178 --> 00:01:19,050
+So it's four.
+
+29
+00:01:20,600 --> 00:01:22,992
+Next, log base two of one eighth.
+
+30
+00:01:22,992 --> 00:01:25,892
+One eighth is two to the negative three.
+
+31
+00:01:25,892 --> 00:01:27,560
+So it's negative three.
+
+32
+00:01:27,560 --> 00:01:29,155
+A log can be negative.
+
+33
+00:01:29,155 --> 00:01:31,620
+What you take the log of can't be.
+
+34
+00:01:33,120 --> 00:01:35,989
+Last, log base nine of twenty seven.
+
+35
+00:01:35,989 --> 00:01:36,786
+Call it n.
+
+36
+00:01:36,786 --> 00:01:39,177
+Nine to the n is twenty seven.
+
+37
+00:01:39,177 --> 00:01:41,170
+Write both in base three.
+
+38
+00:01:41,170 --> 00:01:43,880
+Three to the two n is three cubed.
+
+39
+00:01:45,340 --> 00:01:48,920
+So two n is three, and n is three over two.
+
+40
+00:01:50,340 --> 00:01:54,770
+Because logs are powers, the log laws are just the index laws in disguise.
+
+41
+00:01:56,110 --> 00:01:59,863
+Say x is b to the m, and y is b to the n.
+
+42
+00:01:59,863 --> 00:02:03,342
+Multiply them, and you add the powers.
+
+43
+00:02:03,342 --> 00:02:05,630
+x y is b to the m plus n.
+
+44
+00:02:07,000 --> 00:02:11,973
+So the log of x y is m plus n, which is log x plus log y.
+
+45
+00:02:11,973 --> 00:02:13,980
+That's the product law.
+
+46
+00:02:15,510 --> 00:02:18,196
+Divide, and you subtract powers.
+
+47
+00:02:18,196 --> 00:02:21,890
+So the log of x over y is log x minus log y.
+
+48
+00:02:23,280 --> 00:02:26,395
+Raise to a power, and the powers multiply.
+
+49
+00:02:26,395 --> 00:02:29,509
+So the log of x to the p is p times log x.
+
+50
+00:02:29,509 --> 00:02:31,660
+The power hops out the front.
+
+51
+00:02:33,140 --> 00:02:37,230
+All of these need the same base, and x and y positive.
+
+52
+00:02:38,650 --> 00:02:39,628
+Example two.
+
+53
+00:02:39,628 --> 00:02:44,760
+Simplify two log base five of ten, minus log base five of four.
+
+54
+00:02:46,280 --> 00:02:48,784
+Get rid of the number in front first.
+
+55
+00:02:48,784 --> 00:02:50,950
+The two goes back up as a power.
+
+56
+00:02:50,950 --> 00:02:52,913
+Log base five of ten squared.
+
+57
+00:02:52,913 --> 00:02:55,350
+That's log base five of one hundred.
+
+58
+00:02:56,790 --> 00:02:59,946
+Same base, and we're subtracting, so divide.
+
+59
+00:02:59,946 --> 00:03:02,600
+One hundred over four is twenty five.
+
+60
+00:03:04,050 --> 00:03:06,238
+Log base five of twenty five.
+
+61
+00:03:06,238 --> 00:03:10,010
+Five squared is twenty five, so the answer is two.
+
+62
+00:03:11,460 --> 00:03:13,082
+Always in that order.
+
+63
+00:03:13,082 --> 00:03:15,400
+Powers up first, then combine.
+
+64
+00:03:16,777 --> 00:03:19,151
+What if the numbers aren't nice?
+
+65
+00:03:19,151 --> 00:03:20,634
+Log base two of ten.
+
+66
+00:03:20,634 --> 00:03:22,489
+Two to what power is ten?
+
+67
+00:03:22,489 --> 00:03:24,937
+Somewhere between three and four.
+
+68
+00:03:26,297 --> 00:03:27,687
+Use change of base.
+
+69
+00:03:27,687 --> 00:03:32,662
+Log base b of x equals log x over log b, in any new base c you like.
+
+70
+00:03:32,662 --> 00:03:35,077
+Ten and e are on your calculator.
+
+71
+00:03:36,477 --> 00:03:38,204
+Here's why it works.
+
+72
+00:03:38,204 --> 00:03:40,364
+Let n be log base b of x.
+
+73
+00:03:40,364 --> 00:03:42,177
+Then b to the n is x.
+
+74
+00:03:42,177 --> 00:03:46,755
+Take the log of both sides, and n log b equals log x.
+
+75
+00:03:46,755 --> 00:03:48,137
+Divide by log b.
+
+76
+00:03:49,577 --> 00:03:54,049
+So log base two of ten is log ten over log two, in base ten.
+
+77
+00:03:54,049 --> 00:03:57,180
+That's one over zero point three zero one.
+
+78
+00:03:57,180 --> 00:03:59,267
+About three point three two.
+
+79
+00:04:00,777 --> 00:04:03,107
+It works without a calculator too.
+
+80
+00:04:03,107 --> 00:04:07,357
+Log base eight of thirty two, in base two, is five over three.
+
+81
+00:04:08,777 --> 00:04:12,737
+Back to log base two of eight, plus log base two of four.
+
+82
+00:04:12,737 --> 00:04:13,987
+Work each one out.
+
+83
+00:04:15,457 --> 00:04:18,077
+Two cubed is eight, so that's three.
+
+84
+00:04:18,077 --> 00:04:20,623
+Two squared is four, so that's two.
+
+85
+00:04:20,623 --> 00:04:22,297
+Three plus two is five.
+
+86
+00:04:23,817 --> 00:04:26,009
+Now, what has a log of five?
+
+87
+00:04:26,009 --> 00:04:28,357
+Two to the five is thirty two.
+
+88
+00:04:28,357 --> 00:04:29,218
+Not twelve.
+
+89
+00:04:29,218 --> 00:04:33,367
+Log base two of twelve is only about three point six.
+
+90
+00:04:34,817 --> 00:04:37,164
+And thirty two is eight times four.
+
+91
+00:04:37,164 --> 00:04:42,597
+Adding the logs adds the powers, and adding powers means multiplying the numbers.
+
+92
+00:04:44,017 --> 00:04:46,377
+Now, the mistakes that cost marks.
+
+93
+00:04:47,687 --> 00:04:48,499
+Mistake one.
+
+94
+00:04:48,499 --> 00:04:52,287
+Mixing up a fraction of logs with the log of a fraction.
+
+95
+00:04:52,287 --> 00:04:57,767
+For log base two of eight, over log base two of four, students divide the numbers
+
+96
+00:04:57,767 --> 00:04:59,797
+and write log base two of two.
+
+97
+00:05:01,277 --> 00:05:02,455
+That would be one.
+
+98
+00:05:02,455 --> 00:05:05,268
+But the top is three and the bottom is two.
+
+99
+00:05:05,268 --> 00:05:06,577
+It's three over two.
+
+100
+00:05:06,577 --> 00:05:10,437
+The quotient law is for logs being subtracted, not divided.
+
+101
+00:05:11,867 --> 00:05:12,895
+Mistake two.
+
+102
+00:05:12,895 --> 00:05:14,865
+Moving the wrong power.
+
+103
+00:05:14,865 --> 00:05:18,977
+Students write log x, all squared, as two log x.
+
+104
+00:05:20,447 --> 00:05:24,506
+The power only comes out when it's on the x, inside the log.
+
+105
+00:05:24,506 --> 00:05:27,077
+If the whole log is squared, it stays.
+
+106
+00:05:28,497 --> 00:05:30,992
+Here's an exam style question.
+
+107
+00:05:30,992 --> 00:05:31,574
+Part a.
+
+108
+00:05:31,574 --> 00:05:36,314
+Log base ten of two is a, and log base ten of three is b.
+
+109
+00:05:36,314 --> 00:05:40,722
+Write log base ten of forty five in terms of a and b.
+
+110
+00:05:40,722 --> 00:05:41,304
+Part b.
+
+111
+00:05:41,304 --> 00:05:46,377
+Solve log base two of x, plus log base four of x, equals six.
+
+112
+00:05:47,777 --> 00:05:50,287
+Pause the video and have a go first.
+
+113
+00:05:51,747 --> 00:05:52,809
+Welcome back.
+
+114
+00:05:52,809 --> 00:05:53,380
+Part a.
+
+115
+00:05:53,380 --> 00:05:57,136
+Build forty five out of twos, threes and tens.
+
+116
+00:05:57,136 --> 00:06:00,974
+It's nine times five, and five is ten over two.
+
+117
+00:06:00,974 --> 00:06:03,587
+So it's nine times ten over two.
+
+118
+00:06:05,027 --> 00:06:06,223
+Split it up.
+
+119
+00:06:06,223 --> 00:06:10,011
+Log nine, plus log ten, minus log two.
+
+120
+00:06:10,011 --> 00:06:12,602
+Log nine is two log three.
+
+121
+00:06:12,602 --> 00:06:14,097
+Log ten is one.
+
+122
+00:06:15,547 --> 00:06:17,917
+So it's two b plus one minus a.
+
+123
+00:06:19,357 --> 00:06:19,914
+Part b.
+
+124
+00:06:19,914 --> 00:06:24,609
+The bases are different, so change base four into base two.
+
+125
+00:06:24,609 --> 00:06:29,941
+Log base four of x is log base two of x, over log base two of four.
+
+126
+00:06:29,941 --> 00:06:32,567
+That's half of log base two of x.
+
+127
+00:06:33,967 --> 00:06:37,775
+So one and a half lots of log base two of x is six.
+
+128
+00:06:37,775 --> 00:06:39,717
+Log base two of x is four.
+
+129
+00:06:41,197 --> 00:06:43,283
+So x is two to the four.
+
+130
+00:06:43,283 --> 00:06:43,979
+Sixteen.
+
+131
+00:06:43,979 --> 00:06:44,761
+Check it.
+
+132
+00:06:44,761 --> 00:06:46,587
+Four plus two is six.
+
+133
+00:06:48,007 --> 00:06:49,573
+So, a log is a power.
+
+134
+00:06:49,573 --> 00:06:52,481
+Add logs, and you multiply the numbers.
+
+135
+00:06:52,481 --> 00:06:54,718
+Subtract logs, and you divide.
+
+136
+00:06:54,718 --> 00:06:57,924
+A power inside the log comes out the front.
+
+137
+00:06:57,924 --> 00:07:00,757
+And if the base is awkward, change it.
+
+138
+00:07:02,237 --> 00:07:04,667
+Next up is the graph of a logarithm.
+
+139
+00:07:06,147 --> 00:07:10,551
+And if you want more practice questions like these, the Show Your Working study
+
+140
+00:07:10,551 --> 00:07:12,669
+guide for your course is linked below.
+
+141
+00:07:12,669 --> 00:07:14,007
+See you in the next one.

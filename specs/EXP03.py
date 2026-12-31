@@ -115,7 +115,7 @@ SCENES.append(dict(padtop=0, label="Exam-style question", pause=1, beats=[
   "Part b. The bases are different, so change base four into base two. Log base four of x is log base two of x, over log base two of four. That's half of log base two of x.",
   "So one and a half lots of log base two of x is six. Log base two of x is four.",
   "So x is two to the four. Sixteen. Check it. Four plus two is six."], els=[
-  (0, "up", exam("(a) log₁₀ 2 = a and log₁₀ 3 = b. Write log₁₀ 45 in terms of a and b. (b) Solve log₂ x + log₄ x = 6."), None, ""),
+  (0, "up", exam("(a) log₁₀ 2 = a and log₁₀ 3 = b. Write log₁₀ 45 in terms of a and b. (b) Solve log₂\u00a0x\u00a0+\u00a0log₄\u00a0x\u00a0=\u00a06."), None, ""),
   (2, "pen", L(1, "45 = 9 × 10 ÷ 2", "wl s"), "So it's nine times", ""),
   (3, "pen", L(2, "2 log₁₀ 3 + log₁₀ 10 − log₁₀ 2", "wl s"), "Log nine, plus", ""),
   (4, "up", res("(a) 2b + 1 − a", "res s"), "So it's two b", ""),

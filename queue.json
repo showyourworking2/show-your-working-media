@@ -16071,11 +16071,12 @@
     }
    ],
    "order": 254,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "5023040fa4308b07947c339848ac07d4f2efc9fe"
   },
   {
    "id": "EXP05",

@@ -1,0 +1,47 @@
+{
+ "title": "Log Laws: Why log₂ 8 + log₂ 4 Isn't log₂ 12",
+ "description": "What a logarithm is and how to use the log laws: evaluating logs without a calculator, the product, quotient and power laws, and the change of base rule.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The log mistake everyone makes\n0:25 What a log actually is\n1:06 Example 1: finding logs by hand\n1:50 The 3 log laws and why they work\n2:38 Example 2: combining logs\n3:16 Example 3: change of base\n4:08 Back to log₂ 8 + log₂ 4\n4:43 Common mistakes that cost marks\n5:28 Exam-style question\n6:47 Summary\n\nWhat's covered\n• Converting between log form and index form\n• Evaluating logs without a calculator\n• The product, quotient and power laws\n• The change of base rule\n• Solving an equation with two different bases\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know index laws, including negative and fractional powers.\n\nShow your working.\n\n#maths #logarithms #mathsmethods",
+ "tags": [
+  "log laws",
+  "logarithms",
+  "logarithm laws",
+  "change of base",
+  "what is a logarithm",
+  "logs explained",
+  "product law logs",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:06 Find log₃ 81, log₂ (1/8) and log₉ 27 without a calculator.",
+  "2:38 Simplify 2 log₅ 10 − log₅ 4.",
+  "3:16 Find log₂ 10 to 2 decimal places, and the exact value of log₈ 32.",
+  "5:28 If log₁₀ 2 = a and log₁₀ 3 = b, write log₁₀ 45 in terms of a and b.",
+  "5:28 Solve log₂ x + log₄ x = 6."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

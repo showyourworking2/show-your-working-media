@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-30T19:25",
-   "text": "Reel posted: Arc length: why 6 × 40 = 240 cm is wrong"
-  },
-  {
    "at": "2026-12-30T20:05",
    "text": "Queue corrected: PRB04, STA09 and STA17 were already on YouTube (uploaded 21 Dec); marked live so they are not uploaded twice"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T20:25",
    "text": "Made 'Exponential Equations: Solve 4ˣ = 8 Without a Calculator' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T20:25",
+   "text": "Made 'Log Laws: Why log₂ 8 + log₂ 4 Isn't log₂ 12' (+ Short): ready for the next upload"
   }
  ]
 }
