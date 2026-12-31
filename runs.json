@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T14:57",
-   "text": "Interactive run: SCX03 and its Short published (public)"
-  },
-  {
    "at": "2026-12-31T15:11",
    "text": "Made 'Integration by Partial Fractions: 3 Cases Explained' (+ Short): ready for the next upload"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T22:57",
    "text": "Interactive run: EXP01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T23:15",
+   "text": "Interactive run: EXP02 and its Short published (public)"
   }
  ]
 }

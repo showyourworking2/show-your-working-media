@@ -16103,13 +16103,26 @@
     }
    ],
    "order": 253,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "GqcjZE8UMbo",
+   "publish_at": "2026-12-31T23:15:11+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "4 to what power is 8? #shorts",
+     "status": "live",
+     "yt_id": "zCgzp0xjy1Q",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/16b1d80b3ff21c5f107aaa8b3bf5177b547a3a85/short0.mp4",
+     "ig_caption_file": "work/EXP02/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "16b1d80b3ff21c5f107aaa8b3bf5177b547a3a85",
-   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
+   "claimed_at": "2026-12-31T12:57:02.595887+00:00",
+   "yt_title": "Exponential Equations: Solve 4ˣ = 8 Without a Calculator"
   },
   {
    "id": "EXP03",
@@ -16203,7 +16216,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "5023040fa4308b07947c339848ac07d4f2efc9fe",
-   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
+   "claimed_at": "2026-12-31T13:15:11.768348+00:00"
   },
   {
    "id": "EXP05",
@@ -16304,7 +16317,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "839ba7eb5a4748a5bd599a327da96e3d4273a763",
-   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
+   "claimed_at": "2026-12-31T13:15:11.768348+00:00"
   },
   {
    "id": "EXP07",
@@ -16412,7 +16425,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868",
-   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
+   "claimed_at": "2026-12-31T13:15:11.768348+00:00"
   },
   {
    "id": "CAL02",
