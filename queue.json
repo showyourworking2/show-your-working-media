@@ -15978,11 +15978,12 @@
     }
    ],
    "order": 253,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "16b1d80b3ff21c5f107aaa8b3bf5177b547a3a85"
   },
   {
    "id": "EXP03",
