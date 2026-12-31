@@ -14827,13 +14827,26 @@
     }
    ],
    "order": 235,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "nI-3DOKR_Gg",
+   "publish_at": "2026-12-31T17:45:44+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't log it yet. Split it first #shorts",
+     "status": "live",
+     "yt_id": "wVdcBvpjUIU",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/28329968913e65561b6c6381592d9d48acba4659/short0.mp4",
+     "ig_caption_file": "work/SCA05/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "28329968913e65561b6c6381592d9d48acba4659",
-   "claimed_at": "2026-12-31T07:28:02.343770+00:00"
+   "claimed_at": "2026-12-31T07:28:02.343770+00:00",
+   "yt_title": "Integration by Partial Fractions: 3 Cases Explained"
   },
   {
    "id": "SCA06",
@@ -14885,7 +14898,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "4bcae59af5bb445c0c807846474f0c3366487c4f",
-   "claimed_at": "2026-12-31T07:28:02.343770+00:00"
+   "claimed_at": "2026-12-31T07:45:44.318765+00:00"
   },
   {
    "id": "SCA07",
@@ -14958,7 +14971,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "69b108481cc15c00b459f30dab88f95863776807",
-   "claimed_at": "2026-12-31T07:28:02.343770+00:00"
+   "claimed_at": "2026-12-31T07:45:44.318765+00:00"
   },
   {
    "id": "SFG03",
@@ -14989,7 +15002,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3",
-   "claimed_at": "2026-12-31T07:28:02.343770+00:00"
+   "claimed_at": "2026-12-31T07:45:44.318765+00:00"
   },
   {
    "id": "SFG04",
