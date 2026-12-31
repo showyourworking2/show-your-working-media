@@ -1,0 +1,199 @@
+1
+00:00:00,750 --> 00:00:05,190
+Multiply one plus root three i by root three plus i.
+
+2
+00:00:05,190 --> 00:00:07,410
+The answer is just four i.
+
+3
+00:00:08,880 --> 00:00:10,710
+That looks like a lucky accident.
+
+4
+00:00:12,170 --> 00:00:12,837
+It is not.
+
+5
+00:00:12,837 --> 00:00:18,440
+By the end of this video you will see it coming before you expand, using polar form.
+
+6
+00:00:19,860 --> 00:00:25,077
+A complex number can be given by its modulus, r, which is its distance from the
+
+7
+00:00:25,077 --> 00:00:30,360
+origin, and its argument, theta, which is its angle from the positive real axis.
+
+8
+00:00:31,770 --> 00:00:35,954
+Then z is r times cos theta plus i sine theta.
+
+9
+00:00:35,954 --> 00:00:38,410
+We write it as r cis theta.
+
+10
+00:00:39,910 --> 00:00:43,140
+We usually give theta between negative pi and pi.
+
+11
+00:00:44,560 --> 00:00:46,596
+Take one plus root three i.
+
+12
+00:00:46,596 --> 00:00:51,345
+The modulus is the square root of one plus three, which is two.
+
+13
+00:00:51,345 --> 00:00:53,230
+The angle is pi on three.
+
+14
+00:00:54,690 --> 00:00:56,922
+Now take negative one plus i.
+
+15
+00:00:56,922 --> 00:00:58,768
+The modulus is root two.
+
+16
+00:00:58,768 --> 00:01:03,770
+It sits in the second quadrant, so the angle is three pi on four.
+
+17
+00:01:05,250 --> 00:01:10,450
+To go back, four cis pi on six is two root three, plus two i.
+
+18
+00:01:11,870 --> 00:01:15,930
+To multiply, multiply the moduli and add the arguments.
+
+19
+00:01:17,380 --> 00:01:21,310
+To divide, divide the moduli and subtract the arguments.
+
+20
+00:01:22,770 --> 00:01:29,183
+So two cis pi on three, times three cis pi on six, is six cis pi on two.
+
+21
+00:01:29,183 --> 00:01:30,430
+That is six i.
+
+22
+00:01:31,850 --> 00:01:35,777
+One plus root three i is two cis pi on three.
+
+23
+00:01:35,777 --> 00:01:39,180
+Root three plus i is two cis pi on six.
+
+24
+00:01:40,670 --> 00:01:42,843
+Multiply the lengths to get four.
+
+25
+00:01:42,843 --> 00:01:44,950
+Add the angles to get pi on two.
+
+26
+00:01:46,460 --> 00:01:48,301
+So the product is four i.
+
+27
+00:01:48,301 --> 00:01:53,310
+Multiplying by a complex number stretches by r and rotates by theta.
+
+28
+00:01:54,730 --> 00:01:56,970
+Now, the mistakes that cost marks.
+
+29
+00:01:58,360 --> 00:01:59,174
+Mistake one.
+
+30
+00:01:59,174 --> 00:02:01,550
+Trusting inverse tan for the angle.
+
+31
+00:02:03,050 --> 00:02:05,320
+Sketch the point first to find the quadrant.
+
+32
+00:02:06,750 --> 00:02:07,786
+Mistake two.
+
+33
+00:02:07,786 --> 00:02:09,340
+Adding the moduli.
+
+34
+00:02:10,890 --> 00:02:12,245
+The moduli multiply.
+
+35
+00:02:12,245 --> 00:02:14,210
+It is the arguments that add.
+
+36
+00:02:15,630 --> 00:02:18,417
+Here is an exam style question.
+
+37
+00:02:18,417 --> 00:02:24,800
+If z is root three plus i, and w is one plus i, find z w in polar form.
+
+38
+00:02:26,250 --> 00:02:28,410
+Pause the video and have a go first.
+
+39
+00:02:29,860 --> 00:02:31,138
+Welcome back.
+
+40
+00:02:31,138 --> 00:02:33,400
+z is two cis pi on six.
+
+41
+00:02:34,870 --> 00:02:37,470
+w is root two cis pi on four.
+
+42
+00:02:38,900 --> 00:02:43,190
+So z w is two root two, cis five pi on twelve.
+
+43
+00:02:44,610 --> 00:02:45,919
+So, three things.
+
+44
+00:02:45,919 --> 00:02:48,690
+Polar form is a length and an angle.
+
+45
+00:02:48,690 --> 00:02:51,769
+Multiply the lengths and add the angles.
+
+46
+00:02:51,769 --> 00:02:53,540
+And check the quadrant.
+
+47
+00:02:55,010 --> 00:02:57,790
+Next up is regions in the complex plane.
+
+48
+00:02:59,270 --> 00:03:03,674
+And if you want more practice questions like these, the Show Your Working study
+
+49
+00:03:03,674 --> 00:03:05,792
+guide for your course is linked below.
+
+50
+00:03:05,792 --> 00:03:07,130
+See you in the next one.
