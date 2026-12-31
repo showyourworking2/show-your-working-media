@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T11:47",
-   "text": "Scripts ready: Integration by substitution, Integrating trig powers using identities"
-  },
-  {
    "at": "2026-12-31T12:27",
    "text": "Reel posted: cos 5π/4 without a calculator"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T20:50",
    "text": "Interactive run: SCX02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T20:59",
+   "text": "Six scripts ready: First principles, Tangents and normals, Stationary points, Mean/variance/median of a continuous random variable, The normal distribution, Inverse normal."
   }
  ]
 }
