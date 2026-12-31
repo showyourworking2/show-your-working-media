@@ -16645,13 +16645,26 @@
     }
    ],
    "order": 258,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "equPoHL_RJE",
+   "publish_at": "2027-01-01T00:54:07+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Will the car hit the tree? Calculus knows #shorts",
+     "status": "live",
+     "yt_id": "UYCCUae7g74",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b/short0.mp4",
+     "ig_caption_file": "work/CAL04/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b",
-   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00",
+   "yt_title": "Tangents and Normals: Find Both in 3 Steps"
   },
   {
    "id": "CAL05",
@@ -16738,7 +16751,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7",
-   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
+   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
   },
   {
    "id": "INT07",
@@ -16947,7 +16960,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd",
-   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
+   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
   },
   {
    "id": "PRB13",
@@ -17034,7 +17047,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
-   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
+   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
   },
   {
    "id": "PRB14",
@@ -17121,7 +17134,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
-   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
+   "claimed_at": "2026-12-31T14:54:07.856866+00:00"
   },
   {
    "id": "PRB15",
