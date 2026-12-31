@@ -1,0 +1,36 @@
+{
+ "title": "Confidence Intervals for Proportions in 3 Steps",
+ "description": "How to find a confidence interval for a proportion, the margin of error and the sample size you need, and how to interpret it correctly.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Is she really winning?\n0:17 The formula\n0:55 A 95% interval\n1:30 A 99% interval\n1:59 Choosing the sample size\n2:33 What 95% means\n3:01 Back to the poll\n3:41 Common mistakes that cost marks\n4:09 Exam-style question\n5:14 Summary\n\nWhat's covered\n• p̂ ± z√(p̂(1−p̂)/n)\n• 90%, 95% and 99% intervals\n• Margin of error and sample size\n• Interpreting a confidence interval\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know the sample proportion and normal distribution.\n\nShow your working.\n\n#maths #statistics #confidenceinterval",
+ "tags": [
+  "confidence interval",
+  "confidence interval for proportion",
+  "margin of error",
+  "sample size formula",
+  "95 confidence interval",
+  "maths methods confidence intervals",
+  "interval estimates",
+  "p hat",
+  "year 12 statistics",
+  "ACT Maths Methods maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:55 Find a 95% confidence interval when 120 of 200 students own a bike.",
+  "4:09 From the interval (0.24, 0.36), find p̂, E and n."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4"
+ ]
+}

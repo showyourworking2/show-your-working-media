@@ -17383,12 +17383,13 @@
     }
    ],
    "order": 267,
-   "status": "narrating",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T17:07:33+00:00"
+   "claimed_at": "2026-12-31T17:23:09+00:00",
+   "upload_sha": "ba97de5a4c581b813356f0d5f14525a9bd4a998d"
   },
   {
    "id": "FIN15",
@@ -17439,7 +17440,7 @@
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T17:07:33+00:00"
+   "claimed_at": "2026-12-31T17:23:09+00:00"
   },
   {
    "id": "NET07",
@@ -17511,7 +17512,7 @@
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T17:07:33+00:00"
+   "claimed_at": "2026-12-31T17:23:09+00:00"
   },
   {
    "id": "NET08",
@@ -17576,7 +17577,7 @@
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T17:07:33+00:00"
+   "claimed_at": "2026-12-31T17:23:09+00:00"
   },
   {
    "id": "NET10",
