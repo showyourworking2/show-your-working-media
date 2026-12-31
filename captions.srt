@@ -1,0 +1,615 @@
+1
+00:00:00,750 --> 00:00:02,924
+Four little numbers in a square.
+
+2
+00:00:02,924 --> 00:00:07,680
+They can spin, flip, stretch or slant every single point in the plane.
+
+3
+00:00:09,130 --> 00:00:11,204
+So what does this one do?
+
+4
+00:00:11,204 --> 00:00:13,776
+Zero, negative one, on the top.
+
+5
+00:00:13,776 --> 00:00:15,850
+One, zero, on the bottom.
+
+6
+00:00:17,340 --> 00:00:19,740
+You could test a bunch of points and plot them.
+
+7
+00:00:19,740 --> 00:00:23,570
+Or you can read the answer straight off the columns, in about five seconds.
+
+8
+00:00:24,990 --> 00:00:28,105
+Write a point as a column, x on top of y.
+
+9
+00:00:28,105 --> 00:00:32,436
+Multiply by a two by two matrix, and you get a new point.
+
+10
+00:00:32,436 --> 00:00:34,260
+That's called the image.
+
+11
+00:00:35,700 --> 00:00:37,628
+Try the point one, zero.
+
+12
+00:00:37,628 --> 00:00:38,672
+You get a, c.
+
+13
+00:00:38,672 --> 00:00:40,600
+That's the first column.
+
+14
+00:00:42,100 --> 00:00:44,059
+Try the point zero, one.
+
+15
+00:00:44,059 --> 00:00:45,120
+You get b, d.
+
+16
+00:00:45,120 --> 00:00:47,160
+That's the second column.
+
+17
+00:00:48,550 --> 00:00:52,294
+So the columns tell you where one, zero and zero, one end up.
+
+18
+00:00:52,294 --> 00:00:56,160
+Every other point is built from those two, so it follows along.
+
+19
+00:00:57,660 --> 00:00:59,603
+It works backwards as well.
+
+20
+00:00:59,603 --> 00:01:05,575
+To build a matrix, ask where those two points go, and write the answers as columns.
+
+21
+00:01:05,575 --> 00:01:07,230
+The origin never moves.
+
+22
+00:01:08,650 --> 00:01:10,821
+Here are the standard ones.
+
+23
+00:01:10,821 --> 00:01:15,003
+A rotation about the origin, anticlockwise by theta.
+
+24
+00:01:15,003 --> 00:01:18,220
+One, zero goes to cos theta, sine theta.
+
+25
+00:01:18,220 --> 00:01:22,160
+Zero, one goes to negative sine theta, cos theta.
+
+26
+00:01:23,610 --> 00:01:24,604
+Reflections.
+
+27
+00:01:24,604 --> 00:01:27,088
+In the x axis, y changes sign.
+
+28
+00:01:27,088 --> 00:01:29,572
+In the y axis, x changes sign.
+
+29
+00:01:29,572 --> 00:01:33,629
+In the line y equals x, the two coordinates swap.
+
+30
+00:01:33,629 --> 00:01:40,502
+And for a line through the origin at angle theta to the x axis, it's cos two theta,
+
+31
+00:01:40,502 --> 00:01:45,470
+sine two theta, then sine two theta, negative cos two theta.
+
+32
+00:01:46,920 --> 00:01:47,930
+A dilation.
+
+33
+00:01:47,930 --> 00:01:50,501
+Multiply x by p, and y by q.
+
+34
+00:01:50,501 --> 00:01:56,010
+That's a factor of p from the y axis, and q from the x axis.
+
+35
+00:01:57,400 --> 00:02:01,130
+A shear parallel to the x axis, with factor k.
+
+36
+00:02:01,130 --> 00:02:03,887
+Zero, one slides across to k, one.
+
+37
+00:02:03,887 --> 00:02:06,320
+Points on the x axis stay put.
+
+38
+00:02:07,830 --> 00:02:09,764
+Don't memorise all of these.
+
+39
+00:02:09,764 --> 00:02:15,150
+Draw one, zero and zero, one, see where they land, and write down the columns.
+
+40
+00:02:16,570 --> 00:02:17,488
+Example one.
+
+41
+00:02:17,488 --> 00:02:23,300
+Rotate the point two, four, by sixty degrees anticlockwise about the origin.
+
+42
+00:02:24,690 --> 00:02:26,404
+Cos sixty is one half.
+
+43
+00:02:26,404 --> 00:02:28,897
+Sine sixty is root three on two.
+
+44
+00:02:28,897 --> 00:02:31,390
+Put them in the rotation matrix.
+
+45
+00:02:32,860 --> 00:02:33,832
+Now multiply.
+
+46
+00:02:33,832 --> 00:02:39,141
+The top row gives a half times two, minus root three on two times four.
+
+47
+00:02:39,141 --> 00:02:41,010
+One minus two root three.
+
+48
+00:02:42,510 --> 00:02:48,405
+The bottom row gives root three on two times two, plus a half times four.
+
+49
+00:02:48,405 --> 00:02:50,020
+Root three plus two.
+
+50
+00:02:51,440 --> 00:02:56,431
+A rotation doesn't change the distance from the origin, so check that.
+
+51
+00:02:56,431 --> 00:02:58,570
+Two, four is root twenty away.
+
+52
+00:02:58,570 --> 00:03:04,275
+The new distance squared is thirteen minus four root three, plus seven plus four
+
+53
+00:03:04,275 --> 00:03:05,059
+root three.
+
+54
+00:03:05,059 --> 00:03:05,558
+Twenty.
+
+55
+00:03:05,558 --> 00:03:06,200
+It works.
+
+56
+00:03:07,549 --> 00:03:08,446
+Example two.
+
+57
+00:03:08,446 --> 00:03:13,603
+Reflect in the line y equals x, then rotate ninety degrees clockwise.
+
+58
+00:03:13,603 --> 00:03:16,219
+What single transformation is that?
+
+59
+00:03:17,669 --> 00:03:22,992
+The point meets the first transformation first, so that matrix goes next to the
+
+60
+00:03:22,992 --> 00:03:23,397
+point.
+
+61
+00:03:23,397 --> 00:03:24,273
+On the right.
+
+62
+00:03:24,273 --> 00:03:26,429
+The second one goes on the left.
+
+63
+00:03:27,879 --> 00:03:31,166
+Clockwise means theta is negative ninety.
+
+64
+00:03:31,166 --> 00:03:34,213
+Cos is zero, and sine is negative one.
+
+65
+00:03:34,213 --> 00:03:38,142
+So the rotation is zero, one, negative one, zero.
+
+66
+00:03:38,142 --> 00:03:42,632
+Put it on the left of the reflection, and multiply them.
+
+67
+00:03:42,632 --> 00:03:45,679
+You get one, zero, zero, negative one.
+
+68
+00:03:47,159 --> 00:03:48,990
+One, zero stays put.
+
+69
+00:03:48,990 --> 00:03:52,377
+Zero, one goes to zero, negative one.
+
+70
+00:03:52,377 --> 00:03:55,489
+That's a reflection in the x axis.
+
+71
+00:03:56,889 --> 00:03:58,277
+Now swap the order.
+
+72
+00:03:58,277 --> 00:04:02,588
+Reflection times rotation is negative one, zero, zero, one.
+
+73
+00:04:02,588 --> 00:04:05,072
+That's a reflection in the y axis.
+
+74
+00:04:05,072 --> 00:04:06,315
+Different answer.
+
+75
+00:04:06,315 --> 00:04:07,849
+So the order matters.
+
+76
+00:04:09,269 --> 00:04:10,573
+Example three.
+
+77
+00:04:10,573 --> 00:04:15,884
+M is three, one, on the top, and one, two, on the bottom.
+
+78
+00:04:15,884 --> 00:04:18,213
+A triangle has area four.
+
+79
+00:04:18,213 --> 00:04:20,729
+Find the area of its image.
+
+80
+00:04:22,179 --> 00:04:24,157
+The determinant tells you.
+
+81
+00:04:24,157 --> 00:04:26,210
+It's the area scale factor.
+
+82
+00:04:26,210 --> 00:04:29,709
+Three times two, minus one times one, is five.
+
+83
+00:04:31,159 --> 00:04:33,716
+So the new area is five times four.
+
+84
+00:04:33,716 --> 00:04:34,228
+Twenty.
+
+85
+00:04:34,228 --> 00:04:37,516
+If the determinant is negative, use its size.
+
+86
+00:04:37,516 --> 00:04:41,389
+The minus sign means the shape has been flipped over.
+
+87
+00:04:42,939 --> 00:04:44,084
+Next part.
+
+88
+00:04:44,084 --> 00:04:48,207
+The image of a point P is ten, five.
+
+89
+00:04:48,207 --> 00:04:49,009
+Find P.
+
+90
+00:04:50,419 --> 00:04:54,447
+To undo a transformation, use the inverse matrix.
+
+91
+00:04:54,447 --> 00:04:59,379
+One over five, times two, negative one, negative one, three.
+
+92
+00:05:00,829 --> 00:05:02,920
+Multiply by ten, five.
+
+93
+00:05:02,920 --> 00:05:07,293
+You get fifteen over five, and five over five.
+
+94
+00:05:07,293 --> 00:05:09,099
+So P is three, one.
+
+95
+00:05:10,519 --> 00:05:13,614
+Back to zero, negative one, one, zero.
+
+96
+00:05:13,614 --> 00:05:14,999
+Read the columns.
+
+97
+00:05:16,449 --> 00:05:18,928
+The first column is zero, one.
+
+98
+00:05:18,928 --> 00:05:23,059
+So the point one, zero, has moved up to zero, one.
+
+99
+00:05:24,529 --> 00:05:27,364
+The second column is negative one, zero.
+
+100
+00:05:27,364 --> 00:05:31,049
+So zero, one has moved across to negative one, zero.
+
+101
+00:05:32,549 --> 00:05:35,517
+Both have turned a quarter of a turn, anticlockwise.
+
+102
+00:05:35,517 --> 00:05:38,599
+So it's a rotation of ninety degrees about the origin.
+
+103
+00:05:40,059 --> 00:05:42,271
+Here's a triangle to prove it.
+
+104
+00:05:42,271 --> 00:05:45,589
+Same shape, same size, turned ninety degrees.
+
+105
+00:05:45,589 --> 00:05:49,349
+The determinant is one, so the area hasn't changed.
+
+106
+00:05:50,769 --> 00:05:53,009
+Now, the mistakes that cost marks.
+
+107
+00:05:54,449 --> 00:05:55,392
+Mistake one.
+
+108
+00:05:55,392 --> 00:05:58,065
+Multiplying in the order you read.
+
+109
+00:05:58,065 --> 00:06:01,209
+For A first, then B, students write A B.
+
+110
+00:06:02,649 --> 00:06:07,757
+The first transformation has to touch the point first, so it goes on the right.
+
+111
+00:06:07,757 --> 00:06:08,339
+It's B A.
+
+112
+00:06:09,679 --> 00:06:10,589
+Mistake two.
+
+113
+00:06:10,589 --> 00:06:11,802
+A negative area.
+
+114
+00:06:11,802 --> 00:06:17,638
+The determinant is negative six, the area is two, and students write negative
+
+115
+00:06:17,638 --> 00:06:18,169
+twelve.
+
+116
+00:06:19,589 --> 00:06:21,239
+Area is never negative.
+
+117
+00:06:21,239 --> 00:06:23,535
+Use the size of the determinant.
+
+118
+00:06:23,535 --> 00:06:24,038
+Twelve.
+
+119
+00:06:24,038 --> 00:06:27,769
+The minus sign only tells you the shape was flipped.
+
+120
+00:06:29,079 --> 00:06:31,349
+Here's an exam style question.
+
+121
+00:06:31,349 --> 00:06:37,704
+T is a shear parallel to the x axis with factor two, followed by a reflection in the
+
+122
+00:06:37,704 --> 00:06:38,234
+x axis.
+
+123
+00:06:38,234 --> 00:06:38,764
+Part a.
+
+124
+00:06:38,764 --> 00:06:40,353
+Find the matrix of T.
+
+125
+00:06:40,353 --> 00:06:40,882
+Part b.
+
+126
+00:06:40,882 --> 00:06:45,649
+Find the equation of the image of the line y equals x plus one.
+
+127
+00:06:47,119 --> 00:06:49,459
+Pause the video and have a go first.
+
+128
+00:06:50,919 --> 00:06:52,012
+Welcome back.
+
+129
+00:06:52,012 --> 00:06:52,600
+Part a.
+
+130
+00:06:52,600 --> 00:06:55,375
+The shear is one, two, zero, one.
+
+131
+00:06:55,375 --> 00:06:59,410
+The reflection is one, zero, zero, negative one.
+
+132
+00:06:59,410 --> 00:07:03,109
+The shear is first, so it goes on the right.
+
+133
+00:07:04,459 --> 00:07:05,187
+Multiply.
+
+134
+00:07:05,187 --> 00:07:11,579
+The matrix of T is one, two, on the top, and zero, negative one, on the bottom.
+
+135
+00:07:13,039 --> 00:07:13,733
+Part b.
+
+136
+00:07:13,733 --> 00:07:17,104
+Call the image point big X, big Y.
+
+137
+00:07:17,104 --> 00:07:19,286
+Big X is x plus two y.
+
+138
+00:07:19,286 --> 00:07:21,269
+Big Y is negative y.
+
+139
+00:07:22,709 --> 00:07:24,388
+Turn those around.
+
+140
+00:07:24,388 --> 00:07:26,253
+y is negative big Y.
+
+141
+00:07:26,253 --> 00:07:31,289
+x is big X minus two y, which is big X plus two big Y.
+
+142
+00:07:32,729 --> 00:07:36,345
+Substitute into y equals x plus one.
+
+143
+00:07:36,345 --> 00:07:41,569
+Negative big Y equals big X plus two big Y plus one.
+
+144
+00:07:42,989 --> 00:07:46,419
+So negative three big Y is big X plus one.
+
+145
+00:07:46,419 --> 00:07:51,156
+Divide by negative three, and go back to ordinary x and y.
+
+146
+00:07:51,156 --> 00:07:56,709
+The image is y equals negative one third of x plus one, in brackets.
+
+147
+00:07:58,129 --> 00:08:02,123
+So, the columns are the images of one, zero and zero, one.
+
+148
+00:08:02,123 --> 00:08:06,667
+When you combine transformations, the first one goes on the right.
+
+149
+00:08:06,667 --> 00:08:10,317
+The size of the determinant is the area scale factor.
+
+150
+00:08:10,317 --> 00:08:12,589
+And the inverse matrix undoes it.
+
+151
+00:08:14,049 --> 00:08:17,439
+Next up is Leslie matrices and population models.
+
+152
+00:08:18,889 --> 00:08:23,136
+And if you want more practice questions like these, the Show Your Working study
+
+153
+00:08:23,136 --> 00:08:25,179
+guide for your course is linked below.
+
+154
+00:08:25,179 --> 00:08:26,469
+See you in the next one.
