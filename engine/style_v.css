@@ -35,3 +35,4 @@ html, body { width:1080px; height:1920px; }
   letter-spacing:-.02em; line-height:1.12; text-align:center; border-radius:14px; opacity:0; }
 .hidev { display:none !important; }
 .novert { display:none !important; }  /* lines with no room in the 9:16 Short */
+.wrapv { white-space:normal !important; }  /* long lines may wrap in the 9:16 Short */
