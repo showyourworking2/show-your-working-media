@@ -15248,13 +15248,26 @@
     }
    ],
    "order": 242,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "dlAeL28WnL0",
+   "publish_at": "2026-12-31T19:58:25+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The gradient is 3, not 6 #shorts",
+     "status": "live",
+     "yt_id": "ANQz6qLflx4",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/0c40642fb645d2dab51bab4992e54a77f17ff5a3/short0.mp4",
+     "ig_caption_file": "work/SCA18/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "0c40642fb645d2dab51bab4992e54a77f17ff5a3",
-   "claimed_at": "2026-12-31T09:38:59.732423+00:00"
+   "claimed_at": "2026-12-31T09:38:59.732423+00:00",
+   "yt_title": "Parametric Differentiation: The Gradient Is 3, Not 6"
   },
   {
    "id": "SPR03",
