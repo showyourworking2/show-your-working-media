@@ -15022,13 +15022,26 @@
     }
    ],
    "order": 238,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "847JYX-sLE0",
+   "publish_at": "2026-12-31T18:42:13+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "|f(x)| and f(|x|) are not the same #shorts",
+     "status": "live",
+     "yt_id": "6yuURZV3O48",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/092c0d0da386f0c1243bf0034b4ff0643c63a2c3/short0.mp4",
+     "ig_caption_file": "work/SFG03/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3",
-   "claimed_at": "2026-12-31T08:26:04.789308+00:00"
+   "claimed_at": "2026-12-31T08:26:04.789308+00:00",
+   "yt_title": "Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart"
   },
   {
    "id": "SFG04",
@@ -15073,7 +15086,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "edbdbc57a77f1366c10343800bc908b9c9145594",
-   "claimed_at": "2026-12-31T08:26:04.789308+00:00"
+   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
   },
   {
    "id": "SFG06",
@@ -15118,7 +15131,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "fb225f6084a85e2824f649fe8f73f35df2bbebcc",
-   "claimed_at": "2026-12-31T08:26:04.789308+00:00"
+   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
   },
   {
    "id": "SFG05",
@@ -15156,7 +15169,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "06431eb038188832604df89ef1c9a1d006ed69a2",
-   "claimed_at": "2026-12-31T08:26:04.789308+00:00"
+   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
   },
   {
    "id": "SCA18",
@@ -15201,7 +15214,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "0c40642fb645d2dab51bab4992e54a77f17ff5a3",
-   "claimed_at": "2026-12-31T08:26:04.789308+00:00"
+   "claimed_at": "2026-12-31T08:42:13.272828+00:00"
   },
   {
    "id": "SPR03",

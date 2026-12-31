@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-24T22:54",
-      "text": "Interactive run: SVE03 and its Short published (public)"
-    },
-    {
       "at": "2026-12-24T23:06",
       "text": "Interactive run: SVE04 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-31T18:26",
       "text": "Interactive run: SCA07 and its Short published (public)"
+    },
+    {
+      "at": "2026-12-31T18:42",
+      "text": "Interactive run: SFG03 and its Short published (public)"
     }
   ]
 }
