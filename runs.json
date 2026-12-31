@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T13:37",
-   "text": "Made 'Loci in the Complex Plane: 3 Shapes to Know' (+ Short): ready for the next upload"
-  },
-  {
    "at": "2026-12-31T13:38",
    "text": "Made 'Implicit Differentiation: 3 Steps to dy/dx' (+ Short): ready for the next upload"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T21:43",
    "text": "Interactive run: STR01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T22:00",
+   "text": "Interactive run: STR02 and its Short published (public)"
   }
  ]
 }

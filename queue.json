@@ -15752,13 +15752,26 @@
     }
    ],
    "order": 249,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "jKIzRaN3GEA",
+   "publish_at": "2026-12-31T22:00:56+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "The maximum isn't 7. It's 5 #shorts",
+     "status": "live",
+     "yt_id": "GSGCxMf9ToQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9039d823b2073ad689040853ba5e310024d758b6/short0.mp4",
+     "ig_caption_file": "work/STR02/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "9039d823b2073ad689040853ba5e310024d758b6",
-   "claimed_at": "2026-12-31T11:43:15.052639+00:00"
+   "claimed_at": "2026-12-31T11:43:15.052639+00:00",
+   "yt_title": "Auxiliary Angle: Why the Max of 3 sin x + 4 cos x Is 5"
   },
   {
    "id": "STR05",
@@ -15831,7 +15844,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6",
-   "claimed_at": "2026-12-31T11:43:15.052639+00:00"
+   "claimed_at": "2026-12-31T12:00:56.746392+00:00"
   },
   {
    "id": "SMA02",
