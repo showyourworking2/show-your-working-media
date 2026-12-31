@@ -14547,7 +14547,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "eeefc69ed9585cde5e7b622cc0530de30ba7f636",
-   "claimed_at": "2026-12-31T04:57:03.233991+00:00"
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SCA03",
@@ -14634,7 +14634,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9ba26417efd3874a7f1694ec0c590e6809ef6c09",
-   "claimed_at": "2026-12-31T04:57:03.233995+00:00"
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SCA04",
@@ -14714,7 +14714,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "a7b149f35194b0a2317f036c4a261537a939611c",
-   "claimed_at": "2026-12-31T04:57:03.233998+00:00"
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SCA05",
@@ -14788,12 +14788,13 @@
     }
    ],
    "order": 235,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "28329968913e65561b6c6381592d9d48acba4659"
+   "upload_sha": "28329968913e65561b6c6381592d9d48acba4659",
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SCA06",
@@ -14839,12 +14840,13 @@
     }
    ],
    "order": 236,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "4bcae59af5bb445c0c807846474f0c3366487c4f"
+   "upload_sha": "4bcae59af5bb445c0c807846474f0c3366487c4f",
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SCA07",
@@ -14911,12 +14913,13 @@
     }
    ],
    "order": 237,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "69b108481cc15c00b459f30dab88f95863776807"
+   "upload_sha": "69b108481cc15c00b459f30dab88f95863776807",
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SFG03",
@@ -14941,12 +14944,13 @@
     }
    ],
    "order": 238,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3"
+   "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3",
+   "claimed_at": "2026-12-31T06:37:29.547132+00:00"
   },
   {
    "id": "SFG04",
