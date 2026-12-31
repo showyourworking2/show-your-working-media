@@ -75,7 +75,7 @@ SCENES.append(dict(padtop=60, label="Example 3 · scaling and shifting", beats=[
   "Two thousand five hundred times zero point eight is two thousand. The square root is about forty four dollars seventy two."], els=[
   (0, "up", '<div class="sm">E(X) = 2, &nbsp;Var(X) = 0.8</div>', "So the mean is two", ""),
   (1, "pen", '<div class="pen big2">C = 50X + 30</div>', "equals fifty X", ""),
-  (2, "pen", L(1, "E(aX + b) = aE(X) + b: &nbsp;50 × 2 + 30 = " + hl("$130")), "Fifty times two", ""),
+  (2, "pen", L(1, "E(aX + b) = aE(X) + b: &nbsp;50 × 2 + 30 = " + hl("$130"), "wl s"), "Fifty times two", ""),
   (3, "pen", L(2, "Var(aX + b) = a² Var(X)"), "And the fifty", ""),
   (4, "up", res("Var(C) = 2500 × 0.8 = 2000, &nbsp;σ ≈ <b>$44.72</b>"), "Two thousand five", ""),]))
 SCENES.append(dict(padtop=40, label="Back to the hook", beats=[

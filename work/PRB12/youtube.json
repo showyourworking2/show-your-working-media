@@ -1,0 +1,39 @@
+{
+ "title": "Mean, Variance and Median of a PDF in 3 Integrals",
+ "description": "How to find the mean, variance, standard deviation, median and percentiles of a continuous random variable from its pdf, with worked examples and an exam question.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The average dart throw\n0:26 The formulas\n1:23 Example 1: mean and variance\n2:26 Example 2: median and percentile\n3:13 Example 3: scaling and shifting\n4:04 Back to the dart\n4:54 Common mistakes that cost marks\n5:35 Exam-style question\n6:52 Summary\n\nWhat's covered\n• The mean of a continuous random variable\n• Variance and standard deviation by integration\n• Median and percentiles from a pdf\n• E(aX + b) and Var(aX + b)\n• Using symmetry to save time\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know definite integrals and what a pdf is.\n\nShow your working.\n\n#maths #probability #mathsmethods",
+ "tags": [
+  "continuous random variables",
+  "probability density function",
+  "mean of a pdf",
+  "variance of a pdf",
+  "median of a pdf",
+  "percentiles",
+  "expected value",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 A dart is equally likely to land anywhere on a round board of radius 1. What is its average distance from the centre?",
+  "1:23 f(x) = (3/32)x(4 − x) on [0, 4]. Find the mean and standard deviation.",
+  "2:26 f(x) = x/8 on [0, 4]. Find the median and the 90th percentile.",
+  "5:35 f(x) = 1/x on [1, e]. Show it is a pdf, and find the mean, variance and median."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4"
+ ]
+}

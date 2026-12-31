@@ -16847,11 +16847,12 @@
     }
    ],
    "order": 262,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd"
   },
   {
    "id": "PRB13",

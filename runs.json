@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T13:49",
-   "text": "Scripts ready: Integration with partial fractions, Integration by parts, Integrals giving inverse trig functions, Graphs of |f(x)| and f(|x|)"
-  },
-  {
    "at": "2026-12-31T13:55",
    "text": "Interactive run: SFG01 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T22:29",
    "text": "Made 'Stationary Points: Find and Classify Any in 3 Steps' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T22:29",
+   "text": "Made 'Mean, Variance and Median of a PDF in 3 Integrals' (+ Short): ready for the next upload"
   }
  ]
 }
