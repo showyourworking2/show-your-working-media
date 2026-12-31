@@ -14105,11 +14105,12 @@
     }
    ],
    "order": 227,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-31T01:23:24.504080+00:00"
   },
   {
    "id": "STR04",
@@ -14155,11 +14156,12 @@
     }
    ],
    "order": 228,
-   "status": "scripted",
+   "status": "narrating",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "claimed_at": "2026-12-31T01:23:24.504100+00:00"
   },
   {
    "id": "SCX03",
