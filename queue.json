@@ -15139,13 +15139,26 @@
     }
    ],
    "order": 240,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "P6Wj_onf2ng",
+   "publish_at": "2026-12-31T19:38:59+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Why multiplying gives the wrong answer #shorts",
+     "status": "live",
+     "yt_id": "1iYUIh1IYN8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/fb225f6084a85e2824f649fe8f73f35df2bbebcc/short0.mp4",
+     "ig_caption_file": "work/SFG06/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "fb225f6084a85e2824f649fe8f73f35df2bbebcc",
-   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00",
+   "yt_title": "Rational Inequalities: Why x ≤ 5 Is Wrong"
   },
   {
    "id": "SFG05",
@@ -15241,7 +15254,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "0c40642fb645d2dab51bab4992e54a77f17ff5a3",
-   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
+   "claimed_at": "2026-12-31T09:38:59.732423+00:00"
   },
   {
    "id": "SPR03",
@@ -15272,7 +15285,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "dd25fc3a2433743ae4af7cf96c97a60645e06842",
-   "claimed_at": "2026-12-31T08:59:17.329517+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
   },
   {
    "id": "SVE05",
@@ -15338,7 +15351,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "2b15cca16c1a45439a93da9d79a25d066e7a57cf",
-   "claimed_at": "2026-12-31T08:59:17.329517+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
   },
   {
    "id": "SCX02",
@@ -15411,7 +15424,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "2e199f890c979ac4b565329ebbf3ea030d877246",
-   "claimed_at": "2026-12-31T08:59:17.329517+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
   },
   {
    "id": "SCX08",
@@ -15442,7 +15455,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "105b7841fc13d6b1456c4441d6fa75a2aa745df3",
-   "claimed_at": "2026-12-31T08:59:17.329517+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
   },
   {
    "id": "SPR07",

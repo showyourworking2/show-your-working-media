@@ -76,14 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-25T01:18",
-      "text": "Interactive run: SVE09 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T01:40",
-      "text": "Interactive run: SVE10 and its Short published (public)"
-    },
-    {
       "at": "2026-12-25T01:51",
       "text": "Interactive run: SVE12 and its Short published (public)"
     },
@@ -318,6 +310,10 @@
     {
       "at": "2026-12-31T19:33",
       "text": "Reel posted: Period of sin 2x: it's NOT 4π"
+    },
+    {
+      "at": "2026-12-31T19:38",
+      "text": "Interactive run: SFG06 and its Short published (public)"
     }
   ]
 }
