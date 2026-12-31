@@ -13946,13 +13946,26 @@
     }
    ],
    "order": 225,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "QMhy2DhChzo",
+   "publish_at": "2026-12-31T13:55:31+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Find A and B in one line each #maths #shorts",
+     "status": "live",
+     "yt_id": "nMn9w_fLonE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/3a4730b8858973eaadd8710bcc5280ac7d65a279/short0.mp4",
+     "ig_caption_file": "work/SFG01/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-31T03:36:50.262927+00:00",
-   "upload_sha": "3a4730b8858973eaadd8710bcc5280ac7d65a279"
+   "upload_sha": "3a4730b8858973eaadd8710bcc5280ac7d65a279",
+   "yt_title": "Partial Fractions: The Quick Way to Find A and B"
   },
   {
    "id": "SFG02",
