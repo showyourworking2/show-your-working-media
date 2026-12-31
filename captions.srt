@@ -1,0 +1,519 @@
+1
+00:00:00,750 --> 00:00:04,559
+You throw a dart at a round board, one unit in radius.
+
+2
+00:00:04,559 --> 00:00:08,720
+It always hits the board, and every spot is equally likely.
+
+3
+00:00:10,190 --> 00:00:13,518
+On average, how far from the centre does it land?
+
+4
+00:00:13,518 --> 00:00:15,215
+Most people say half way.
+
+5
+00:00:15,215 --> 00:00:16,370
+It feels obvious.
+
+6
+00:00:17,850 --> 00:00:18,733
+It's not half.
+
+7
+00:00:18,733 --> 00:00:20,435
+It's further out than that.
+
+8
+00:00:20,435 --> 00:00:25,730
+And finding out why shows you how to get the mean of any continuous random variable.
+
+9
+00:00:27,150 --> 00:00:32,047
+For a discrete random variable, the mean is the sum of each value times its
+
+10
+00:00:32,047 --> 00:00:32,830
+probability.
+
+11
+00:00:34,330 --> 00:00:39,771
+For a continuous one, f of x is a probability density function, or pdf.
+
+12
+00:00:39,771 --> 00:00:42,146
+The sum turns into an integral.
+
+13
+00:00:42,146 --> 00:00:47,280
+So E of X is the integral of x times f of x, over the whole domain.
+
+14
+00:00:48,850 --> 00:00:51,931
+The variance works the same way as before.
+
+15
+00:00:51,931 --> 00:00:56,259
+Find E of X squared, by integrating x squared times f of x.
+
+16
+00:00:56,259 --> 00:00:58,532
+Then subtract the mean squared.
+
+17
+00:00:58,532 --> 00:01:02,200
+The standard deviation is the square root of that.
+
+18
+00:01:03,710 --> 00:01:05,358
+The median is different.
+
+19
+00:01:05,358 --> 00:01:08,654
+It's the value m with half the area on its left.
+
+20
+00:01:08,654 --> 00:01:14,147
+So integrate f of x from the bottom of the domain up to m, and put it equal to a
+
+21
+00:01:14,147 --> 00:01:14,490
+half.
+
+22
+00:01:15,910 --> 00:01:18,403
+Any percentile works the same way.
+
+23
+00:01:18,403 --> 00:01:22,070
+For the ninetieth percentile, use zero point nine.
+
+24
+00:01:23,490 --> 00:01:24,558
+Example one.
+
+25
+00:01:24,558 --> 00:01:32,035
+f of x equals three over thirty two, times x, times four minus x, for x from zero to
+
+26
+00:01:32,035 --> 00:01:32,480
+four.
+
+27
+00:01:32,480 --> 00:01:36,130
+Find the mean and the standard deviation.
+
+28
+00:01:37,570 --> 00:01:40,516
+The graph is symmetrical about x equals two.
+
+29
+00:01:40,516 --> 00:01:43,662
+So the mean is two, with no integration at all.
+
+30
+00:01:43,662 --> 00:01:45,470
+Always look for that first.
+
+31
+00:01:46,880 --> 00:01:48,475
+Now E of X squared.
+
+32
+00:01:48,475 --> 00:01:55,360
+x squared times f of x is three over thirty two, times four x cubed minus x to the
+
+33
+00:01:55,360 --> 00:01:55,780
+four.
+
+34
+00:01:57,120 --> 00:01:57,823
+Integrate.
+
+35
+00:01:57,823 --> 00:02:02,322
+x to the four, minus x to the five over five, from zero to four.
+
+36
+00:02:02,322 --> 00:02:07,454
+That's two hundred and fifty six, minus two hundred and four point eight.
+
+37
+00:02:07,454 --> 00:02:08,860
+Fifty one point two.
+
+38
+00:02:10,360 --> 00:02:13,530
+Times three over thirty two is four point eight.
+
+39
+00:02:14,950 --> 00:02:16,767
+Subtract the mean squared.
+
+40
+00:02:16,767 --> 00:02:20,120
+Four point eight minus four is zero point eight.
+
+41
+00:02:20,120 --> 00:02:25,500
+The standard deviation is root zero point eight, about zero point eight nine.
+
+42
+00:02:26,920 --> 00:02:27,863
+Example two.
+
+43
+00:02:27,863 --> 00:02:31,947
+f of x equals x over eight, for x from zero to four.
+
+44
+00:02:31,947 --> 00:02:35,560
+Find the median, and the ninetieth percentile.
+
+45
+00:02:37,070 --> 00:02:41,661
+The area from zero to m is the integral of x over eight.
+
+46
+00:02:41,661 --> 00:02:44,120
+That's m squared over sixteen.
+
+47
+00:02:45,580 --> 00:02:47,372
+Put it equal to a half.
+
+48
+00:02:47,372 --> 00:02:48,852
+m squared is eight.
+
+49
+00:02:48,852 --> 00:02:54,460
+m has to be positive, so m is two root two, about two point eight three.
+
+50
+00:02:55,930 --> 00:03:00,596
+For the ninetieth percentile, put it equal to zero point nine.
+
+51
+00:03:00,596 --> 00:03:05,940
+x squared is fourteen point four, so x is about three point seven nine.
+
+52
+00:03:07,390 --> 00:03:11,425
+Check they're both inside the domain, between zero and four.
+
+53
+00:03:11,425 --> 00:03:12,030
+They are.
+
+54
+00:03:13,430 --> 00:03:14,398
+Example three.
+
+55
+00:03:14,398 --> 00:03:19,581
+X is the number of hours a repair job takes, with the pdf from example one.
+
+56
+00:03:19,581 --> 00:03:23,520
+So the mean is two, and the variance is zero point eight.
+
+57
+00:03:24,980 --> 00:03:28,102
+The cost is C, equals fifty X plus thirty.
+
+58
+00:03:28,102 --> 00:03:32,338
+Fifty dollars an hour, plus a thirty dollar call out fee.
+
+59
+00:03:32,338 --> 00:03:35,980
+Find the mean and standard deviation of the cost.
+
+60
+00:03:37,530 --> 00:03:40,632
+For the mean, just put it through the rule.
+
+61
+00:03:40,632 --> 00:03:42,724
+Fifty times two, plus thirty.
+
+62
+00:03:42,724 --> 00:03:44,960
+One hundred and thirty dollars.
+
+63
+00:03:46,450 --> 00:03:49,226
+For the variance, the plus thirty does nothing.
+
+64
+00:03:49,226 --> 00:03:52,356
+It moves every value, but it doesn't spread them out.
+
+65
+00:03:52,356 --> 00:03:53,950
+And the fifty gets squared.
+
+66
+00:03:55,430 --> 00:03:59,443
+Two thousand five hundred times zero point eight is two thousand.
+
+67
+00:03:59,443 --> 00:04:02,900
+The square root is about forty four dollars seventy two.
+
+68
+00:04:04,320 --> 00:04:05,436
+Back to the dart.
+
+69
+00:04:05,436 --> 00:04:08,850
+R is the distance from the centre, from zero to one.
+
+70
+00:04:10,310 --> 00:04:15,562
+The chance of landing within r of the centre is the area of the small circle, over
+
+71
+00:04:15,562 --> 00:04:16,971
+the area of the board.
+
+72
+00:04:16,971 --> 00:04:18,060
+That's r squared.
+
+73
+00:04:19,510 --> 00:04:21,979
+Differentiate that to get the pdf.
+
+74
+00:04:21,979 --> 00:04:23,141
+f of r is two r.
+
+75
+00:04:23,141 --> 00:04:28,080
+Big distances are more likely, because there's more board out there.
+
+76
+00:04:29,560 --> 00:04:30,597
+Now the mean.
+
+77
+00:04:30,597 --> 00:04:33,947
+Integrate r times two r, from zero to one.
+
+78
+00:04:33,947 --> 00:04:36,340
+That's two r cubed over three.
+
+79
+00:04:37,810 --> 00:04:38,575
+Two thirds.
+
+80
+00:04:38,575 --> 00:04:43,440
+So on average, the dart lands two thirds of the way out, not half way.
+
+81
+00:04:44,940 --> 00:04:46,008
+And the median?
+
+82
+00:04:46,008 --> 00:04:50,280
+r squared equals a half, so r is about zero point seven one.
+
+83
+00:04:50,280 --> 00:04:53,270
+Half the darts land further out than that.
+
+84
+00:04:54,690 --> 00:04:56,840
+Now, the mistakes that cost marks.
+
+85
+00:04:58,210 --> 00:04:59,035
+Mistake one.
+
+86
+00:04:59,035 --> 00:05:02,129
+Using the middle of the domain as the median.
+
+87
+00:05:02,129 --> 00:05:06,460
+For f of x equals x over eight, students say the median is two.
+
+88
+00:05:07,960 --> 00:05:10,666
+That only works if the graph's symmetrical.
+
+89
+00:05:10,666 --> 00:05:13,373
+This one has more of its area on the right.
+
+90
+00:05:13,373 --> 00:05:16,960
+You need half the area, and that's two point eight three.
+
+91
+00:05:18,400 --> 00:05:19,303
+Mistake two.
+
+92
+00:05:19,303 --> 00:05:21,334
+Stopping at E of X squared.
+
+93
+00:05:21,334 --> 00:05:26,150
+In example one, students write the variance as four point eight.
+
+94
+00:05:27,630 --> 00:05:30,672
+You still have to subtract the mean squared.
+
+95
+00:05:30,672 --> 00:05:33,990
+Four point eight minus four is zero point eight.
+
+96
+00:05:35,410 --> 00:05:37,889
+Here's an exam style question.
+
+97
+00:05:37,889 --> 00:05:43,840
+f of x equals one over x, for x from one to e, and zero everywhere else.
+
+98
+00:05:43,840 --> 00:05:44,419
+Part a.
+
+99
+00:05:44,419 --> 00:05:48,220
+Show that f is a probability density function.
+
+100
+00:05:48,220 --> 00:05:48,799
+Part b.
+
+101
+00:05:48,799 --> 00:05:53,923
+Find the exact mean, and the variance to three decimal places.
+
+102
+00:05:53,923 --> 00:05:54,502
+Part c.
+
+103
+00:05:54,502 --> 00:05:56,320
+Find the exact median.
+
+104
+00:05:57,890 --> 00:06:00,210
+Pause the video and have a go first.
+
+105
+00:06:01,730 --> 00:06:02,686
+Welcome back.
+
+106
+00:06:02,686 --> 00:06:03,201
+Part a.
+
+107
+00:06:03,201 --> 00:06:06,143
+One over x is positive on that interval.
+
+108
+00:06:06,143 --> 00:06:10,115
+And the integral is log e minus log one, which is one.
+
+109
+00:06:10,115 --> 00:06:11,660
+You need to say both.
+
+110
+00:06:13,060 --> 00:06:13,738
+Part b.
+
+111
+00:06:13,738 --> 00:06:16,743
+x times one over x is just one.
+
+112
+00:06:16,743 --> 00:06:19,554
+Integrate one, from one to e.
+
+113
+00:06:19,554 --> 00:06:21,880
+The mean is e minus one.
+
+114
+00:06:23,310 --> 00:06:25,979
+x squared times one over x is x.
+
+115
+00:06:25,979 --> 00:06:30,400
+Integrate, and you get e squared minus one, over two.
+
+116
+00:06:31,880 --> 00:06:35,563
+Subtract the mean squared, using the exact value.
+
+117
+00:06:35,563 --> 00:06:39,020
+The variance is about zero point two four two.
+
+118
+00:06:40,340 --> 00:06:40,932
+Part c.
+
+119
+00:06:40,932 --> 00:06:43,976
+The integral from one to m is log m.
+
+120
+00:06:43,976 --> 00:06:45,921
+Put it equal to a half.
+
+121
+00:06:45,921 --> 00:06:48,966
+m is e to the half, which is root e.
+
+122
+00:06:48,966 --> 00:06:51,080
+About one point six five.
+
+123
+00:06:52,429 --> 00:06:55,287
+So, for the mean, integrate x times f.
+
+124
+00:06:55,287 --> 00:07:01,078
+For the variance, integrate x squared times f, and subtract the mean squared.
+
+125
+00:07:01,078 --> 00:07:04,913
+For the median, find where the area reaches a half.
+
+126
+00:07:04,913 --> 00:07:07,019
+And look for symmetry first.
+
+127
+00:07:08,569 --> 00:07:10,759
+Next up is the normal distribution.
+
+128
+00:07:12,179 --> 00:07:16,773
+And if you want more practice questions like these, the Show Your Working study
+
+129
+00:07:16,773 --> 00:07:18,983
+guide for your course is linked below.
+
+130
+00:07:18,983 --> 00:07:20,379
+See you in the next one.
