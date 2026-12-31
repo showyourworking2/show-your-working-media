@@ -219,3 +219,31 @@ def circ(cx, cy, r, t0=0.0, t1=360.0, ry=None):
 def ray(x, y, deg, length):
     import math
     return [(x, y), (x + length * math.cos(math.radians(deg)), y + length * math.sin(math.radians(deg)))]
+
+
+from math import exp as _exp
+
+
+def bell(gid, w, h, shade=(), ticks=(), notes=(), axis="x", lines=()):
+    """Normal curve drawn in z units, from -3.5 to 3.5. shade: [(z0, z1)] yellow areas under the curve.
+    ticks: [(z, text)] marks and labels under the axis. notes: [(z, height 0 to 1, text)] centred text. lines: [z] dashed verticals."""
+    X = lambda z: 30 + (z + 3.5) / 7 * (w - 60)
+    Y = lambda t: h - 75 - t * (h - 125)
+    f = lambda z: _exp(-z * z / 2)
+    path = lambda u, v: " L".join(f"{X(u+(v-u)*i/120):.1f},{Y(f(u+(v-u)*i/120)):.1f}" for i in range(121))
+    out = [f'<svg id="{gid}" class="graph" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="18" class="gbox"/>']
+    for u, v in shade:
+        out.append(f'<path d="M{X(u):.1f},{Y(0):.1f} L{path(u, v)} L{X(v):.1f},{Y(0):.1f} Z" fill="#F6D96B" fill-opacity=".75" stroke="none"/>')
+    out.append(f'<line x1="{X(-3.5):.1f}" y1="{Y(0):.1f}" x2="{X(3.5):.1f}" y2="{Y(0):.1f}" class="axis"/>')
+    if axis:
+        out.append(f'<text x="{X(3.5)-4:.1f}" y="{Y(0)-14:.1f}" class="glab" text-anchor="end">{axis}</text>')
+    for z in lines:
+        out.append(f'<path d="M{X(z):.1f},{Y(0):.1f} L{X(z):.1f},{Y(f(z)):.1f}" class="curve maroon" style="stroke-dasharray:12 10;stroke-dashoffset:0;stroke-width:4"/>')
+    out.append(f'<path d="M{path(-3.5, 3.5)}" class="curve blue draw" pathLength="1"/>')
+    for z, t in ticks:
+        out.append(f'<line x1="{X(z):.1f}" y1="{Y(0)-8:.1f}" x2="{X(z):.1f}" y2="{Y(0)+8:.1f}" class="axis"/>')
+        out.append(f'<text x="{X(z):.1f}" y="{Y(0)+40:.1f}" class="glab pop" text-anchor="middle">{t}</text>')
+    for z, t, s in notes:
+        out.append(f'<text x="{X(z):.1f}" y="{Y(t):.1f}" class="glab pop" text-anchor="middle">{s}</text>')
+    return "".join(out) + "</svg>"
