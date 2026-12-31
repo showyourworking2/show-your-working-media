@@ -16553,11 +16553,12 @@
     }
    ],
    "order": 258,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b"
   },
   {
    "id": "CAL05",

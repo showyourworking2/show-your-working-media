@@ -28,7 +28,7 @@ SCENES.append(dict(padtop=0, label="The hook", beats=[
   "A car is driving around a bend shaped like y equals x squared. At the point one, one, it hits ice.",
   "With no grip, it can't turn. It slides off in a dead straight line. And there's a tree at three, five.",
   "Does it hit the tree? You can answer that exactly, with one derivative."],
-  right=argand("g0", 700, 700, (-1.6, 4), (-0.6, 5.8), curves=[(cv(SQ, -1.5, 2.35), "blue")], points=[(1, 1), (3, 5)], labels=[(1.2, 0.8, "ice (1, 1)", "start"), (3, 4.55, "tree (3, 5)", "middle")], axes=("x", "y")), right_beat=0, right_at="A car is", els=[
+  right=argand("g0", 660, 660, (-1.6, 4), (-0.6, 5.8), curves=[(cv(SQ, -1.5, 2.35), "blue")], points=[(1, 1), (3, 5)], labels=[(1.2, 0.8, "ice (1, 1)", "start"), (3.25, 4.5, "tree (3, 5)", "middle")], axes=("x", "y")), right_beat=0, right_at="A car is", els=[
   (0, "up", mono("Calculus · tangents"), None, ""),
   (0, "pen", P("y = x²", "pen big2"), "y equals x squared", ""),
   (1, "up", '<div class="mid gap">It slides straight.</div>', "It slides off", ""),
@@ -84,7 +84,7 @@ SCENES.append(dict(padtop=40, label="Back to the hook", beats=[
   "y minus one equals two, times x minus one. So the car slides along y equals two x minus one.",
   "Now test the tree. It's at three, five. Put in x equals three. Two times three, minus one, is five.",
   "Five. It hits the tree, dead centre."],
-  right=argand("g5", 600, 640, (-1.6, 4), (-0.6, 5.8), curves=[(cv(SQ, -1.5, 2.35), "blue"), (ln(1, 1, 2, 0.4, 3.0), "maroon")], points=[(1, 1), (3, 5)], labels=[(1.2, 0.7, "(1, 1)", "start"), (3.15, 4.7, "(3, 5)", "start")], axes=("x", "y")), right_beat=2, right_at="So the car", els=[
+  right=argand("g5", 520, 540, (-1.6, 4), (-0.6, 5.8), curves=[(cv(SQ, -1.5, 2.35), "blue"), (ln(1, 1, 2, 0.4, 3.0), "maroon")], points=[(1, 1), (3, 5)], labels=[(1.2, 0.7, "(1, 1)", "start"), (3.15, 4.7, "(3, 5)", "start")], axes=("x", "y")), right_beat=2, right_at="So the car", els=[
   (0, "pen", '<div class="pen big2">y = x² at (1, 1)</div>', "y equals x squared", ""),
   (1, "pen", L(1, "y′ = 2x ⇒ m = 2"), "The derivative is two", ""),
   (2, "pen", L(2, "y = 2x − 1"), "So the car slides", ""),

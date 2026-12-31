@@ -1,0 +1,46 @@
+{
+ "title": "Tangents and Normals: Find Both in 3 Steps",
+ "description": "How to find the equations of tangents and normals with calculus, how to find where a curve has a given gradient, and an exam question with a triangle area.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 A car, some ice and a tree\n0:24 Tangents and normals\n1:05 Example 1: equation of a tangent\n1:53 Example 2: equation of a normal\n2:36 Example 3: given the gradient\n3:26 Back to the car\n4:06 Common mistakes that cost marks\n4:48 Exam-style question\n6:10 Summary\n\nWhat's covered\n• The equation of a tangent\n• The equation of a normal\n• Finding points with a given gradient\n• Horizontal tangents and vertical normals\n• The triangle made by a tangent and a normal\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the power rule and the equation of a line.\n\nShow your working.\n\n#maths #calculus #mathsmethods",
+ "tags": [
+  "tangents and normals",
+  "equation of a tangent",
+  "equation of a normal",
+  "tangent to a curve",
+  "calculus",
+  "differentiation",
+  "gradient of a curve",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 A car on the curve y = x² slides off at (1, 1). Does it hit a tree at (3, 5)?",
+  "1:05 Find the tangent to y = x³ − 4x + 1 at x = 2.",
+  "1:53 Find the normal to y = √x at x = 4.",
+  "2:36 Where is the tangent to y = x³ − 3x² + 2 parallel to y = 9x?",
+  "4:49 Find the tangent and normal to y = x² − 4x + 5 at x = 3, and the area of the triangle they make with the x-axis."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

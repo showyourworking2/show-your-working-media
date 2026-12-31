@@ -1,0 +1,471 @@
+1
+00:00:00,750 --> 00:00:05,991
+A car is driving around a bend shaped like y equals x squared.
+
+2
+00:00:05,991 --> 00:00:08,950
+At the point one, one, it hits ice.
+
+3
+00:00:10,400 --> 00:00:12,444
+With no grip, it can't turn.
+
+4
+00:00:12,444 --> 00:00:15,218
+It slides off in a dead straight line.
+
+5
+00:00:15,218 --> 00:00:17,700
+And there's a tree at three, five.
+
+6
+00:00:19,160 --> 00:00:20,384
+Does it hit the tree?
+
+7
+00:00:20,384 --> 00:00:23,240
+You can answer that exactly, with one derivative.
+
+8
+00:00:24,660 --> 00:00:27,034
+The line it slides along is the tangent.
+
+9
+00:00:27,034 --> 00:00:32,020
+It touches the curve at that point, and it has the same gradient as the curve there.
+
+10
+00:00:33,500 --> 00:00:38,130
+So the gradient of the tangent at x equals a is f dash of a.
+
+11
+00:00:39,600 --> 00:00:43,980
+The normal is the line through the same point, at right angles to the tangent.
+
+12
+00:00:45,510 --> 00:00:49,103
+Perpendicular gradients multiply to negative one.
+
+13
+00:00:49,103 --> 00:00:53,723
+So the gradient of the normal is negative one over f dash of a.
+
+14
+00:00:53,723 --> 00:00:55,850
+Flip it, and change the sign.
+
+15
+00:00:57,360 --> 00:00:58,589
+One special case.
+
+16
+00:00:58,589 --> 00:01:04,230
+If the tangent is horizontal, the normal is vertical, so it's just x equals a.
+
+17
+00:01:05,650 --> 00:01:06,710
+Example one.
+
+18
+00:01:06,710 --> 00:01:13,600
+Find the tangent to y equals x cubed, minus four x, plus one, at x equals two.
+
+19
+00:01:15,160 --> 00:01:17,571
+You need a point and a gradient.
+
+20
+00:01:17,571 --> 00:01:21,112
+For the point, put x equals two into the curve.
+
+21
+00:01:21,112 --> 00:01:23,900
+Eight, minus eight, plus one, is one.
+
+22
+00:01:25,380 --> 00:01:28,292
+For the gradient, differentiate.
+
+23
+00:01:28,292 --> 00:01:30,748
+Three x squared minus four.
+
+24
+00:01:30,748 --> 00:01:33,023
+Then put in x equals two.
+
+25
+00:01:33,023 --> 00:01:35,480
+Twelve minus four is eight.
+
+26
+00:01:36,890 --> 00:01:41,651
+Now use y minus y one, equals m times x minus x one.
+
+27
+00:01:41,651 --> 00:01:45,680
+y minus one equals eight, times x minus two.
+
+28
+00:01:47,120 --> 00:01:49,038
+Expand, and add one.
+
+29
+00:01:49,038 --> 00:01:52,010
+y equals eight x minus fifteen.
+
+30
+00:01:53,430 --> 00:01:54,639
+Example two.
+
+31
+00:01:54,639 --> 00:01:59,980
+Find the normal to y equals root x, at x equals four.
+
+32
+00:02:01,460 --> 00:02:02,774
+The point first.
+
+33
+00:02:02,774 --> 00:02:05,730
+Root four is two, so it's four, two.
+
+34
+00:02:07,180 --> 00:02:09,153
+Root x is x to the half.
+
+35
+00:02:09,153 --> 00:02:13,344
+Its derivative is one half, x to the negative half.
+
+36
+00:02:13,344 --> 00:02:15,563
+That's one over two root x.
+
+37
+00:02:15,563 --> 00:02:18,440
+At x equals four, it's one quarter.
+
+38
+00:02:19,930 --> 00:02:21,092
+That's the tangent.
+
+39
+00:02:21,092 --> 00:02:25,130
+The normal is negative one over a quarter, which is negative four.
+
+40
+00:02:26,630 --> 00:02:31,350
+y minus two equals negative four, times x minus four.
+
+41
+00:02:31,350 --> 00:02:35,180
+So y equals negative four x, plus eighteen.
+
+42
+00:02:36,600 --> 00:02:38,854
+Example three goes backwards.
+
+43
+00:02:38,854 --> 00:02:45,384
+Where on the curve y equals x cubed, minus three x squared, plus two, is the tangent
+
+44
+00:02:45,384 --> 00:02:47,560
+parallel to y equals nine x?
+
+45
+00:02:48,960 --> 00:02:51,205
+Parallel means the same gradient.
+
+46
+00:02:51,205 --> 00:02:53,450
+So the derivative has to be nine.
+
+47
+00:02:54,850 --> 00:02:56,037
+Differentiate.
+
+48
+00:02:56,037 --> 00:02:58,411
+Three x squared minus six x.
+
+49
+00:02:58,411 --> 00:03:00,362
+Put that equal to nine.
+
+50
+00:03:00,362 --> 00:03:03,414
+Take away nine, and divide by three.
+
+51
+00:03:03,414 --> 00:03:07,230
+x squared, minus two x, minus three, is zero.
+
+52
+00:03:08,720 --> 00:03:09,641
+Factorise.
+
+53
+00:03:09,641 --> 00:03:12,586
+x minus three, times x plus one.
+
+54
+00:03:12,586 --> 00:03:15,900
+So x is three, or x is negative one.
+
+55
+00:03:17,360 --> 00:03:20,951
+Put those into the curve, not the derivative.
+
+56
+00:03:20,951 --> 00:03:22,467
+At three, y is two.
+
+57
+00:03:22,467 --> 00:03:25,260
+At negative one, y is negative two.
+
+58
+00:03:26,680 --> 00:03:27,932
+Back to the ice.
+
+59
+00:03:27,932 --> 00:03:32,940
+The bend is y equals x squared, and the car lets go at one, one.
+
+60
+00:03:34,430 --> 00:03:36,447
+It slides along the tangent.
+
+61
+00:03:36,447 --> 00:03:41,130
+The derivative is two x, so at x equals one, the gradient is two.
+
+62
+00:03:42,570 --> 00:03:46,470
+y minus one equals two, times x minus one.
+
+63
+00:03:46,470 --> 00:03:51,020
+So the car slides along y equals two x minus one.
+
+64
+00:03:52,480 --> 00:03:53,987
+Now test the tree.
+
+65
+00:03:53,987 --> 00:03:55,662
+It's at three, five.
+
+66
+00:03:55,662 --> 00:03:57,505
+Put in x equals three.
+
+67
+00:03:57,505 --> 00:04:00,520
+Two times three, minus one, is five.
+
+68
+00:04:01,930 --> 00:04:02,411
+Five.
+
+69
+00:04:02,411 --> 00:04:05,300
+It hits the tree, dead centre.
+
+70
+00:04:06,678 --> 00:04:09,028
+Now, the mistakes that cost marks.
+
+71
+00:04:10,478 --> 00:04:11,474
+Mistake one.
+
+72
+00:04:11,474 --> 00:04:13,632
+Leaving x in the gradient.
+
+73
+00:04:13,632 --> 00:04:20,522
+In example one, students write y minus one equals three x squared minus four, times
+
+74
+00:04:20,522 --> 00:04:21,518
+x minus two.
+
+75
+00:04:22,998 --> 00:04:24,643
+That isn't even a line.
+
+76
+00:04:24,643 --> 00:04:26,932
+The gradient has to be a number.
+
+77
+00:04:26,932 --> 00:04:28,791
+Put x equals two in first.
+
+78
+00:04:28,791 --> 00:04:29,578
+It's eight.
+
+79
+00:04:30,968 --> 00:04:31,773
+Mistake two.
+
+80
+00:04:31,773 --> 00:04:34,321
+Only changing the sign for the normal.
+
+81
+00:04:34,321 --> 00:04:39,618
+The tangent's gradient is one quarter, and students write negative one quarter.
+
+82
+00:04:41,108 --> 00:04:42,961
+You have to flip it as well.
+
+83
+00:04:42,961 --> 00:04:43,887
+Negative four.
+
+84
+00:04:43,887 --> 00:04:44,482
+Check it.
+
+85
+00:04:44,482 --> 00:04:47,658
+One quarter times negative four is negative one.
+
+86
+00:04:49,078 --> 00:04:51,631
+Here's an exam style question.
+
+87
+00:04:51,631 --> 00:04:58,781
+P is the point on y equals x squared, minus four x, plus five, where x equals three.
+
+88
+00:04:58,781 --> 00:04:59,377
+Part a.
+
+89
+00:04:59,377 --> 00:05:01,249
+Find the tangent at P.
+
+90
+00:05:01,249 --> 00:05:01,845
+Part b.
+
+91
+00:05:01,845 --> 00:05:03,632
+Find the normal at P.
+
+92
+00:05:03,632 --> 00:05:04,228
+Part c.
+
+93
+00:05:04,228 --> 00:05:08,824
+The tangent and the normal meet the x axis at A and B.
+
+94
+00:05:08,824 --> 00:05:11,548
+Find the area of triangle P A B.
+
+95
+00:05:13,028 --> 00:05:15,358
+Pause the video and have a go first.
+
+96
+00:05:16,808 --> 00:05:17,969
+Welcome back.
+
+97
+00:05:17,969 --> 00:05:22,792
+At x equals three, y is nine, minus twelve, plus five.
+
+98
+00:05:22,792 --> 00:05:23,149
+Two.
+
+99
+00:05:23,149 --> 00:05:28,418
+The derivative is two x minus four, so the gradient is two.
+
+100
+00:05:29,908 --> 00:05:34,034
+y minus two equals two, times x minus three.
+
+101
+00:05:34,034 --> 00:05:37,878
+The tangent is y equals two x minus four.
+
+102
+00:05:39,388 --> 00:05:42,382
+The normal has gradient negative one half.
+
+103
+00:05:42,382 --> 00:05:46,516
+y minus two equals negative one half, times x minus three.
+
+104
+00:05:46,516 --> 00:05:49,938
+That's negative one half x, plus seven over two.
+
+105
+00:05:51,358 --> 00:05:51,940
+Part c.
+
+106
+00:05:51,940 --> 00:05:54,436
+Put y equals zero in each one.
+
+107
+00:05:54,436 --> 00:05:57,016
+The tangent gives x equals two.
+
+108
+00:05:57,016 --> 00:05:59,678
+The normal gives x equals seven.
+
+109
+00:06:01,178 --> 00:06:06,052
+So the base is five, and the height is two, the y value of P.
+
+110
+00:06:06,052 --> 00:06:09,568
+Half of five times two is five square units.
+
+111
+00:06:10,988 --> 00:06:13,500
+So, get the point from the curve.
+
+112
+00:06:13,500 --> 00:06:17,305
+Get the gradient from the derivative, as a number.
+
+113
+00:06:17,305 --> 00:06:20,654
+For the normal, flip it and change the sign.
+
+114
+00:06:20,654 --> 00:06:24,688
+Then use y minus y one, equals m times x minus x one.
+
+115
+00:06:26,188 --> 00:06:28,298
+Next up is stationary points.
+
+116
+00:06:29,788 --> 00:06:34,192
+And if you want more practice questions like these, the Show Your Working study
+
+117
+00:06:34,192 --> 00:06:36,310
+guide for your course is linked below.
+
+118
+00:06:36,310 --> 00:06:37,648
+See you in the next one.
