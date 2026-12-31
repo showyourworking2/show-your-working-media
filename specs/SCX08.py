@@ -139,6 +139,6 @@ YT = dict(title="Exponential Form of Complex Numbers: Why e^(iπ) = −1",
     tags=["exponential form of complex numbers", "euler's formula", "euler's identity", "e to the i pi", "complex numbers", "de moivre's theorem", "polar form", "cos cubed theta",
           "extension 2", "specialist maths"],
     hashtags=["maths", "complexnumbers", "euler"])
-THUMB = dict(title_a="EXPONENTIAL", title_b="FORM", pen="e^(iπ) + 1 = 0",
+THUMB = dict(title_a="EXPONENTIAL", title_b="FORM", pen="e<sup style=\"font-size:.68em;line-height:0\">iπ</sup> + 1 = 0",
     head='IT\'S JUST<br><span class="hlwrap">A TURN<b></b></span>', stamp_big="−1", stamp_small="exactly")
 SHORTS = [dict(title="Why e to the i pi is exactly −1", scenes=[0, 5], caption_hook="An imaginary power is a rotation.")]

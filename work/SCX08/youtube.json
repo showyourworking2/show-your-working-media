@@ -1,0 +1,33 @@
+{
+ "title": "Exponential Form of Complex Numbers: Why e^(iπ) = −1",
+ "description": "Euler's formula and the exponential form of a complex number: converting to and from a + bi, multiplying, dividing and powers with index laws, and writing cos³θ using multiple angles.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 What is e to the iπ?\n0:26 Euler's formula and why it works\n1:28 Example 1: converting both ways\n2:18 Example 2: multiplying and dividing\n3:24 Example 3: (1 + i)⁸\n4:09 Back to e^(iπ)\n4:57 Common mistakes that cost marks\n5:41 Exam-style question: cos³θ\n7:05 Summary\n\nWhat's covered\n• Euler's formula\n• Writing complex numbers in exponential form\n• Multiplying, dividing and conjugates with index laws\n• Powers of complex numbers\n• Using e^(iθ) + e^(−iθ) = 2 cos θ\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 2. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know modulus and argument, and polar form.\n\nShow your working.\n\n#maths #complexnumbers #euler",
+ "tags": [
+  "exponential form of complex numbers",
+  "euler's formula",
+  "euler's identity",
+  "e to the i pi",
+  "complex numbers",
+  "de moivre's theorem",
+  "polar form",
+  "cos cubed theta",
+  "extension 2",
+  "specialist maths",
+  "NSW Maths Extension 2 maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:29 Write 1 + √3 i in exponential form, and 4e^(−iπ/6) in the form a + bi.",
+  "2:18 For z = 6e^(2πi/3) and w = 2e^(iπ/6), find zw, z/w and the conjugate of z.",
+  "3:24 Find (1 + i)⁸.",
+  "5:42 Show e^(iθ) + e^(−iθ) = 2 cos θ, and hence write cos³θ in terms of cos 3θ and cos θ."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 2 Year 12",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

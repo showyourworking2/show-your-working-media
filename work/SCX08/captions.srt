@@ -1,0 +1,539 @@
+1
+00:00:00,750 --> 00:00:02,590
+e is about two point seven.
+
+2
+00:00:02,590 --> 00:00:04,499
+Pi is about three point one.
+
+3
+00:00:04,499 --> 00:00:07,021
+i is the square root of negative one.
+
+4
+00:00:07,021 --> 00:00:09,270
+So what's e to the power of i pi?
+
+5
+00:00:10,710 --> 00:00:12,150
+It looks like nonsense.
+
+6
+00:00:12,150 --> 00:00:16,470
+How do you multiply something by itself an imaginary number of times?
+
+7
+00:00:17,940 --> 00:00:20,085
+But the answer is negative one.
+
+8
+00:00:20,085 --> 00:00:20,638
+Exactly.
+
+9
+00:00:20,638 --> 00:00:25,620
+And once you see why, multiplying complex numbers turns into index laws.
+
+10
+00:00:27,040 --> 00:00:28,245
+Here's the key.
+
+11
+00:00:28,245 --> 00:00:29,531
+Euler's formula.
+
+12
+00:00:29,531 --> 00:00:33,710
+e to the i theta equals cos theta plus i sine theta.
+
+13
+00:00:35,180 --> 00:00:36,892
+Why would that be true?
+
+14
+00:00:36,892 --> 00:00:39,050
+Differentiate the right side.
+
+15
+00:00:39,050 --> 00:00:42,920
+Cos becomes negative sine, and i sine becomes i cos.
+
+16
+00:00:44,310 --> 00:00:47,645
+Negative one is i squared, so take out an i.
+
+17
+00:00:47,645 --> 00:00:50,904
+That's i times cos theta plus i sine theta.
+
+18
+00:00:50,904 --> 00:00:54,770
+So the derivative is i times what you started with.
+
+19
+00:00:56,230 --> 00:00:59,319
+That's exactly how e to the i theta behaves.
+
+20
+00:00:59,319 --> 00:01:02,337
+And when theta is zero, both sides are one.
+
+21
+00:01:02,337 --> 00:01:06,900
+Same start, same rule for changing, so they're the same function.
+
+22
+00:01:08,320 --> 00:01:13,043
+Now, polar form is r times cos theta plus i sine theta.
+
+23
+00:01:13,043 --> 00:01:18,110
+So any complex number can be written as r e to the i theta.
+
+24
+00:01:18,110 --> 00:01:19,570
+r is the modulus.
+
+25
+00:01:19,570 --> 00:01:22,490
+Theta is the argument, in radians.
+
+26
+00:01:23,950 --> 00:01:25,502
+That's exponential form.
+
+27
+00:01:25,502 --> 00:01:27,830
+It's polar form with a shorter name.
+
+28
+00:01:29,250 --> 00:01:30,264
+Example one.
+
+29
+00:01:30,264 --> 00:01:34,320
+Write one plus root three i in exponential form.
+
+30
+00:01:35,850 --> 00:01:39,844
+The modulus is the square root of one plus three, which is two.
+
+31
+00:01:39,844 --> 00:01:44,980
+It's in the first quadrant, and tan theta is root three, so the argument is pi on
+
+32
+00:01:44,980 --> 00:01:45,360
+three.
+
+33
+00:01:46,790 --> 00:01:49,621
+So it's two e to the i pi on three.
+
+34
+00:01:49,621 --> 00:01:50,430
+That's it.
+
+35
+00:01:51,910 --> 00:01:53,398
+Now go backwards.
+
+36
+00:01:53,398 --> 00:01:59,000
+Write four e to the negative i pi on six in the form a plus b i.
+
+37
+00:02:00,380 --> 00:02:02,034
+Use Euler's formula.
+
+38
+00:02:02,034 --> 00:02:07,986
+Four times cos of negative pi on six, plus i sine of negative pi on six.
+
+39
+00:02:07,986 --> 00:02:13,360
+That's four times, in brackets, root three on two minus a half i.
+
+40
+00:02:14,810 --> 00:02:17,440
+So it's two root three, minus two i.
+
+41
+00:02:18,860 --> 00:02:20,006
+Example two.
+
+42
+00:02:20,006 --> 00:02:23,826
+z equals six e to the two pi i on three.
+
+43
+00:02:23,826 --> 00:02:27,073
+w equals two e to the i pi on six.
+
+44
+00:02:27,073 --> 00:02:31,180
+Find z w, z over w, and the conjugate of z.
+
+45
+00:02:32,660 --> 00:02:37,240
+To multiply, multiply the front numbers and add the powers.
+
+46
+00:02:37,240 --> 00:02:39,103
+Six times two is twelve.
+
+47
+00:02:39,103 --> 00:02:42,907
+Two pi on three plus pi on six is five pi on six.
+
+48
+00:02:42,907 --> 00:02:46,090
+So it's twelve e to the five pi i on six.
+
+49
+00:02:47,480 --> 00:02:52,171
+To divide, divide the front numbers and subtract the powers.
+
+50
+00:02:52,171 --> 00:02:53,891
+Six over two is three.
+
+51
+00:02:53,891 --> 00:02:57,409
+Two pi on three minus pi on six is pi on two.
+
+52
+00:02:57,409 --> 00:02:59,520
+Three e to the i pi on two.
+
+53
+00:03:00,990 --> 00:03:04,749
+And e to the i pi on two is just i.
+
+54
+00:03:04,749 --> 00:03:07,220
+So z over w is three i.
+
+55
+00:03:08,690 --> 00:03:13,129
+For the conjugate, the modulus stays, and the angle changes sign.
+
+56
+00:03:13,129 --> 00:03:15,860
+Six e to the negative two pi i on three.
+
+57
+00:03:17,300 --> 00:03:19,456
+So the pattern is simple.
+
+58
+00:03:19,456 --> 00:03:21,612
+Multiply, add the angles.
+
+59
+00:03:21,612 --> 00:03:23,510
+Divide, subtract them.
+
+60
+00:03:24,867 --> 00:03:25,940
+Example three.
+
+61
+00:03:25,940 --> 00:03:28,930
+Find one plus i, to the power of eight.
+
+62
+00:03:28,930 --> 00:03:31,767
+You really don't want to expand that.
+
+63
+00:03:33,227 --> 00:03:34,522
+Exponential form.
+
+64
+00:03:34,522 --> 00:03:38,787
+The modulus is root two, and the argument is pi on four.
+
+65
+00:03:40,187 --> 00:03:41,740
+Raise it to the eight.
+
+66
+00:03:41,740 --> 00:03:47,456
+Root two to the eight is sixteen, because root two squared is two, and two to the
+
+67
+00:03:47,456 --> 00:03:48,586
+four is sixteen.
+
+68
+00:03:48,586 --> 00:03:51,197
+And eight times pi on four is two pi.
+
+69
+00:03:52,667 --> 00:03:55,461
+So it's sixteen e to the two pi i.
+
+70
+00:03:55,461 --> 00:03:59,817
+Two pi is one full turn, so e to the two pi i is one.
+
+71
+00:04:01,297 --> 00:04:02,831
+The answer is sixteen.
+
+72
+00:04:02,831 --> 00:04:05,550
+That power step is De Moivre's theorem.
+
+73
+00:04:05,550 --> 00:04:08,617
+In exponential form, it's just an index law.
+
+74
+00:04:10,037 --> 00:04:11,847
+Back to e to the i pi.
+
+75
+00:04:11,847 --> 00:04:18,592
+Put theta equals pi into Euler's formula, e to the i theta equals cos theta plus i
+
+76
+00:04:18,592 --> 00:04:19,497
+sine theta.
+
+77
+00:04:20,947 --> 00:04:24,695
+e to the i pi is cos pi, plus i sine pi.
+
+78
+00:04:24,695 --> 00:04:26,850
+Cos pi is negative one.
+
+79
+00:04:26,850 --> 00:04:28,349
+Sine pi is zero.
+
+80
+00:04:28,349 --> 00:04:30,317
+So it's negative one.
+
+81
+00:04:31,987 --> 00:04:36,542
+On the picture, e to the i theta is always on the unit circle.
+
+82
+00:04:36,542 --> 00:04:39,554
+Theta just tells you how far round to go.
+
+83
+00:04:39,554 --> 00:04:43,007
+Pi is half a turn, so you land on negative one.
+
+84
+00:04:44,387 --> 00:04:47,751
+So an imaginary power isn't repeated multiplying.
+
+85
+00:04:47,751 --> 00:04:48,850
+It's a rotation.
+
+86
+00:04:48,850 --> 00:04:53,587
+Add one to both sides, and you get the most famous equation in maths.
+
+87
+00:04:53,587 --> 00:04:56,127
+e to the i pi, plus one, equals zero.
+
+88
+00:04:57,547 --> 00:04:59,837
+Now, the mistakes that cost marks.
+
+89
+00:05:01,267 --> 00:05:02,209
+Mistake one.
+
+90
+00:05:02,209 --> 00:05:04,014
+Adding with index laws.
+
+91
+00:05:04,014 --> 00:05:09,507
+For e to the i pi on two, plus e to the i pi, students add the powers.
+
+92
+00:05:10,907 --> 00:05:13,326
+Adding powers is for multiplying.
+
+93
+00:05:13,326 --> 00:05:15,525
+To add, go back to a plus b i.
+
+94
+00:05:15,525 --> 00:05:17,577
+That's i, plus negative one.
+
+95
+00:05:19,007 --> 00:05:19,914
+Mistake two.
+
+96
+00:05:19,914 --> 00:05:22,032
+Leaving a negative in front.
+
+97
+00:05:22,032 --> 00:05:27,627
+Students say negative two e to the i pi on three has modulus negative two.
+
+98
+00:05:29,097 --> 00:05:31,239
+A modulus can't be negative.
+
+99
+00:05:31,239 --> 00:05:35,446
+Negative one is half a turn, so change the angle by pi.
+
+100
+00:05:35,446 --> 00:05:39,194
+Pi on three minus pi is negative two pi on three.
+
+101
+00:05:39,194 --> 00:05:40,647
+The modulus is two.
+
+102
+00:05:42,067 --> 00:05:44,438
+Here's an exam style question.
+
+103
+00:05:44,438 --> 00:05:44,991
+Part a.
+
+104
+00:05:44,991 --> 00:05:51,392
+Show that e to the i theta, plus e to the negative i theta, equals two cos theta.
+
+105
+00:05:51,392 --> 00:05:51,945
+Part b.
+
+106
+00:05:51,945 --> 00:05:57,477
+Hence write cos cubed theta in terms of cos three theta and cos theta.
+
+107
+00:05:58,947 --> 00:06:01,337
+Pause the video and have a go first.
+
+108
+00:06:02,807 --> 00:06:03,919
+Welcome back.
+
+109
+00:06:03,919 --> 00:06:04,517
+Part a.
+
+110
+00:06:04,517 --> 00:06:08,023
+The first is cos theta plus i sine theta.
+
+111
+00:06:08,023 --> 00:06:14,865
+The second is cos theta minus i sine theta, because cos is even and sine is odd.
+
+112
+00:06:14,865 --> 00:06:15,634
+Add them.
+
+113
+00:06:15,634 --> 00:06:19,397
+The sines cancel, and you get two cos theta.
+
+114
+00:06:21,027 --> 00:06:21,668
+Part b.
+
+115
+00:06:21,668 --> 00:06:23,135
+Cube both sides.
+
+116
+00:06:23,135 --> 00:06:30,557
+Eight cos cubed theta equals e to the i theta plus e to the negative i theta, all
+
+117
+00:06:30,557 --> 00:06:31,107
+cubed.
+
+118
+00:06:32,527 --> 00:06:35,579
+Expand with one, three, three, one.
+
+119
+00:06:35,579 --> 00:06:42,467
+The powers go three i theta, i theta, negative i theta, negative three i theta.
+
+120
+00:06:43,937 --> 00:06:45,992
+Pair them up using part a.
+
+121
+00:06:45,992 --> 00:06:49,155
+The outside pair is two cos three theta.
+
+122
+00:06:49,155 --> 00:06:52,870
+The inside pair is three lots of two cos theta.
+
+123
+00:06:52,870 --> 00:06:53,977
+Six cos theta.
+
+124
+00:06:55,457 --> 00:06:56,658
+Divide by eight.
+
+125
+00:06:56,658 --> 00:07:02,361
+Cos cubed theta is a quarter cos three theta, plus three quarters cos theta.
+
+126
+00:07:02,361 --> 00:07:04,687
+That form is easy to integrate.
+
+127
+00:07:05,995 --> 00:07:10,346
+So, r e to the i theta is polar form with a shorter name.
+
+128
+00:07:10,346 --> 00:07:12,560
+Multiply, and the angles add.
+
+129
+00:07:12,560 --> 00:07:14,545
+Divide, and they subtract.
+
+130
+00:07:14,545 --> 00:07:17,523
+Take a power, and the angle multiplies.
+
+131
+00:07:17,523 --> 00:07:21,645
+But to add two complex numbers, go back to a plus b i.
+
+132
+00:07:23,105 --> 00:07:25,765
+Next up is roots of complex numbers.
+
+133
+00:07:27,205 --> 00:07:31,413
+And if you want more practice questions like these, the Show Your Working study
+
+134
+00:07:31,413 --> 00:07:33,437
+guide for your course is linked below.
+
+135
+00:07:33,437 --> 00:07:34,715
+See you in the next one.
