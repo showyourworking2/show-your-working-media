@@ -16545,13 +16545,26 @@
     }
    ],
    "order": 257,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "YAyhy82HG8c",
+   "publish_at": "2027-01-01T00:36:20+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "How do you find the gradient at ONE point? #shorts",
+     "status": "live",
+     "yt_id": "bLNghmMTrfs",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/4c13d01bc49e246cc11545a5cf4b6e538036717a/short0.mp4",
+     "ig_caption_file": "work/CAL02/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "4c13d01bc49e246cc11545a5cf4b6e538036717a",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00",
+   "yt_title": "First Principles: Differentiate in 3 Steps"
   },
   {
    "id": "CAL04",
@@ -16638,7 +16651,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
   },
   {
    "id": "CAL05",
@@ -16725,7 +16738,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
   },
   {
    "id": "INT07",
@@ -16934,7 +16947,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
   },
   {
    "id": "PRB13",
@@ -17021,7 +17034,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
   },
   {
    "id": "PRB14",
@@ -17108,7 +17121,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
-   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
+   "claimed_at": "2026-12-31T14:36:20.923250+00:00"
   },
   {
    "id": "PRB15",
