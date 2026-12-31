@@ -15292,13 +15292,26 @@
     }
    ],
    "order": 243,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "a9GVH6s1OfM",
+   "publish_at": "2026-12-31T20:15:40+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "A positive number plus its reciprocal: at least 2 #shorts",
+     "status": "live",
+     "yt_id": "MRSa4ylhrbE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/dd25fc3a2433743ae4af7cf96c97a60645e06842/short0.mp4",
+     "ig_caption_file": "work/SPR03/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "dd25fc3a2433743ae4af7cf96c97a60645e06842",
-   "claimed_at": "2026-12-31T09:21:46.798243+00:00"
+   "claimed_at": "2026-12-31T09:21:46.798243+00:00",
+   "yt_title": "Proving Inequalities: x + 1/x ≥ 2 for Every Positive x"
   },
   {
    "id": "SVE05",
