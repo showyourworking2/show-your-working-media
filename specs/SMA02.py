@@ -102,7 +102,7 @@ SCENES.append(dict(padtop=60, label="Back to the hook", beats=[
   "The second column is negative one, zero. So zero, one has moved across to negative one, zero.",
   "Both have turned a quarter of a turn, anticlockwise. So it's a rotation of ninety degrees about the origin.",
   "Here's a triangle to prove it. Same shape, same size, turned ninety degrees. The determinant is one, so the area hasn't changed."],
-  right=argand("g1", 580, 480, (-2.4, 3.8), (-1, 3.8), curves=[(tri(I2), "ink"), (tri(((0, -1), (1, 0))), "blue")], points=[(3, 1.5), (-1.5, 3)], labels=[(1.9, 0.3, "before", "middle"), (-1.6, 1.6, "after", "middle")], axes=("x", "y")), right_beat=4, right_at="Here's a triangle", els=[
+  right=argand("g1", 500, 400, (-2.4, 3.8), (-1, 3.8), curves=[(tri(I2), "ink"), (tri(((0, -1), (1, 0))), "blue")], points=[(3, 1.5), (-1.5, 3)], labels=[(1.9, 0.3, "before", "middle"), (-1.6, 1.6, "after", "middle")], axes=("x", "y")), right_beat=4, right_at="Here's a triangle", els=[
   (0, "pen", '<div class="pen big2">' + mx([["0", "−1"], ["1", "0"]]) + '</div>', "zero, negative one", ""),
   (1, "pen", L(1, "(1, 0) → (0, 1)"), "So the point one", ""),
   (2, "pen", L(2, "(0, 1) → (−1, 0)"), "So zero, one has", ""),

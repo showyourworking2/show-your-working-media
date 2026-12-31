@@ -1,0 +1,38 @@
+{
+ "title": "Transformation Matrices: Read Any 2×2 in 5 Seconds",
+ "description": "How 2 by 2 matrices rotate, reflect, dilate and shear the plane: reading the columns, combining transformations in the right order, the determinant as an area scale factor, and inverses.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 What does this matrix do?\n0:24 The columns tell you everything\n1:08 Rotations, reflections, dilations and shears\n2:16 Example 1: rotating a point\n3:07 Example 2: one after another\n4:08 Example 3: area and the inverse\n5:10 Back to the mystery matrix\n5:50 Common mistakes that cost marks\n6:28 Exam-style question\n7:57 Summary\n\nWhat's covered\n• Reading a transformation from the columns of a matrix\n• Rotation, reflection, dilation and shear matrices\n• Composite transformations and their order\n• The determinant as an area scale factor\n• Undoing a transformation with the inverse\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. It assumes you know multiplying matrices and finding a 2 by 2 inverse.\n\nShow your working.\n\n#maths #matrices #specialistmaths",
+ "tags": [
+  "transformation matrices",
+  "rotation matrix",
+  "reflection matrix",
+  "shear matrix",
+  "matrix transformations",
+  "determinant area scale factor",
+  "composite transformations",
+  "matrices",
+  "specialist maths",
+  "ACT Specialist Maths maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "TASC Maths Specialised maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:16 Rotate the point (2, 4) by 60° anticlockwise about the origin.",
+  "3:07 Reflect in y = x, then rotate 90° clockwise. What single transformation is it?",
+  "4:09 M has rows (3, 1) and (1, 2). Find the image area of a triangle with area 4, and the point whose image is (10, 5).",
+  "6:29 T is a shear parallel to the x-axis with factor 2, then a reflection in the x-axis. Find its matrix and the image of y = x + 1."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2"
+ ]
+}

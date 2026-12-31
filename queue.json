@@ -15828,11 +15828,12 @@
     }
    ],
    "order": 251,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "edc1eb428d07c3d4a8f10723739624f638fb5d6a"
   },
   {
    "id": "EXP01",
