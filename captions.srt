@@ -1,0 +1,623 @@
+1
+00:00:00,750 --> 00:00:02,794
+One earthquake is magnitude four.
+
+2
+00:00:02,794 --> 00:00:04,466
+Another is magnitude eight.
+
+3
+00:00:04,466 --> 00:00:07,810
+How much more does the ground shake in the second one?
+
+4
+00:00:09,320 --> 00:00:12,615
+Eight is double four, so it must be twice as much.
+
+5
+00:00:12,615 --> 00:00:13,010
+Right?
+
+6
+00:00:14,430 --> 00:00:16,441
+It's ten thousand times as much.
+
+7
+00:00:16,441 --> 00:00:20,904
+The Richter scale is a log scale, and log scales hide enormous numbers.
+
+8
+00:00:20,904 --> 00:00:25,870
+Let me show you how to read them, and the exponential models that go with them.
+
+9
+00:00:27,290 --> 00:00:29,960
+Start with exponential models.
+
+10
+00:00:29,960 --> 00:00:33,342
+A equals A nought, times e to the k t.
+
+11
+00:00:33,342 --> 00:00:36,190
+A nought is the starting amount.
+
+12
+00:00:36,190 --> 00:00:37,080
+t is time.
+
+13
+00:00:38,560 --> 00:00:41,078
+If k is positive, it grows.
+
+14
+00:00:41,078 --> 00:00:43,690
+If k is negative, it decays.
+
+15
+00:00:45,100 --> 00:00:47,929
+For decay, people often give you the half life.
+
+16
+00:00:47,929 --> 00:00:52,624
+That's the time it takes to halve, and it's the same no matter when you start.
+
+17
+00:00:52,624 --> 00:00:54,550
+Each equal step halves it again.
+
+18
+00:00:56,070 --> 00:00:59,700
+To find it, put A equal to half of A nought.
+
+19
+00:00:59,700 --> 00:01:02,010
+So e to the k t is one half.
+
+20
+00:01:03,440 --> 00:01:04,825
+Take natural logs.
+
+21
+00:01:04,825 --> 00:01:08,517
+k t is log of a half, which is negative log two.
+
+22
+00:01:08,517 --> 00:01:11,979
+So the half life is negative log two, over k.
+
+23
+00:01:11,979 --> 00:01:15,210
+k is negative, so that comes out positive.
+
+24
+00:01:16,630 --> 00:01:17,460
+Example one.
+
+25
+00:01:17,460 --> 00:01:23,059
+Carbon fourteen has a half life of five thousand, seven hundred and thirty years.
+
+26
+00:01:23,059 --> 00:01:26,792
+A bone has thirty percent of its carbon fourteen left.
+
+27
+00:01:26,792 --> 00:01:27,760
+How old is it?
+
+28
+00:01:29,200 --> 00:01:30,165
+Find k first.
+
+29
+00:01:30,165 --> 00:01:34,990
+After five thousand seven hundred and thirty years, half is left.
+
+30
+00:01:34,990 --> 00:01:40,186
+So k is negative log two, over five thousand seven hundred and thirty.
+
+31
+00:01:40,186 --> 00:01:41,300
+Don't round it.
+
+32
+00:01:41,300 --> 00:01:43,230
+Keep it in the calculator.
+
+33
+00:01:44,680 --> 00:01:49,150
+Now thirty percent left means e to the k t is zero point three.
+
+34
+00:01:50,630 --> 00:01:53,342
+Take natural logs, and divide by k.
+
+35
+00:01:53,342 --> 00:01:56,210
+t is log of zero point three, over k.
+
+36
+00:01:57,680 --> 00:02:01,393
+That's about nine thousand, nine hundred and fifty years.
+
+37
+00:02:01,393 --> 00:02:02,630
+Does it make sense?
+
+38
+00:02:02,630 --> 00:02:07,580
+Two half lives would leave a quarter, and that takes about eleven and a half
+
+39
+00:02:07,580 --> 00:02:08,557
+thousand years.
+
+40
+00:02:08,557 --> 00:02:12,204
+We've got a bit more than a quarter, so a bit less time.
+
+41
+00:02:12,204 --> 00:02:12,530
+Good.
+
+42
+00:02:13,950 --> 00:02:14,723
+Example two.
+
+43
+00:02:14,723 --> 00:02:17,557
+A culture starts with five hundred bacteria.
+
+44
+00:02:17,557 --> 00:02:20,390
+Three hours later, there are twelve hundred.
+
+45
+00:02:20,390 --> 00:02:24,190
+If it grows exponentially, when does it reach ten thousand?
+
+46
+00:02:25,610 --> 00:02:27,469
+A nought is five hundred.
+
+47
+00:02:27,469 --> 00:02:32,450
+At t equals three, five hundred e to the three k is twelve hundred.
+
+48
+00:02:33,730 --> 00:02:35,538
+Divide by five hundred.
+
+49
+00:02:35,538 --> 00:02:38,290
+e to the three k is two point four.
+
+50
+00:02:38,290 --> 00:02:41,592
+So k is log of two point four, over three.
+
+51
+00:02:41,592 --> 00:02:43,950
+About zero point two nine two.
+
+52
+00:02:45,440 --> 00:02:47,557
+Now set A to ten thousand.
+
+53
+00:02:47,557 --> 00:02:49,918
+Divide by five hundred again.
+
+54
+00:02:49,918 --> 00:02:51,790
+e to the k t is twenty.
+
+55
+00:02:53,250 --> 00:02:55,388
+So t is log twenty over k.
+
+56
+00:02:55,388 --> 00:02:59,830
+Using the exact k, that's about ten point three hours.
+
+57
+00:03:01,250 --> 00:03:02,325
+Now, log scales.
+
+58
+00:03:02,325 --> 00:03:07,766
+When numbers run from tiny to gigantic, you take the log of them, in base ten, so
+
+59
+00:03:07,766 --> 00:03:09,580
+they fit on a normal scale.
+
+60
+00:03:10,890 --> 00:03:11,681
+Earthquakes.
+
+61
+00:03:11,681 --> 00:03:17,088
+On the Richter scale, the magnitude is log of A over A nought, where A is the size
+
+62
+00:03:17,088 --> 00:03:20,780
+of the shaking, and A nought is a tiny reference amount.
+
+63
+00:03:22,120 --> 00:03:22,531
+Sound.
+
+64
+00:03:22,531 --> 00:03:26,503
+The level in decibels is ten times log of I over I nought.
+
+65
+00:03:26,503 --> 00:03:31,160
+I is the intensity, and I nought is the quietest sound you can hear.
+
+66
+00:03:32,600 --> 00:03:33,235
+Acidity.
+
+67
+00:03:33,235 --> 00:03:37,444
+pH is negative log of the hydrogen ion concentration.
+
+68
+00:03:37,444 --> 00:03:40,780
+The minus means a lower pH is more acidic.
+
+69
+00:03:42,230 --> 00:03:44,124
+Here's what to remember.
+
+70
+00:03:44,124 --> 00:03:46,571
+Up one on Richter is times ten.
+
+71
+00:03:46,571 --> 00:03:48,860
+Up ten decibels is times ten.
+
+72
+00:03:48,860 --> 00:03:51,070
+Down one in pH is times ten.
+
+73
+00:03:52,426 --> 00:03:53,510
+Example three.
+
+74
+00:03:53,510 --> 00:03:56,760
+A concert is one hundred and ten decibels.
+
+75
+00:03:56,760 --> 00:03:58,618
+A conversation is sixty.
+
+76
+00:03:58,618 --> 00:04:01,946
+How many times more intense is the concert?
+
+77
+00:04:03,236 --> 00:04:04,940
+Subtract the two levels.
+
+78
+00:04:04,940 --> 00:04:09,840
+Fifty equals ten log of the concert's intensity, minus ten log of the
+
+79
+00:04:09,840 --> 00:04:10,905
+conversation's.
+
+80
+00:04:10,905 --> 00:04:12,396
+The I noughts cancel.
+
+81
+00:04:13,816 --> 00:04:15,104
+Use the log law.
+
+82
+00:04:15,104 --> 00:04:17,679
+Subtracting logs means dividing.
+
+83
+00:04:17,679 --> 00:04:20,656
+So fifty equals ten log of the ratio.
+
+84
+00:04:22,056 --> 00:04:23,190
+Divide by ten.
+
+85
+00:04:23,190 --> 00:04:25,216
+Log of the ratio is five.
+
+86
+00:04:25,216 --> 00:04:27,808
+So the ratio is ten to the five.
+
+87
+00:04:27,808 --> 00:04:29,996
+One hundred thousand times.
+
+88
+00:04:31,476 --> 00:04:33,691
+The same trick works on any log scale.
+
+89
+00:04:33,691 --> 00:04:37,306
+Subtract the readings, and the difference tells you the ratio.
+
+90
+00:04:38,726 --> 00:04:40,394
+Back to the earthquakes.
+
+91
+00:04:40,394 --> 00:04:42,826
+Magnitude eight and magnitude four.
+
+92
+00:04:44,146 --> 00:04:49,909
+Magnitude is log of A over A nought, where A is the size of the shaking, and A
+
+93
+00:04:49,909 --> 00:04:52,495
+nought is a fixed reference amount.
+
+94
+00:04:52,495 --> 00:04:53,604
+Turn it around.
+
+95
+00:04:53,604 --> 00:04:56,116
+A is A nought, times ten to the M.
+
+96
+00:04:57,596 --> 00:05:00,945
+The big one is A nought times ten to the eight.
+
+97
+00:05:00,945 --> 00:05:04,366
+The small one is A nought times ten to the four.
+
+98
+00:05:05,836 --> 00:05:06,732
+Divide them.
+
+99
+00:05:06,732 --> 00:05:08,823
+Ten to the eight minus four.
+
+100
+00:05:08,823 --> 00:05:10,018
+Ten to the four.
+
+101
+00:05:10,018 --> 00:05:12,856
+That's ten thousand times the shaking.
+
+102
+00:05:14,296 --> 00:05:18,951
+So on a log scale, look at the difference between the numbers, not how many times
+
+103
+00:05:18,951 --> 00:05:19,756
+bigger one is.
+
+104
+00:05:21,176 --> 00:05:23,396
+Now, the mistakes that cost marks.
+
+105
+00:05:24,846 --> 00:05:25,725
+Mistake one.
+
+106
+00:05:25,725 --> 00:05:26,897
+Adding decibels.
+
+107
+00:05:26,897 --> 00:05:29,167
+One speaker is eighty decibels.
+
+108
+00:05:29,167 --> 00:05:32,976
+Students say two of them make one hundred and sixty.
+
+109
+00:05:34,446 --> 00:05:37,235
+The intensity doubles, not the decibels.
+
+110
+00:05:37,235 --> 00:05:41,837
+Doubling inside the log adds ten log two, and that is about three.
+
+111
+00:05:41,837 --> 00:05:44,626
+So two speakers make about eighty three.
+
+112
+00:05:46,076 --> 00:05:46,981
+Mistake two.
+
+113
+00:05:46,981 --> 00:05:48,565
+Rounding k too early.
+
+114
+00:05:48,565 --> 00:05:54,676
+In the bacteria question, students use zero point three for k, and get ten hours.
+
+115
+00:05:56,136 --> 00:06:01,665
+Keep the exact value, log of two point four over three, right to the end.
+
+116
+00:06:01,665 --> 00:06:03,256
+It's ten point three.
+
+117
+00:06:04,676 --> 00:06:06,952
+Here's an exam style question.
+
+118
+00:06:06,952 --> 00:06:13,098
+The mass of a drug in the blood is M equals two hundred e to the negative k t, in
+
+119
+00:06:13,098 --> 00:06:15,070
+milligrams, after t hours.
+
+120
+00:06:15,070 --> 00:06:20,078
+After four hours, there are one hundred and fifty milligrams left.
+
+121
+00:06:20,078 --> 00:06:20,609
+Part a.
+
+122
+00:06:20,609 --> 00:06:24,099
+Show that k is one quarter of log four thirds.
+
+123
+00:06:24,099 --> 00:06:24,630
+Part b.
+
+124
+00:06:24,630 --> 00:06:26,072
+Find the half life.
+
+125
+00:06:26,072 --> 00:06:26,603
+Part c.
+
+126
+00:06:26,603 --> 00:06:30,700
+The next dose is given when fifty milligrams are left.
+
+127
+00:06:30,700 --> 00:06:31,686
+When is that?
+
+128
+00:06:33,156 --> 00:06:35,216
+Pause the video and have a go first.
+
+129
+00:06:36,776 --> 00:06:37,745
+Welcome back.
+
+130
+00:06:37,745 --> 00:06:38,267
+Part a.
+
+131
+00:06:38,267 --> 00:06:42,888
+Two hundred e to the negative four k is one hundred and fifty.
+
+132
+00:06:42,888 --> 00:06:46,316
+So e to the negative four k is three quarters.
+
+133
+00:06:47,666 --> 00:06:49,129
+Take natural logs.
+
+134
+00:06:49,129 --> 00:06:52,460
+Negative four k is log of three quarters.
+
+135
+00:06:52,460 --> 00:06:55,711
+Flip the fraction, and the sign changes.
+
+136
+00:06:55,711 --> 00:06:58,067
+Four k is log of four thirds.
+
+137
+00:06:58,067 --> 00:06:59,286
+Divide by four.
+
+138
+00:07:00,796 --> 00:07:01,342
+Part b.
+
+139
+00:07:01,342 --> 00:07:06,176
+Here the minus sign is already in the model, so k is positive.
+
+140
+00:07:06,176 --> 00:07:08,671
+The half life is log two over k.
+
+141
+00:07:08,671 --> 00:07:10,776
+About nine point six hours.
+
+142
+00:07:12,216 --> 00:07:12,792
+Part c.
+
+143
+00:07:12,792 --> 00:07:15,587
+Fifty is a quarter of two hundred.
+
+144
+00:07:15,587 --> 00:07:18,629
+e to the negative k t is one quarter.
+
+145
+00:07:18,629 --> 00:07:24,056
+Same flip as before, so k t is log four, and t is log four over k.
+
+146
+00:07:25,556 --> 00:07:28,168
+That's about nineteen point three hours.
+
+147
+00:07:28,168 --> 00:07:32,804
+And it should be two half lives, because a quarter is a half of a half.
+
+148
+00:07:32,804 --> 00:07:35,546
+It is, if you use the unrounded half life.
+
+149
+00:07:36,864 --> 00:07:39,950
+So, find k from the data and keep it exact.
+
+150
+00:07:39,950 --> 00:07:41,888
+Take natural logs to get t.
+
+151
+00:07:41,888 --> 00:07:45,046
+The half life is log two over the size of k.
+
+152
+00:07:45,046 --> 00:07:50,214
+And on a log scale, subtract the readings, because each step multiplies.
+
+153
+00:07:51,684 --> 00:07:54,414
+Next up is the derivative from first principles.
+
+154
+00:07:55,894 --> 00:08:00,102
+And if you want more practice questions like these, the Show Your Working study
+
+155
+00:08:00,102 --> 00:08:02,126
+guide for your course is linked below.
+
+156
+00:08:02,126 --> 00:08:03,404
+See you in the next one.
