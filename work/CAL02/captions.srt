@@ -1,0 +1,519 @@
+1
+00:00:00,750 --> 00:00:03,536
+To find a gradient, you need two points.
+
+2
+00:00:03,536 --> 00:00:04,512
+Rise over run.
+
+3
+00:00:04,512 --> 00:00:08,900
+So how do you find the gradient of a curve at one single point?
+
+4
+00:00:10,240 --> 00:00:10,801
+Try it.
+
+5
+00:00:10,801 --> 00:00:15,046
+With one point, the rise is zero and the run is zero.
+
+6
+00:00:15,046 --> 00:00:18,570
+You get zero over zero, which means nothing.
+
+7
+00:00:19,960 --> 00:00:22,960
+Calculus gets around that with one clever trick.
+
+8
+00:00:22,960 --> 00:00:25,772
+You use two points, then slide them together.
+
+9
+00:00:25,772 --> 00:00:27,710
+That's called first principles.
+
+10
+00:00:29,130 --> 00:00:32,005
+Take a point P on the curve, at x.
+
+11
+00:00:32,005 --> 00:00:33,781
+Its height is f of x.
+
+12
+00:00:33,781 --> 00:00:39,192
+Now take a second point, Q, a little further along, at x plus h.
+
+13
+00:00:39,192 --> 00:00:41,560
+Its height is f of x plus h.
+
+14
+00:00:43,100 --> 00:00:46,389
+The line through P and Q is a secant.
+
+15
+00:00:46,389 --> 00:00:49,944
+Its rise is f of x plus h, minus f of x.
+
+16
+00:00:49,944 --> 00:00:51,100
+Its run is h.
+
+17
+00:00:52,550 --> 00:00:53,437
+Now shrink h.
+
+18
+00:00:53,437 --> 00:00:58,420
+Q slides down the curve towards P, and the secant turns into the tangent.
+
+19
+00:00:59,850 --> 00:01:04,923
+So the gradient of the curve is the limit of that fraction, as h goes to zero.
+
+20
+00:01:04,923 --> 00:01:07,200
+That's the derivative, f dash of x.
+
+21
+00:01:08,650 --> 00:01:10,149
+And here's why it works.
+
+22
+00:01:10,149 --> 00:01:14,020
+h gets as close to zero as you like, but it never equals zero.
+
+23
+00:01:14,020 --> 00:01:17,080
+So you're allowed to divide by it, and cancel it.
+
+24
+00:01:18,500 --> 00:01:19,490
+Example one.
+
+25
+00:01:19,490 --> 00:01:25,510
+Differentiate f of x equals x squared plus five x, from first principles.
+
+26
+00:01:26,850 --> 00:01:27,694
+Step one.
+
+27
+00:01:27,694 --> 00:01:29,477
+Find f of x plus h.
+
+28
+00:01:29,477 --> 00:01:32,948
+Put x plus h everywhere there's an x.
+
+29
+00:01:32,948 --> 00:01:38,390
+So it's x plus h, all squared, plus five lots of x plus h.
+
+30
+00:01:39,860 --> 00:01:40,635
+Expand.
+
+31
+00:01:40,635 --> 00:01:47,940
+x squared, plus two x h, plus h squared, plus five x, plus five h.
+
+32
+00:01:49,290 --> 00:01:49,989
+Step two.
+
+33
+00:01:49,989 --> 00:01:51,308
+Take away f of x.
+
+34
+00:01:51,308 --> 00:01:54,413
+The x squared goes, and the five x goes.
+
+35
+00:01:54,413 --> 00:01:57,363
+Every term that's left has an h in it.
+
+36
+00:01:57,363 --> 00:02:00,390
+If yours doesn't, check your expanding.
+
+37
+00:02:01,810 --> 00:02:02,975
+Step three.
+
+38
+00:02:02,975 --> 00:02:04,246
+Divide by h.
+
+39
+00:02:04,246 --> 00:02:07,740
+You get two x, plus h, plus five.
+
+40
+00:02:09,210 --> 00:02:10,975
+Now let h go to zero.
+
+41
+00:02:10,975 --> 00:02:13,580
+f dash of x is two x plus five.
+
+42
+00:02:15,000 --> 00:02:16,076
+Example two.
+
+43
+00:02:16,076 --> 00:02:20,110
+f of x equals one over x, where x isn't zero.
+
+44
+00:02:21,530 --> 00:02:24,966
+f of x plus h is one over x plus h.
+
+45
+00:02:24,966 --> 00:02:29,580
+So we need one over x plus h, minus one over x.
+
+46
+00:02:31,120 --> 00:02:34,825
+Use a common denominator, x times x plus h.
+
+47
+00:02:34,825 --> 00:02:38,358
+The top is x, minus x plus h in brackets.
+
+48
+00:02:38,358 --> 00:02:40,340
+That's just negative h.
+
+49
+00:02:41,820 --> 00:02:43,208
+Now divide by h.
+
+50
+00:02:43,208 --> 00:02:45,376
+The h on the top cancels.
+
+51
+00:02:45,376 --> 00:02:49,540
+That leaves negative one, over x times x plus h.
+
+52
+00:02:51,050 --> 00:02:52,443
+Let h go to zero.
+
+53
+00:02:52,443 --> 00:02:54,820
+The bottom becomes x times x.
+
+54
+00:02:54,820 --> 00:02:58,590
+So f dash of x is negative one over x squared.
+
+55
+00:03:00,010 --> 00:03:02,593
+Sometimes you can't do the algebra.
+
+56
+00:03:02,593 --> 00:03:03,627
+Example three.
+
+57
+00:03:03,627 --> 00:03:07,760
+Estimate the gradient of two to the x, at x equals zero.
+
+58
+00:03:09,250 --> 00:03:14,300
+You could take h as zero point zero one, and just work out the fraction.
+
+59
+00:03:14,300 --> 00:03:20,052
+Two to the zero point zero one, minus two to the zero, which is one, all over zero
+
+60
+00:03:20,052 --> 00:03:21,104
+point zero one.
+
+61
+00:03:21,104 --> 00:03:24,120
+You get about zero point six nine five six.
+
+62
+00:03:25,600 --> 00:03:26,959
+There's a better way.
+
+63
+00:03:26,959 --> 00:03:29,353
+Go h to the right, and h to the left.
+
+64
+00:03:29,353 --> 00:03:32,976
+Take the difference of the heights, and divide by two h.
+
+65
+00:03:32,976 --> 00:03:35,370
+That's called the central difference.
+
+66
+00:03:36,810 --> 00:03:42,638
+Two to the zero point zero one, minus two to the negative zero point zero one, over
+
+67
+00:03:42,638 --> 00:03:44,042
+zero point zero two.
+
+68
+00:03:44,042 --> 00:03:46,640
+That's zero point six nine three two.
+
+69
+00:03:48,210 --> 00:03:53,868
+The true answer is the natural log of two, which is zero point six nine three one.
+
+70
+00:03:53,868 --> 00:03:57,870
+So with the same h, the central difference is much closer.
+
+71
+00:03:59,223 --> 00:04:01,342
+Back to one single point.
+
+72
+00:04:01,342 --> 00:04:06,343
+Find the gradient of y equals x squared, at x equals three.
+
+73
+00:04:07,853 --> 00:04:11,005
+Take a second point, h further along.
+
+74
+00:04:11,005 --> 00:04:15,265
+The rise is three plus h, all squared, minus nine.
+
+75
+00:04:15,265 --> 00:04:16,373
+The run is h.
+
+76
+00:04:17,773 --> 00:04:19,176
+Expand the top.
+
+77
+00:04:19,176 --> 00:04:23,384
+Nine, plus six h, plus h squared, minus nine.
+
+78
+00:04:23,384 --> 00:04:26,003
+That's six h plus h squared.
+
+79
+00:04:27,493 --> 00:04:28,326
+Divide by h.
+
+80
+00:04:28,326 --> 00:04:32,353
+The gradient of the line between the points is six plus h.
+
+81
+00:04:33,833 --> 00:04:37,647
+So when h is zero point one, it's six point one.
+
+82
+00:04:37,647 --> 00:04:42,017
+When h is zero point zero one, it's six point zero one.
+
+83
+00:04:42,017 --> 00:04:44,003
+Closer and closer to six.
+
+84
+00:04:45,523 --> 00:04:50,243
+Let h go to zero, and the gradient at that one point is exactly six.
+
+85
+00:04:51,663 --> 00:04:54,153
+Now, the mistakes that cost marks.
+
+86
+00:04:55,573 --> 00:04:56,604
+Mistake one.
+
+87
+00:04:56,604 --> 00:04:59,011
+Getting f of x plus h wrong.
+
+88
+00:04:59,011 --> 00:05:04,253
+For f of x equals x squared, students write x squared plus h.
+
+89
+00:05:05,713 --> 00:05:10,943
+The whole x plus h goes in, and the whole thing gets squared.
+
+90
+00:05:10,943 --> 00:05:14,373
+x squared, plus two x h, plus h squared.
+
+91
+00:05:15,823 --> 00:05:16,861
+Mistake two.
+
+92
+00:05:16,861 --> 00:05:18,763
+Leaving out the limit.
+
+93
+00:05:18,763 --> 00:05:21,963
+Students write six plus h equals six.
+
+94
+00:05:23,383 --> 00:05:25,914
+That isn't true, because h isn't zero.
+
+95
+00:05:25,914 --> 00:05:31,375
+Once you write f dash equals, write lim in front, and keep it there until the step
+
+96
+00:05:31,375 --> 00:05:33,173
+where you let h go to zero.
+
+97
+00:05:33,173 --> 00:05:36,703
+In a show that question, the notation is worth marks.
+
+98
+00:05:38,123 --> 00:05:40,906
+Here's an exam style question.
+
+99
+00:05:40,906 --> 00:05:41,556
+Part a.
+
+100
+00:05:41,556 --> 00:05:44,060
+Expand x plus h, all cubed.
+
+101
+00:05:44,060 --> 00:05:44,710
+Part b.
+
+102
+00:05:44,710 --> 00:05:51,853
+Hence differentiate f of x equals x cubed minus two x, from first principles.
+
+103
+00:05:51,853 --> 00:05:52,503
+Part c.
+
+104
+00:05:52,503 --> 00:05:56,863
+Find the gradient of the curve at x equals two.
+
+105
+00:05:58,363 --> 00:06:00,693
+Pause the video and have a go first.
+
+106
+00:06:02,213 --> 00:06:03,405
+Welcome back.
+
+107
+00:06:03,405 --> 00:06:04,046
+Part a.
+
+108
+00:06:04,046 --> 00:06:10,463
+x cubed, plus three x squared h, plus three x h squared, plus h cubed.
+
+109
+00:06:11,923 --> 00:06:12,592
+Part b.
+
+110
+00:06:12,592 --> 00:06:15,266
+f of x plus h, minus f of x.
+
+111
+00:06:15,266 --> 00:06:17,175
+The x cubed cancels.
+
+112
+00:06:17,175 --> 00:06:23,383
+Negative two lots of x plus h, plus two x, leaves negative two h.
+
+113
+00:06:24,843 --> 00:06:33,073
+So the top is three x squared h, plus three x h squared, plus h cubed, minus two h.
+
+114
+00:06:33,073 --> 00:06:34,263
+Divide by h.
+
+115
+00:06:34,263 --> 00:06:40,113
+Three x squared, plus three x h, plus h squared, minus two.
+
+116
+00:06:41,653 --> 00:06:43,040
+Let h go to zero.
+
+117
+00:06:43,040 --> 00:06:45,569
+The two middle terms disappear.
+
+118
+00:06:45,569 --> 00:06:48,913
+f dash of x is three x squared minus two.
+
+119
+00:06:50,353 --> 00:06:51,055
+Part c.
+
+120
+00:06:51,055 --> 00:06:53,060
+Put in x equals two.
+
+121
+00:06:53,060 --> 00:06:57,573
+Three times four is twelve, minus two is ten.
+
+122
+00:06:58,993 --> 00:07:01,240
+So, find f of x plus h.
+
+123
+00:07:01,240 --> 00:07:02,901
+Take away f of x.
+
+124
+00:07:02,901 --> 00:07:05,832
+Divide by h, so the h cancels.
+
+125
+00:07:05,832 --> 00:07:07,981
+Then let h go to zero.
+
+126
+00:07:07,981 --> 00:07:11,303
+And keep writing lim until you do.
+
+127
+00:07:12,833 --> 00:07:15,163
+Next up is tangents and normals.
+
+128
+00:07:16,583 --> 00:07:21,099
+And if you want more practice questions like these, the Show Your Working study
+
+129
+00:07:21,099 --> 00:07:23,271
+guide for your course is linked below.
+
+130
+00:07:23,271 --> 00:07:24,643
+See you in the next one.

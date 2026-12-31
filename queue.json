@@ -16467,11 +16467,12 @@
     }
    ],
    "order": 257,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "4c13d01bc49e246cc11545a5cf4b6e538036717a"
   },
   {
    "id": "CAL04",

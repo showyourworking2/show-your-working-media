@@ -1,0 +1,45 @@
+{
+ "title": "First Principles: Differentiate in 3 Steps",
+ "description": "How to differentiate from first principles: where the limit formula comes from, worked examples for x² + 5x, 1/x and x³ − 2x, and the central difference approximation.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The gradient at one point\n0:28 Where the formula comes from\n1:18 Example 1: a quadratic\n2:14 Example 2: one over x\n2:59 Example 3: central difference\n3:58 Back to one single point\n4:51 Common mistakes that cost marks\n5:37 Exam-style question\n6:58 Summary\n\nWhat's covered\n• Secants turning into tangents\n• The limit definition of the derivative\n• First principles for quadratics, cubics and 1/x\n• The central difference approximation\n• Setting out limits for full marks\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know function notation and expanding brackets.\n\nShow your working.\n\n#maths #calculus #mathsmethods",
+ "tags": [
+  "first principles",
+  "differentiation from first principles",
+  "derivative",
+  "limits",
+  "calculus",
+  "limit definition of the derivative",
+  "central difference",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:18 Differentiate f(x) = x² + 5x from first principles.",
+  "2:15 Differentiate f(x) = 1/x from first principles.",
+  "3:00 Estimate the gradient of y = 2^x at x = 0 with a central difference.",
+  "5:38 Expand (x + h)³, then differentiate f(x) = x³ − 2x from first principles."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "ACT BSSS Mathematical Methods Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
