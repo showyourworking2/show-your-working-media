@@ -17239,12 +17239,11 @@
     }
    ],
    "order": 265,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "PRB16",
@@ -17297,12 +17296,11 @@
     }
    ],
    "order": 266,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "PRB17",
@@ -17355,12 +17353,11 @@
     }
    ],
    "order": 267,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "FIN15",
@@ -17406,12 +17403,11 @@
     }
    ],
    "order": 268,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "NET07",
@@ -17478,12 +17474,11 @@
     }
    ],
    "order": 269,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "NET08",
@@ -17543,12 +17538,11 @@
     }
    ],
    "order": 270,
-   "status": "scripting",
+   "status": "scripted",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": "",
-   "claimed_at": "2026-12-31T16:07:24.146540+00:00"
+   "notes": ""
   },
   {
    "id": "NET10",
