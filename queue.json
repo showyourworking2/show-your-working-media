@@ -14462,13 +14462,26 @@
     }
    ],
    "order": 231,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "9Qz0o1Ddolw",
+   "publish_at": "2026-12-31T15:30:36+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Don't make y the subject. Do this #shorts",
+     "status": "live",
+     "yt_id": "AiYIxFhz-EE",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/c8e9709414db7960c92ba81ab9173919bbc5c0c3/short0.mp4",
+     "ig_caption_file": "work/SCA01/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "c8e9709414db7960c92ba81ab9173919bbc5c0c3",
-   "claimed_at": "2026-12-31T04:57:03.233985+00:00"
+   "claimed_at": "2026-12-31T04:57:03.233985+00:00",
+   "yt_title": "Implicit Differentiation: 3 Steps to dy/dx"
   },
   {
    "id": "SCA02",
