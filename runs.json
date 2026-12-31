@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-25T00:54",
-   "text": "Interactive run: SVE07 and its Short published (public)"
-  },
-  {
    "at": "2026-12-25T01:06",
    "text": "Interactive run: SVE08 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T19:02",
    "text": "Made 'Harder Trig Equations: sin 2x = sin x Has 5 Solutions' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T19:12",
+   "text": "Six scripts ready: Transformation matrices, Exponential graphs, Exponential equations, Log laws, Log graphs, Exponential and log models."
   }
  ]
 }
