@@ -17239,13 +17239,26 @@
     }
    ],
    "order": 265,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "cft5giw6U-I",
+   "publish_at": "2027-01-01T03:07:24+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "2 million replies, totally wrong #shorts",
+     "status": "live",
+     "yt_id": "Ik3mtS_QthQ",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/21df46d3fcef16cf3b803bec496e283a6d8dc649/short0.mp4",
+     "ig_caption_file": "work/PRB15/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-31T16:56:12+00:00",
-   "upload_sha": "21df46d3fcef16cf3b803bec496e283a6d8dc649"
+   "upload_sha": "21df46d3fcef16cf3b803bec496e283a6d8dc649",
+   "yt_title": "Sampling Bias: Why 2 Million Replies Got It Wrong"
   },
   {
    "id": "PRB16",
