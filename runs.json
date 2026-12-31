@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T19:08",
-   "text": "Interactive run: ALG14 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T19:25",
    "text": "Reel posted: Solve a cubic with no formula"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T17:02",
    "text": "Made 'Rational Inequalities: Why x ≤ 5 Is Wrong' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "text": "Made 'Sum and Product of Roots: Get 28 Without Solving' (+ Short): ready for the next upload"
   }
  ]
 }

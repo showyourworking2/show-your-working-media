@@ -15083,11 +15083,12 @@
     }
    ],
    "order": 241,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "06431eb038188832604df89ef1c9a1d006ed69a2"
   },
   {
    "id": "SCA18",

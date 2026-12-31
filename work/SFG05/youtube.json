@@ -1,0 +1,34 @@
+{
+ "title": "Sum and Product of Roots: Get 28 Without Solving",
+ "description": "How to use the sum and product of roots of quadratics and cubics to find α² + β² and other expressions without solving, plus multiplicity of roots and what double and triple roots look like.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 α² + β² without solving\n0:25 Roots and coefficients\n1:13 Example 1: 1/α + 1/β\n1:59 Example 2: solving a cubic\n2:56 Multiplicity on a graph\n3:38 Example 3: finding a double root\n4:26 Back to α² + β²\n5:08 Common mistakes that cost marks\n5:41 Exam-style question\n7:04 Summary\n\nWhat's covered\n• Sum and product of roots for quadratics and cubics\n• Rewriting expressions like α² + β²\n• Solving a cubic from a relationship between its roots\n• Single, double and triple roots on a graph\n• Using P(α) = 0 and P′(α) = 0 for a double root\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 1. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know factorising polynomials and basic differentiation.\n\nShow your working.\n\n#maths #polynomials #algebra",
+ "tags": [
+  "sum and product of roots",
+  "roots and coefficients",
+  "alpha squared plus beta squared",
+  "multiplicity of roots",
+  "double root",
+  "polynomials",
+  "cubic roots",
+  "extension 1",
+  "specialist maths",
+  "NSW Maths Extension 1 maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:13 2x² − 8x + 3 = 0 has roots α and β. Find 1/α + 1/β.",
+  "2:00 Solve x³ − 10x² + 31x − 30 = 0, if one root is the sum of the other two.",
+  "3:39 x³ − 3x + 2 has a double root. Find all its roots.",
+  "4:26 x² − 6x + 4 = 0 has roots α and β. Find α² + β².",
+  "5:41 x³ + ax² + bx + 12 has a double root at x = 2. Find a and b."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 1 Year 11",
+  "NSW Maths Extension 1 Year 12",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
