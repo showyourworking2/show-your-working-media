@@ -1,0 +1,551 @@
+1
+00:00:00,750 --> 00:00:04,988
+Theta is an acute angle, and sine theta is three fifths.
+
+2
+00:00:04,988 --> 00:00:06,880
+What's sine of two theta?
+
+3
+00:00:08,350 --> 00:00:08,982
+Double it?
+
+4
+00:00:08,982 --> 00:00:09,677
+Six fifths?
+
+5
+00:00:09,677 --> 00:00:13,593
+That's bigger than one, and sine can never be bigger than one.
+
+6
+00:00:13,593 --> 00:00:14,920
+So that's impossible.
+
+7
+00:00:16,380 --> 00:00:19,130
+The answer is twenty four over twenty five.
+
+8
+00:00:19,130 --> 00:00:21,879
+Doubling the angle doesn't double the sine.
+
+9
+00:00:21,879 --> 00:00:23,350
+Here's what it does do.
+
+10
+00:00:24,770 --> 00:00:27,409
+Start with the compound angle formulas.
+
+11
+00:00:27,409 --> 00:00:31,470
+These are for the sine, cos or tan of a sum or a difference.
+
+12
+00:00:32,920 --> 00:00:37,470
+Sine of A plus B is sine A cos B, plus cos A sine B.
+
+13
+00:00:37,470 --> 00:00:40,620
+Sine mixes them, and keeps the sign.
+
+14
+00:00:40,620 --> 00:00:44,120
+For A minus B, the plus becomes a minus.
+
+15
+00:00:45,490 --> 00:00:49,914
+Cos of A plus B is cos A cos B, minus sine A sine B.
+
+16
+00:00:49,914 --> 00:00:53,658
+Cos keeps them together, and flips the sign.
+
+17
+00:00:53,658 --> 00:00:56,210
+For A minus B, you get a plus.
+
+18
+00:00:57,480 --> 00:01:02,918
+Tan of A plus B is tan A plus tan B, over one minus tan A tan B.
+
+19
+00:01:02,918 --> 00:01:08,526
+That's just sine over cos, with everything divided by cos A cos B.
+
+20
+00:01:08,526 --> 00:01:11,160
+For A minus B, swap both signs.
+
+21
+00:01:12,570 --> 00:01:14,145
+Say it like this.
+
+22
+00:01:14,145 --> 00:01:16,276
+Sine, mixed, same sign.
+
+23
+00:01:16,276 --> 00:01:18,870
+Cos, matched, opposite sign.
+
+24
+00:01:20,290 --> 00:01:21,723
+Now the double angles.
+
+25
+00:01:21,723 --> 00:01:24,327
+You don't need to learn them separately.
+
+26
+00:01:24,327 --> 00:01:25,760
+Just put B equal to A.
+
+27
+00:01:27,150 --> 00:01:32,150
+Sine of A plus A is sine A cos A, plus cos A sine A.
+
+28
+00:01:32,150 --> 00:01:35,420
+So sine two A is two sine A cos A.
+
+29
+00:01:36,820 --> 00:01:41,390
+Cos of A plus A is cos squared A, minus sine squared A.
+
+30
+00:01:42,850 --> 00:01:48,723
+And because sine squared plus cos squared is one, there are two more versions.
+
+31
+00:01:48,723 --> 00:01:50,831
+Two cos squared A minus one.
+
+32
+00:01:50,831 --> 00:01:53,240
+Or one minus two sine squared A.
+
+33
+00:01:54,630 --> 00:01:57,690
+Pick whichever one suits the question.
+
+34
+00:01:57,690 --> 00:02:02,280
+And tan two A is two tan A, over one minus tan squared A.
+
+35
+00:02:03,700 --> 00:02:04,707
+Example one.
+
+36
+00:02:04,707 --> 00:02:08,820
+Find the exact value of tan seventy five degrees.
+
+37
+00:02:10,270 --> 00:02:13,349
+Split seventy five into angles you know.
+
+38
+00:02:13,349 --> 00:02:15,120
+Forty five plus thirty.
+
+39
+00:02:16,550 --> 00:02:18,249
+Tan forty five is one.
+
+40
+00:02:18,249 --> 00:02:20,874
+Tan thirty is one over root three.
+
+41
+00:02:20,874 --> 00:02:26,510
+So it's one plus one over root three, over one minus one over root three.
+
+42
+00:02:27,960 --> 00:02:30,824
+Multiply the top and bottom by root three.
+
+43
+00:02:30,824 --> 00:02:34,030
+Root three plus one, over root three minus one.
+
+44
+00:02:35,550 --> 00:02:36,791
+Now rationalise.
+
+45
+00:02:36,791 --> 00:02:40,746
+Multiply the top and bottom by root three plus one.
+
+46
+00:02:40,746 --> 00:02:43,538
+The top is four plus two root three.
+
+47
+00:02:43,538 --> 00:02:46,950
+The bottom is three minus one, which is two.
+
+48
+00:02:48,430 --> 00:02:51,395
+So tan seventy five is two plus root three.
+
+49
+00:02:51,395 --> 00:02:55,600
+About three point seven, which makes sense for a steep angle.
+
+50
+00:02:57,020 --> 00:02:58,066
+Example two.
+
+51
+00:02:58,066 --> 00:03:01,901
+A is acute with sine A equal to four fifths.
+
+52
+00:03:01,901 --> 00:03:06,433
+B is obtuse with sine B equal to twelve thirteenths.
+
+53
+00:03:06,433 --> 00:03:08,350
+Find sine of A plus B.
+
+54
+00:03:09,850 --> 00:03:11,638
+We need both cosines.
+
+55
+00:03:11,638 --> 00:03:17,000
+A is in a three, four, five triangle, so cos A is three fifths.
+
+56
+00:03:18,500 --> 00:03:24,062
+B is in a five, twelve, thirteen triangle, so the size is five thirteenths.
+
+57
+00:03:24,062 --> 00:03:28,660
+But B is obtuse, in the second quadrant, so cos B is negative.
+
+58
+00:03:30,170 --> 00:03:31,319
+Now the formula.
+
+59
+00:03:31,319 --> 00:03:35,629
+Sine A cos B is four fifths times negative five thirteenths.
+
+60
+00:03:35,629 --> 00:03:38,430
+That's negative twenty over sixty five.
+
+61
+00:03:39,850 --> 00:03:44,183
+Cos A sine B is three fifths times twelve thirteenths.
+
+62
+00:03:44,183 --> 00:03:46,350
+Thirty six over sixty five.
+
+63
+00:03:47,730 --> 00:03:48,453
+Add them.
+
+64
+00:03:48,453 --> 00:03:50,380
+Sixteen over sixty five.
+
+65
+00:03:51,740 --> 00:03:52,863
+Example three.
+
+66
+00:03:52,863 --> 00:03:58,720
+Prove that sine two theta, over one plus cos two theta, equals tan theta.
+
+67
+00:04:00,140 --> 00:04:02,005
+Start with the left side.
+
+68
+00:04:02,005 --> 00:04:04,690
+The top is two sine theta cos theta.
+
+69
+00:04:06,130 --> 00:04:10,531
+For the bottom, choose the version of cos two theta that kills the one.
+
+70
+00:04:10,531 --> 00:04:12,949
+That's two cos squared theta minus one.
+
+71
+00:04:12,949 --> 00:04:16,420
+Add the one, and you're left with two cos squared theta.
+
+72
+00:04:17,830 --> 00:04:20,118
+Cancel a two and a cos theta.
+
+73
+00:04:20,118 --> 00:04:22,800
+You get sine theta over cos theta.
+
+74
+00:04:24,260 --> 00:04:25,606
+And that's tan theta.
+
+75
+00:04:25,606 --> 00:04:30,348
+The other versions of cos two theta work too, but they need an extra step.
+
+76
+00:04:30,348 --> 00:04:33,360
+So look for the one that cancels straight away.
+
+77
+00:04:34,780 --> 00:04:39,212
+Back to sine theta equals three fifths, with theta acute.
+
+78
+00:04:39,212 --> 00:04:41,000
+We want sine two theta.
+
+79
+00:04:42,440 --> 00:04:45,708
+The formula is two sine theta cos theta.
+
+80
+00:04:45,708 --> 00:04:47,750
+So we need cos theta too.
+
+81
+00:04:49,130 --> 00:04:50,377
+Draw the triangle.
+
+82
+00:04:50,377 --> 00:04:55,088
+Opposite is three, hypotenuse is five, so the adjacent side is four.
+
+83
+00:04:55,088 --> 00:04:56,820
+Cos theta is four fifths.
+
+84
+00:04:58,300 --> 00:05:01,125
+Two times three fifths times four fifths.
+
+85
+00:05:01,125 --> 00:05:03,605
+That's twenty four over twenty five.
+
+86
+00:05:03,605 --> 00:05:05,810
+Just under one, so it's allowed.
+
+87
+00:05:07,240 --> 00:05:12,148
+And cos two theta is one minus two times nine over twenty five.
+
+88
+00:05:12,148 --> 00:05:13,940
+Seven over twenty five.
+
+89
+00:05:15,360 --> 00:05:17,750
+Now, the mistakes that cost marks.
+
+90
+00:05:19,160 --> 00:05:20,000
+Mistake one.
+
+91
+00:05:20,000 --> 00:05:21,960
+The sign in the cos formula.
+
+92
+00:05:21,960 --> 00:05:25,950
+Students write cos of A plus B with a plus in the middle.
+
+93
+00:05:27,500 --> 00:05:29,007
+Cos flips the sign.
+
+94
+00:05:29,007 --> 00:05:30,832
+A plus B gives a minus.
+
+95
+00:05:30,832 --> 00:05:31,705
+Quick test.
+
+96
+00:05:31,705 --> 00:05:34,958
+Put A and B both equal to ninety degrees.
+
+97
+00:05:34,958 --> 00:05:37,100
+With a plus, you'd get one.
+
+98
+00:05:37,100 --> 00:05:41,940
+But cos of one eighty is negative one, so you need the minus.
+
+99
+00:05:43,310 --> 00:05:44,240
+Mistake two.
+
+100
+00:05:44,240 --> 00:05:46,566
+Pulling the two out the front.
+
+101
+00:05:46,566 --> 00:05:52,767
+Students write sine of two A, plus sine two B, and turn it into two times sine A
+
+102
+00:05:52,767 --> 00:05:53,310
+plus B.
+
+103
+00:05:54,830 --> 00:05:57,188
+You can't pull a number out of a sine.
+
+104
+00:05:57,188 --> 00:06:00,540
+Each double angle has to be expanded with the formula.
+
+105
+00:06:01,961 --> 00:06:04,547
+Here's an exam style question.
+
+106
+00:06:04,547 --> 00:06:05,151
+Part a.
+
+107
+00:06:05,151 --> 00:06:08,944
+Find the exact value of sine of pi on eight.
+
+108
+00:06:08,944 --> 00:06:09,547
+Part b.
+
+109
+00:06:09,547 --> 00:06:14,461
+Solve sine two x equals cos x, for x from zero to two pi.
+
+110
+00:06:15,901 --> 00:06:18,241
+Pause the video and have a go first.
+
+111
+00:06:19,691 --> 00:06:20,679
+Welcome back.
+
+112
+00:06:20,679 --> 00:06:21,211
+Part a.
+
+113
+00:06:21,211 --> 00:06:27,443
+Pi on eight is half of pi on four, so use a double angle formula with sine squared
+
+114
+00:06:27,443 --> 00:06:27,899
+in it.
+
+115
+00:06:27,899 --> 00:06:32,991
+Cos of pi on four equals one minus two sine squared of pi on eight.
+
+116
+00:06:34,381 --> 00:06:37,079
+Cos of pi on four is root two on two.
+
+117
+00:06:37,079 --> 00:06:37,809
+Rearrange.
+
+118
+00:06:37,809 --> 00:06:41,893
+Sine squared is one minus root two on two, all over two.
+
+119
+00:06:41,893 --> 00:06:44,591
+That's two minus root two, over four.
+
+120
+00:06:46,041 --> 00:06:50,063
+Pi on eight is in the first quadrant, so take the positive root.
+
+121
+00:06:50,063 --> 00:06:53,331
+The square root of two minus root two, all over two.
+
+122
+00:06:54,721 --> 00:06:55,391
+Part b.
+
+123
+00:06:55,391 --> 00:06:59,316
+Replace sine two x with two sine x cos x.
+
+124
+00:06:59,316 --> 00:07:02,475
+Bring cos x across and factorise.
+
+125
+00:07:02,475 --> 00:07:06,591
+Cos x, times two sine x minus one, is zero.
+
+126
+00:07:08,031 --> 00:07:11,638
+Don't divide by cos x, or you'd lose these two.
+
+127
+00:07:11,638 --> 00:07:15,321
+Cos x is zero at pi on two, and three pi on two.
+
+128
+00:07:16,751 --> 00:07:20,847
+Sine x is a half at pi on six, and five pi on six.
+
+129
+00:07:20,847 --> 00:07:23,141
+So there are four solutions.
+
+130
+00:07:24,530 --> 00:07:26,874
+So, sine mixes and keeps the sign.
+
+131
+00:07:26,874 --> 00:07:28,598
+Cos matches and flips it.
+
+132
+00:07:28,598 --> 00:07:31,287
+Put B equal to A for the double angles.
+
+133
+00:07:31,287 --> 00:07:35,079
+Choose the version of cos two A that cancels something.
+
+134
+00:07:35,079 --> 00:07:38,250
+And check the quadrant before you pick a sign.
+
+135
+00:07:39,730 --> 00:07:42,020
+Next up is the auxiliary angle form.
+
+136
+00:07:43,480 --> 00:07:47,761
+And if you want more practice questions like these, the Show Your Working study
+
+137
+00:07:47,761 --> 00:07:49,820
+guide for your course is linked below.
+
+138
+00:07:49,820 --> 00:07:51,120
+See you in the next one.
