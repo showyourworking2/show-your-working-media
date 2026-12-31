@@ -1,0 +1,36 @@
+{
+ "title": "Sampling Bias: Why 2 Million Replies Got It Wrong",
+ "description": "How to identify sampling bias and design a fair random or stratified sample: population vs sample, four sources of bias, and simulating samples.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The poll that got it wrong\n0:27 Population, sample, p and p hat\n0:59 Four sources of bias\n1:38 Simple random sample\n2:09 Stratified sample\n2:48 Simulating samples\n3:28 Why the poll failed\n3:59 Common mistakes that cost marks\n4:31 Exam-style question\n5:30 Summary\n\nWhat's covered\n• Population vs sample, p vs p hat\n• Selection, self-selection, non-response and response bias\n• Simple random and stratified sampling\n• Simulating samples and sampling variability\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know proportions as fractions and decimals.\n\nShow your working.\n\n#maths #statistics #sampling",
+ "tags": [
+  "sampling bias",
+  "random sampling",
+  "stratified sampling",
+  "types of bias",
+  "population and sample",
+  "sample proportion",
+  "sampling methods maths",
+  "simple random sample",
+  "maths methods sampling",
+  "ACT Maths Methods maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "1:38 How do you take a simple random sample of 30 from 600 students?",
+  "4:32 Why is surveying 6 am arrivals biased, and how would you stratify a sample of 40?"
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4"
+ ]
+}
