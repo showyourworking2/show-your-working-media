@@ -99,7 +99,7 @@ SCENES.append(dict(padtop=50, label="Back to the hook", beats=[
   "They're the same vector. So P Q and S R are equal in length, and parallel.",
   "One pair of opposite sides, equal and parallel, makes it a parallelogram. We never used the shape itself, so it works for every quadrilateral."],
   right=quad("g5", 540, 460), right_beat=0, right_at="Call it A B C D", els=[
-  (1, "pen", L(1, V("PQ") + " = (1/2)(b + c) − (1/2)(a + b) = " + hl("(1/2)(c − a)"), "wl s"), "P is half of", ""),
+  (1, "pen", L(1, '<span style="white-space:nowrap">' + V("PQ") + " = (1/2)(b + c) − (1/2)(a + b) = " + hl("(1/2)(c − a)") + "</span>", "wl s"), "P is half of", ""),
   (2, "pen", L(2, V("SR") + " = (1/2)(c + d) − (1/2)(d + a) = " + hl("(1/2)(c − a)"), "wl s"), "S is half of", ""),
   (4, "up", res("equal and parallel, so PQRS is a parallelogram"), "One pair of opposite", ""),]))
 SCENES.append(dict(padtop=80, label="Mistakes that cost marks", layout="mistakes", beats=[
