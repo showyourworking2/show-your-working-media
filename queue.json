@@ -14290,13 +14290,26 @@
     }
    ],
    "order": 229,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "IQT2fLcFFME",
+   "publish_at": "2026-12-31T14:57:03+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Why is this answer just 4i? #maths #shorts",
+     "status": "live",
+     "yt_id": "HitD5cSyB3s",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/2dc3c9a51ef3a0b88f24b32bc2e42b2d53644446/short0.mp4",
+     "ig_caption_file": "work/SCX03/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "2dc3c9a51ef3a0b88f24b32bc2e42b2d53644446",
-   "claimed_at": "2026-12-31T03:36:50.262974+00:00"
+   "claimed_at": "2026-12-31T03:36:50.262974+00:00",
+   "yt_title": "Polar Form of Complex Numbers: Multiply and Divide"
   },
   {
    "id": "SCX06",
