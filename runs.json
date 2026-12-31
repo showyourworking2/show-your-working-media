@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T17:02",
-   "text": "Made 'Parametric Differentiation: The Gradient Is 3, Not 6' (+ Short): ready for the next upload"
-  },
-  {
    "at": "2026-12-31T17:12",
    "text": "Interactive run: SCA03 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2027-01-01T04:34",
    "text": "Six scripts written and checked: Network flow, Assignment problems, Critical path extras, Leslie matrices, Confidence intervals for a mean, Area of land."
+  },
+  {
+   "at": "2027-01-01T05:50",
+   "text": "Four scripts written and checked: Relative frequency, Volumes of revolution, Related rates, Differential equations."
   }
  ]
 }
