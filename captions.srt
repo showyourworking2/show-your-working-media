@@ -1,0 +1,419 @@
+1
+00:00:00,750 --> 00:00:05,635
+In nineteen thirty six, an American magazine got more than two million replies to
+
+2
+00:00:05,635 --> 00:00:06,720
+its election poll.
+
+3
+00:00:08,290 --> 00:00:11,899
+It predicted that Alf Landon would beat Franklin Roosevelt.
+
+4
+00:00:11,899 --> 00:00:16,670
+Roosevelt then won in a landslide, taking forty six of the forty eight states.
+
+5
+00:00:18,140 --> 00:00:20,890
+Two million people, and completely wrong.
+
+6
+00:00:20,890 --> 00:00:26,389
+By the end of this video you'll be able to say exactly why, and earn the marks for
+
+7
+00:00:26,389 --> 00:00:26,590
+it.
+
+8
+00:00:28,010 --> 00:00:31,280
+The population is the whole group you want to know about.
+
+9
+00:00:31,280 --> 00:00:34,320
+A sample is the part of it that you actually measure.
+
+10
+00:00:35,800 --> 00:00:38,965
+The true proportion in the population is called p.
+
+11
+00:00:38,965 --> 00:00:40,990
+It's fixed, but usually unknown.
+
+12
+00:00:42,430 --> 00:00:45,433
+The proportion in your sample is called p hat.
+
+13
+00:00:45,433 --> 00:00:49,480
+It's your estimate of p, and it changes from sample to sample.
+
+14
+00:00:50,960 --> 00:00:53,150
+A good sample is representative.
+
+15
+00:00:53,150 --> 00:00:58,420
+Bias is when your method pushes the answer in one direction, again and again.
+
+16
+00:00:59,840 --> 00:01:03,261
+Here are the four sources of bias that examiners love.
+
+17
+00:01:03,261 --> 00:01:04,655
+First, selection bias.
+
+18
+00:01:04,655 --> 00:01:08,330
+Some of the population never had a chance of being picked.
+
+19
+00:01:09,730 --> 00:01:11,461
+Second, self selection.
+
+20
+00:01:11,461 --> 00:01:14,320
+People volunteer, like an online poll.
+
+21
+00:01:14,320 --> 00:01:17,180
+The ones with strong opinions turn up.
+
+22
+00:01:18,650 --> 00:01:19,969
+Third, non response.
+
+23
+00:01:19,969 --> 00:01:24,849
+You pick fair people, but many don't answer, and those who don't may think
+
+24
+00:01:24,849 --> 00:01:25,640
+differently.
+
+25
+00:01:27,070 --> 00:01:28,737
+Fourth, response bias.
+
+26
+00:01:28,737 --> 00:01:32,297
+The question or the setting changes the answer.
+
+27
+00:01:32,297 --> 00:01:37,070
+For example, asking, don't you agree that homework wastes time?
+
+28
+00:01:38,490 --> 00:01:39,294
+Example one.
+
+29
+00:01:39,294 --> 00:01:44,720
+A school has six hundred students, and you want a simple random sample of thirty.
+
+30
+00:01:46,190 --> 00:01:48,990
+Number every student from one to six hundred.
+
+31
+00:01:50,440 --> 00:01:54,882
+Use a random number generator to get integers from one to six hundred.
+
+32
+00:01:54,882 --> 00:01:59,070
+Skip any repeats, and stop when you have thirty different numbers.
+
+33
+00:02:00,390 --> 00:02:01,870
+Survey those students.
+
+34
+00:02:01,870 --> 00:02:07,317
+Every student had the same chance, thirty out of six hundred, which is zero point
+
+35
+00:02:07,317 --> 00:02:07,990
+zero five.
+
+36
+00:02:09,410 --> 00:02:10,190
+Example two.
+
+37
+00:02:10,190 --> 00:02:15,518
+Of those six hundred students, three hundred and sixty are in Year eleven, and two
+
+38
+00:02:15,518 --> 00:02:17,922
+hundred and forty are in Year twelve.
+
+39
+00:02:17,922 --> 00:02:21,820
+You want fifty students, with both years fairly represented.
+
+40
+00:02:23,280 --> 00:02:26,555
+Split the population into its groups, called strata.
+
+41
+00:02:26,555 --> 00:02:29,830
+Then take from each group in proportion to its size.
+
+42
+00:02:31,280 --> 00:02:36,409
+Year eleven gets three hundred and sixty over six hundred, times fifty.
+
+43
+00:02:36,409 --> 00:02:37,420
+That's thirty.
+
+44
+00:02:38,840 --> 00:02:43,607
+Year twelve gets two hundred and forty over six hundred, times fifty.
+
+45
+00:02:43,607 --> 00:02:44,575
+That's twenty.
+
+46
+00:02:44,575 --> 00:02:47,200
+Then choose randomly inside each year.
+
+47
+00:02:48,620 --> 00:02:49,663
+Example three.
+
+48
+00:02:49,663 --> 00:02:51,599
+You can simulate sampling.
+
+49
+00:02:51,599 --> 00:02:57,780
+Suppose forty percent of a town supports a new skate park, so p is zero point four.
+
+50
+00:02:59,280 --> 00:03:03,850
+Generate a random integer from one to ten for each person.
+
+51
+00:03:03,850 --> 00:03:07,790
+Let one to four mean yes, and five to ten mean no.
+
+52
+00:03:09,270 --> 00:03:12,351
+One run of twenty people gives nine yeses.
+
+53
+00:03:12,351 --> 00:03:16,900
+So p hat is nine out of twenty, which is zero point four five.
+
+54
+00:03:18,350 --> 00:03:21,716
+Run it again and you might get seven, or ten.
+
+55
+00:03:21,716 --> 00:03:24,932
+That spread is called sampling variability.
+
+56
+00:03:24,932 --> 00:03:27,400
+It's natural, and it is not bias.
+
+57
+00:03:28,724 --> 00:03:29,991
+Back to the magazine.
+
+58
+00:03:29,991 --> 00:03:34,514
+It drew its names largely from telephone directories and car registrations.
+
+59
+00:03:35,954 --> 00:03:39,199
+In nineteen thirty six, many voters had neither.
+
+60
+00:03:39,199 --> 00:03:41,227
+So they could never be picked.
+
+61
+00:03:41,227 --> 00:03:42,714
+That's selection bias.
+
+62
+00:03:44,174 --> 00:03:48,692
+And only about a quarter of those contacted replied, and they tended to think
+
+63
+00:03:48,692 --> 00:03:50,687
+differently from those who didn't.
+
+64
+00:03:50,687 --> 00:03:52,154
+That's non response bias.
+
+65
+00:03:53,614 --> 00:03:58,230
+A bigger sample with the same method just gives you the same wrong answer, more
+
+66
+00:03:58,230 --> 00:03:58,814
+precisely.
+
+67
+00:04:00,234 --> 00:04:02,444
+Now, the mistakes that cost marks.
+
+68
+00:04:03,854 --> 00:04:04,747
+Mistake one.
+
+69
+00:04:04,747 --> 00:04:07,874
+Writing that a big sample can't be biased.
+
+70
+00:04:09,344 --> 00:04:12,174
+A bigger sample reduces random variability.
+
+71
+00:04:12,174 --> 00:04:14,674
+It does nothing about a biased method.
+
+72
+00:04:16,124 --> 00:04:16,831
+Mistake two.
+
+73
+00:04:16,831 --> 00:04:20,364
+Calling it random because you just asked whoever was nearby.
+
+74
+00:04:21,914 --> 00:04:25,596
+Random means a chance process does the choosing, not you.
+
+75
+00:04:25,596 --> 00:04:30,634
+And in an answer, always say who is missed and which way it pushes the result.
+
+76
+00:04:32,054 --> 00:04:34,062
+Here's an exam style question.
+
+77
+00:04:34,062 --> 00:04:39,349
+A gym has five hundred members, three hundred and fifty weekday members and one
+
+78
+00:04:39,349 --> 00:04:41,625
+hundred and fifty weekend members.
+
+79
+00:04:41,625 --> 00:04:47,113
+To ask whether the gym should open earlier, the manager surveys people arriving at
+
+80
+00:04:47,113 --> 00:04:48,385
+six in the morning.
+
+81
+00:04:48,385 --> 00:04:48,853
+Part a.
+
+82
+00:04:48,853 --> 00:04:50,661
+Explain why this is biased.
+
+83
+00:04:50,661 --> 00:04:51,129
+Part b.
+
+84
+00:04:51,129 --> 00:04:54,074
+Design a stratified sample of forty members.
+
+85
+00:04:55,464 --> 00:04:57,734
+Pause the video and have a go first.
+
+86
+00:04:59,174 --> 00:05:00,085
+Welcome back.
+
+87
+00:05:00,085 --> 00:05:00,576
+Part a.
+
+88
+00:05:00,576 --> 00:05:06,113
+People arriving at six are already early risers, so they're more likely to want
+
+89
+00:05:06,113 --> 00:05:07,094
+earlier hours.
+
+90
+00:05:08,514 --> 00:05:11,437
+Members who come later can't be picked at all.
+
+91
+00:05:11,437 --> 00:05:14,804
+That's selection bias, and it overstates the support.
+
+92
+00:05:16,084 --> 00:05:16,566
+Part b.
+
+93
+00:05:16,566 --> 00:05:22,354
+Weekday members get three hundred and fifty over five hundred, times forty, which is
+
+94
+00:05:22,354 --> 00:05:23,250
+twenty eight.
+
+95
+00:05:23,250 --> 00:05:25,110
+Weekend members get twelve.
+
+96
+00:05:25,110 --> 00:05:29,244
+Number each group and choose with a random number generator.
+
+97
+00:05:30,664 --> 00:05:32,533
+So, sampling in three lines.
+
+98
+00:05:32,533 --> 00:05:34,336
+Let chance do the choosing.
+
+99
+00:05:34,336 --> 00:05:38,141
+Ask who got missed, and which way that pushes the answer.
+
+100
+00:05:38,141 --> 00:05:42,414
+And remember that a bigger sample shrinks variability, not bias.
+
+101
+00:05:43,964 --> 00:05:48,807
+Next up in the playlist is the sample proportion and its distribution, where you'll
+
+102
+00:05:48,807 --> 00:05:50,674
+see how much p hat really moves.
+
+103
+00:05:52,124 --> 00:05:56,281
+And if you want more practice questions like these, the Show Your Working study
+
+104
+00:05:56,281 --> 00:05:58,281
+guide for your course is linked below.
+
+105
+00:05:58,281 --> 00:05:59,544
+See you in the next one.
