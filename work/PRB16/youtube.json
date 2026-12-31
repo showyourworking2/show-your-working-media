@@ -1,0 +1,36 @@
+{
+ "title": "Sample Proportion: Mean, SD and p-hat in 3 Steps",
+ "description": "How to find the mean and standard deviation of a sample proportion p hat, use the normal approximation, and calculate probabilities.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can a survey be that wrong?\n0:21 What is p hat?\n0:46 A tiny sample\n1:18 Mean and standard deviation\n1:55 Example: mean and spread\n2:26 Example: a probability\n2:52 Back to the hook\n3:24 Common mistakes that cost marks\n3:57 Exam-style question\n5:18 Summary\n\nWhat's covered\n• p hat = X/n as a random variable\n• Mean p and standard deviation √(p(1−p)/n)\n• The normal approximation\n• Choosing a sample size\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. It assumes you know the binomial and normal distributions.\n\nShow your working.\n\n#maths #statistics #mathsmethods",
+ "tags": [
+  "sample proportion",
+  "sampling distribution",
+  "p hat",
+  "standard deviation of p hat",
+  "normal approximation",
+  "maths methods unit 4",
+  "sample proportions explained",
+  "binomial proportion",
+  "year 12 statistics",
+  "ACT Maths Methods maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "TASC Maths Methods maths",
+  "show your working"
+ ],
+ "problems": [
+  "2:26 Find P(p̂ > 0.26) when p = 0.2 and n = 100.",
+  "3:58 p = 0.36, n = 144: mean, sd, a probability and a sample size."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4"
+ ]
+}
