@@ -15265,11 +15265,12 @@
     }
    ],
    "order": 244,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "2b15cca16c1a45439a93da9d79a25d066e7a57cf"
   },
   {
    "id": "SCX02",

@@ -99,7 +99,7 @@ SCENES.append(dict(padtop=50, label="Back to the hook", beats=[
   "They're the same vector. So P Q and S R are equal in length, and parallel.",
   "One pair of opposite sides, equal and parallel, makes it a parallelogram. We never used the shape itself, so it works for every quadrilateral."],
   right=quad("g5", 540, 460), right_beat=0, right_at="Call it A B C D", els=[
-  (1, "pen", L(1, '<span style="white-space:nowrap">' + V("PQ") + " = (1/2)(b + c) − (1/2)(a + b) = " + hl("(1/2)(c − a)") + "</span>", "wl s"), "P is half of", ""),
+  (1, "pen", L(1, '<span class="wrapv" style="white-space:nowrap">' + V("PQ") + " = (1/2)(b + c) − (1/2)(a + b) = " + hl("(1/2)(c − a)") + "</span>", "wl s"), "P is half of", ""),
   (2, "pen", L(2, V("SR") + " = (1/2)(c + d) − (1/2)(d + a) = " + hl("(1/2)(c − a)"), "wl s"), "S is half of", ""),
   (4, "up", res("equal and parallel, so PQRS is a parallelogram"), "One pair of opposite", ""),]))
 SCENES.append(dict(padtop=80, label="Mistakes that cost marks", layout="mistakes", beats=[
@@ -154,6 +154,6 @@ YT = dict(title="Geometric Proofs Using Vectors: 5 Facts, 5 Proofs",
     tags=["geometric proofs using vectors", "vector proof", "midpoint theorem vectors", "diagonals of a parallelogram", "rhombus diagonals perpendicular", "angle in a semicircle", "vectors",
           "specialist maths", "extension 2"],
     hashtags=["maths", "vectors", "proof"])
-THUMB = dict(title_a="VECTOR", title_b="PROOFS", pen="MN = ½ AB",
+THUMB = dict(title_a="VECTOR", title_b="PROOFS", pen="PQ = SR",
     head='ANY SHAPE<br><span class="hlwrap">3 LINES<b></b></span>', stamp_big="90°", stamp_small="a · b = 0")
 SHORTS = [dict(title="Join the midpoints of any quadrilateral", scenes=[0, 5], caption_hook="Any four sided shape. Join the midpoints. Watch.")]

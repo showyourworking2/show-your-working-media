@@ -1,0 +1,41 @@
+{
+ "title": "Geometric Proofs Using Vectors: 5 Facts, 5 Proofs",
+ "description": "How to prove geometry results with vectors: the midpoint theorem, diagonals of a parallelogram and a rhombus, midpoints of any quadrilateral, and the angle in a semicircle.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Midpoints of any quadrilateral\n0:21 The 5 facts you need\n1:02 Example 1: the midpoint theorem\n1:50 Example 2: diagonals of a parallelogram\n2:34 Example 3: diagonals of a rhombus\n3:31 Back to the quadrilateral\n4:23 Common mistakes that cost marks\n5:02 Exam-style question: angle in a semicircle\n6:17 Summary\n\nWhat's covered\n• Position vectors and midpoints\n• Proving lines are parallel with vectors\n• Proving lines are perpendicular with the dot product\n• Diagonals of a parallelogram and a rhombus\n• The angle in a semicircle\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Maths, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know adding vectors, position vectors and the dot product.\n\nShow your working.\n\n#maths #vectors #proof",
+ "tags": [
+  "geometric proofs using vectors",
+  "vector proof",
+  "midpoint theorem vectors",
+  "diagonals of a parallelogram",
+  "rhombus diagonals perpendicular",
+  "angle in a semicircle",
+  "vectors",
+  "specialist maths",
+  "extension 2",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:02 Prove that the line joining the midpoints of two sides of a triangle is parallel to the third side and half as long.",
+  "1:50 Prove that the diagonals of a parallelogram bisect each other.",
+  "2:34 Prove that the diagonals of a rhombus are perpendicular.",
+  "3:32 Prove that joining the midpoints of any quadrilateral gives a parallelogram.",
+  "5:03 Prove that the angle in a semicircle is a right angle."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 1",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "ACT BSSS Specialist Mathematics Unit 1",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

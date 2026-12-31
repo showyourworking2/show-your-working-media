@@ -1,0 +1,463 @@
+1
+00:00:00,750 --> 00:00:02,591
+Draw any four sided shape.
+
+2
+00:00:02,591 --> 00:00:04,078
+As wonky as you like.
+
+3
+00:00:04,078 --> 00:00:06,840
+Now join up the midpoints of the sides.
+
+4
+00:00:08,310 --> 00:00:10,818
+You always get a parallelogram.
+
+5
+00:00:10,818 --> 00:00:12,274
+Every single time.
+
+6
+00:00:12,274 --> 00:00:12,840
+Try it.
+
+7
+00:00:14,370 --> 00:00:18,061
+Proving that with angles and congruent triangles is a slog.
+
+8
+00:00:18,061 --> 00:00:20,250
+With vectors, it takes three lines.
+
+9
+00:00:21,670 --> 00:00:24,650
+You need five facts, and that's the whole toolkit.
+
+10
+00:00:25,980 --> 00:00:27,283
+Pick an origin O.
+
+11
+00:00:27,283 --> 00:00:33,340
+The position vector of A is little a, and the position vector of B is little b.
+
+12
+00:00:33,340 --> 00:00:36,483
+Then the vector from A to B is b minus a.
+
+13
+00:00:36,483 --> 00:00:37,710
+End minus start.
+
+14
+00:00:39,170 --> 00:00:42,210
+The midpoint of A B is half of a plus b.
+
+15
+00:00:43,690 --> 00:00:47,020
+Two vectors are parallel if one is a number times the other.
+
+16
+00:00:48,480 --> 00:00:51,160
+They're perpendicular if their dot product is zero.
+
+17
+00:00:52,690 --> 00:00:56,217
+And a vector dotted with itself is its length squared.
+
+18
+00:00:56,217 --> 00:01:01,180
+On paper, put a tilde under each vector, so nobody mistakes it for a number.
+
+19
+00:01:02,600 --> 00:01:03,687
+Example one.
+
+20
+00:01:03,687 --> 00:01:10,390
+In triangle O A B, M is the midpoint of O A, and N is the midpoint of O B.
+
+21
+00:01:10,390 --> 00:01:15,100
+Prove that M N is parallel to A B, and half as long.
+
+22
+00:01:16,560 --> 00:01:18,896
+Use O as the origin.
+
+23
+00:01:18,896 --> 00:01:20,298
+M is half a.
+
+24
+00:01:20,298 --> 00:01:21,700
+N is half b.
+
+25
+00:01:23,210 --> 00:01:26,943
+The vector from M to N is end minus start.
+
+26
+00:01:26,943 --> 00:01:28,720
+Half b minus half a.
+
+27
+00:01:30,240 --> 00:01:31,724
+Take out the half.
+
+28
+00:01:31,724 --> 00:01:33,621
+It's half of b minus a.
+
+29
+00:01:33,621 --> 00:01:36,920
+And b minus a is the vector from A to B.
+
+30
+00:01:38,410 --> 00:01:40,274
+So M N is one half of A B.
+
+31
+00:01:40,274 --> 00:01:42,640
+That one line proves both things.
+
+32
+00:01:42,640 --> 00:01:45,651
+It's a number times A B, so it's parallel.
+
+33
+00:01:45,651 --> 00:01:49,020
+And the number is a half, so it's half as long.
+
+34
+00:01:50,440 --> 00:01:51,207
+Example two.
+
+35
+00:01:51,207 --> 00:01:55,490
+Prove that the diagonals of a parallelogram cut each other in half.
+
+36
+00:01:56,900 --> 00:01:59,603
+Call the parallelogram O A B C.
+
+37
+00:01:59,603 --> 00:02:03,877
+Let O A be the vector a, and O C be the vector c.
+
+38
+00:02:03,877 --> 00:02:10,417
+Opposite sides are equal and parallel, so the vector from A to B is also c.
+
+39
+00:02:10,417 --> 00:02:12,510
+That puts B at a plus c.
+
+40
+00:02:13,990 --> 00:02:17,830
+The midpoint of diagonal O B is half of a plus c.
+
+41
+00:02:19,340 --> 00:02:23,310
+The midpoint of diagonal A C is also half of a plus c.
+
+42
+00:02:24,650 --> 00:02:27,455
+Same position vector, so it's the same point.
+
+43
+00:02:27,455 --> 00:02:32,130
+Both diagonals go through each other's midpoint, so they bisect each other.
+
+44
+00:02:32,130 --> 00:02:33,190
+No angles needed.
+
+45
+00:02:34,610 --> 00:02:35,510
+Example three.
+
+46
+00:02:35,510 --> 00:02:39,110
+Prove that the diagonals of a rhombus are perpendicular.
+
+47
+00:02:40,450 --> 00:02:41,207
+Same set up.
+
+48
+00:02:41,207 --> 00:02:46,447
+A rhombus is a parallelogram with equal sides, so the length of a equals the length
+
+49
+00:02:46,447 --> 00:02:46,763
+of c.
+
+50
+00:02:46,763 --> 00:02:50,550
+Write that down, because it's the only extra fact we've got.
+
+51
+00:02:52,070 --> 00:02:58,250
+The diagonals are O B, which is a plus c, and A C, which is c minus a.
+
+52
+00:02:59,750 --> 00:03:03,055
+Perpendicular means dot product zero.
+
+53
+00:03:03,055 --> 00:03:06,270
+So work out a plus c, dot c minus a.
+
+54
+00:03:07,680 --> 00:03:09,631
+Expand it like brackets.
+
+55
+00:03:09,631 --> 00:03:13,859
+a dot c, minus a dot a, plus c dot c, minus c dot a.
+
+56
+00:03:13,859 --> 00:03:20,444
+The order doesn't matter in a dot product, so c dot a is the same as a dot c, and
+
+57
+00:03:20,444 --> 00:03:21,420
+they cancel.
+
+58
+00:03:23,010 --> 00:03:27,583
+What's left is the length of c squared, minus the length of a squared.
+
+59
+00:03:27,583 --> 00:03:29,935
+The lengths are equal, so it's zero.
+
+60
+00:03:29,935 --> 00:03:30,850
+Perpendicular.
+
+61
+00:03:32,230 --> 00:03:34,376
+Back to the wonky shape.
+
+62
+00:03:34,376 --> 00:03:38,488
+Call it A B C D, with midpoints P, Q, R and S.
+
+63
+00:03:38,488 --> 00:03:42,780
+The corners have position vectors a, b, c and d.
+
+64
+00:03:44,170 --> 00:03:46,175
+P is half of a plus b.
+
+65
+00:03:46,175 --> 00:03:48,180
+Q is half of b plus c.
+
+66
+00:03:48,180 --> 00:03:52,464
+So the vector from P to Q is half of c minus a.
+
+67
+00:03:52,464 --> 00:03:53,740
+The b cancels.
+
+68
+00:03:55,120 --> 00:03:57,207
+S is half of d plus a.
+
+69
+00:03:57,207 --> 00:03:59,294
+R is half of c plus d.
+
+70
+00:03:59,294 --> 00:04:03,752
+So the vector from S to R is half of c minus a.
+
+71
+00:04:03,752 --> 00:04:05,080
+The d cancels.
+
+72
+00:04:06,520 --> 00:04:08,358
+They're the same vector.
+
+73
+00:04:08,358 --> 00:04:12,110
+So P Q and S R are equal in length, and parallel.
+
+74
+00:04:13,580 --> 00:04:18,219
+One pair of opposite sides, equal and parallel, makes it a parallelogram.
+
+75
+00:04:18,219 --> 00:04:22,540
+We never used the shape itself, so it works for every quadrilateral.
+
+76
+00:04:23,960 --> 00:04:26,220
+Now, the mistakes that cost marks.
+
+77
+00:04:27,660 --> 00:04:28,461
+Mistake one.
+
+78
+00:04:28,461 --> 00:04:30,596
+Getting the direction backwards.
+
+79
+00:04:30,596 --> 00:04:34,000
+Students write the vector from A to B as a minus b.
+
+80
+00:04:35,520 --> 00:04:37,324
+It's end minus start.
+
+81
+00:04:37,324 --> 00:04:38,183
+b minus a.
+
+82
+00:04:38,183 --> 00:04:41,620
+One wrong sign and the proof falls over.
+
+83
+00:04:43,050 --> 00:04:43,882
+Mistake two.
+
+84
+00:04:43,882 --> 00:04:45,338
+Stopping at parallel.
+
+85
+00:04:45,338 --> 00:04:50,330
+Students show that P Q is parallel to S R, and say it's a parallelogram.
+
+86
+00:04:51,820 --> 00:04:54,553
+A trapezium has a pair of parallel sides too.
+
+87
+00:04:54,553 --> 00:04:59,594
+If you're using one pair of sides, they have to be parallel and equal, so show that
+
+88
+00:04:59,594 --> 00:05:01,780
+the vectors themselves are the same.
+
+89
+00:05:03,200 --> 00:05:05,415
+Here's an exam style question.
+
+90
+00:05:05,415 --> 00:05:11,618
+A B is a diameter of a circle with centre O, and C is any other point on the circle.
+
+91
+00:05:11,618 --> 00:05:15,680
+Use vectors to prove that angle A C B is a right angle.
+
+92
+00:05:17,130 --> 00:05:19,390
+Pause the video and have a go first.
+
+93
+00:05:20,870 --> 00:05:21,845
+Welcome back.
+
+94
+00:05:21,845 --> 00:05:24,020
+Put the origin at the centre.
+
+95
+00:05:24,020 --> 00:05:26,195
+Let A have position vector a.
+
+96
+00:05:26,195 --> 00:05:30,545
+B is at the other end of the diameter, so it's negative a.
+
+97
+00:05:30,545 --> 00:05:31,370
+And C is c.
+
+98
+00:05:32,780 --> 00:05:38,321
+Every point is on the circle, so the length of a and the length of c are both the
+
+99
+00:05:38,321 --> 00:05:38,800
+radius.
+
+100
+00:05:40,230 --> 00:05:44,995
+The angle is at C, so use the vectors going out of C.
+
+101
+00:05:44,995 --> 00:05:46,793
+C to A is a minus c.
+
+102
+00:05:46,793 --> 00:05:49,400
+C to B is negative a minus c.
+
+103
+00:05:50,870 --> 00:05:52,275
+Now dot them.
+
+104
+00:05:52,275 --> 00:05:58,760
+Negative a dot a, minus a dot c, plus c dot a, plus c dot c.
+
+105
+00:06:00,240 --> 00:06:03,969
+a dot c and c dot a are the same, so they cancel.
+
+106
+00:06:03,969 --> 00:06:10,210
+That leaves the length of c squared, minus the length of a squared, which is zero.
+
+107
+00:06:11,630 --> 00:06:16,650
+So C A and C B are perpendicular, and the angle is ninety degrees.
+
+108
+00:06:18,070 --> 00:06:21,324
+So, pick an origin and name the position vectors.
+
+109
+00:06:21,324 --> 00:06:23,648
+Write each side as end minus start.
+
+110
+00:06:23,648 --> 00:06:28,562
+Show a number times the other vector for parallel, or dot product zero for
+
+111
+00:06:28,562 --> 00:06:29,491
+perpendicular.
+
+112
+00:06:29,491 --> 00:06:33,210
+And finish with a sentence that says what you've proved.
+
+113
+00:06:34,660 --> 00:06:36,980
+Next up is vectors in three D.
+
+114
+00:06:38,470 --> 00:06:42,784
+And if you want more practice questions like these, the Show Your Working study
+
+115
+00:06:42,784 --> 00:06:44,859
+guide for your course is linked below.
+
+116
+00:06:44,859 --> 00:06:46,170
+See you in the next one.
