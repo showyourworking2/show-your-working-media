@@ -1,0 +1,395 @@
+1
+00:00:00,750 --> 00:00:03,981
+Exactly half of a city supports a new tram line.
+
+2
+00:00:03,981 --> 00:00:06,270
+You ask one hundred random people.
+
+3
+00:00:07,760 --> 00:00:12,392
+What's the chance your survey says sixty percent or more, and tells the completely
+
+4
+00:00:12,392 --> 00:00:13,070
+wrong story?
+
+5
+00:00:14,520 --> 00:00:17,167
+Most people guess it could never happen.
+
+6
+00:00:17,167 --> 00:00:19,880
+It does, and you can calculate how often.
+
+7
+00:00:21,300 --> 00:00:24,993
+Let X be the number of people in your sample who say yes.
+
+8
+00:00:24,993 --> 00:00:30,370
+From a large population, X is approximately binomial, with n trials and probability
+
+9
+00:00:30,370 --> 00:00:30,500
+p.
+
+10
+00:00:31,980 --> 00:00:35,650
+The sample proportion, p hat, is X divided by n.
+
+11
+00:00:37,120 --> 00:00:41,497
+Because X changes from sample to sample, p hat is a random variable.
+
+12
+00:00:41,497 --> 00:00:45,230
+It has its own distribution, with its own mean and spread.
+
+13
+00:00:46,650 --> 00:00:47,716
+Example one.
+
+14
+00:00:47,716 --> 00:00:52,069
+Take only three people, with p equal to one half.
+
+15
+00:00:52,069 --> 00:00:55,000
+X can be zero, one, two or three.
+
+16
+00:00:56,420 --> 00:01:00,800
+So p hat can be zero, one third, two thirds, or one.
+
+17
+00:01:02,310 --> 00:01:07,974
+The binomial probabilities are one eighth, three eighths, three eighths, and one
+
+18
+00:01:07,974 --> 00:01:08,470
+eighth.
+
+19
+00:01:09,920 --> 00:01:12,982
+The mean of p hat is one half, exactly p.
+
+20
+00:01:12,982 --> 00:01:16,940
+That's always true, so p hat is an unbiased estimate.
+
+21
+00:01:18,360 --> 00:01:20,752
+Here are the two formulas to know.
+
+22
+00:01:20,752 --> 00:01:22,370
+The mean of p hat is p.
+
+23
+00:01:23,810 --> 00:01:30,540
+The standard deviation of p hat is the square root of p, times one minus p, all over
+
+24
+00:01:30,540 --> 00:01:30,700
+n.
+
+25
+00:01:32,130 --> 00:01:36,274
+n is on the bottom, so bigger samples give a smaller spread.
+
+26
+00:01:36,274 --> 00:01:40,210
+Four times the sample size halves the standard deviation.
+
+27
+00:01:41,630 --> 00:01:45,661
+And when n is large, p hat is approximately normal.
+
+28
+00:01:45,661 --> 00:01:51,667
+A common check is that n p, and n times one minus p, are both at least five.
+
+29
+00:01:51,667 --> 00:01:54,670
+Some courses use ten, so follow yours.
+
+30
+00:01:56,090 --> 00:01:56,913
+Example two.
+
+31
+00:01:56,913 --> 00:02:02,672
+Twenty percent of phones of one model have a faulty button, and you test one hundred
+
+32
+00:02:02,672 --> 00:02:03,220
+of them.
+
+33
+00:02:04,710 --> 00:02:07,240
+The mean of p hat is zero point two.
+
+34
+00:02:08,710 --> 00:02:14,082
+The standard deviation is the square root of zero point two, times zero point eight,
+
+35
+00:02:14,082 --> 00:02:15,169
+over one hundred.
+
+36
+00:02:15,169 --> 00:02:16,960
+That's zero point zero four.
+
+37
+00:02:18,470 --> 00:02:24,884
+n p is twenty and n times one minus p is eighty, so the normal approximation is
+
+38
+00:02:24,884 --> 00:02:25,290
+fine.
+
+39
+00:02:26,710 --> 00:02:27,488
+Example three.
+
+40
+00:02:27,488 --> 00:02:32,158
+For the same phones, find the chance that more than twenty six percent of the sample
+
+41
+00:02:32,158 --> 00:02:32,770
+are faulty.
+
+42
+00:02:34,150 --> 00:02:35,175
+Standardise.
+
+43
+00:02:35,175 --> 00:02:41,322
+z is zero point two six minus zero point two, over zero point zero four.
+
+44
+00:02:41,322 --> 00:02:43,200
+That's one point five.
+
+45
+00:02:44,630 --> 00:02:50,747
+The area to the right of z equals one point five is about zero point zero six six
+
+46
+00:02:50,747 --> 00:02:51,200
+eight.
+
+47
+00:02:52,620 --> 00:02:53,954
+Back to the tram.
+
+48
+00:02:53,954 --> 00:02:57,330
+p is zero point five, and n is one hundred.
+
+49
+00:02:58,800 --> 00:03:04,428
+The standard deviation is the square root of zero point five times zero point five,
+
+50
+00:03:04,428 --> 00:03:05,581
+over one hundred.
+
+51
+00:03:05,581 --> 00:03:07,480
+That's zero point zero five.
+
+52
+00:03:08,880 --> 00:03:13,146
+Sixty percent is two standard deviations above the mean.
+
+53
+00:03:13,146 --> 00:03:14,060
+So z is two.
+
+54
+00:03:15,550 --> 00:03:19,583
+The normal approximation gives about zero point zero two three.
+
+55
+00:03:19,583 --> 00:03:23,680
+So roughly one survey in forty tells the wrong story that badly.
+
+56
+00:03:25,046 --> 00:03:27,276
+Now, the mistakes that cost marks.
+
+57
+00:03:28,686 --> 00:03:29,535
+Mistake one.
+
+58
+00:03:29,535 --> 00:03:32,366
+Leaving n out of the standard deviation.
+
+59
+00:03:33,796 --> 00:03:36,446
+It goes under the square root, on the bottom.
+
+60
+00:03:36,446 --> 00:03:40,686
+Without it, a sample of a thousand would be as noisy as a sample of one.
+
+61
+00:03:42,116 --> 00:03:42,976
+Mistake two.
+
+62
+00:03:42,976 --> 00:03:48,856
+Mixing up the count and the proportion, and writing that the mean of p hat is n p.
+
+63
+00:03:50,286 --> 00:03:52,946
+n p is the mean of the count, X.
+
+64
+00:03:52,946 --> 00:03:56,686
+The mean of the proportion, p hat, is just p.
+
+65
+00:03:58,106 --> 00:04:00,310
+Here's an exam style question.
+
+66
+00:04:00,310 --> 00:04:06,409
+Thirty six percent of a town cycles to work, and one hundred and forty four workers
+
+67
+00:04:06,409 --> 00:04:07,290
+are sampled.
+
+68
+00:04:07,290 --> 00:04:07,805
+Part a.
+
+69
+00:04:07,805 --> 00:04:11,185
+Find the mean and standard deviation of p hat.
+
+70
+00:04:11,185 --> 00:04:11,699
+Part b.
+
+71
+00:04:11,699 --> 00:04:16,254
+Estimate the probability that p hat is below zero point three.
+
+72
+00:04:16,254 --> 00:04:16,769
+Part c.
+
+73
+00:04:16,769 --> 00:04:22,206
+What sample size makes the standard deviation at most zero point zero two?
+
+74
+00:04:23,706 --> 00:04:25,976
+Pause the video and have a go first.
+
+75
+00:04:27,436 --> 00:04:28,359
+Welcome back.
+
+76
+00:04:28,359 --> 00:04:28,856
+Part a.
+
+77
+00:04:28,856 --> 00:04:31,200
+The mean is zero point three six.
+
+78
+00:04:31,200 --> 00:04:37,022
+The standard deviation is the square root of zero point three six times zero point
+
+79
+00:04:37,022 --> 00:04:42,206
+six four, over one hundred and forty four, which is zero point zero four.
+
+80
+00:04:43,716 --> 00:04:44,256
+Part b.
+
+81
+00:04:44,256 --> 00:04:50,115
+z is zero point three minus zero point three six, over zero point zero four.
+
+82
+00:04:50,115 --> 00:04:56,513
+That's negative one point five, so the probability is about zero point zero six six
+
+83
+00:04:56,513 --> 00:04:56,976
+eight.
+
+84
+00:04:58,366 --> 00:04:58,917
+Part c.
+
+85
+00:04:58,917 --> 00:05:05,132
+The square root of zero point two three zero four over n has to be at most zero
+
+86
+00:05:05,132 --> 00:05:06,312
+point zero two.
+
+87
+00:05:06,312 --> 00:05:12,684
+Square both sides, so zero point two three zero four over n is at most zero point
+
+88
+00:05:12,684 --> 00:05:14,257
+zero zero zero four.
+
+89
+00:05:14,257 --> 00:05:17,876
+So n is at least five hundred and seventy six.
+
+90
+00:05:19,296 --> 00:05:22,713
+So, the sample proportion in three lines.
+
+91
+00:05:22,713 --> 00:05:24,879
+p hat is the count over n.
+
+92
+00:05:24,879 --> 00:05:26,046
+Its mean is p.
+
+93
+00:05:26,046 --> 00:05:33,046
+Its standard deviation is the square root of p, one minus p, over n, and for large n
+
+94
+00:05:33,046 --> 00:05:34,796
+it's close to normal.
+
+95
+00:05:36,326 --> 00:05:41,299
+Next up in the playlist is confidence intervals for proportions, where you'll work
+
+96
+00:05:41,299 --> 00:05:42,876
+backwards from p hat to p.
+
+97
+00:05:44,366 --> 00:05:48,703
+And if you want more practice questions like these, the Show Your Working study
+
+98
+00:05:48,703 --> 00:05:50,789
+guide for your course is linked below.
+
+99
+00:05:50,789 --> 00:05:52,106
+See you in the next one.
