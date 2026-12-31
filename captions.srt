@@ -1,0 +1,531 @@
+1
+00:00:00,750 --> 00:00:07,173
+The roots of x squared minus six x plus four equals zero are alpha and beta.
+
+2
+00:00:07,173 --> 00:00:10,300
+Find alpha squared plus beta squared.
+
+3
+00:00:11,820 --> 00:00:16,671
+You could use the quadratic formula, get two ugly surds, square them both and add
+
+4
+00:00:16,671 --> 00:00:17,150
+them up.
+
+5
+00:00:18,660 --> 00:00:22,968
+Or you could never find the roots at all, and get the answer in one line.
+
+6
+00:00:22,968 --> 00:00:24,031
+It's twenty eight.
+
+7
+00:00:24,031 --> 00:00:24,680
+Here's how.
+
+8
+00:00:26,100 --> 00:00:32,034
+If the roots are alpha and beta, the quadratic is a times x minus alpha, times x
+
+9
+00:00:32,034 --> 00:00:32,850
+minus beta.
+
+10
+00:00:34,290 --> 00:00:36,125
+Expand the brackets.
+
+11
+00:00:36,125 --> 00:00:41,540
+x squared, minus alpha plus beta, times x, plus alpha beta.
+
+12
+00:00:42,990 --> 00:00:46,304
+Compare that with a x squared plus b x plus c.
+
+13
+00:00:46,304 --> 00:00:49,331
+The sum of the roots is negative b over a.
+
+14
+00:00:49,331 --> 00:00:51,060
+The product is c over a.
+
+15
+00:00:52,390 --> 00:00:54,264
+Cubics work the same way.
+
+16
+00:00:54,264 --> 00:00:57,413
+The sum of the roots is negative b over a.
+
+17
+00:00:57,413 --> 00:01:00,262
+The products in pairs add to c over a.
+
+18
+00:01:00,262 --> 00:01:04,010
+And the product of all three is negative d over a.
+
+19
+00:01:05,450 --> 00:01:06,697
+Notice the signs.
+
+20
+00:01:06,697 --> 00:01:08,823
+Negative, positive, negative.
+
+21
+00:01:08,823 --> 00:01:12,490
+They alternate, and that keeps going for quartics.
+
+22
+00:01:13,910 --> 00:01:14,914
+Example one.
+
+23
+00:01:14,914 --> 00:01:21,273
+Two x squared minus eight x plus three equals zero has roots alpha and beta.
+
+24
+00:01:21,273 --> 00:01:24,620
+Find one over alpha, plus one over beta.
+
+25
+00:01:26,090 --> 00:01:28,853
+Write down the sum and the product first.
+
+26
+00:01:28,853 --> 00:01:30,807
+The sum is negative b over a.
+
+27
+00:01:30,807 --> 00:01:34,918
+b is negative eight, so that's eight over two, which is four.
+
+28
+00:01:34,918 --> 00:01:36,940
+The product is three over two.
+
+29
+00:01:38,520 --> 00:01:41,467
+Now rewrite the question using only those two.
+
+30
+00:01:41,467 --> 00:01:44,286
+Put the fractions over a common denominator.
+
+31
+00:01:44,286 --> 00:01:46,720
+It's alpha plus beta, over alpha beta.
+
+32
+00:01:48,180 --> 00:01:51,880
+So that's four divided by three halves, which is eight thirds.
+
+33
+00:01:53,350 --> 00:01:54,668
+That's the whole game.
+
+34
+00:01:54,668 --> 00:01:58,860
+Whatever they ask for, rewrite it in terms of the sum and the product.
+
+35
+00:02:00,280 --> 00:02:01,284
+Example two.
+
+36
+00:02:01,284 --> 00:02:07,561
+x cubed, minus ten x squared, plus thirty one x, minus thirty, equals zero.
+
+37
+00:02:07,561 --> 00:02:10,657
+One root is the sum of the other two.
+
+38
+00:02:10,657 --> 00:02:11,410
+Solve it.
+
+39
+00:02:12,830 --> 00:02:17,720
+Call the roots alpha, beta and gamma, with alpha equal to beta plus gamma.
+
+40
+00:02:19,210 --> 00:02:21,283
+The sum of all three is ten.
+
+41
+00:02:21,283 --> 00:02:26,390
+But beta plus gamma is alpha, so two alpha is ten, and alpha is five.
+
+42
+00:02:27,880 --> 00:02:30,664
+The product of all three is thirty.
+
+43
+00:02:30,664 --> 00:02:36,153
+Alpha is five, so beta times gamma is thirty over five, which is six.
+
+44
+00:02:36,153 --> 00:02:38,380
+And beta plus gamma is five.
+
+45
+00:02:39,860 --> 00:02:43,391
+Two numbers that add to five and multiply to six.
+
+46
+00:02:43,391 --> 00:02:44,400
+Two and three.
+
+47
+00:02:45,900 --> 00:02:48,957
+So the roots are two, three and five.
+
+48
+00:02:48,957 --> 00:02:51,187
+Quick check with the pairs.
+
+49
+00:02:51,187 --> 00:02:54,657
+Six, plus fifteen, plus ten is thirty one.
+
+50
+00:02:54,657 --> 00:02:55,400
+It works.
+
+51
+00:02:56,820 --> 00:02:58,039
+Now, multiplicity.
+
+52
+00:02:58,039 --> 00:03:03,050
+That's how many times a root is repeated, and you can see it on the graph.
+
+53
+00:03:04,460 --> 00:03:05,379
+A single root.
+
+54
+00:03:05,379 --> 00:03:08,070
+The curve cuts straight through the axis.
+
+55
+00:03:09,490 --> 00:03:10,430
+A double root.
+
+56
+00:03:10,430 --> 00:03:13,586
+The factor is squared, so it can't change sign.
+
+57
+00:03:13,586 --> 00:03:16,540
+The curve touches the axis and turns around.
+
+58
+00:03:17,980 --> 00:03:18,871
+A triple root.
+
+59
+00:03:18,871 --> 00:03:21,228
+The curve flattens out, then crosses.
+
+60
+00:03:21,228 --> 00:03:23,520
+It looks like the middle of x cubed.
+
+61
+00:03:24,990 --> 00:03:30,102
+In general, an even multiplicity touches, and an odd multiplicity crosses.
+
+62
+00:03:30,102 --> 00:03:31,760
+And there's a neat fact.
+
+63
+00:03:31,760 --> 00:03:37,425
+A double root of P is also a root of the derivative, because the gradient there is
+
+64
+00:03:37,425 --> 00:03:37,770
+zero.
+
+65
+00:03:39,113 --> 00:03:40,366
+Example three.
+
+66
+00:03:40,366 --> 00:03:44,752
+x cubed minus three x plus two has a double root.
+
+67
+00:03:44,752 --> 00:03:46,453
+Find all its roots.
+
+68
+00:03:47,933 --> 00:03:51,234
+At a double root, the derivative is zero too.
+
+69
+00:03:51,234 --> 00:03:54,609
+The derivative is three x squared minus three.
+
+70
+00:03:54,609 --> 00:03:56,663
+So x is one or negative one.
+
+71
+00:03:58,153 --> 00:04:00,723
+Only one of those can be the double root.
+
+72
+00:04:00,723 --> 00:04:01,664
+Test them in P.
+
+73
+00:04:01,664 --> 00:04:04,923
+P of one is one minus three plus two, which is zero.
+
+74
+00:04:04,923 --> 00:04:06,553
+P of negative one is four.
+
+75
+00:04:06,553 --> 00:04:08,183
+So the double root is one.
+
+76
+00:04:09,633 --> 00:04:10,695
+Now use the sum.
+
+77
+00:04:10,695 --> 00:04:14,147
+There's no x squared term, so the roots add to zero.
+
+78
+00:04:14,147 --> 00:04:19,193
+One plus one plus the third root is zero, so the third root is negative two.
+
+79
+00:04:20,673 --> 00:04:22,010
+And the graph agrees.
+
+80
+00:04:22,010 --> 00:04:25,003
+It crosses at negative two, and touches at one.
+
+81
+00:04:26,423 --> 00:04:29,466
+Back to x squared minus six x plus four.
+
+82
+00:04:29,466 --> 00:04:33,726
+The sum of the roots is negative b over a, which is six.
+
+83
+00:04:33,726 --> 00:04:36,693
+The product is c over a, which is four.
+
+84
+00:04:38,133 --> 00:04:41,417
+Now we want alpha squared plus beta squared.
+
+85
+00:04:41,417 --> 00:04:44,403
+Start with alpha plus beta, all squared.
+
+86
+00:04:45,883 --> 00:04:51,282
+That expands to alpha squared, plus two alpha beta, plus beta squared.
+
+87
+00:04:51,282 --> 00:04:53,673
+So take off the two alpha beta.
+
+88
+00:04:55,093 --> 00:05:00,093
+Alpha squared plus beta squared is the sum squared, minus twice the product.
+
+89
+00:05:01,523 --> 00:05:03,396
+Thirty six minus eight.
+
+90
+00:05:03,396 --> 00:05:04,455
+Twenty eight.
+
+91
+00:05:04,455 --> 00:05:07,143
+And we never found alpha or beta.
+
+92
+00:05:08,563 --> 00:05:10,793
+Now, the mistakes that cost marks.
+
+93
+00:05:12,253 --> 00:05:13,177
+Mistake one.
+
+94
+00:05:13,177 --> 00:05:15,717
+Losing the minus sign on the sum.
+
+95
+00:05:15,717 --> 00:05:21,953
+For x squared plus five x plus three, students write alpha plus beta equals five.
+
+96
+00:05:23,453 --> 00:05:25,365
+It's negative b over a.
+
+97
+00:05:25,365 --> 00:05:27,693
+So the sum is negative five.
+
+98
+00:05:29,133 --> 00:05:30,019
+Mistake two.
+
+99
+00:05:30,019 --> 00:05:34,743
+Saying alpha squared plus beta squared is just the sum, squared.
+
+100
+00:05:36,213 --> 00:05:38,157
+You've left out the middle term.
+
+101
+00:05:38,157 --> 00:05:40,343
+You have to subtract two alpha beta.
+
+102
+00:05:41,763 --> 00:05:44,335
+Here's an exam style question.
+
+103
+00:05:44,335 --> 00:05:51,537
+P of x equals x cubed, plus a x squared, plus b x, plus twelve, has a double root at
+
+104
+00:05:51,537 --> 00:05:52,652
+x equals two.
+
+105
+00:05:52,652 --> 00:05:55,653
+Find a and b, and sketch the graph.
+
+106
+00:05:57,033 --> 00:05:59,393
+Pause the video and have a go first.
+
+107
+00:06:00,863 --> 00:06:01,962
+Welcome back.
+
+108
+00:06:01,962 --> 00:06:05,088
+The roots are two, two, and one more.
+
+109
+00:06:05,088 --> 00:06:05,933
+Call it r.
+
+110
+00:06:07,293 --> 00:06:11,354
+Start with the product, because it only has r in it.
+
+111
+00:06:11,354 --> 00:06:15,181
+The product is minus the constant term, over one.
+
+112
+00:06:15,181 --> 00:06:18,617
+So two times two times r is negative twelve.
+
+113
+00:06:18,617 --> 00:06:20,413
+So r is negative three.
+
+114
+00:06:21,883 --> 00:06:25,398
+The sum is two plus two minus three, which is one.
+
+115
+00:06:25,398 --> 00:06:31,164
+The rule says that's minus the x squared coefficient, and here that coefficient is
+
+116
+00:06:31,164 --> 00:06:31,797
+called a.
+
+117
+00:06:31,797 --> 00:06:33,273
+So a is negative one.
+
+118
+00:06:34,763 --> 00:06:35,523
+The pairs.
+
+119
+00:06:35,523 --> 00:06:37,194
+Two times two is four.
+
+120
+00:06:37,194 --> 00:06:42,436
+Two times negative three is negative six, and there are two of those.
+
+121
+00:06:42,436 --> 00:06:45,171
+Four minus twelve is negative eight.
+
+122
+00:06:45,171 --> 00:06:49,653
+The pairs add to the x coefficient, so b is negative eight.
+
+123
+00:06:51,113 --> 00:06:55,393
+So P of x is x minus two squared, times x plus three.
+
+124
+00:06:56,873 --> 00:07:02,430
+For the sketch, it crosses at negative three, touches at two, and cuts the y axis at
+
+125
+00:07:02,430 --> 00:07:02,893
+twelve.
+
+126
+00:07:04,313 --> 00:07:05,470
+So, three things.
+
+127
+00:07:05,470 --> 00:07:09,894
+The sum is negative b over a, and the signs alternate from there.
+
+128
+00:07:09,894 --> 00:07:14,045
+Rewrite whatever they ask for using the sum and the products.
+
+129
+00:07:14,045 --> 00:07:18,673
+And on a graph, even multiplicity touches, odd multiplicity crosses.
+
+130
+00:07:20,123 --> 00:07:22,783
+Next up is conic sections and loci.
+
+131
+00:07:24,213 --> 00:07:28,611
+And if you want more practice questions like these, the Show Your Working study
+
+132
+00:07:28,611 --> 00:07:30,727
+guide for your course is linked below.
+
+133
+00:07:30,727 --> 00:07:32,063
+See you in the next one.
