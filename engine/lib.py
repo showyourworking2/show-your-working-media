@@ -1,7 +1,7 @@
 """Building blocks that video specs use to describe on-screen elements (Show Your Working reel style)."""
 
-def graph(gid, w, h, xr, yr, fns, points=(), shade=None, labels=(), axis="x"):
-    """SVG graph. fns: [(callable, "ink"|"blue"|"maroon")]. points: [(x, y)]. shade: [(x0, x1)] along the axis.
+def graph(gid, w, h, xr, yr, fns, points=(), shade=None, labels=(), axis="x", opens=()):
+    """SVG graph. opens: [(x, y)] excluded points (open dots); a label may be (x, y, text) to sit beside a point. fns: [(callable, "ink"|"blue"|"maroon")]. points: [(x, y)]. shade: [(x0, x1)] along the axis.
     labels: [(x, text)] under the x axis."""
     (a, b), (c, d) = xr, yr
     X = lambda x: 30 + (x - a) / (b - a) * (w - 60)
@@ -33,7 +33,13 @@ def graph(gid, w, h, xr, yr, fns, points=(), shade=None, labels=(), axis="x"):
             out.append(f'<path d="M{" L".join(s)}" class="curve {cls} draw" pathLength="1"/>')
     for (px, py) in points:
         out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="11" class="pt pop"/>')
-    for (lx, s) in labels:
+    for (px, py) in opens:
+        out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="10" class="pt pop" style="fill:#fff;stroke:#7a1f3d;stroke-width:5"/>')
+    for lab in labels:
+        if len(lab) == 3:
+            out.append(f'<text x="{X(lab[0])+20:.1f}" y="{Y(lab[1])-4:.1f}" class="glab pop" text-anchor="start">{lab[2]}</text>')
+            continue
+        lx, s = lab
         dx = -14 if lx < 0 else 14
         out.append(f'<text x="{X(lx)+dx:.1f}" y="{Y(0)+42:.1f}" class="glab pop" text-anchor="{"end" if lx < 0 else "start"}">{s}</text>')
     out.append("</svg>")
