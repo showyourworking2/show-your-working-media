@@ -1,0 +1,511 @@
+1
+00:00:00,750 --> 00:00:03,704
+What's the argument of negative one plus i?
+
+2
+00:00:03,704 --> 00:00:09,130
+Your calculator says inverse tan of negative one, which is negative pi on four.
+
+3
+00:00:10,620 --> 00:00:13,406
+That angle points down and to the right.
+
+4
+00:00:13,406 --> 00:00:16,609
+But negative one plus i is up and to the left.
+
+5
+00:00:16,609 --> 00:00:20,300
+The calculator gave you the exact opposite direction.
+
+6
+00:00:21,720 --> 00:00:22,788
+It isn't broken.
+
+7
+00:00:22,788 --> 00:00:25,658
+You just have to look at the picture first.
+
+8
+00:00:25,658 --> 00:00:27,260
+Let's fix this for good.
+
+9
+00:00:28,680 --> 00:00:32,978
+To plot a complex number a plus b i, go a across and b up.
+
+10
+00:00:32,978 --> 00:00:35,720
+The horizontal axis is the real axis.
+
+11
+00:00:35,720 --> 00:00:38,610
+The vertical one is the imaginary axis.
+
+12
+00:00:40,100 --> 00:00:43,323
+The modulus is the distance from the origin to z.
+
+13
+00:00:43,323 --> 00:00:44,376
+It's Pythagoras.
+
+14
+00:00:44,376 --> 00:00:47,270
+The square root of a squared plus b squared.
+
+15
+00:00:48,770 --> 00:00:53,307
+The argument is the angle, measured from the positive real axis.
+
+16
+00:00:53,307 --> 00:00:55,150
+Anticlockwise is positive.
+
+17
+00:00:55,150 --> 00:00:56,710
+Clockwise is negative.
+
+18
+00:00:58,160 --> 00:01:01,965
+You could keep going round forever, so we pick one answer.
+
+19
+00:01:01,965 --> 00:01:07,280
+The principal argument, capital Arg, is greater than negative pi, and at most pi.
+
+20
+00:01:08,660 --> 00:01:10,196
+Zero is the odd one out.
+
+21
+00:01:10,196 --> 00:01:15,250
+Its modulus is zero, and it has no argument, because it doesn't point anywhere.
+
+22
+00:01:16,670 --> 00:01:17,720
+Example one.
+
+23
+00:01:17,720 --> 00:01:20,434
+z equals one plus root three i.
+
+24
+00:01:20,434 --> 00:01:23,410
+Find the modulus and the argument.
+
+25
+00:01:24,890 --> 00:01:29,651
+The modulus is the square root of one squared plus root three squared.
+
+26
+00:01:29,651 --> 00:01:31,760
+That's root four, which is two.
+
+27
+00:01:33,260 --> 00:01:34,117
+Now plot it.
+
+28
+00:01:34,117 --> 00:01:36,760
+One across, about one point seven up.
+
+29
+00:01:36,760 --> 00:01:41,260
+It's in the first quadrant, so inverse tan works straight away.
+
+30
+00:01:42,750 --> 00:01:45,442
+Tan theta is root three over one.
+
+31
+00:01:45,442 --> 00:01:47,970
+So the argument is pi on three.
+
+32
+00:01:49,390 --> 00:01:53,142
+In the other quadrants, find the reference angle first.
+
+33
+00:01:53,142 --> 00:01:56,621
+That's the acute angle between z and the real axis.
+
+34
+00:01:56,621 --> 00:02:00,510
+Ignore the minus signs, and take inverse tan of b over a.
+
+35
+00:02:02,000 --> 00:02:04,058
+Then use the picture.
+
+36
+00:02:04,058 --> 00:02:06,705
+First quadrant, it's alpha.
+
+37
+00:02:06,705 --> 00:02:08,959
+Second, pi minus alpha.
+
+38
+00:02:08,959 --> 00:02:11,116
+Third, alpha minus pi.
+
+39
+00:02:11,116 --> 00:02:13,370
+Fourth, negative alpha.
+
+40
+00:02:14,760 --> 00:02:15,869
+Example two.
+
+41
+00:02:15,869 --> 00:02:20,120
+z equals negative two root three, minus two i.
+
+42
+00:02:21,600 --> 00:02:25,471
+The modulus is the square root of twelve plus four.
+
+43
+00:02:25,471 --> 00:02:25,850
+Four.
+
+44
+00:02:27,290 --> 00:02:33,184
+The reference angle has tan of two over two root three, which is one over root
+
+45
+00:02:33,184 --> 00:02:33,638
+three.
+
+46
+00:02:33,638 --> 00:02:35,300
+So alpha is pi on six.
+
+47
+00:02:36,700 --> 00:02:40,679
+Both parts are negative, so it's the third quadrant.
+
+48
+00:02:40,679 --> 00:02:43,358
+The argument is pi on six minus pi.
+
+49
+00:02:43,358 --> 00:02:45,730
+That's negative five pi on six.
+
+50
+00:02:47,200 --> 00:02:50,557
+If z is on an axis, don't calculate anything.
+
+51
+00:02:50,557 --> 00:02:54,287
+Negative three points left, so its argument is pi.
+
+52
+00:02:54,287 --> 00:02:58,390
+Negative two i points down, so it's negative pi on two.
+
+53
+00:02:59,810 --> 00:03:01,012
+Example three.
+
+54
+00:03:01,012 --> 00:03:04,532
+What do adding and conjugating look like?
+
+55
+00:03:04,532 --> 00:03:09,340
+Take z equals three plus i, and w equals one plus two i.
+
+56
+00:03:10,850 --> 00:03:12,818
+The sum is four plus three i.
+
+57
+00:03:12,818 --> 00:03:16,415
+On the picture, it's the diagonal of a parallelogram.
+
+58
+00:03:16,415 --> 00:03:19,197
+Complex numbers add exactly like vectors.
+
+59
+00:03:19,197 --> 00:03:22,930
+We'll get to the dashed one below the axis in a second.
+
+60
+00:03:24,400 --> 00:03:27,923
+The difference, z minus w, is two minus i.
+
+61
+00:03:27,923 --> 00:03:33,460
+Its modulus is root five, and that's the distance between z and w.
+
+62
+00:03:34,940 --> 00:03:37,568
+The conjugate of z is three minus i.
+
+63
+00:03:37,568 --> 00:03:43,190
+Flip the sign of the imaginary part, and you've reflected z in the real axis.
+
+64
+00:03:44,710 --> 00:03:46,140
+That's the dashed line.
+
+65
+00:03:46,140 --> 00:03:51,360
+So the conjugate has the same modulus, and the opposite argument, as long as z isn't
+
+66
+00:03:51,360 --> 00:03:52,790
+a negative real number.
+
+67
+00:03:54,146 --> 00:03:56,237
+Back to negative one plus i.
+
+68
+00:03:56,237 --> 00:03:57,282
+Picture first.
+
+69
+00:03:57,282 --> 00:03:58,551
+One left, one up.
+
+70
+00:03:58,551 --> 00:04:00,866
+So it's in the second quadrant.
+
+71
+00:04:02,346 --> 00:04:05,544
+The modulus is the square root of one plus one.
+
+72
+00:04:05,544 --> 00:04:06,156
+Root two.
+
+73
+00:04:07,616 --> 00:04:08,910
+Reference angle.
+
+74
+00:04:08,910 --> 00:04:10,688
+Ignore the minus sign.
+
+75
+00:04:10,688 --> 00:04:13,356
+Inverse tan of one is pi on four.
+
+76
+00:04:14,816 --> 00:04:17,666
+Second quadrant means pi minus that.
+
+77
+00:04:17,666 --> 00:04:20,516
+So the argument is three pi on four.
+
+78
+00:04:20,516 --> 00:04:22,416
+Not negative pi on four.
+
+79
+00:04:23,896 --> 00:04:30,972
+Your calculator only sees b over a, and negative one plus i has the same b over a as
+
+80
+00:04:30,972 --> 00:04:31,983
+one minus i.
+
+81
+00:04:31,983 --> 00:04:34,426
+The picture tells them apart.
+
+82
+00:04:35,846 --> 00:04:37,966
+Now, the mistakes that cost marks.
+
+83
+00:04:39,376 --> 00:04:40,229
+Mistake one.
+
+84
+00:04:40,229 --> 00:04:42,360
+Putting the i into Pythagoras.
+
+85
+00:04:42,360 --> 00:04:48,185
+For three minus four i, students square negative four i, get negative sixteen, and
+
+86
+00:04:48,185 --> 00:04:50,956
+end up with the root of negative seven.
+
+87
+00:04:52,396 --> 00:04:53,933
+Only use the numbers.
+
+88
+00:04:53,933 --> 00:04:55,689
+Three and negative four.
+
+89
+00:04:55,689 --> 00:04:58,470
+The root of nine plus sixteen is five.
+
+90
+00:04:58,470 --> 00:05:03,446
+A modulus is a distance, so it's never negative and never imaginary.
+
+91
+00:05:04,786 --> 00:05:05,879
+Mistake two.
+
+92
+00:05:05,879 --> 00:05:07,155
+Going past pi.
+
+93
+00:05:07,155 --> 00:05:12,166
+For negative one minus i, students say five pi on four.
+
+94
+00:05:13,656 --> 00:05:17,688
+The direction is right, but it isn't the principal argument.
+
+95
+00:05:17,688 --> 00:05:18,763
+Take off two pi.
+
+96
+00:05:18,763 --> 00:05:20,846
+It's negative three pi on four.
+
+97
+00:05:22,266 --> 00:05:24,955
+Here's an exam style question.
+
+98
+00:05:24,955 --> 00:05:28,181
+z equals two minus two root three i.
+
+99
+00:05:28,181 --> 00:05:28,809
+Part a.
+
+100
+00:05:28,809 --> 00:05:32,842
+Find the modulus and principal argument of z.
+
+101
+00:05:32,842 --> 00:05:33,469
+Part b.
+
+102
+00:05:33,469 --> 00:05:36,786
+Plot z, its conjugate, and their sum.
+
+103
+00:05:36,786 --> 00:05:37,413
+Part c.
+
+104
+00:05:37,413 --> 00:05:41,536
+Find the distance between z and its conjugate.
+
+105
+00:05:42,976 --> 00:05:45,226
+Pause the video and have a go first.
+
+106
+00:05:46,666 --> 00:05:47,685
+Welcome back.
+
+107
+00:05:47,685 --> 00:05:48,233
+Part a.
+
+108
+00:05:48,233 --> 00:05:53,406
+The modulus is the square root of four plus twelve, which is four.
+
+109
+00:05:54,896 --> 00:05:59,353
+The reference angle has tan of root three, so it's pi on three.
+
+110
+00:05:59,353 --> 00:06:02,465
+Real part positive, imaginary part negative.
+
+111
+00:06:02,465 --> 00:06:07,276
+That's the fourth quadrant, so the argument is negative pi on three.
+
+112
+00:06:08,606 --> 00:06:09,167
+Part b.
+
+113
+00:06:09,167 --> 00:06:12,610
+The conjugate is two plus two root three i.
+
+114
+00:06:12,610 --> 00:06:15,893
+Add them, and the imaginary parts cancel.
+
+115
+00:06:15,893 --> 00:06:18,616
+The sum is four, on the real axis.
+
+116
+00:06:20,036 --> 00:06:25,405
+On the plot, z and its conjugate are reflections of each other, and four is the far
+
+117
+00:06:25,405 --> 00:06:27,216
+corner of the parallelogram.
+
+118
+00:06:28,656 --> 00:06:29,229
+Part c.
+
+119
+00:06:29,229 --> 00:06:33,483
+z minus its conjugate is negative four root three i.
+
+120
+00:06:33,483 --> 00:06:36,346
+So the distance is four root three.
+
+121
+00:06:37,766 --> 00:06:39,108
+So, plot it first.
+
+122
+00:06:39,108 --> 00:06:41,866
+The modulus is Pythagoras, with no i.
+
+123
+00:06:41,866 --> 00:06:47,309
+For the argument, find the reference angle, then let the quadrant decide.
+
+124
+00:06:47,309 --> 00:06:50,216
+And keep it between negative pi and pi.
+
+125
+00:06:51,716 --> 00:06:56,426
+Next up is polar form, where modulus and argument do the multiplying for you.
+
+126
+00:06:57,946 --> 00:07:02,311
+And if you want more practice questions like these, the Show Your Working study
+
+127
+00:07:02,311 --> 00:07:04,410
+guide for your course is linked below.
+
+128
+00:07:04,410 --> 00:07:05,736
+See you in the next one.

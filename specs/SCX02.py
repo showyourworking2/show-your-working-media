@@ -17,7 +17,7 @@ def card(eq, g, cap, c=""): return '<div class="card"><div class="eq %s">%s</div
 SIGN = "And if you want more practice questions like these, the Show Your Working study guide for your course is linked below. See you in the next one."
 
 
-ZB = '<span style="text-decoration:overline">z</span>'
+ZB = '<span style="display:inline-block;line-height:.72;border-top:.075em solid currentColor">z</span>'
 
 SCENES = []
 SCENES.append(dict(padtop=80, label="The hook", layout="center", beats=[

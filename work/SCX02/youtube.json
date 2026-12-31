@@ -1,0 +1,42 @@
+{
+ "title": "Argand Plane: Why arg(−1 + i) Isn't −π/4",
+ "description": "How to plot complex numbers on the Argand plane and find the modulus and principal argument in every quadrant, plus what adding and conjugating look like.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The calculator's wrong answer\n0:28 Plotting, modulus and argument\n1:16 Example 1: first quadrant\n1:49 Example 2: the other quadrants\n2:59 Example 3: adding and conjugates\n3:53 Back to −1 + i\n4:35 Common mistakes that cost marks\n5:21 Exam-style question\n6:37 Summary\n\nWhat's covered\n• Plotting complex numbers on the Argand plane\n• Finding the modulus\n• Finding the principal argument in all four quadrants\n• Adding complex numbers as vectors\n• The conjugate as a reflection\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 2, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know basic complex number arithmetic and exact trig values.\n\nShow your working.\n\n#maths #complexnumbers #specialistmaths",
+ "tags": [
+  "argand plane",
+  "argand diagram",
+  "modulus and argument",
+  "principal argument",
+  "complex numbers",
+  "complex conjugate",
+  "modulus of a complex number",
+  "specialist maths",
+  "extension 2",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 2 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:16 Find the modulus and argument of 1 + √3 i.",
+  "1:49 Find the modulus and principal argument of −2√3 − 2i.",
+  "2:59 For z = 3 + i and w = 1 + 2i, find z + w and |z − w|.",
+  "3:54 Find the principal argument of −1 + i.",
+  "5:22 z = 2 − 2√3 i. Find |z|, Arg z, and the distance between z and its conjugate."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "NSW Maths Extension 2 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

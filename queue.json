@@ -15337,11 +15337,12 @@
     }
    ],
    "order": 245,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "2e199f890c979ac4b565329ebbf3ea030d877246"
   },
   {
    "id": "SCX08",

@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T20:56",
-   "text": "Interactive run: TRI02 and its Short published (public)"
-  },
-  {
    "at": "2026-12-24T21:28",
    "text": "Interactive run: SPR09 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T17:47",
    "text": "Made 'Geometric Proofs Using Vectors: 5 Facts, 5 Proofs' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:47",
+   "text": "Made 'Argand Plane: Why arg(−1 + i) Isn't −π/4' (+ Short): ready for the next upload"
   }
  ]
 }
