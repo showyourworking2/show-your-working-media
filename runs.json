@@ -77,10 +77,6 @@
  "log": [
   {
    "at": "2026-12-31T15:11",
-   "text": "Made 'Integrals That Give Inverse Trig: Spot Them in 3 Checks' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T15:11",
    "text": "Made 'Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart' (+ Short): ready for the next upload"
   },
   {
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T23:51",
    "text": "Interactive run: EXP05 and its Short published (public)"
+  },
+  {
+   "at": "2027-01-01T00:17",
+   "text": "Interactive run: EXP07 and its Short published (public)"
   }
  ]
 }

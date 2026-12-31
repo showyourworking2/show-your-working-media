@@ -16445,13 +16445,26 @@
     }
    ],
    "order": 256,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "8Zcj8wsx63c",
+   "publish_at": "2027-01-01T00:17:36+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Magnitude 8 isn't twice magnitude 4 #shorts",
+     "status": "live",
+     "yt_id": "MFtAHV_X3LM",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/40a3be7eaef65246c4ac3c77516bd585e1d5a868/short0.mp4",
+     "ig_caption_file": "work/EXP07/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868",
-   "claimed_at": "2026-12-31T13:51:06.270452+00:00"
+   "claimed_at": "2026-12-31T13:51:06.270452+00:00",
+   "yt_title": "Log Scales: Why Magnitude 8 Is 10 000 × Magnitude 4"
   },
   {
    "id": "CAL02",
