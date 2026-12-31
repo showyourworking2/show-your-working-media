@@ -17383,13 +17383,26 @@
     }
    ],
    "order": 267,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "utfLQegeyOk",
+   "publish_at": "2027-01-01T03:40:51+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "52% in a poll does NOT mean winning #shorts",
+     "status": "live",
+     "yt_id": "xzYEHTquE6w",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/ba97de5a4c581b813356f0d5f14525a9bd4a998d/short0.mp4",
+     "ig_caption_file": "work/PRB17/short0.json"
+    }
+   ],
    "notes": "",
    "claimed_at": "2026-12-31T17:23:09+00:00",
-   "upload_sha": "ba97de5a4c581b813356f0d5f14525a9bd4a998d"
+   "upload_sha": "ba97de5a4c581b813356f0d5f14525a9bd4a998d",
+   "yt_title": "Confidence Intervals for Proportions in 3 Steps"
   },
   {
    "id": "FIN15",
