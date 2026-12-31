@@ -1,0 +1,451 @@
+1
+00:00:00,750 --> 00:00:03,765
+x equals one plus three cos t.
+
+2
+00:00:03,765 --> 00:00:06,880
+y equals two plus three sine t.
+
+3
+00:00:06,880 --> 00:00:08,790
+What shape is that?
+
+4
+00:00:10,220 --> 00:00:12,679
+Most students start a table.
+
+5
+00:00:12,679 --> 00:00:16,895
+t is zero, find x, find y, plot a point, repeat.
+
+6
+00:00:16,895 --> 00:00:20,760
+Ten points later, they've got a wobbly blob.
+
+7
+00:00:22,240 --> 00:00:26,980
+You can name the shape, the centre and the size in two lines of working.
+
+8
+00:00:26,980 --> 00:00:29,350
+Let me show you how to get rid of t.
+
+9
+00:00:30,770 --> 00:00:32,819
+Normally, y depends on x.
+
+10
+00:00:32,819 --> 00:00:39,540
+In parametric form, x and y both depend on a third variable, called the parameter.
+
+11
+00:00:39,540 --> 00:00:40,770
+Usually it's t.
+
+12
+00:00:42,280 --> 00:00:43,790
+Think of t as time.
+
+13
+00:00:43,790 --> 00:00:49,115
+At each time, x says how far across you are, and y says how far up.
+
+14
+00:00:49,115 --> 00:00:52,930
+As t changes, the point moves and draws a curve.
+
+15
+00:00:54,410 --> 00:00:58,261
+The Cartesian equation is the one with just x and y in it.
+
+16
+00:00:58,261 --> 00:01:00,120
+To find it, you eliminate t.
+
+17
+00:01:01,540 --> 00:01:03,481
+There are two ways to do that.
+
+18
+00:01:03,481 --> 00:01:08,720
+If you can, make t the subject of one equation, and substitute it into the other.
+
+19
+00:01:10,200 --> 00:01:14,098
+If there's sine and cos, use an identity instead.
+
+20
+00:01:14,098 --> 00:01:17,360
+Sine squared plus cos squared equals one.
+
+21
+00:01:18,780 --> 00:01:19,822
+Example one.
+
+22
+00:01:19,822 --> 00:01:26,680
+x equals two t plus one, y equals four t minus three, for t from zero to three.
+
+23
+00:01:28,160 --> 00:01:31,195
+Make t the subject of the x equation.
+
+24
+00:01:31,195 --> 00:01:33,410
+t is x minus one, over two.
+
+25
+00:01:34,830 --> 00:01:36,450
+Substitute into y.
+
+26
+00:01:36,450 --> 00:01:40,500
+Four times x minus one over two, minus three.
+
+27
+00:01:41,980 --> 00:01:44,952
+That's two x minus two, minus three.
+
+28
+00:01:44,952 --> 00:01:47,346
+So y equals two x minus five.
+
+29
+00:01:47,346 --> 00:01:49,080
+It's a straight line.
+
+30
+00:01:50,560 --> 00:01:54,039
+But t is limited, so it isn't the whole line.
+
+31
+00:01:54,039 --> 00:01:57,749
+At t equals zero, you're at one, negative three.
+
+32
+00:01:57,749 --> 00:02:00,919
+At t equals three, you're at seven, nine.
+
+33
+00:02:00,919 --> 00:02:04,320
+So it's a segment, with x from one to seven.
+
+34
+00:02:05,740 --> 00:02:06,940
+Example two.
+
+35
+00:02:06,940 --> 00:02:10,940
+x equals four t, y equals two t squared.
+
+36
+00:02:12,360 --> 00:02:13,519
+Same method.
+
+37
+00:02:13,519 --> 00:02:15,160
+t is x over four.
+
+38
+00:02:16,620 --> 00:02:19,925
+So y is two times x over four, all squared.
+
+39
+00:02:19,925 --> 00:02:24,920
+That's two x squared over sixteen, which is x squared over eight.
+
+40
+00:02:26,420 --> 00:02:28,930
+It's a parabola with its vertex at the origin.
+
+41
+00:02:30,410 --> 00:02:33,234
+There's a standard pattern here.
+
+42
+00:02:33,234 --> 00:02:40,206
+x equals two a t, y equals a t squared, always gives x squared equals four a y.
+
+43
+00:02:40,206 --> 00:02:44,001
+Here a is two, so x squared equals eight y.
+
+44
+00:02:44,001 --> 00:02:45,060
+Same answer.
+
+45
+00:02:46,480 --> 00:02:47,795
+Example three.
+
+46
+00:02:47,795 --> 00:02:53,900
+x equals four cos t, y equals four sine t, for t from zero to pi.
+
+47
+00:02:55,420 --> 00:02:58,594
+There's sine and cos, so square and add.
+
+48
+00:02:58,594 --> 00:03:05,180
+x squared plus y squared equals sixteen cos squared t, plus sixteen sine squared t.
+
+49
+00:03:06,660 --> 00:03:10,225
+Take out the sixteen, and the bracket is one.
+
+50
+00:03:10,225 --> 00:03:13,632
+So x squared plus y squared equals sixteen.
+
+51
+00:03:13,632 --> 00:03:16,880
+A circle, centre the origin, radius four.
+
+52
+00:03:18,320 --> 00:03:20,208
+Now check the t values.
+
+53
+00:03:20,208 --> 00:03:25,462
+From zero to pi, sine is never negative, so y is never negative.
+
+54
+00:03:25,462 --> 00:03:27,350
+It's only the top half.
+
+55
+00:03:28,810 --> 00:03:30,569
+And it has a direction.
+
+56
+00:03:30,569 --> 00:03:36,688
+It starts at four, zero, and goes anticlockwise, over the top, to negative four,
+
+57
+00:03:36,688 --> 00:03:37,070
+zero.
+
+58
+00:03:38,424 --> 00:03:44,824
+Back to x equals one plus three cos t, y equals two plus three sine t.
+
+59
+00:03:46,304 --> 00:03:49,525
+Get the cos and sine on their own first.
+
+60
+00:03:49,525 --> 00:03:51,699
+Three cos t is x minus one.
+
+61
+00:03:51,699 --> 00:03:53,954
+Three sine t is y minus two.
+
+62
+00:03:55,434 --> 00:03:56,901
+Square them and add.
+
+63
+00:03:56,901 --> 00:04:00,787
+Nine cos squared plus nine sine squared is just nine.
+
+64
+00:04:00,787 --> 00:04:05,334
+So x minus one squared, plus y minus two squared, equals nine.
+
+65
+00:04:06,784 --> 00:04:08,178
+That's a circle.
+
+66
+00:04:08,178 --> 00:04:09,572
+Centre one, two.
+
+67
+00:04:09,572 --> 00:04:10,705
+Radius three.
+
+68
+00:04:10,705 --> 00:04:13,754
+Two lines of working, and no table.
+
+69
+00:04:15,234 --> 00:04:16,901
+And it works in reverse.
+
+70
+00:04:16,901 --> 00:04:22,597
+To write a circle in parametric form, it's the centre, plus the radius times cos t
+
+71
+00:04:22,597 --> 00:04:24,264
+for x, and sine t for y.
+
+72
+00:04:25,684 --> 00:04:27,924
+Now, the mistakes that cost marks.
+
+73
+00:04:29,334 --> 00:04:30,210
+Mistake one.
+
+74
+00:04:30,210 --> 00:04:31,596
+Squaring too early.
+
+75
+00:04:31,596 --> 00:04:37,579
+Here, students ignore the one and the two, and get x squared plus y squared equals
+
+76
+00:04:37,579 --> 00:04:37,944
+nine.
+
+77
+00:04:39,394 --> 00:04:41,080
+Move them across first.
+
+78
+00:04:41,080 --> 00:04:44,744
+It's x minus one and y minus two that get squared.
+
+79
+00:04:46,214 --> 00:04:47,197
+Mistake two.
+
+80
+00:04:47,197 --> 00:04:49,571
+Missing a hidden restriction.
+
+81
+00:04:49,571 --> 00:04:56,368
+For x equals t squared, y equals t squared plus one, students write y equals x plus
+
+82
+00:04:56,368 --> 00:04:57,514
+one, and stop.
+
+83
+00:04:59,044 --> 00:05:03,209
+But t squared is never negative, so x is never negative.
+
+84
+00:05:03,209 --> 00:05:04,994
+It's only half the line.
+
+85
+00:05:04,994 --> 00:05:07,894
+Always ask which x values are possible.
+
+86
+00:05:09,314 --> 00:05:11,676
+Here's an exam style question.
+
+87
+00:05:11,676 --> 00:05:17,581
+A curve has parametric equations x equals three sine t, y equals cos two t.
+
+88
+00:05:17,581 --> 00:05:22,384
+Find its Cartesian equation, state the domain, and sketch it.
+
+89
+00:05:23,854 --> 00:05:26,114
+Pause the video and have a go first.
+
+90
+00:05:27,664 --> 00:05:28,618
+Welcome back.
+
+91
+00:05:28,618 --> 00:05:34,785
+There's a two t in there, so sine squared plus cos squared won't work straight away.
+
+92
+00:05:34,785 --> 00:05:36,767
+Use a double angle formula.
+
+93
+00:05:36,767 --> 00:05:40,144
+Cos two t equals one minus two sine squared t.
+
+94
+00:05:41,664 --> 00:05:45,370
+We pick that version because x gives us sine.
+
+95
+00:05:45,370 --> 00:05:47,264
+Sine t is x over three.
+
+96
+00:05:48,654 --> 00:05:49,590
+Substitute.
+
+97
+00:05:49,590 --> 00:05:54,267
+y equals one minus two times x over three, all squared.
+
+98
+00:05:54,267 --> 00:05:57,754
+That's one minus two x squared over nine.
+
+99
+00:05:59,224 --> 00:06:00,263
+Now the domain.
+
+100
+00:06:00,263 --> 00:06:05,734
+Sine is between negative one and one, so x is between negative three and three.
+
+101
+00:06:07,204 --> 00:06:11,483
+At both ends, y is one minus two, which is negative one.
+
+102
+00:06:11,483 --> 00:06:17,748
+And y is zero when x squared is nine over two, so it crosses the x axis at plus or
+
+103
+00:06:17,748 --> 00:06:19,734
+minus three over root two.
+
+104
+00:06:21,254 --> 00:06:24,748
+So it's an arch, a piece of an upside down parabola.
+
+105
+00:06:24,748 --> 00:06:30,191
+The top is at zero, one, and it stops at three, negative one, and negative three,
+
+106
+00:06:30,191 --> 00:06:31,064
+negative one.
+
+107
+00:06:32,484 --> 00:06:36,154
+So, to get rid of t, make it the subject and substitute.
+
+108
+00:06:36,154 --> 00:06:40,611
+If there's sine and cos, get them on their own, then square and add.
+
+109
+00:06:40,611 --> 00:06:44,084
+And always check which x values the parameter allows.
+
+110
+00:06:45,574 --> 00:06:48,234
+Next up is solving harder inequalities.
+
+111
+00:06:49,684 --> 00:06:53,981
+And if you want more practice questions like these, the Show Your Working study
+
+112
+00:06:53,981 --> 00:06:56,048
+guide for your course is linked below.
+
+113
+00:06:56,048 --> 00:06:57,354
+See you in the next one.
