@@ -16171,11 +16171,12 @@
     }
    ],
    "order": 255,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "839ba7eb5a4748a5bd599a327da96e3d4273a763"
   },
   {
    "id": "EXP07",

@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-30T20:05",
-   "text": "Queue corrected: PRB04, STA09 and STA17 were already on YouTube (uploaded 21 Dec); marked live so they are not uploaded twice"
-  },
-  {
    "at": "2026-12-30T20:38",
    "text": "Made 'Partial Fractions: The Quick Way to Find A and B' (+ Short): ready for the next upload"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T20:25",
    "text": "Made 'Log Laws: Why log₂ 8 + log₂ 4 Isn't log₂ 12' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T20:26",
+   "text": "Made 'Log Graphs: Sketch Any Logarithm in 3 Steps' (+ Short): ready for the next upload"
   }
  ]
 }

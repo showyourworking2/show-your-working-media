@@ -1,0 +1,47 @@
+{
+ "title": "Log Graphs: Sketch Any Logarithm in 3 Steps",
+ "description": "How to sketch logarithmic graphs: the asymptote, intercepts, domain and range, transformations, and why log and exponential functions are inverses.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 A graph 20 cm high and 10 km long\n0:26 Logs as inverses of exponentials\n1:13 Transformations\n1:59 Example 1: sketch log₂(x + 4) − 1\n2:49 Example 2: sketch log₂(4 − x)\n3:34 Example 3: finding an inverse\n4:27 Back to y = log₂ x\n5:07 Common mistakes that cost marks\n5:53 Exam-style question\n7:25 Summary\n\nWhat's covered\n• The graph of y = log x and its vertical asymptote\n• Log and exponential functions as inverses\n• Transformations of log graphs\n• Domain, range and intercepts\n• Finding the rule of a log graph\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know exponential graphs and what a logarithm means.\n\nShow your working.\n\n#maths #logarithms #mathsmethods",
+ "tags": [
+  "log graphs",
+  "logarithmic graphs",
+  "sketching log graphs",
+  "vertical asymptote",
+  "inverse of exponential",
+  "logarithmic functions",
+  "graph transformations",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:59 Sketch y = log₂(x + 4) − 1.",
+  "2:50 Sketch y = log₂(4 − x).",
+  "3:34 Find the inverse of f(x) = 2^(x − 1) + 3, with its domain and range.",
+  "5:53 y = a log₂(x + b) + c has asymptote x = −2 and passes through (−1, 3) and (2, 7). Find a, b and c, and the intercepts."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 2 — Calculus & further functions",
+  "VCE Maths Methods Unit 2",
+  "NSW Maths Advanced Year 11",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Stage 1 Mathematics — Methods topics 1–6 (SA & NT)",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Foundation Level 3",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
