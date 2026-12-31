@@ -15553,11 +15553,12 @@
     }
    ],
    "order": 248,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "0ef8745b3a0f5d24c84985f17061e0059eb3541b"
   },
   {
    "id": "STR02",

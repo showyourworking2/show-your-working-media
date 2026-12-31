@@ -1,0 +1,47 @@
+{
+ "title": "Double Angle Formulas: Why sin 2θ Isn't 2 sin θ",
+ "description": "Compound and double angle formulas for sin, cos and tan: exact values, choosing the right version of cos 2A, proving identities and solving equations.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Why the obvious answer is impossible\n0:24 Compound angle formulas\n1:19 Double angle formulas\n2:03 Example 1: exact value of tan 75°\n2:56 Example 2: sin(A + B) with an obtuse angle\n3:51 Example 3: proving an identity\n4:34 Back to sin 2θ\n5:15 Common mistakes that cost marks\n6:01 Exam-style question\n7:24 Summary\n\nWhat's covered\n• Compound angle formulas for sin, cos and tan\n• Where the double angle formulas come from\n• The three versions of cos 2A\n• Exact values like tan 75° and sin(π/8)\n• Proving identities and solving equations with double angles\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know exact trig values, radians and sin²θ + cos²θ = 1.\n\nShow your working.\n\n#maths #trigonometry #doubleangle",
+ "tags": [
+  "double angle formulas",
+  "compound angle formulas",
+  "sin 2x",
+  "cos 2x",
+  "exact values trig",
+  "trig identities",
+  "addition formulas",
+  "tan 75 exact value",
+  "specialist maths",
+  "extension 1",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "2:03 Find the exact value of tan 75°.",
+  "2:57 A is acute with sin A = 4/5, B is obtuse with sin B = 12/13. Find sin(A + B).",
+  "3:51 Prove sin 2θ/(1 + cos 2θ) = tan θ.",
+  "4:34 θ is acute and sin θ = 3/5. Find sin 2θ.",
+  "6:01 Find the exact value of sin(π/8), and solve sin 2x = cos x for x from 0 to 2π."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "VCE Specialist Maths Unit 2",
+  "NSW Maths Extension 1 Year 11",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
