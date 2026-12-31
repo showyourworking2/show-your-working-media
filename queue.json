@@ -15559,13 +15559,26 @@
     }
    ],
    "order": 247,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "PFjoQOv7nG4",
+   "publish_at": "2026-12-31T21:25:38+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Move the point. The angle won't change #shorts",
+     "status": "live",
+     "yt_id": "cBJN_qLKLkA",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/afa9e2a8462147816ad063c2faa0208b73167354/short0.mp4",
+     "ig_caption_file": "work/SPR07/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "afa9e2a8462147816ad063c2faa0208b73167354",
-   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
+   "claimed_at": "2026-12-31T11:08:18.720393+00:00",
+   "yt_title": "Circle Geometry Theorems: 1 Proof Gives You 4"
   },
   {
    "id": "STR01",
@@ -15652,7 +15665,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "0ef8745b3a0f5d24c84985f17061e0059eb3541b",
-   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
+   "claimed_at": "2026-12-31T11:25:38.515312+00:00"
   },
   {
    "id": "STR02",
@@ -15732,7 +15745,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9039d823b2073ad689040853ba5e310024d758b6",
-   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
+   "claimed_at": "2026-12-31T11:25:38.515312+00:00"
   },
   {
    "id": "STR05",
@@ -15805,7 +15818,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6",
-   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
+   "claimed_at": "2026-12-31T11:25:38.515312+00:00"
   },
   {
    "id": "SMA02",
