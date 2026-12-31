@@ -76,10 +76,6 @@
   ],
   "log": [
     {
-      "at": "2026-12-24T23:52",
-      "text": "Interactive run: SVE06 and its Short published (public)"
-    },
-    {
       "at": "2026-12-25T00:03",
       "text": "Interactive run: SCX05 and its Short published (public)"
     },
@@ -314,6 +310,10 @@
     {
       "at": "2026-12-31T18:45",
       "text": "Upload run: nothing to upload. All 8 finished videos (SFG04-SFG06, SCA18, SPR03, SVE05, SCX02, SCX08) were already claimed by the interactive run."
+    },
+    {
+      "at": "2026-12-31T18:59",
+      "text": "Interactive run: SFG04 and its Short published (public)"
     }
   ]
 }
