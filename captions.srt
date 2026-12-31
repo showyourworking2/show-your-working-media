@@ -1,0 +1,595 @@
+1
+00:00:00,750 --> 00:00:05,492
+Say men's heights follow a normal distribution, with a mean of one hundred and
+
+2
+00:00:05,492 --> 00:00:09,200
+seventy eight centimetres, and a standard deviation of seven.
+
+3
+00:00:10,680 --> 00:00:15,885
+On that model, about one man in twelve hundred is taller than two metres.
+
+4
+00:00:15,885 --> 00:00:19,307
+So how rare is a man taller than two metres ten?
+
+5
+00:00:19,307 --> 00:00:21,660
+That's only ten centimetres more.
+
+6
+00:00:22,980 --> 00:00:23,900
+Twice as rare?
+
+7
+00:00:23,900 --> 00:00:24,557
+Ten times?
+
+8
+00:00:24,557 --> 00:00:27,382
+It's more than three hundred times as rare.
+
+9
+00:00:27,382 --> 00:00:32,374
+That's how fast a bell curve dies away, and you can work it out in about ten
+
+10
+00:00:32,374 --> 00:00:32,900
+seconds.
+
+11
+00:00:34,320 --> 00:00:37,450
+The normal distribution is a bell shaped pdf.
+
+12
+00:00:37,450 --> 00:00:39,954
+It's symmetrical about the mean, mu.
+
+13
+00:00:39,954 --> 00:00:45,170
+So the mean and the median are the same, and half the area is on each side.
+
+14
+00:00:46,560 --> 00:00:51,065
+Sigma, the standard deviation, tells you how spread out it is.
+
+15
+00:00:51,065 --> 00:00:54,190
+A bigger sigma gives a wider, flatter bell.
+
+16
+00:00:55,720 --> 00:00:59,306
+We write X is normal, with mu, and sigma squared.
+
+17
+00:00:59,306 --> 00:00:59,892
+Careful.
+
+18
+00:00:59,892 --> 00:01:04,430
+The second number is the variance, not the standard deviation.
+
+19
+00:01:05,880 --> 00:01:10,822
+Like any continuous random variable, probability is area under the curve.
+
+20
+00:01:10,822 --> 00:01:16,508
+So the chance of exactly one value is zero, and less than, or less than or equal to,
+
+21
+00:01:16,508 --> 00:01:17,930
+give the same answer.
+
+22
+00:01:19,350 --> 00:01:24,928
+To compare any normal distributions, count standard deviations from the mean.
+
+23
+00:01:24,928 --> 00:01:26,304
+That's the z score.
+
+24
+00:01:26,304 --> 00:01:27,970
+x minus mu, over sigma.
+
+25
+00:01:29,440 --> 00:01:34,250
+z follows the standard normal, with mean zero and standard deviation one.
+
+26
+00:01:35,690 --> 00:01:38,325
+Some areas are worth knowing by heart.
+
+27
+00:01:38,325 --> 00:01:42,415
+About sixty eight percent is within one standard deviation.
+
+28
+00:01:42,415 --> 00:01:44,772
+Ninety five percent is within two.
+
+29
+00:01:44,772 --> 00:01:48,100
+Ninety nine point seven percent is within three.
+
+30
+00:01:49,640 --> 00:01:53,597
+For anything else, use the normal c d f on your calculator.
+
+31
+00:01:53,597 --> 00:01:58,828
+Give it the lower bound, the upper bound, the mean and the standard deviation.
+
+32
+00:01:58,828 --> 00:01:59,364
+Careful.
+
+33
+00:01:59,364 --> 00:02:03,120
+On a Casio, the standard deviation goes before the mean.
+
+34
+00:02:04,630 --> 00:02:08,236
+If there's no lower bound, use a huge negative number.
+
+35
+00:02:08,236 --> 00:02:11,642
+If there's no upper bound, use a huge positive one.
+
+36
+00:02:11,642 --> 00:02:15,850
+And if your course uses a z table, look up the z score instead.
+
+37
+00:02:17,270 --> 00:02:18,159
+Example one.
+
+38
+00:02:18,159 --> 00:02:20,233
+A machine fills coffee cups.
+
+39
+00:02:20,233 --> 00:02:26,454
+The volume X, in millilitres, is normal, with a mean of two hundred and fifty, and a
+
+40
+00:02:26,454 --> 00:02:27,935
+variance of sixteen.
+
+41
+00:02:27,935 --> 00:02:33,934
+Find the chance that a cup has between two hundred and forty five and two hundred
+
+42
+00:02:33,934 --> 00:02:35,860
+and fifty six millilitres.
+
+43
+00:02:37,270 --> 00:02:40,134
+The variance is sixteen, so sigma is four.
+
+44
+00:02:40,134 --> 00:02:42,520
+That's what goes in the calculator.
+
+45
+00:02:44,100 --> 00:02:49,554
+Lower two hundred and forty five, upper two hundred and fifty six, mean two hundred
+
+46
+00:02:49,554 --> 00:02:51,854
+and fifty, standard deviation four.
+
+47
+00:02:51,854 --> 00:02:54,220
+It gives zero point eight two eight.
+
+48
+00:02:55,720 --> 00:02:56,960
+Does it make sense?
+
+49
+00:02:56,960 --> 00:03:01,204
+The z scores are negative one point two five, and one point five.
+
+50
+00:03:01,204 --> 00:03:06,493
+That's a bit more than one standard deviation each way, so it should be more than
+
+51
+00:03:06,493 --> 00:03:07,798
+sixty eight percent.
+
+52
+00:03:07,798 --> 00:03:08,190
+It is.
+
+53
+00:03:09,578 --> 00:03:11,506
+Example two has no calculator.
+
+54
+00:03:11,506 --> 00:03:15,170
+The probability that Z is less than a is zero point nine.
+
+55
+00:03:15,170 --> 00:03:16,198
+Find these four.
+
+56
+00:03:17,708 --> 00:03:18,087
+Z greater than a.
+
+57
+00:03:18,087 --> 00:03:18,623
+That's what's left over.
+
+58
+00:03:18,623 --> 00:03:18,958
+Zero point one.
+
+59
+00:03:20,418 --> 00:03:23,726
+Z less than negative a.
+
+60
+00:03:23,726 --> 00:03:29,478
+That's the mirror image of the last one.
+
+61
+00:03:29,478 --> 00:03:32,498
+Zero point one again.
+
+62
+00:03:33,958 --> 00:03:36,345
+Z between negative a and a.
+
+63
+00:03:36,345 --> 00:03:38,112
+Take off both tails.
+
+64
+00:03:38,112 --> 00:03:42,355
+One, minus zero point one, minus zero point one.
+
+65
+00:03:42,355 --> 00:03:43,858
+Zero point eight.
+
+66
+00:03:45,328 --> 00:03:47,119
+Z between zero and a.
+
+67
+00:03:47,119 --> 00:03:48,824
+That's half of that.
+
+68
+00:03:48,824 --> 00:03:50,188
+Zero point four.
+
+69
+00:03:51,688 --> 00:03:53,334
+You never needed to know a.
+
+70
+00:03:53,334 --> 00:03:54,858
+You just needed a sketch.
+
+71
+00:03:56,278 --> 00:03:57,134
+Example three.
+
+72
+00:03:57,134 --> 00:04:02,085
+Same coffee machine, with mean two hundred and fifty and standard deviation four.
+
+73
+00:04:02,085 --> 00:04:06,913
+Given that a cup has more than the mean, what's the chance it has more than two
+
+74
+00:04:06,913 --> 00:04:08,258
+hundred and fifty six?
+
+75
+00:04:09,668 --> 00:04:12,027
+Given that means conditional probability.
+
+76
+00:04:12,027 --> 00:04:15,478
+The chance of both, over the chance of the one you're given.
+
+77
+00:04:16,998 --> 00:04:22,376
+If it's over two hundred and fifty six, it's already over two hundred and fifty.
+
+78
+00:04:22,376 --> 00:04:25,737
+So both just means over two hundred and fifty six.
+
+79
+00:04:25,737 --> 00:04:29,501
+Lower two hundred and fifty six, and a huge upper bound.
+
+80
+00:04:29,501 --> 00:04:31,988
+That's zero point zero six six eight.
+
+81
+00:04:33,418 --> 00:04:36,428
+Over the mean is exactly a half, by symmetry.
+
+82
+00:04:37,908 --> 00:04:42,576
+So it's zero point zero six six eight over zero point five.
+
+83
+00:04:42,576 --> 00:04:45,108
+About zero point one three four.
+
+84
+00:04:46,528 --> 00:04:47,836
+Back to the tall men.
+
+85
+00:04:47,836 --> 00:04:51,698
+The mean is one hundred and seventy eight, and sigma is seven.
+
+86
+00:04:53,178 --> 00:04:56,808
+Two metres is twenty two centimetres above the mean.
+
+87
+00:04:56,808 --> 00:04:57,926
+Divide by seven.
+
+88
+00:04:57,926 --> 00:05:00,788
+That's a z score of three point one four.
+
+89
+00:05:02,288 --> 00:05:08,370
+On the calculator, the area to the right of that is about zero point zero zero zero
+
+90
+00:05:08,370 --> 00:05:09,176
+eight four.
+
+91
+00:05:09,176 --> 00:05:11,228
+One in about twelve hundred.
+
+92
+00:05:12,678 --> 00:05:15,763
+Two metres ten is thirty two above the mean.
+
+93
+00:05:15,763 --> 00:05:18,708
+That's a z score of four point five seven.
+
+94
+00:05:20,128 --> 00:05:26,227
+The area to the right of that is about zero point zero zero zero zero zero two four.
+
+95
+00:05:26,227 --> 00:05:28,768
+One in about four hundred thousand.
+
+96
+00:05:30,138 --> 00:05:34,081
+Ten more centimetres is only one and a half standard deviations.
+
+97
+00:05:34,081 --> 00:05:38,578
+But out in the tail, that makes it more than three hundred times as rare.
+
+98
+00:05:39,998 --> 00:05:42,158
+Now, the mistakes that cost marks.
+
+99
+00:05:43,468 --> 00:05:44,324
+Mistake one.
+
+100
+00:05:44,324 --> 00:05:47,536
+Using the variance as the standard deviation.
+
+101
+00:05:47,536 --> 00:05:53,317
+For X is normal, with two hundred and fifty, and sixteen, students put sixteen in
+
+102
+00:05:53,317 --> 00:05:54,388
+the calculator.
+
+103
+00:05:55,878 --> 00:05:58,273
+The second number is sigma squared.
+
+104
+00:05:58,273 --> 00:05:59,710
+Take the square root.
+
+105
+00:05:59,710 --> 00:06:00,668
+Sigma is four.
+
+106
+00:06:02,118 --> 00:06:02,954
+Mistake two.
+
+107
+00:06:02,954 --> 00:06:04,487
+Giving the wrong tail.
+
+108
+00:06:04,487 --> 00:06:10,129
+For the chance that Z is greater than negative one, students write zero point one
+
+109
+00:06:10,129 --> 00:06:10,408
+six.
+
+110
+00:06:11,718 --> 00:06:12,345
+Sketch it.
+
+111
+00:06:12,345 --> 00:06:15,733
+Nearly the whole bell is to the right of negative one.
+
+112
+00:06:15,733 --> 00:06:17,804
+So it has to be more than a half.
+
+113
+00:06:17,804 --> 00:06:19,498
+It's zero point eight four.
+
+114
+00:06:20,856 --> 00:06:23,040
+Here's an exam style question.
+
+115
+00:06:23,040 --> 00:06:29,155
+The masses of apples are normal, with mean one hundred and fifty grams, and standard
+
+116
+00:06:29,155 --> 00:06:30,829
+deviation twenty grams.
+
+117
+00:06:30,829 --> 00:06:31,338
+Part a.
+
+118
+00:06:31,338 --> 00:06:36,216
+Find the chance that an apple is over one hundred and eighty grams.
+
+119
+00:06:36,216 --> 00:06:36,725
+Part b.
+
+120
+00:06:36,725 --> 00:06:42,767
+A shop rejects apples under one hundred and twenty, or over one hundred and eighty.
+
+121
+00:06:42,767 --> 00:06:44,805
+What proportion is rejected?
+
+122
+00:06:44,805 --> 00:06:45,315
+Part c.
+
+123
+00:06:45,315 --> 00:06:47,717
+Five apples are picked at random.
+
+124
+00:06:47,717 --> 00:06:50,556
+Find the chance that none are rejected.
+
+125
+00:06:52,006 --> 00:06:54,126
+Pause the video and have a go first.
+
+126
+00:06:55,636 --> 00:06:56,716
+Welcome back.
+
+127
+00:06:56,716 --> 00:06:57,297
+Part a.
+
+128
+00:06:57,297 --> 00:07:01,449
+The z score is thirty over twenty, one point five.
+
+129
+00:07:01,449 --> 00:07:06,016
+The area to the right is zero point zero six six eight.
+
+130
+00:07:07,426 --> 00:07:07,925
+Part b.
+
+131
+00:07:07,925 --> 00:07:11,346
+One hundred and twenty is thirty below the mean.
+
+132
+00:07:11,346 --> 00:07:14,554
+So it's the mirror image, with the same area.
+
+133
+00:07:14,554 --> 00:07:15,266
+Double it.
+
+134
+00:07:15,266 --> 00:07:17,476
+Zero point one three three six.
+
+135
+00:07:18,886 --> 00:07:19,402
+Part c.
+
+136
+00:07:19,402 --> 00:07:23,235
+The chance that one apple is kept is one minus that.
+
+137
+00:07:23,235 --> 00:07:25,446
+Zero point eight six six four.
+
+138
+00:07:26,916 --> 00:07:31,318
+The five apples are independent, so raise it to the power of five.
+
+139
+00:07:31,318 --> 00:07:33,586
+About zero point four eight eight.
+
+140
+00:07:35,006 --> 00:07:39,867
+That's a binomial with n equals five, hiding inside a normal question.
+
+141
+00:07:39,867 --> 00:07:41,256
+Examiners love that.
+
+142
+00:07:42,676 --> 00:07:45,269
+So, probability is area under the bell.
+
+143
+00:07:45,269 --> 00:07:49,191
+The second number is the variance, so take the square root.
+
+144
+00:07:49,191 --> 00:07:52,049
+z counts standard deviations from the mean.
+
+145
+00:07:52,049 --> 00:07:55,506
+And sketch it every time, so you get the right tail.
+
+146
+00:07:57,056 --> 00:07:59,246
+Next up is the inverse normal.
+
+147
+00:08:00,736 --> 00:08:05,235
+And if you want more practice questions like these, the Show Your Working study
+
+148
+00:08:05,235 --> 00:08:07,399
+guide for your course is linked below.
+
+149
+00:08:07,399 --> 00:08:08,766
+See you in the next one.
