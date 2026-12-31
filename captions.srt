@@ -1,0 +1,523 @@
+1
+00:00:00,750 --> 00:00:05,420
+Solve sine two x equals sine x, for x from zero to two pi.
+
+2
+00:00:06,920 --> 00:00:08,710
+Expand the left side.
+
+3
+00:00:08,710 --> 00:00:11,353
+Two sine x cos x equals sine x.
+
+4
+00:00:11,353 --> 00:00:15,529
+Divide both sides by sine x, and cos x is a half.
+
+5
+00:00:15,529 --> 00:00:17,490
+That gives two answers.
+
+6
+00:00:18,960 --> 00:00:20,104
+But there are five.
+
+7
+00:00:20,104 --> 00:00:23,715
+One line of that working threw away three correct solutions.
+
+8
+00:00:23,715 --> 00:00:25,100
+Did you spot which one?
+
+9
+00:00:26,520 --> 00:00:29,351
+We'll do identities first, then equations.
+
+10
+00:00:29,351 --> 00:00:34,340
+To prove an identity, you start with one side, and turn it into the other.
+
+11
+00:00:35,760 --> 00:00:37,148
+Pick the messier side.
+
+12
+00:00:37,148 --> 00:00:39,860
+It's easier to simplify than to complicate.
+
+13
+00:00:41,310 --> 00:00:43,451
+Write everything in sine and cos.
+
+14
+00:00:43,451 --> 00:00:46,047
+Put fractions over a common denominator.
+
+15
+00:00:46,047 --> 00:00:50,070
+And look for sine squared plus cos squared, or a double angle.
+
+16
+00:00:51,550 --> 00:00:52,478
+Example one.
+
+17
+00:00:52,478 --> 00:00:57,270
+Prove that cot theta minus tan theta equals two cot two theta.
+
+18
+00:00:58,630 --> 00:01:00,146
+Start on the left.
+
+19
+00:01:00,146 --> 00:01:03,095
+Cos over sine, minus sine over cos.
+
+20
+00:01:03,095 --> 00:01:04,695
+Common denominator.
+
+21
+00:01:04,695 --> 00:01:08,570
+Cos squared minus sine squared, over sine cos.
+
+22
+00:01:10,050 --> 00:01:11,960
+The top is cos two theta.
+
+23
+00:01:11,960 --> 00:01:14,788
+The bottom is half of sine two theta.
+
+24
+00:01:14,788 --> 00:01:17,080
+Dividing by a half doubles it.
+
+25
+00:01:18,530 --> 00:01:21,994
+So it's two cos two theta over sine two theta.
+
+26
+00:01:21,994 --> 00:01:23,350
+Two cot two theta.
+
+27
+00:01:24,770 --> 00:01:25,564
+Next tool.
+
+28
+00:01:25,564 --> 00:01:26,755
+The t formulas.
+
+29
+00:01:26,755 --> 00:01:29,136
+Let t equal tan of half theta.
+
+30
+00:01:29,136 --> 00:01:33,820
+Then sine, cos and tan of theta can all be written using t.
+
+31
+00:01:35,220 --> 00:01:39,088
+Draw a right angled triangle with angle half theta.
+
+32
+00:01:39,088 --> 00:01:40,983
+Opposite t, adjacent one.
+
+33
+00:01:40,983 --> 00:01:44,168
+The hypotenuse is root one plus t squared.
+
+34
+00:01:44,168 --> 00:01:50,311
+So sine of half theta is t over that root, and cos of half theta is one over that
+
+35
+00:01:50,311 --> 00:01:50,690
+root.
+
+36
+00:01:52,110 --> 00:01:55,979
+Sine theta is two sine half theta cos half theta.
+
+37
+00:01:55,979 --> 00:01:58,900
+That's two t over one plus t squared.
+
+38
+00:02:00,300 --> 00:02:05,156
+Cos theta is cos squared minus sine squared of the half angle.
+
+39
+00:02:05,156 --> 00:02:08,680
+One minus t squared, over one plus t squared.
+
+40
+00:02:10,100 --> 00:02:11,020
+Example two.
+
+41
+00:02:11,020 --> 00:02:16,690
+Prove that one minus cos theta, over sine theta, equals tan of half theta.
+
+42
+00:02:18,250 --> 00:02:23,278
+One minus cos theta is two t squared over one plus t squared.
+
+43
+00:02:23,278 --> 00:02:26,905
+Sine theta is two t over one plus t squared.
+
+44
+00:02:26,905 --> 00:02:29,130
+Divide them, and you get t.
+
+45
+00:02:30,550 --> 00:02:31,622
+Example three.
+
+46
+00:02:31,622 --> 00:02:37,980
+Solve sine theta plus cos theta equals negative one, for theta from zero to two pi.
+
+47
+00:02:39,450 --> 00:02:44,638
+Use the t formulas, and multiply through by one plus t squared.
+
+48
+00:02:44,638 --> 00:02:50,320
+Two t, plus one minus t squared, equals negative one minus t squared.
+
+49
+00:02:51,780 --> 00:02:53,891
+The t squared terms cancel.
+
+50
+00:02:53,891 --> 00:02:57,330
+Two t is negative two, so t is negative one.
+
+51
+00:02:58,800 --> 00:03:01,523
+Tan of half theta is negative one.
+
+52
+00:03:01,523 --> 00:03:06,168
+Half theta runs from zero to pi, so it's three pi on four.
+
+53
+00:03:06,168 --> 00:03:08,170
+Theta is three pi on two.
+
+54
+00:03:09,700 --> 00:03:11,025
+But there's a trap.
+
+55
+00:03:11,025 --> 00:03:16,466
+Tan of half theta doesn't exist when theta is pi, so this method can't see it.
+
+56
+00:03:16,466 --> 00:03:18,070
+Always test pi by hand.
+
+57
+00:03:19,550 --> 00:03:22,825
+Sine pi plus cos pi is zero minus one.
+
+58
+00:03:22,825 --> 00:03:23,945
+Negative one.
+
+59
+00:03:23,945 --> 00:03:24,721
+It works.
+
+60
+00:03:24,721 --> 00:03:28,340
+So the answers are pi and three pi on two.
+
+61
+00:03:29,730 --> 00:03:33,870
+Sometimes there's no domain, and they want every solution.
+
+62
+00:03:33,870 --> 00:03:35,726
+That's a general solution.
+
+63
+00:03:35,726 --> 00:03:37,510
+n stands for any integer.
+
+64
+00:03:38,970 --> 00:03:44,450
+For cos x equals cos alpha, x is plus or minus alpha, plus two n pi.
+
+65
+00:03:45,950 --> 00:03:52,911
+For sine x equals sine alpha, x is alpha plus two n pi, or pi minus alpha plus two n
+
+66
+00:03:52,911 --> 00:03:53,160
+pi.
+
+67
+00:03:54,600 --> 00:03:56,320
+Tan repeats every pi.
+
+68
+00:03:56,320 --> 00:04:00,580
+So for tan x equals tan alpha, it's alpha plus n pi.
+
+69
+00:04:01,970 --> 00:04:03,168
+Example four.
+
+70
+00:04:03,168 --> 00:04:06,115
+Solve cos two x equals one half.
+
+71
+00:04:06,115 --> 00:04:12,840
+The angle is two x, so two x is plus or minus pi on three, plus two n pi.
+
+72
+00:04:14,350 --> 00:04:18,109
+Now halve everything, including the two n pi.
+
+73
+00:04:18,109 --> 00:04:21,450
+x is plus or minus pi on six, plus n pi.
+
+74
+00:04:22,870 --> 00:04:25,469
+Back to sine two x equals sine x.
+
+75
+00:04:25,469 --> 00:04:28,304
+The bad step was dividing by sine x.
+
+76
+00:04:28,304 --> 00:04:32,320
+You can't divide by zero, and sine x might be zero.
+
+77
+00:04:33,760 --> 00:04:35,195
+So don't divide.
+
+78
+00:04:35,195 --> 00:04:38,873
+Expand, and bring everything to one side.
+
+79
+00:04:38,873 --> 00:04:42,820
+Two sine x cos x, minus sine x, equals zero.
+
+80
+00:04:44,260 --> 00:04:45,243
+Factorise.
+
+81
+00:04:45,243 --> 00:04:49,470
+Sine x, times two cos x minus one, is zero.
+
+82
+00:04:50,840 --> 00:04:53,630
+Sine x is zero at zero, pi and two pi.
+
+83
+00:04:53,630 --> 00:04:56,420
+Those are the three that went missing.
+
+84
+00:04:57,920 --> 00:05:01,826
+Cos x is a half at pi on three, and five pi on three.
+
+85
+00:05:01,826 --> 00:05:05,880
+Five solutions, and on the graph, five crossing points.
+
+86
+00:05:07,300 --> 00:05:09,700
+Now, the mistakes that cost marks.
+
+87
+00:05:11,250 --> 00:05:12,054
+Mistake one.
+
+88
+00:05:12,054 --> 00:05:14,599
+Treating an identity like an equation.
+
+89
+00:05:14,599 --> 00:05:20,226
+Students write the whole statement down, then move things across both sides until it
+
+90
+00:05:20,226 --> 00:05:21,700
+says zero equals zero.
+
+91
+00:05:23,160 --> 00:05:25,131
+That assumes the answer.
+
+92
+00:05:25,131 --> 00:05:29,402
+Start with one side only, and finish with the other.
+
+93
+00:05:29,402 --> 00:05:33,180
+Left side, equals, equals, equals, right side.
+
+94
+00:05:34,700 --> 00:05:35,668
+Mistake two.
+
+95
+00:05:35,668 --> 00:05:38,893
+Halving only part of a general solution.
+
+96
+00:05:38,893 --> 00:05:45,505
+From two x equals plus or minus pi on three plus two n pi, students write x equals
+
+97
+00:05:45,505 --> 00:05:48,650
+plus or minus pi on six, plus two n pi.
+
+98
+00:05:50,110 --> 00:05:52,262
+The two n pi gets halved too.
+
+99
+00:05:52,262 --> 00:05:53,375
+It's plus n pi.
+
+100
+00:05:53,375 --> 00:05:56,640
+Otherwise you've lost half of the solutions.
+
+101
+00:05:58,060 --> 00:06:00,593
+Here's an exam style question.
+
+102
+00:06:00,593 --> 00:06:01,184
+Part a.
+
+103
+00:06:01,184 --> 00:06:07,685
+Prove that cos three theta equals four cos cubed theta minus three cos theta.
+
+104
+00:06:07,685 --> 00:06:08,277
+Part b.
+
+105
+00:06:08,277 --> 00:06:15,031
+Hence solve eight cos cubed theta minus six cos theta equals one, for theta from
+
+106
+00:06:15,031 --> 00:06:15,960
+zero to pi.
+
+107
+00:06:17,430 --> 00:06:19,730
+Pause the video and have a go first.
+
+108
+00:06:21,130 --> 00:06:22,265
+Welcome back.
+
+109
+00:06:22,265 --> 00:06:22,877
+Part a.
+
+110
+00:06:22,877 --> 00:06:26,720
+Split three theta into two theta plus theta.
+
+111
+00:06:26,720 --> 00:06:32,310
+That's cos two theta cos theta, minus sine two theta sine theta.
+
+112
+00:06:33,790 --> 00:06:39,213
+Use two cos squared minus one for cos two theta, and two sine cos for sine two
+
+113
+00:06:39,213 --> 00:06:39,630
+theta.
+
+114
+00:06:41,070 --> 00:06:44,352
+Swap sine squared for one minus cos squared.
+
+115
+00:06:44,352 --> 00:06:49,500
+Now it's two cos cubed, minus cos, minus two cos, plus two cos cubed.
+
+116
+00:06:49,500 --> 00:06:53,230
+That's four cos cubed theta minus three cos theta.
+
+117
+00:06:54,530 --> 00:06:55,137
+Part b.
+
+118
+00:06:55,137 --> 00:06:59,212
+Eight cos cubed minus six cos is double part a.
+
+119
+00:06:59,212 --> 00:07:04,500
+So two cos three theta is one, and cos three theta is a half.
+
+120
+00:07:05,900 --> 00:07:08,737
+Three theta runs from zero to three pi.
+
+121
+00:07:08,737 --> 00:07:13,830
+So three theta is pi on three, five pi on three, or seven pi on three.
+
+122
+00:07:15,280 --> 00:07:16,659
+Divide by three.
+
+123
+00:07:16,659 --> 00:07:21,660
+Theta is pi on nine, five pi on nine, or seven pi on nine.
+
+124
+00:07:22,967 --> 00:07:28,007
+So, for an identity, start with the messier side and finish with the other.
+
+125
+00:07:28,007 --> 00:07:33,181
+For an equation, factorise, and never divide by something that could be zero.
+
+126
+00:07:33,181 --> 00:07:35,667
+With the t formulas, test pi by hand.
+
+127
+00:07:35,667 --> 00:07:38,557
+And halve every part of a general solution.
+
+128
+00:07:40,087 --> 00:07:43,067
+Next up is trigonometry in three dimensions.
+
+129
+00:07:44,477 --> 00:07:48,713
+And if you want more practice questions like these, the Show Your Working study
+
+130
+00:07:48,713 --> 00:07:50,750
+guide for your course is linked below.
+
+131
+00:07:50,750 --> 00:07:52,037
+See you in the next one.
