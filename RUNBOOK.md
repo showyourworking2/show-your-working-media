@@ -22,8 +22,8 @@ straight to public) → Command Centre. Work quietly; the pipeline log is how Yu
 **Retry cadence (13 Dec 2026, Yushan: run unattended, retry every 2 hours after a usage limit).** Every task now fires every 2 hours
 (`run_times` 08:17-16:17, `script_run_times` 05:43-15:43, upload 16:43 and a 18:43 retry) and is idempotent, so a run that died on a usage
 limit or a sleeping Mac is simply redone by the next one. Quota rules that keep usage low: a Script run stops at once if `scripted_buffer` videos
-are already `scripted`; a Production run stops at once if `videos_per_day` videos are already `rendered` (waiting for the evening upload) and
-otherwise makes at most `videos_per_run` while `rendered` stays below `videos_per_day`; an Upload run with no `rendered` video stops at once.
+are already `scripted`; a Production run has no daily limit (lifted 31 Dec 2026): it makes up to `videos_per_run` videos however many are
+already `rendered`, and stops at once only if none are `scripted`; an Upload run with no `rendered` video stops at once.
 A claim (`narrating`/`scripting`/`uploading`) left over from an earlier run for more than 3 hours is dead: reset it (`narrating`→`scripted`,
 `scripting`→`queued`, `uploading`→`rendered`) before picking. Pace: `videos_per_day` = 4 public per day in `order`.
 Save usage everywhere: don't print big files or page snapshots you don't need, read only the lines you need,
