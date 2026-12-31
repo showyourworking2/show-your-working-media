@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T14:41",
-   "text": "Interactive run: STR04 and its Short published (public)"
-  },
-  {
    "at": "2026-12-31T14:57",
    "text": "Interactive run: SCX03 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T22:38",
    "text": "Interactive run: SMA02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T22:57",
+   "text": "Interactive run: EXP01 and its Short published (public)"
   }
  ]
 }

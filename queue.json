@@ -16010,13 +16010,26 @@
     }
    ],
    "order": 252,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "5A5vvx2IZMs",
+   "publish_at": "2026-12-31T22:57:02+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "42 folds of paper would reach the Moon #shorts",
+     "status": "live",
+     "yt_id": "p7dCxf1GXdw",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/5f6acdffcb6362edef2049679bd7c055f829a45f/short0.mp4",
+     "ig_caption_file": "work/EXP01/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "5f6acdffcb6362edef2049679bd7c055f829a45f",
-   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
+   "claimed_at": "2026-12-31T12:38:32.944403+00:00",
+   "yt_title": "Exponential Graphs: Sketch Any One in 3 Steps"
   },
   {
    "id": "EXP02",
@@ -16096,7 +16109,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "16b1d80b3ff21c5f107aaa8b3bf5177b547a3a85",
-   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
+   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
   },
   {
    "id": "EXP03",
@@ -16190,7 +16203,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "5023040fa4308b07947c339848ac07d4f2efc9fe",
-   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
+   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
   },
   {
    "id": "EXP05",
@@ -16291,7 +16304,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "839ba7eb5a4748a5bd599a327da96e3d4273a763",
-   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
+   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
   },
   {
    "id": "EXP07",
@@ -16399,7 +16412,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868",
-   "claimed_at": "2026-12-31T12:38:32.944403+00:00"
+   "claimed_at": "2026-12-31T12:57:02.595887+00:00"
   },
   {
    "id": "CAL02",
