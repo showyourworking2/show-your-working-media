@@ -1,0 +1,507 @@
+1
+00:00:00,750 --> 00:00:01,877
+Here's a circle.
+
+2
+00:00:01,877 --> 00:00:04,976
+x squared plus y squared equals twenty five.
+
+3
+00:00:04,976 --> 00:00:08,780
+What's the gradient at the point three, negative four?
+
+4
+00:00:10,190 --> 00:00:12,252
+Most students make y the subject.
+
+5
+00:00:12,252 --> 00:00:16,440
+Now there's a square root, a plus or minus, and a messy chain rule.
+
+6
+00:00:18,010 --> 00:00:19,821
+You can skip all of that.
+
+7
+00:00:19,821 --> 00:00:25,110
+Differentiate it exactly as it is, and the answer drops out in two lines.
+
+8
+00:00:25,110 --> 00:00:27,790
+It's called implicit differentiation.
+
+9
+00:00:29,210 --> 00:00:32,320
+It all comes from the chain rule, which you already know.
+
+10
+00:00:33,820 --> 00:00:38,965
+To differentiate something squared, you get two times the something, times the
+
+11
+00:00:38,965 --> 00:00:40,813
+derivative of the something.
+
+12
+00:00:40,813 --> 00:00:46,090
+So for x squared plus one, all squared, it's two times the bracket, times two x.
+
+13
+00:00:47,550 --> 00:00:49,618
+Now swap the bracket for y.
+
+14
+00:00:49,618 --> 00:00:53,218
+y depends on x, we just don't have its formula.
+
+15
+00:00:53,218 --> 00:00:57,430
+So the derivative of y squared is two y, times d y d x.
+
+16
+00:00:58,910 --> 00:01:00,698
+That's the whole trick.
+
+17
+00:01:00,698 --> 00:01:05,440
+Differentiate the y part as normal, then multiply by d y d x.
+
+18
+00:01:06,910 --> 00:01:11,689
+And you don't do it for x terms, because the derivative of x with respect to x is
+
+19
+00:01:11,689 --> 00:01:12,220
+just one.
+
+20
+00:01:13,640 --> 00:01:16,590
+Here are the four pieces you'll meet, over and over.
+
+21
+00:01:18,050 --> 00:01:18,804
+x terms.
+
+22
+00:01:18,804 --> 00:01:23,048
+The derivative of x cubed is three x squared.
+
+23
+00:01:23,048 --> 00:01:24,180
+Nothing new.
+
+24
+00:01:25,720 --> 00:01:26,533
+y terms.
+
+25
+00:01:26,533 --> 00:01:32,020
+The derivative of y cubed is three y squared, d y d x.
+
+26
+00:01:33,510 --> 00:01:34,370
+Products.
+
+27
+00:01:34,370 --> 00:01:37,521
+x times y needs the product rule.
+
+28
+00:01:37,521 --> 00:01:40,959
+The derivative of x is one, times y.
+
+29
+00:01:40,959 --> 00:01:44,206
+Plus x, times the derivative of y.
+
+30
+00:01:44,206 --> 00:01:46,880
+So you get y plus x d y d x.
+
+31
+00:01:48,330 --> 00:01:49,277
+And constants.
+
+32
+00:01:49,277 --> 00:01:51,644
+The derivative of a number is zero.
+
+33
+00:01:51,644 --> 00:01:54,890
+That includes the number on the right hand side.
+
+34
+00:01:56,310 --> 00:01:57,194
+Example one.
+
+35
+00:01:57,194 --> 00:02:03,235
+Find the tangent to the ellipse x squared plus four y squared equals eight, at the
+
+36
+00:02:03,235 --> 00:02:04,340
+point two, one.
+
+37
+00:02:05,820 --> 00:02:09,530
+Differentiate both sides, term by term.
+
+38
+00:02:09,530 --> 00:02:13,430
+Two x, plus eight y d y d x, equals zero.
+
+39
+00:02:14,930 --> 00:02:17,463
+Now make d y d x the subject.
+
+40
+00:02:17,463 --> 00:02:21,393
+Take the two x across, and divide by eight y.
+
+41
+00:02:21,393 --> 00:02:24,450
+d y d x is negative x, over four y.
+
+42
+00:02:26,020 --> 00:02:28,822
+Notice the answer has both x and y in it.
+
+43
+00:02:28,822 --> 00:02:31,830
+That's normal, so you need both coordinates.
+
+44
+00:02:33,280 --> 00:02:38,430
+At two, one, that's negative two over four, which is negative one half.
+
+45
+00:02:39,900 --> 00:02:45,532
+So the tangent is y minus one equals negative one half, times x minus two.
+
+46
+00:02:45,532 --> 00:02:49,870
+That tidies up to y equals negative one half x, plus two.
+
+47
+00:02:51,290 --> 00:02:53,915
+Example two has a product in it.
+
+48
+00:02:53,915 --> 00:02:58,099
+x squared, plus x y, plus y squared, equals twelve.
+
+49
+00:02:58,099 --> 00:03:00,560
+Find the gradient at two, two.
+
+50
+00:03:02,040 --> 00:03:04,264
+x squared gives two x.
+
+51
+00:03:04,264 --> 00:03:07,397
+The x y gives y plus x d y d x.
+
+52
+00:03:07,397 --> 00:03:10,834
+And y squared gives two y d y d x.
+
+53
+00:03:10,834 --> 00:03:13,260
+All of that equals zero.
+
+54
+00:03:14,780 --> 00:03:20,050
+Now collect the d y d x terms on one side, and move everything else to the other.
+
+55
+00:03:21,480 --> 00:03:22,508
+Factorise.
+
+56
+00:03:22,508 --> 00:03:29,290
+d y d x, times x plus two y, equals negative, all of two x plus y.
+
+57
+00:03:30,750 --> 00:03:32,010
+Then divide.
+
+58
+00:03:32,010 --> 00:03:38,310
+d y d x is negative, all of two x plus y, over x plus two y.
+
+59
+00:03:39,800 --> 00:03:43,462
+At two, two, that's negative six over six.
+
+60
+00:03:43,462 --> 00:03:45,990
+The gradient is negative one.
+
+61
+00:03:47,359 --> 00:03:48,432
+Example three.
+
+62
+00:03:48,432 --> 00:03:49,276
+Same curve.
+
+63
+00:03:49,276 --> 00:03:51,729
+Where is the tangent horizontal?
+
+64
+00:03:53,139 --> 00:03:56,033
+Horizontal means d y d x is zero.
+
+65
+00:03:56,033 --> 00:03:59,541
+A fraction is zero when its top is zero.
+
+66
+00:03:59,541 --> 00:04:04,189
+So two x plus y equals zero, and y is negative two x.
+
+67
+00:04:05,649 --> 00:04:08,508
+Those points also have to be on the curve.
+
+68
+00:04:08,508 --> 00:04:11,299
+So substitute into the original equation.
+
+69
+00:04:11,299 --> 00:04:15,859
+x squared, minus two x squared, plus four x squared, equals twelve.
+
+70
+00:04:17,349 --> 00:04:22,069
+That's three x squared equals twelve, so x is two or negative two.
+
+71
+00:04:23,639 --> 00:04:29,561
+With y equal to negative two x, the points are two, negative four, and negative two,
+
+72
+00:04:29,561 --> 00:04:29,914
+four.
+
+73
+00:04:29,914 --> 00:04:34,919
+The bottom of the fraction isn't zero at either one, so they both work.
+
+74
+00:04:36,339 --> 00:04:37,601
+Back to the circle.
+
+75
+00:04:37,601 --> 00:04:42,849
+x squared plus y squared equals twenty five, at the point three, negative four.
+
+76
+00:04:44,259 --> 00:04:46,644
+Differentiate each term.
+
+77
+00:04:46,644 --> 00:04:50,519
+Two x, plus two y d y d x, equals zero.
+
+78
+00:04:51,959 --> 00:04:55,429
+So d y d x equals negative x over y.
+
+79
+00:04:56,929 --> 00:04:59,158
+Put in three and negative four.
+
+80
+00:04:59,158 --> 00:05:02,898
+Negative three over negative four is three quarters.
+
+81
+00:05:02,898 --> 00:05:05,199
+Positive, just like the picture.
+
+82
+00:05:06,679 --> 00:05:08,283
+And here's a free check.
+
+83
+00:05:08,283 --> 00:05:12,227
+The radius to that point has gradient negative four thirds.
+
+84
+00:05:12,227 --> 00:05:16,103
+Three quarters times negative four thirds is negative one.
+
+85
+00:05:16,103 --> 00:05:20,849
+So the tangent is perpendicular to the radius, exactly as it should be.
+
+86
+00:05:22,269 --> 00:05:24,489
+Now, the mistakes that cost marks.
+
+87
+00:05:25,929 --> 00:05:26,830
+Mistake one.
+
+88
+00:05:26,830 --> 00:05:28,558
+Forgetting the d y d x.
+
+89
+00:05:28,558 --> 00:05:32,839
+Students write that the derivative of y squared is two y.
+
+90
+00:05:34,339 --> 00:05:38,556
+That would be right if you were differentiating with respect to y.
+
+91
+00:05:38,556 --> 00:05:39,258
+You're not.
+
+92
+00:05:39,258 --> 00:05:43,539
+Every time you differentiate a y term, d y d x comes along with it.
+
+93
+00:05:44,939 --> 00:05:45,942
+Mistake two.
+
+94
+00:05:45,942 --> 00:05:48,198
+Leaving the constant alone.
+
+95
+00:05:48,198 --> 00:05:53,129
+Students write two x plus two y d y d x equals twenty five.
+
+96
+00:05:54,609 --> 00:05:57,194
+You have to differentiate both sides.
+
+97
+00:05:57,194 --> 00:05:59,849
+The derivative of twenty five is zero.
+
+98
+00:06:01,269 --> 00:06:03,549
+Here's an exam style question.
+
+99
+00:06:03,549 --> 00:06:09,934
+The curve x cubed plus y cubed equals six x y passes through the point three, three.
+
+100
+00:06:09,934 --> 00:06:12,899
+Find the equation of the tangent there.
+
+101
+00:06:14,329 --> 00:06:16,629
+Pause the video and have a go first.
+
+102
+00:06:18,119 --> 00:06:18,994
+Welcome back.
+
+103
+00:06:18,994 --> 00:06:24,516
+You can't make y the subject here in any sensible way, so implicit differentiation
+
+104
+00:06:24,516 --> 00:06:25,459
+is the way in.
+
+105
+00:06:26,979 --> 00:06:33,496
+The left side gives three x squared, plus three y squared d y d x.
+
+106
+00:06:33,496 --> 00:06:36,952
+On the right, use the product rule.
+
+107
+00:06:36,952 --> 00:06:39,519
+Six y, plus six x d y d x.
+
+108
+00:06:40,969 --> 00:06:42,772
+You could rearrange now.
+
+109
+00:06:42,772 --> 00:06:48,781
+But we only want the gradient at one point, so put the numbers in straight away.
+
+110
+00:06:48,781 --> 00:06:54,565
+With x and y both three, it's twenty seven, plus twenty seven d y d x, equals
+
+111
+00:06:54,565 --> 00:06:56,969
+eighteen, plus eighteen d y d x.
+
+112
+00:06:58,419 --> 00:07:03,929
+So nine d y d x equals negative nine, and the gradient is negative one.
+
+113
+00:07:05,409 --> 00:07:06,830
+Now the tangent.
+
+114
+00:07:06,830 --> 00:07:11,716
+y minus three equals negative one, times x minus three.
+
+115
+00:07:11,716 --> 00:07:14,559
+So y equals negative x plus six.
+
+116
+00:07:15,829 --> 00:07:16,681
+Quick check.
+
+117
+00:07:16,681 --> 00:07:22,076
+The curve is symmetrical in x and y, so at a point on the line y equals x, a
+
+118
+00:07:22,076 --> 00:07:25,839
+gradient of negative one is exactly what we'd expect.
+
+119
+00:07:27,140 --> 00:07:30,690
+So, implicit differentiation in three steps.
+
+120
+00:07:30,690 --> 00:07:35,047
+Differentiate every term, and put a d y d x on each y.
+
+121
+00:07:35,047 --> 00:07:38,274
+Collect the d y d x terms and factorise.
+
+122
+00:07:38,274 --> 00:07:41,340
+Then divide, and substitute the point.
+
+123
+00:07:42,820 --> 00:07:48,081
+Next up is derivatives of inverse trig functions, and this is exactly the trick that
+
+124
+00:07:48,081 --> 00:07:48,770
+finds them.
+
+125
+00:07:50,290 --> 00:07:54,571
+And if you want more practice questions like these, the Show Your Working study
+
+126
+00:07:54,571 --> 00:07:56,630
+guide for your course is linked below.
+
+127
+00:07:56,630 --> 00:07:57,930
+See you in the next one.

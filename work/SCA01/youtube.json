@@ -1,0 +1,43 @@
+{
+ "title": "Implicit Differentiation: 3 Steps to dy/dx",
+ "description": "How to do implicit differentiation: find dy/dx when y is not the subject, then use it for gradients, tangents and horizontal tangents on circles, ellipses and other implicit curves.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The circle question\n0:28 Why dy/dx appears\n1:13 The four rules\n1:56 Example 1: tangent to an ellipse\n2:50 Example 2: with the product rule\n3:47 Example 3: horizontal tangents\n4:36 Back to the circle\n5:21 Common mistakes that cost marks\n6:00 Exam-style tangent question\n7:26 Summary\n\nWhat's covered\n• Why the derivative of y² is 2y dy/dx\n• Using the product rule on xy terms\n• Tangents to circles, ellipses and other implicit curves\n• Finding points where the tangent is horizontal\n• The dy/dx and constant mistakes that lose marks\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know the chain rule and the product rule.\n\nShow your working.\n\n#maths #calculus #specialistmaths",
+ "tags": [
+  "implicit differentiation",
+  "how to do implicit differentiation",
+  "dy/dx",
+  "tangent to a circle calculus",
+  "tangent to an ellipse",
+  "chain rule",
+  "product rule",
+  "horizontal tangent",
+  "specialist maths",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "TASC Maths Specialised maths",
+  "VCE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:56 Find the tangent to x² + 4y² = 8 at (2, 1).",
+  "2:51 Find the gradient of x² + xy + y² = 12 at (2, 2).",
+  "3:47 Where does x² + xy + y² = 12 have a horizontal tangent?",
+  "4:36 Find the gradient of x² + y² = 25 at (3, −4).",
+  "6:01 Find the tangent to x³ + y³ = 6xy at (3, 3)."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "VCE Specialist Maths Units 3 & 4",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

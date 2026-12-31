@@ -50,7 +50,7 @@ SCENES.append(dict(padtop=90, label="The idea", beats=[
   "And you don't do it for x terms, because the derivative of x with respect to x is just one."], els=[
   (0, "up", mono("Start from the chain rule"), None, ""),
   (1, "pen", L(1, frac("d", "dx") + " (x² + 1)² = 2(x² + 1) × 2x"), "for x squared plus one", ""),
-  (2, "pen", L(2, frac("d", "dx") + " y² = 2y × " + hl(DY)), "the derivative of y squared", ""),
+  (2, "pen", L(2, frac("d", "dx") + " y² = 2y × " + DY), "the derivative of y squared", ""),
   (3, "up", '<div class="sm gap">y term: differentiate, then × dy/dx.</div>', "Differentiate the y part", ""),
   (4, "up", '<div class="sm">x term: differentiate as usual.</div>', "for x terms", ""),]))
 SCENES.append(dict(padtop=70, label="The rules", beats=[
@@ -118,7 +118,7 @@ SCENES.append(dict(padtop=70, label="Back to the hook", beats=[
   (1, "pen", L(1, "2x + 2y " + DY + " = 0"), "Two x, plus", ""),
   (2, "pen", L(2, DY + " = −" + frac("x", "y")), "negative x over", ""),
   (3, "pen", L(3, "at (3, −4): −3/(−4) = " + hl("3/4")), "Negative three over", ""),
-  (4, "up", res("3/4 × (−4/3) = −1, perpendicular"), "Three quarters times", ""),]))
+  (4, "up", res("3/4 × (−4/3) = −1, perpendicular", "res novert"), "Three quarters times", ""),]))
 SCENES.append(dict(padtop=60, label="Mistakes that cost marks", layout="mistakes", beats=[
   "Now, the mistakes that cost marks.",
   "Mistake one. Forgetting the d y d x. Students write that the derivative of y squared is two y.",
