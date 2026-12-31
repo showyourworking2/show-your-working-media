@@ -77,10 +77,6 @@
  "log": [
   {
    "at": "2026-12-31T11:47",
-   "text": "Made 'Inverse Trig Functions: Domains, Ranges and Values' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T11:47",
    "text": "Scripts ready: Integration by substitution, Integrating trig powers using identities"
   },
   {
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T20:50",
    "text": "Made 'Exponential Graphs: Sketch Any One in 3 Steps' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T20:50",
+   "text": "Interactive run: SCX02 and its Short published (public)"
   }
  ]
 }
