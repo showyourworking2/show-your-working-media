@@ -1,0 +1,567 @@
+1
+00:00:00,750 --> 00:00:03,143
+This curve goes flat in two places.
+
+2
+00:00:03,143 --> 00:00:05,810
+The derivative is zero at both of them.
+
+3
+00:00:07,250 --> 00:00:09,149
+One is the bottom of a valley.
+
+4
+00:00:09,149 --> 00:00:12,250
+But the other one isn't a top or a bottom at all.
+
+5
+00:00:13,730 --> 00:00:18,937
+So if the derivative is zero at both, how do you tell them apart without a graph?
+
+6
+00:00:18,937 --> 00:00:20,223
+You check one thing.
+
+7
+00:00:20,223 --> 00:00:22,730
+The sign of the gradient, on each side.
+
+8
+00:00:24,150 --> 00:00:27,392
+A stationary point is where the derivative is zero.
+
+9
+00:00:27,392 --> 00:00:29,426
+The curve's flat for an instant.
+
+10
+00:00:29,426 --> 00:00:32,859
+If the derivative is positive, the curve's increasing.
+
+11
+00:00:32,859 --> 00:00:35,020
+If it's negative, it's decreasing.
+
+12
+00:00:36,450 --> 00:00:40,846
+So look at the sign just before and just after.
+
+13
+00:00:40,846 --> 00:00:42,249
+Up, flat, down.
+
+14
+00:00:42,249 --> 00:00:44,400
+That's a local maximum.
+
+15
+00:00:45,850 --> 00:00:47,236
+Down, flat, up.
+
+16
+00:00:47,236 --> 00:00:49,360
+That's a local minimum.
+
+17
+00:00:50,830 --> 00:00:55,855
+And if the sign is the same on both sides, it's a stationary point of inflection.
+
+18
+00:00:55,855 --> 00:00:58,770
+It flattens out, then keeps going the same way.
+
+19
+00:01:00,260 --> 00:01:02,357
+That's the first derivative test.
+
+20
+00:01:02,357 --> 00:01:05,470
+Three outcomes, and the sign tells you which one.
+
+21
+00:01:06,890 --> 00:01:07,814
+Example one.
+
+22
+00:01:07,814 --> 00:01:14,283
+Find the stationary points of y equals x cubed, minus three x squared, minus nine x,
+
+23
+00:01:14,283 --> 00:01:17,440
+plus five, and say what type each one is.
+
+24
+00:01:18,860 --> 00:01:20,151
+Differentiate.
+
+25
+00:01:20,151 --> 00:01:23,930
+Three x squared, minus six x, minus nine.
+
+26
+00:01:23,930 --> 00:01:24,852
+Factorise.
+
+27
+00:01:24,852 --> 00:01:29,000
+Three, times x minus three, times x plus one.
+
+28
+00:01:30,470 --> 00:01:32,309
+Put it equal to zero.
+
+29
+00:01:32,309 --> 00:01:35,200
+x is negative one, or x is three.
+
+30
+00:01:36,700 --> 00:01:39,246
+Now test a number either side.
+
+31
+00:01:39,246 --> 00:01:42,896
+At negative two, the derivative is fifteen.
+
+32
+00:01:42,896 --> 00:01:45,273
+At zero, it's negative nine.
+
+33
+00:01:45,273 --> 00:01:47,140
+At four, it's fifteen.
+
+34
+00:01:48,600 --> 00:01:50,663
+So it goes up, down, up.
+
+35
+00:01:50,663 --> 00:01:54,960
+Negative one is a maximum, and three is a minimum.
+
+36
+00:01:56,380 --> 00:01:59,890
+Last, the y values, from the original rule.
+
+37
+00:01:59,890 --> 00:02:02,013
+At negative one, y is ten.
+
+38
+00:02:02,013 --> 00:02:04,870
+At three, y is negative twenty two.
+
+39
+00:02:06,290 --> 00:02:07,384
+Example two.
+
+40
+00:02:07,384 --> 00:02:11,850
+Sketch y equals x cubed, minus three x, plus two.
+
+41
+00:02:13,270 --> 00:02:14,160
+Stationary points.
+
+42
+00:02:14,160 --> 00:02:17,376
+Three x squared minus three is zero, so x is one or negative one.
+
+43
+00:02:17,376 --> 00:02:19,800
+The points are one, zero, and negative one, four.
+
+44
+00:02:21,170 --> 00:02:21,437
+Test the signs.
+
+45
+00:02:21,437 --> 00:02:22,148
+At negative two, the derivative is nine.
+
+46
+00:02:22,148 --> 00:02:22,664
+At zero, it's negative three.
+
+47
+00:02:22,664 --> 00:02:22,984
+At two, it's nine.
+
+48
+00:02:22,984 --> 00:02:23,500
+Positive, negative, positive.
+
+49
+00:02:23,500 --> 00:02:24,620
+So negative one, four is a maximum, and one, zero is a minimum.
+
+50
+00:02:26,060 --> 00:02:27,854
+Intercepts.
+
+51
+00:02:27,854 --> 00:02:31,931
+When x is zero, y is two.
+
+52
+00:02:31,931 --> 00:02:45,140
+When y is zero, the minimum is already on the x axis, so x minus one is a squared
+
+53
+00:02:45,140 --> 00:02:46,282
+factor.
+
+54
+00:02:46,282 --> 00:02:59,980
+The last factor has to be x plus two, because one times two gives the constant, two.
+
+55
+00:03:01,470 --> 00:03:04,760
+So it touches at one, and crosses at negative two.
+
+56
+00:03:06,190 --> 00:03:07,317
+Now join them up.
+
+57
+00:03:07,317 --> 00:03:12,752
+Start from the bottom left, because the x cubed is positive, and finish at the top
+
+58
+00:03:12,752 --> 00:03:13,150
+right.
+
+59
+00:03:14,570 --> 00:03:15,833
+Example three.
+
+60
+00:03:15,833 --> 00:03:23,142
+The curve y equals x cubed, plus a x squared, plus b x, has a stationary point at
+
+61
+00:03:23,142 --> 00:03:25,037
+two, negative twenty.
+
+62
+00:03:25,037 --> 00:03:26,210
+Find a and b.
+
+63
+00:03:27,720 --> 00:03:29,731
+That sentence gives you two facts.
+
+64
+00:03:29,731 --> 00:03:33,280
+The point is on the curve, and the derivative is zero there.
+
+65
+00:03:34,760 --> 00:03:35,830
+On the curve.
+
+66
+00:03:35,830 --> 00:03:39,780
+Eight plus four a plus two b is negative twenty.
+
+67
+00:03:41,210 --> 00:03:42,647
+Derivative zero.
+
+68
+00:03:42,647 --> 00:03:46,061
+Three x squared, plus two a x, plus b.
+
+69
+00:03:46,061 --> 00:03:51,900
+At x equals two, that's twelve plus four a plus b, and it's zero.
+
+70
+00:03:53,310 --> 00:03:56,494
+Subtract the second one from the first.
+
+71
+00:03:56,494 --> 00:03:59,759
+Negative four plus b is negative twenty.
+
+72
+00:03:59,759 --> 00:04:01,800
+So b is negative sixteen.
+
+73
+00:04:03,220 --> 00:04:04,549
+Put that back in.
+
+74
+00:04:04,549 --> 00:04:08,770
+Twelve plus four a minus sixteen is zero, so a is one.
+
+75
+00:04:10,153 --> 00:04:14,263
+Back to y equals x to the four, minus four x cubed.
+
+76
+00:04:15,763 --> 00:04:20,667
+The derivative is four x cubed, minus twelve x squared.
+
+77
+00:04:20,667 --> 00:04:21,558
+Factorise.
+
+78
+00:04:21,558 --> 00:04:24,768
+Four x squared, times x minus three.
+
+79
+00:04:24,768 --> 00:04:29,493
+So it's zero at x equals zero, and at x equals three.
+
+80
+00:04:30,953 --> 00:04:32,428
+Now check the signs.
+
+81
+00:04:32,428 --> 00:04:37,663
+Four x squared is never negative, so the sign comes from x minus three.
+
+82
+00:04:39,003 --> 00:04:42,873
+Either side of zero, the derivative is negative both times.
+
+83
+00:04:42,873 --> 00:04:46,547
+The curve goes down, flattens out, and keeps going down.
+
+84
+00:04:46,547 --> 00:04:49,433
+So zero is a stationary point of inflection.
+
+85
+00:04:50,933 --> 00:04:55,247
+Either side of three, it changes from negative to positive.
+
+86
+00:04:55,247 --> 00:04:56,271
+Down, then up.
+
+87
+00:04:56,271 --> 00:05:00,073
+That's the minimum, at three, negative twenty seven.
+
+88
+00:05:01,513 --> 00:05:04,660
+So a zero derivative only tells you it's flat.
+
+89
+00:05:04,660 --> 00:05:06,713
+The signs tell you what it is.
+
+90
+00:05:08,133 --> 00:05:10,533
+Now, the mistakes that cost marks.
+
+91
+00:05:11,963 --> 00:05:12,971
+Mistake one.
+
+92
+00:05:12,971 --> 00:05:14,148
+Dividing by x.
+
+93
+00:05:14,148 --> 00:05:20,533
+If three x squared equals six x, students cancel an x, and get x equals two.
+
+94
+00:05:22,033 --> 00:05:23,879
+They've lost an answer.
+
+95
+00:05:23,879 --> 00:05:27,329
+Bring everything to one side and factorise.
+
+96
+00:05:27,329 --> 00:05:30,218
+Three x, times x minus two, is zero.
+
+97
+00:05:30,218 --> 00:05:31,823
+So x is zero or two.
+
+98
+00:05:33,253 --> 00:05:34,144
+Mistake two.
+
+99
+00:05:34,144 --> 00:05:36,893
+Using the derivative for the y value.
+
+100
+00:05:36,893 --> 00:05:43,133
+In example one, f dash of three is zero, so students write the point as three, zero.
+
+101
+00:05:44,683 --> 00:05:48,358
+The derivative gives you the gradient, not the height.
+
+102
+00:05:48,358 --> 00:05:50,875
+Put x equals three into the original.
+
+103
+00:05:50,875 --> 00:05:53,053
+It's three, negative twenty two.
+
+104
+00:05:54,473 --> 00:05:57,034
+Here's an exam style question.
+
+105
+00:05:57,034 --> 00:06:03,523
+f of x equals two x cubed, minus three x squared, minus twelve x, plus five.
+
+106
+00:06:03,523 --> 00:06:04,121
+Part a.
+
+107
+00:06:04,121 --> 00:06:07,878
+Find the stationary points and their nature.
+
+108
+00:06:07,878 --> 00:06:08,476
+Part b.
+
+109
+00:06:08,476 --> 00:06:13,855
+For which values of k does f of x equal k have three solutions?
+
+110
+00:06:13,855 --> 00:06:14,452
+Part c.
+
+111
+00:06:14,452 --> 00:06:20,173
+Find the greatest value of f of x, for x from negative two to four.
+
+112
+00:06:21,673 --> 00:06:24,153
+Pause the video and have a go first.
+
+113
+00:06:25,673 --> 00:06:26,781
+Welcome back.
+
+114
+00:06:26,781 --> 00:06:31,808
+The derivative is six x squared, minus six x, minus twelve.
+
+115
+00:06:31,808 --> 00:06:35,897
+That's six, times x minus two, times x plus one.
+
+116
+00:06:35,897 --> 00:06:38,283
+So x is negative one or two.
+
+117
+00:06:39,793 --> 00:06:43,053
+At negative two, the derivative is positive.
+
+118
+00:06:43,053 --> 00:06:44,757
+At zero, it's negative.
+
+119
+00:06:44,757 --> 00:06:46,535
+At three, it's positive.
+
+120
+00:06:46,535 --> 00:06:50,907
+So there's a maximum at negative one, and a minimum at two.
+
+121
+00:06:50,907 --> 00:06:55,723
+Put those into f to get the heights, twelve and negative fifteen.
+
+122
+00:06:56,983 --> 00:06:57,477
+Part b.
+
+123
+00:06:57,477 --> 00:07:00,085
+Slide a horizontal line up the graph.
+
+124
+00:07:00,085 --> 00:07:05,091
+It cuts the curve three times only between the minimum and the maximum.
+
+125
+00:07:05,091 --> 00:07:08,193
+So k is between negative fifteen and twelve.
+
+126
+00:07:09,663 --> 00:07:10,230
+Part c.
+
+127
+00:07:10,230 --> 00:07:13,631
+Now x only goes from negative two to four.
+
+128
+00:07:13,631 --> 00:07:17,275
+On a closed interval, check the ends as well.
+
+129
+00:07:17,275 --> 00:07:19,381
+At negative two, it's one.
+
+130
+00:07:19,381 --> 00:07:25,940
+At four, it's one hundred and twenty eight, minus forty eight, minus forty eight,
+
+131
+00:07:25,940 --> 00:07:26,750
+plus five.
+
+132
+00:07:26,750 --> 00:07:27,803
+Thirty seven.
+
+133
+00:07:29,243 --> 00:07:31,694
+That beats the local maximum of twelve.
+
+134
+00:07:31,694 --> 00:07:34,083
+So the greatest value is thirty seven.
+
+135
+00:07:35,503 --> 00:07:39,778
+So, differentiate, put it equal to zero, and factorise.
+
+136
+00:07:39,778 --> 00:07:43,121
+Test the sign on each side to get the type.
+
+137
+00:07:43,121 --> 00:07:45,686
+Put x into the original to get y.
+
+138
+00:07:45,686 --> 00:07:48,873
+And on a closed interval, check the ends.
+
+139
+00:07:50,333 --> 00:07:52,743
+Next up is optimisation problems.
+
+140
+00:07:54,173 --> 00:07:58,263
+And if you want more practice questions like these, the Show Your Working study
+
+141
+00:07:58,263 --> 00:08:00,230
+guide for your course is linked below.
+
+142
+00:08:00,230 --> 00:08:01,473
+See you in the next one.
