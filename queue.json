@@ -14238,11 +14238,12 @@
     }
    ],
    "order": 229,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "2dc3c9a51ef3a0b88f24b32bc2e42b2d53644446"
   },
   {
    "id": "SCX06",

@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-24T05:54",
-   "text": "Script run: TRI06, TRI03, SEQ02, SEQ04 scripted (sympy check + fresh review passed)"
-  },
-  {
    "at": "2026-12-24T07:44",
    "text": "Script run: CAL03, CAL07 scripted (sympy check + fresh review passed); buffer full (6)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T12:38",
    "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T12:38",
+   "text": "Made 'Polar Form of Complex Numbers: Multiply and Divide' (+ Short): ready for the next upload"
   }
  ]
 }
