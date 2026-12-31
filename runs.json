@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T12:27",
-   "text": "Reel posted: cos 5π/4 without a calculator"
-  },
-  {
    "at": "2026-12-31T12:38",
    "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T20:59",
    "text": "Six scripts ready: First principles, Tangents and normals, Stationary points, Mean/variance/median of a continuous random variable, The normal distribution, Inverse normal."
+  },
+  {
+   "at": "2026-12-31T21:08",
+   "text": "Interactive run: SCX08 and its Short published (public)"
   }
  ]
 }

@@ -15501,13 +15501,26 @@
     }
    ],
    "order": 246,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "f4dyhJk0C90",
+   "publish_at": "2026-12-31T21:08:18+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Why e to the i pi is exactly −1 #shorts",
+     "status": "live",
+     "yt_id": "TqCbbPdMVk8",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/105b7841fc13d6b1456c4441d6fa75a2aa745df3/short0.mp4",
+     "ig_caption_file": "work/SCX08/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "105b7841fc13d6b1456c4441d6fa75a2aa745df3",
-   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
+   "claimed_at": "2026-12-31T11:07:10.164665+00:00",
+   "yt_title": "Exponential Form of Complex Numbers: Why e^(iπ) = −1"
   },
   {
    "id": "SPR07",
@@ -15552,7 +15565,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "afa9e2a8462147816ad063c2faa0208b73167354",
-   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
+   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
   },
   {
    "id": "STR01",
@@ -15639,7 +15652,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "0ef8745b3a0f5d24c84985f17061e0059eb3541b",
-   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
+   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
   },
   {
    "id": "STR02",
@@ -15719,7 +15732,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9039d823b2073ad689040853ba5e310024d758b6",
-   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
+   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
   },
   {
    "id": "STR05",
@@ -15792,7 +15805,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6",
-   "claimed_at": "2026-12-31T11:07:10.164665+00:00"
+   "claimed_at": "2026-12-31T11:08:18.720393+00:00"
   },
   {
    "id": "SMA02",
