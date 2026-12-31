@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T17:12",
-   "text": "Interactive run: SCA03 and its Short published (public)"
-  },
-  {
    "at": "2026-12-31T17:28",
    "text": "Interactive run: SCA04 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2027-01-01T05:50",
    "text": "Four scripts written and checked: Relative frequency, Volumes of revolution, Related rates, Differential equations."
+  },
+  {
+   "at": "2027-01-01T07:48",
+   "text": "Two scripts written and checked: Slope fields and Euler's method, Differential equation models. Six are now ready."
   }
  ]
 }
