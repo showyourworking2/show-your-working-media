@@ -85,11 +85,11 @@ SCENES.append(dict(padtop=80, label="Back to the hook", beats=[
   "The top is a perfect square. x minus one, all squared.",
   "The top is never negative. The bottom is positive. So the whole thing is at least zero.",
   "So x plus one over x is at least two, for every positive x. And it's equal only when x is one. Now it's a proof."],
-  right=graph("g1", 560, 520, (-0.4, 4.5), (-0.6, 5.2), [(lambda x: x + 1 / x if x > 0.05 else None, "blue"), (lambda x: 2 if x >= 0 else None, "maroon")], points=[(1, 2)], labels=[(1, "1")]), right_beat=4, right_at="So x plus one over", els=[
-  (0, "pen", L(1, "x + " + frac("1", "x") + " − 2"), "x plus one over x, minus", ""),
-  (1, "pen", L(2, "= " + frac("x² − 2x + 1", "x")), "x squared, plus one", ""),
-  (2, "pen", L(3, "= " + hl(frac("(x − 1)²", "x"))), "x minus one, all", ""),
-  (3, "pen", L(4, "≥ 0, since x &gt; 0"), "So the whole", ""),
+  right=graph("g1", 520, 440, (-0.4, 4.5), (-0.6, 5.2), [(lambda x: x + 1 / x if x > 0.05 else None, "blue"), (lambda x: 2 if x >= 0 else None, "maroon")], points=[(1, 2)], labels=[(1, "1")]), right_beat=4, right_at="So x plus one over", els=[
+  (0, "pen", L(1, "x + " + frac("1", "x") + " − 2", "wl s"), "x plus one over x, minus", ""),
+  (1, "pen", L(2, "= " + frac("x² − 2x + 1", "x"), "wl s"), "x squared, plus one", ""),
+  (2, "pen", L(3, "= " + hl(frac("(x − 1)²", "x")), "wl s"), "x minus one, all", ""),
+  (3, "pen", L(4, "≥ 0, since x &gt; 0", "wl s"), "So the whole", ""),
   (4, "up", res("x + 1/x ≥ 2, equal at x = 1"), "it's equal only", ""),]))
 SCENES.append(dict(padtop=80, label="Mistakes that cost marks", layout="mistakes", beats=[
   "Now, the mistakes that cost marks.",

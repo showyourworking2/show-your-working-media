@@ -1,0 +1,33 @@
+{
+ "title": "Proving Inequalities: x + 1/x ≥ 2 for Every Positive x",
+ "description": "How to prove inequalities using the fact that a square is never negative: LHS minus RHS, the AM–GM inequality, and proof by induction with inequalities.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Can it ever be less than 2?\n0:26 A square is never negative\n1:12 Example 1: three variables\n1:58 Example 2: the AM–GM inequality\n3:06 Example 3: induction with an inequality\n4:23 Back to x + 1/x\n5:04 Common mistakes that cost marks\n5:48 Exam-style question\n7:00 Summary\n\nWhat's covered\n• Proving inequalities with LHS − RHS\n• Using squares that are never negative\n• The AM–GM inequality and when it is equal\n• Finding a minimum without calculus\n• Proving 2ⁿ is greater than n² by induction\n\nWho it's for\nSenior maths students in Australia: NSW Maths Extension 2. Also fits IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know algebraic proof and the steps of mathematical induction.\n\nShow your working.\n\n#maths #proof #inequalities",
+ "tags": [
+  "proving inequalities",
+  "am gm inequality",
+  "induction inequality",
+  "proof by induction inequalities",
+  "arithmetic mean geometric mean",
+  "nature of proof",
+  "2^n greater than n^2",
+  "extension 2",
+  "specialist maths",
+  "NSW Maths Extension 2 maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:12 Prove a² + b² + c² ≥ ab + bc + ca for all real a, b, c.",
+  "1:58 Find the minimum of 4x + 9/x for positive x, without calculus.",
+  "3:07 Prove that 2ⁿ is greater than n² for all integers n ≥ 5.",
+  "4:23 Prove that x + 1/x ≥ 2 for all positive x.",
+  "5:49 For positive a and b, prove a/b + b/a ≥ 2, and hence (a + b)(1/a + 1/b) ≥ 4."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "NSW Maths Extension 2 Year 12",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

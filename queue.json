@@ -15200,11 +15200,12 @@
     }
    ],
    "order": 243,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "dd25fc3a2433743ae4af7cf96c97a60645e06842"
   },
   {
    "id": "SVE05",

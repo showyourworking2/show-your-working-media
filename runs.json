@@ -1,319 +1,319 @@
 {
-  "config": {
-    "videos_per_day": 4,
-    "publish_slots": [
-      "17:30",
-      "18:30",
-      "19:30",
-      "20:30"
-    ],
-    "review_hours": 0,
-    "ig_slots": [
-      "12:23",
-      "19:23"
-    ],
-    "running": true,
-    "ig_start": "2026-12-07",
-    "short_slots": [],
-    "run_times": [
-      "08:17",
-      "10:17",
-      "12:17",
-      "14:17",
-      "16:17"
-    ],
-    "videos_per_run": 2,
-    "scripts_per_run": 4,
-    "scripted_buffer": 6,
-    "script_run_times": [
-      "05:43",
-      "07:43",
-      "09:43",
-      "11:43",
-      "13:43",
-      "15:43"
-    ],
-    "upload_time": "16:43 and 18:43 (retry)"
-  },
-  "attention": [
-    {
-      "level": "info",
-      "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
-      "link": "https://myaccount.google.com/video-verification"
-    },
-    {
-      "level": "warn",
-      "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
-    },
-    {
-      "level": "warn",
-      "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
-    },
-    {
-      "level": "info",
-      "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
-    },
-    {
-      "level": "warn",
-      "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio didn't accept text on the 5pm run. Before the next run, leave your Mac awake and unlocked, and quit and reopen VoiceStudio."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio is stuck and ignores typing (2:17pm run, same as 5pm yesterday). Quit and reopen VoiceStudio on your Mac, leave it unlocked, then the next run will work."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio still ignores typing (1:26pm run, 4th time). Quit and fully reopen VoiceStudio on your Mac (leave it on the normal desktop, not full screen), then the next run will work."
-    },
-    {
-      "level": "warn",
-      "text": "VoiceStudio still ignores typing (2:20pm run, 5th time). Quit and fully reopen VoiceStudio on your Mac, leave it unlocked and not full screen. Until then no videos can be narrated."
-    }
+ "config": {
+  "videos_per_day": 4,
+  "publish_slots": [
+   "17:30",
+   "18:30",
+   "19:30",
+   "20:30"
   ],
-  "log": [
-    {
-      "at": "2026-12-24T20:35",
-      "text": "Interactive run: FIN14 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T20:45",
-      "text": "Interactive run: FIN17 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T20:56",
-      "text": "Interactive run: TRI02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T21:28",
-      "text": "Interactive run: SPR09 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T21:45",
-      "text": "Interactive run: SPR04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T21:50",
-      "text": "Interactive run: SVE01 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T22:42",
-      "text": "Interactive run: SVE02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T22:54",
-      "text": "Interactive run: SVE03 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T23:06",
-      "text": "Interactive run: SVE04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-24T23:52",
-      "text": "Interactive run: SVE06 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T00:03",
-      "text": "Interactive run: SCX05 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T00:12",
-      "text": "Interactive run: SCX07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T00:34",
-      "text": "Interactive run: SPR02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T00:43",
-      "text": "Interactive run: SCX04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T00:54",
-      "text": "Interactive run: SVE07 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T01:06",
-      "text": "Interactive run: SVE08 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T01:18",
-      "text": "Interactive run: SVE09 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T01:40",
-      "text": "Interactive run: SVE10 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T01:51",
-      "text": "Interactive run: SVE12 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T02:02",
-      "text": "Interactive run: SVE13 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-25T02:14",
-      "text": "Interactive run: SVE11 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-30T19:25",
-      "text": "Reel posted: Arc length: why 6 × 40 = 240 cm is wrong"
-    },
-    {
-      "at": "2026-12-30T20:05",
-      "text": "Queue corrected: PRB04, STA09 and STA17 were already on YouTube (uploaded 21 Dec); marked live so they are not uploaded twice"
-    },
-    {
-      "at": "2026-12-30T20:38",
-      "text": "Made 'Partial Fractions: The Quick Way to Find A and B' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-30T20:46",
-      "text": "Made 'Rational Functions: Sketch 1/f(x) in 4 Steps' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T05:51",
-      "text": "Scripts ready: Regions and loci in the complex plane, Implicit differentiation, Derivatives of inverse trig functions"
-    },
-    {
-      "at": "2026-12-31T11:47",
-      "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T11:47",
-      "text": "Made 'Inverse Trig Functions: Domains, Ranges and Values' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T11:47",
-      "text": "Scripts ready: Integration by substitution, Integrating trig powers using identities"
-    },
-    {
-      "at": "2026-12-31T12:27",
-      "text": "Reel posted: cos 5π/4 without a calculator"
-    },
-    {
-      "at": "2026-12-31T12:38",
-      "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T12:38",
-      "text": "Made 'Polar Form of Complex Numbers: Multiply and Divide' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:37",
-      "text": "Made 'Loci in the Complex Plane: 3 Shapes to Know' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:38",
-      "text": "Made 'Implicit Differentiation: 3 Steps to dy/dx' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:38",
-      "text": "Made 'Derivatives of Inverse Trig: 2 Mistakes to Avoid' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:38",
-      "text": "Made 'Integration by Substitution in 4 Easy Steps' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:38",
-      "text": "Made 'Integrating sin²x and Trig Powers: 2 Rules' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T13:49",
-      "text": "Scripts ready: Integration with partial fractions, Integration by parts, Integrals giving inverse trig functions, Graphs of |f(x)| and f(|x|)"
-    },
-    {
-      "at": "2026-12-31T13:55",
-      "text": "Interactive run: SFG01 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T14:10",
-      "text": "Interactive run: SFG02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T14:25",
-      "text": "Interactive run: STR03 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T14:41",
-      "text": "Interactive run: STR04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T14:57",
-      "text": "Interactive run: SCX03 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T15:11",
-      "text": "Made 'Integration by Partial Fractions: 3 Cases Explained' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T15:11",
-      "text": "Made 'Integration by Parts: LIATE and 5 Worked Examples' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T15:11",
-      "text": "Made 'Integrals That Give Inverse Trig: Spot Them in 3 Checks' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T15:11",
-      "text": "Made 'Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T15:14",
-      "text": "Interactive run: SCX06 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T15:19",
-      "text": "Script run: Parametric equations, Harder inequalities, Sums and products of roots and Parametric differentiation scripted and checked."
-    },
-    {
-      "at": "2026-12-31T15:30",
-      "text": "Interactive run: SCA01 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T15:50",
-      "text": "Script run: Proving inequalities, Geometric proofs using vectors, The Argand plane and Exponential form scripted and checked."
-    },
-    {
-      "at": "2026-12-31T16:47",
-      "text": "Upload run: nothing to upload. All 7 finished videos (SCA02-SCA07, SFG03) were already being uploaded by the interactive run."
-    },
-    {
-      "at": "2026-12-31T16:55",
-      "text": "Interactive run: SCA02 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T17:02",
-      "text": "Made 'Parametric Equations: 2 Ways to Eliminate t' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T17:02",
-      "text": "Made 'Rational Inequalities: Why x ≤ 5 Is Wrong' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T17:02",
-      "text": "Made 'Sum and Product of Roots: Get 28 Without Solving' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T17:02",
-      "text": "Made 'Parametric Differentiation: The Gradient Is 3, Not 6' (+ Short): ready for the next upload"
-    },
-    {
-      "at": "2026-12-31T17:12",
-      "text": "Interactive run: SCA03 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T17:28",
-      "text": "Interactive run: SCA04 and its Short published (public)"
-    },
-    {
-      "at": "2026-12-31T17:45",
-      "text": "Interactive run: SCA05 and its Short published (public)"
-    }
-  ]
+  "review_hours": 0,
+  "ig_slots": [
+   "12:23",
+   "19:23"
+  ],
+  "running": true,
+  "ig_start": "2026-12-07",
+  "short_slots": [],
+  "run_times": [
+   "08:17",
+   "10:17",
+   "12:17",
+   "14:17",
+   "16:17"
+  ],
+  "videos_per_run": 2,
+  "scripts_per_run": 4,
+  "scripted_buffer": 6,
+  "script_run_times": [
+   "05:43",
+   "07:43",
+   "09:43",
+   "11:43",
+   "13:43",
+   "15:43"
+  ],
+  "upload_time": "16:43 and 18:43 (retry)"
+ },
+ "attention": [
+  {
+   "level": "info",
+   "text": "Channel verification is in review (sent 6 Dec, usually takes 24 hours). Once it's approved, the next run links every Short to its full lesson with 'Related video'. Nothing to do unless it's still pending after a day or two.",
+   "link": "https://myaccount.google.com/video-verification"
+  },
+  {
+   "level": "warn",
+   "text": "Put your YouTube channel link (youtube.com/@showyourworkingmath) in your Instagram bio. Every Reel caption says 'full lesson on YouTube, link in bio'."
+  },
+  {
+   "level": "warn",
+   "text": "Keep your Mac awake with the Claude desktop app open from about 8am to 8pm. Narration runs in VoiceStudio and uploads go through YouTube Studio on your Mac, so runs that find it asleep are skipped and retried next time."
+  },
+  {
+   "level": "info",
+   "text": "Instagram posting uses your Windsor.ai trial. Check when it ends; after that, Reels stop until it's renewed."
+  },
+  {
+   "level": "warn",
+   "text": "To finish the usage savings: in the Claude app, open the scheduled task 'SYW: make the next video' and switch its model to Sonnet (it can't be changed from a chat because it runs on your Mac). Also open 'SYW: write scripts' and turn on 'Automatically approve' so its runs don't stop to wait for you."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio didn't accept text on the 5pm run. Before the next run, leave your Mac awake and unlocked, and quit and reopen VoiceStudio."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio is stuck and ignores typing (2:17pm run, same as 5pm yesterday). Quit and reopen VoiceStudio on your Mac, leave it unlocked, then the next run will work."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio still ignores typing (1:26pm run, 4th time). Quit and fully reopen VoiceStudio on your Mac (leave it on the normal desktop, not full screen), then the next run will work."
+  },
+  {
+   "level": "warn",
+   "text": "VoiceStudio still ignores typing (2:20pm run, 5th time). Quit and fully reopen VoiceStudio on your Mac, leave it unlocked and not full screen. Until then no videos can be narrated."
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-24T20:45",
+   "text": "Interactive run: FIN17 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T20:56",
+   "text": "Interactive run: TRI02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T21:28",
+   "text": "Interactive run: SPR09 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T21:45",
+   "text": "Interactive run: SPR04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T21:50",
+   "text": "Interactive run: SVE01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T22:42",
+   "text": "Interactive run: SVE02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T22:54",
+   "text": "Interactive run: SVE03 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T23:06",
+   "text": "Interactive run: SVE04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-24T23:52",
+   "text": "Interactive run: SVE06 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T00:03",
+   "text": "Interactive run: SCX05 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T00:12",
+   "text": "Interactive run: SCX07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T00:34",
+   "text": "Interactive run: SPR02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T00:43",
+   "text": "Interactive run: SCX04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T00:54",
+   "text": "Interactive run: SVE07 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T01:06",
+   "text": "Interactive run: SVE08 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T01:18",
+   "text": "Interactive run: SVE09 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T01:40",
+   "text": "Interactive run: SVE10 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T01:51",
+   "text": "Interactive run: SVE12 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T02:02",
+   "text": "Interactive run: SVE13 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-25T02:14",
+   "text": "Interactive run: SVE11 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-30T19:25",
+   "text": "Reel posted: Arc length: why 6 × 40 = 240 cm is wrong"
+  },
+  {
+   "at": "2026-12-30T20:05",
+   "text": "Queue corrected: PRB04, STA09 and STA17 were already on YouTube (uploaded 21 Dec); marked live so they are not uploaded twice"
+  },
+  {
+   "at": "2026-12-30T20:38",
+   "text": "Made 'Partial Fractions: The Quick Way to Find A and B' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-30T20:46",
+   "text": "Made 'Rational Functions: Sketch 1/f(x) in 4 Steps' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T05:51",
+   "text": "Scripts ready: Regions and loci in the complex plane, Implicit differentiation, Derivatives of inverse trig functions"
+  },
+  {
+   "at": "2026-12-31T11:47",
+   "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T11:47",
+   "text": "Made 'Inverse Trig Functions: Domains, Ranges and Values' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T11:47",
+   "text": "Scripts ready: Integration by substitution, Integrating trig powers using identities"
+  },
+  {
+   "at": "2026-12-31T12:27",
+   "text": "Reel posted: cos 5π/4 without a calculator"
+  },
+  {
+   "at": "2026-12-31T12:38",
+   "text": "Made 'Sec, Cosec and Cot: Asymptotes and Identities' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T12:38",
+   "text": "Made 'Polar Form of Complex Numbers: Multiply and Divide' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:37",
+   "text": "Made 'Loci in the Complex Plane: 3 Shapes to Know' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Implicit Differentiation: 3 Steps to dy/dx' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Derivatives of Inverse Trig: 2 Mistakes to Avoid' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Integration by Substitution in 4 Easy Steps' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:38",
+   "text": "Made 'Integrating sin²x and Trig Powers: 2 Rules' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T13:49",
+   "text": "Scripts ready: Integration with partial fractions, Integration by parts, Integrals giving inverse trig functions, Graphs of |f(x)| and f(|x|)"
+  },
+  {
+   "at": "2026-12-31T13:55",
+   "text": "Interactive run: SFG01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T14:10",
+   "text": "Interactive run: SFG02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T14:25",
+   "text": "Interactive run: STR03 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T14:41",
+   "text": "Interactive run: STR04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T14:57",
+   "text": "Interactive run: SCX03 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Integration by Partial Fractions: 3 Cases Explained' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Integration by Parts: LIATE and 5 Worked Examples' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Integrals That Give Inverse Trig: Spot Them in 3 Checks' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:11",
+   "text": "Made 'Graphs of |f(x)| vs f(|x|): 1 Rule to Tell Them Apart' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T15:14",
+   "text": "Interactive run: SCX06 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T15:19",
+   "text": "Script run: Parametric equations, Harder inequalities, Sums and products of roots and Parametric differentiation scripted and checked."
+  },
+  {
+   "at": "2026-12-31T15:30",
+   "text": "Interactive run: SCA01 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T15:50",
+   "text": "Script run: Proving inequalities, Geometric proofs using vectors, The Argand plane and Exponential form scripted and checked."
+  },
+  {
+   "at": "2026-12-31T16:47",
+   "text": "Upload run: nothing to upload. All 7 finished videos (SCA02-SCA07, SFG03) were already being uploaded by the interactive run."
+  },
+  {
+   "at": "2026-12-31T16:55",
+   "text": "Interactive run: SCA02 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "text": "Made 'Parametric Equations: 2 Ways to Eliminate t' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "text": "Made 'Rational Inequalities: Why x ≤ 5 Is Wrong' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "text": "Made 'Sum and Product of Roots: Get 28 Without Solving' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "text": "Made 'Parametric Differentiation: The Gradient Is 3, Not 6' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T17:12",
+   "text": "Interactive run: SCA03 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T17:28",
+   "text": "Interactive run: SCA04 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T17:45",
+   "text": "Interactive run: SCA05 and its Short published (public)"
+  },
+  {
+   "at": "2026-12-31T17:47",
+   "text": "Made 'Proving Inequalities: x + 1/x ≥ 2 for Every Positive x' (+ Short): ready for the next upload"
+  }
+ ]
 }
