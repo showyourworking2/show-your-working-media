@@ -14641,13 +14641,26 @@
     }
    ],
    "order": 233,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
-   "shorts": [],
+   "status": "live",
+   "yt_id": "iNnub5bUwBs",
+   "publish_at": "2026-12-31T17:12:28+10:00",
+   "shorts": [
+    {
+     "n": 0,
+     "title": "Never expand this integral #shorts",
+     "status": "live",
+     "yt_id": "Fkm21pyuysg",
+     "related": "done",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/9ba26417efd3874a7f1694ec0c590e6809ef6c09/short0.mp4",
+     "ig_caption_file": "work/SCA03/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "9ba26417efd3874a7f1694ec0c590e6809ef6c09",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T06:55:11.982308+00:00",
+   "yt_title": "Integration by Substitution in 4 Easy Steps"
   },
   {
    "id": "SCA04",
@@ -14727,7 +14740,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "a7b149f35194b0a2317f036c4a261537a939611c",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T07:12:28.638456+00:00"
   },
   {
    "id": "SCA05",
@@ -14807,7 +14820,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "28329968913e65561b6c6381592d9d48acba4659",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T07:12:28.638456+00:00"
   },
   {
    "id": "SCA06",
@@ -14859,7 +14872,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "4bcae59af5bb445c0c807846474f0c3366487c4f",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T07:12:28.638456+00:00"
   },
   {
    "id": "SCA07",
@@ -14932,7 +14945,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "69b108481cc15c00b459f30dab88f95863776807",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T07:12:28.638456+00:00"
   },
   {
    "id": "SFG03",
@@ -14963,7 +14976,7 @@
    "shorts": [],
    "notes": "",
    "upload_sha": "092c0d0da386f0c1243bf0034b4ff0643c63a2c3",
-   "claimed_at": "2026-12-31T06:55:11.982308+00:00"
+   "claimed_at": "2026-12-31T07:12:28.638456+00:00"
   },
   {
    "id": "SFG04",
