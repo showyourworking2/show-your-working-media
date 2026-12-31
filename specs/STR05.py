@@ -117,7 +117,7 @@ SCENES.append(dict(padtop=0, label="Exam-style question", pause=1, beats=[
   "Part b. Eight cos cubed minus six cos is double part a. So two cos three theta is one, and cos three theta is a half.",
   "Three theta runs from zero to three pi. So three theta is pi on three, five pi on three, or seven pi on three.",
   "Divide by three. Theta is pi on nine, five pi on nine, or seven pi on nine."], els=[
-  (0, "up", exam("(a) Prove cos 3θ = 4cos³θ − 3cos θ. (b) Hence solve 8cos³θ − 6cos θ = 1, 0 ≤ θ ≤ π."), None, ""),
+  (0, "up", exam("(a) Prove cos 3θ = 4cos³θ − 3cos θ. (b) Hence solve 8cos³θ − 6cos θ = 1, 0 ≤ θ ≤ π."), None, ""),
   (2, "pen", L(1, "cos 2θ cos θ − sin 2θ sin θ", "wl s"), "That's cos two", ""),
   (3, "pen", L(2, "= (2cos²θ − 1)cos θ − 2 sin²θ cos θ", "wl s"), "Use two cos", ""),
   (4, "pen", L(3, "= 2cos³θ − cos θ − 2(1 − cos²θ)cos θ", "wl s"), "Swap sine squared", ""),

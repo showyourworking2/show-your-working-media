@@ -15704,11 +15704,12 @@
     }
    ],
    "order": 250,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "9d3efa757a8583d201263d482323799a7bf012b6"
   },
   {
    "id": "SMA02",

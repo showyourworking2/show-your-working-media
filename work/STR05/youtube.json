@@ -1,0 +1,45 @@
+{
+ "title": "Harder Trig Equations: sin 2x = sin x Has 5 Solutions",
+ "description": "How to prove trig identities and solve harder trig equations: double angles, the t formulas, general solutions, and why dividing by sin x loses answers.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 The 3 missing solutions\n0:26 Proving identities, with an example\n1:24 The t formulas\n2:30 Example 3: solving an equation with t\n3:29 General solutions\n4:22 Back to sin 2x = sin x\n5:07 Common mistakes that cost marks\n5:57 Exam-style question: cos 3θ\n7:22 Summary\n\nWhat's covered\n• A strategy for proving trig identities\n• The t formulas and where they come from\n• Checking θ = π when you use t\n• General solutions for sin, cos and tan\n• Proving and using the formula for cos 3θ\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Maths, TASC Maths Specialised, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know double angle formulas and exact trig values.\n\nShow your working.\n\n#maths #trigonometry #trigequations",
+ "tags": [
+  "trig equations",
+  "trig identities",
+  "proving trig identities",
+  "t formulas",
+  "general solution trig",
+  "sin 2x = sin x",
+  "cos 3 theta",
+  "double angle equations",
+  "specialist maths",
+  "extension 1",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:26 Prove cot θ − tan θ = 2 cot 2θ.",
+  "1:24 Prove (1 − cos θ)/sin θ = tan(θ/2).",
+  "2:30 Solve sin θ + cos θ = −1 for θ from 0 to 2π.",
+  "3:29 Find the general solution of cos 2x = 1/2.",
+  "4:22 Solve sin 2x = sin x for x from 0 to 2π.",
+  "5:58 Prove cos 3θ = 4cos³θ − 3cos θ, and hence solve 8cos³θ − 6cos θ = 1 for θ from 0 to π."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 2 — Complex numbers, further proof, trigonometry, functions & transformations",
+  "NSW Maths Extension 1 Year 11",
+  "WACE Mathematics Specialist ATAR Unit 2",
+  "SACE Stage 1 Mathematics — Specialist topics 7–12 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 2",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
