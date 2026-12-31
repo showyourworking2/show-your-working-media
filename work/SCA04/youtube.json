@@ -1,0 +1,45 @@
+{
+ "title": "Integrating sin²x and Trig Powers: 2 Rules",
+ "description": "How to integrate sin²x, cos²x and other trig powers: use double angle identities for even powers, and split off one factor for odd powers like sin³x and sin²x cos³x.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 Why sin³x/3 is wrong\n0:23 The two key identities\n1:09 Even or odd: which tool?\n1:43 Example 1: integral of cos²(3x)\n2:21 Example 2: integral of sin³x\n3:09 Example 3: integral of sin²x cos³x\n3:53 Back to the integral of sin²x\n4:31 Common mistakes that cost marks\n5:12 Exam-style question: sin²x cos²x\n6:27 Summary\n\nWhat's covered\n• Rewriting sin²x and cos²x with double angle identities\n• Odd powers: peel off one factor and substitute\n• Products of powers of sine and cos\n• The integral of tan²x\n• Exact values of definite integrals\n\nWho it's for\nSenior maths students in Australia: ACT Specialist Maths, NSW Maths Extension 1, QCE Specialist Maths, SACE Specialist Maths, TASC Maths Specialised, VCE Specialist Maths, WACE Maths Specialist. Also fits A-level Maths, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know double angle formulas and integration by substitution.\n\nShow your working.\n\n#maths #calculus #integration",
+ "tags": [
+  "integral of sin^2 x",
+  "integral of cos^2 x",
+  "integrating trig powers",
+  "integral of sin^3 x",
+  "double angle identities",
+  "trig integrals",
+  "pythagorean identity",
+  "specialist maths",
+  "extension 1",
+  "calculus",
+  "ACT Specialist Maths maths",
+  "NSW Maths Extension 1 maths",
+  "QCE Specialist Maths maths",
+  "SACE Specialist Maths maths",
+  "a-level maths",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "1:43 Find the integral of cos²(3x).",
+  "2:21 Find the integral of sin³x.",
+  "3:09 Find the integral of sin²x cos³x.",
+  "3:53 Find the integral of sin²x.",
+  "5:12 Find the exact value of the integral of sin²x cos²x from 0 to π/4."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Specialist Maths Unit 4 — Further calculus & statistical inference",
+  "VCE Specialist Maths Units 3 & 4",
+  "NSW Maths Extension 1 Year 12",
+  "WACE Mathematics Specialist ATAR Unit 4",
+  "SACE Specialist Maths Stage 2 (SA & NT)",
+  "TASC Mathematics Specialised Level 4",
+  "ACT BSSS Specialist Mathematics Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}
