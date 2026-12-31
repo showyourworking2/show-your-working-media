@@ -15002,11 +15002,12 @@
     }
    ],
    "order": 239,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "edbdbc57a77f1366c10343800bc908b9c9145594"
   },
   {
    "id": "SFG06",
