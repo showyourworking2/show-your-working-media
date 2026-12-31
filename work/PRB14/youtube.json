@@ -1,0 +1,45 @@
+{
+ "title": "Inverse Normal: Find x, μ or σ in 3 Steps",
+ "description": "How to use the inverse normal distribution to find a cut-off value, the middle 90%, an unknown standard deviation, and both the mean and standard deviation at once.\n\nNew lessons every week. Subscribe so you don't miss the next one.\n\nChapters\n0:00 What score is the top 2%?\n0:28 Running the normal backwards\n1:13 Example 1: finding the value\n1:56 Example 2: the middle 90%\n2:45 Example 3: finding the standard deviation\n3:35 Back to the IQ club\n4:20 Common mistakes that cost marks\n5:06 Exam-style question\n6:21 Summary\n\nWhat's covered\n• Quantiles and percentiles of a normal distribution\n• Left areas and right tails\n• The middle 90% of a distribution\n• Finding an unknown mean or standard deviation\n• Two equations for μ and σ\n\nWho it's for\nSenior maths students in Australia: ACT Maths Methods, NSW Maths Advanced, QCE Maths Methods, SACE Maths Methods, TASC Maths Methods, VCE Maths Methods, WACE Maths Methods. Also fits A-level Maths, IB Maths AA SL, IB Maths AA HL (UK and international syllabuses; check your own exam board's wording). It assumes you know z-scores and normal probabilities.\n\nShow your working.\n\n#maths #probability #mathsmethods",
+ "tags": [
+  "inverse normal",
+  "invnorm",
+  "normal distribution",
+  "find the mean and standard deviation",
+  "quantiles",
+  "percentiles",
+  "z scores",
+  "maths methods",
+  "maths advanced",
+  "ACT Maths Methods maths",
+  "NSW Maths Advanced maths",
+  "QCE Maths Methods maths",
+  "SACE Maths Methods maths",
+  "a-level maths",
+  "ib maths aa sl",
+  "ib maths aa hl",
+  "show your working"
+ ],
+ "problems": [
+  "0:00 IQ scores are normal with mean 100 and standard deviation 15. What score is the top 2%?",
+  "1:14 X is normal with mean 60 and standard deviation 8. 85% of values are less than k. Find k.",
+  "2:45 The mean is 500 mL and 4% of bottles are under 490 mL. Find the standard deviation.",
+  "5:07 10% of trips take less than 20 minutes and 20% take more than 35. Find the mean and standard deviation."
+ ],
+ "category": "Education",
+ "type": "Concept overview",
+ "language": "English (Australia)",
+ "made_for_kids": false,
+ "playlists": [
+  "QCE Maths Methods Unit 4 — Further calculus, trigonometry & statistics",
+  "VCE Maths Methods Units 3 & 4",
+  "NSW Maths Advanced Year 12",
+  "WACE Mathematics Methods ATAR Unit 4",
+  "SACE Maths Methods Stage 2 (SA & NT)",
+  "TASC Maths Methods Level 4",
+  "ACT BSSS Mathematical Methods Unit 4",
+  "A-level Maths: Pure, Statistics and Mechanics by Topic (AQA, Edexcel, OCR)",
+  "IB Maths AA SL: Topic by Topic (Analysis and Approaches)",
+  "IB Maths AA HL: Topic by Topic (Analysis and Approaches)"
+ ]
+}

@@ -1,0 +1,459 @@
+1
+00:00:00,750 --> 00:00:04,008
+Some high IQ clubs only take the top two percent.
+
+2
+00:00:04,008 --> 00:00:09,128
+IQ scores are normal, with a mean of one hundred, and a standard deviation of
+
+3
+00:00:09,128 --> 00:00:09,660
+fifteen.
+
+4
+00:00:11,110 --> 00:00:12,764
+So what score gets you in?
+
+5
+00:00:12,764 --> 00:00:16,262
+You might think two standard deviations above the mean.
+
+6
+00:00:16,262 --> 00:00:18,170
+That's one hundred and thirty.
+
+7
+00:00:19,610 --> 00:00:22,449
+But one hundred and thirty isn't quite enough.
+
+8
+00:00:22,449 --> 00:00:27,140
+To get the exact cut off, you have to run the normal distribution backwards.
+
+9
+00:00:28,560 --> 00:00:32,098
+Normally, you know a value, and you want the area.
+
+10
+00:00:32,098 --> 00:00:34,788
+The inverse normal goes the other way.
+
+11
+00:00:34,788 --> 00:00:37,760
+You know the area, and you want the value.
+
+12
+00:00:39,200 --> 00:00:41,581
+On the calculator, it's inverse norm.
+
+13
+00:00:41,581 --> 00:00:44,670
+And it nearly always wants the area to the left.
+
+14
+00:00:46,020 --> 00:00:50,967
+So if the question gives you an area on the right, take it away from one first.
+
+15
+00:00:50,967 --> 00:00:56,164
+If your course uses a z table, find the area inside the table, and read the z score
+
+16
+00:00:56,164 --> 00:00:56,790
+backwards.
+
+17
+00:00:58,300 --> 00:01:02,181
+If you know mu and sigma, put them in and you get x straight away.
+
+18
+00:01:02,181 --> 00:01:05,710
+If one of them is missing, use the standard normal to get z.
+
+19
+00:01:07,200 --> 00:01:12,670
+Then use z equals x minus mu, over sigma, and solve for whatever's missing.
+
+20
+00:01:14,090 --> 00:01:15,021
+Example one.
+
+21
+00:01:15,021 --> 00:01:19,519
+X is normal, with mean sixty and standard deviation eight.
+
+22
+00:01:19,519 --> 00:01:23,087
+Eighty five percent of values are less than k.
+
+23
+00:01:23,087 --> 00:01:23,630
+Find k.
+
+24
+00:01:25,020 --> 00:01:26,142
+Sketch it first.
+
+25
+00:01:26,142 --> 00:01:30,560
+More than half the area is on the left, so k is above the mean.
+
+26
+00:01:32,020 --> 00:01:35,111
+The left area is zero point eight five.
+
+27
+00:01:35,111 --> 00:01:38,520
+Put in zero point eight five, sixty, eight.
+
+28
+00:01:39,930 --> 00:01:42,375
+k is about sixty eight point three.
+
+29
+00:01:42,375 --> 00:01:45,100
+It's above sixty, like the sketch said.
+
+30
+00:01:46,580 --> 00:01:50,553
+If you're asked for the z score, it's about one point zero four.
+
+31
+00:01:50,553 --> 00:01:54,960
+Sixty plus one point zero four lots of eight gives you the same answer.
+
+32
+00:01:56,380 --> 00:01:57,153
+Example two.
+
+33
+00:01:57,153 --> 00:02:02,499
+Bottles are filled to a mean of five hundred millilitres, with a standard deviation
+
+34
+00:02:02,499 --> 00:02:02,950
+of six.
+
+35
+00:02:02,950 --> 00:02:08,360
+Between which two values, symmetrical about the mean, are the middle ninety percent?
+
+36
+00:02:09,860 --> 00:02:14,477
+The middle is ninety percent, so there's ten percent outside.
+
+37
+00:02:14,477 --> 00:02:16,748
+It's shared between two tails.
+
+38
+00:02:16,748 --> 00:02:18,110
+Five percent each.
+
+39
+00:02:19,560 --> 00:02:23,458
+So the lower value has zero point zero five on its left.
+
+40
+00:02:23,458 --> 00:02:27,148
+The upper value has zero point nine five on its left.
+
+41
+00:02:27,148 --> 00:02:28,540
+Not zero point nine.
+
+42
+00:02:30,010 --> 00:02:34,294
+The z scores are plus and minus one point six four five.
+
+43
+00:02:34,294 --> 00:02:37,430
+Six times that is nine point eight seven.
+
+44
+00:02:38,860 --> 00:02:43,426
+So it's from about four hundred and ninety point one, to five hundred and nine point
+
+45
+00:02:43,426 --> 00:02:44,350
+nine millilitres.
+
+46
+00:02:45,770 --> 00:02:46,650
+Example three.
+
+47
+00:02:46,650 --> 00:02:49,921
+A different machine also has a mean of five hundred.
+
+48
+00:02:49,921 --> 00:02:54,889
+Four percent of its bottles have less than four hundred and ninety millilitres.
+
+49
+00:02:54,889 --> 00:02:56,650
+Find the standard deviation.
+
+50
+00:02:58,030 --> 00:03:00,101
+Sigma's missing, so go to z.
+
+51
+00:03:00,101 --> 00:03:06,017
+Inverse norm of zero point zero four, on the standard normal, gives negative one
+
+52
+00:03:06,017 --> 00:03:07,570
+point seven five one.
+
+53
+00:03:09,040 --> 00:03:13,350
+It's negative, because four hundred and ninety is below the mean.
+
+54
+00:03:14,920 --> 00:03:18,131
+Now z equals x minus mu, over sigma.
+
+55
+00:03:18,131 --> 00:03:23,930
+Negative one point seven five one equals negative ten over sigma.
+
+56
+00:03:25,320 --> 00:03:26,667
+Swap sigma and z.
+
+57
+00:03:26,667 --> 00:03:31,500
+Sigma is negative ten over negative one point seven five one.
+
+58
+00:03:31,500 --> 00:03:34,590
+About five point seven one millilitres.
+
+59
+00:03:35,929 --> 00:03:37,266
+Back to the IQ club.
+
+60
+00:03:37,266 --> 00:03:42,344
+The top two percent, with a mean of one hundred, and a standard deviation of
+
+61
+00:03:42,344 --> 00:03:42,879
+fifteen.
+
+62
+00:03:44,319 --> 00:03:47,015
+Top two percent means two percent on the right.
+
+63
+00:03:47,015 --> 00:03:49,539
+So there's ninety eight percent on the left.
+
+64
+00:03:50,969 --> 00:03:57,099
+Inverse norm of zero point nine eight gives a z score of about two point zero five.
+
+65
+00:03:58,469 --> 00:04:03,729
+Fifteen times that, plus one hundred, is about one hundred and thirty point eight.
+
+66
+00:04:03,729 --> 00:04:07,899
+If scores are whole numbers, you need one hundred and thirty one.
+
+67
+00:04:09,379 --> 00:04:11,208
+And one hundred and thirty?
+
+68
+00:04:11,208 --> 00:04:16,764
+That's a z score of exactly two, and about two point three percent of people score
+
+69
+00:04:16,764 --> 00:04:17,510
+above that.
+
+70
+00:04:17,510 --> 00:04:19,339
+Close, but not the top two.
+
+71
+00:04:20,759 --> 00:04:22,819
+Now, the mistakes that cost marks.
+
+72
+00:04:24,269 --> 00:04:25,102
+Mistake one.
+
+73
+00:04:25,102 --> 00:04:26,559
+Using the right area.
+
+74
+00:04:26,559 --> 00:04:32,389
+For the top ten percent of those IQ scores, students type in zero point one, and get
+
+75
+00:04:32,389 --> 00:04:33,569
+about eighty one.
+
+76
+00:04:35,049 --> 00:04:38,172
+The top ten percent can't start below the mean.
+
+77
+00:04:38,172 --> 00:04:40,497
+Use the left area, zero point nine.
+
+78
+00:04:40,497 --> 00:04:42,889
+It's about one hundred and nineteen.
+
+79
+00:04:44,329 --> 00:04:45,210
+Mistake two.
+
+80
+00:04:45,210 --> 00:04:47,047
+Losing the negative on z.
+
+81
+00:04:47,047 --> 00:04:52,776
+In example three, students use positive one point seven five, and get sigma as
+
+82
+00:04:52,776 --> 00:04:54,979
+negative five point seven one.
+
+83
+00:04:56,479 --> 00:04:59,537
+A standard deviation is never negative.
+
+84
+00:04:59,537 --> 00:05:02,516
+If x is below the mean, z is negative.
+
+85
+00:05:02,516 --> 00:05:05,809
+So sigma is positive five point seven one.
+
+86
+00:05:07,229 --> 00:05:09,161
+Here's an exam style question.
+
+87
+00:05:09,161 --> 00:05:12,058
+The time it takes to get to school is normal.
+
+88
+00:05:12,058 --> 00:05:15,343
+Ten percent of trips take less than twenty minutes.
+
+89
+00:05:15,343 --> 00:05:18,562
+Twenty percent take more than thirty five minutes.
+
+90
+00:05:18,562 --> 00:05:22,619
+Find the mean and the standard deviation, to one decimal place.
+
+91
+00:05:24,089 --> 00:05:26,209
+Pause the video and have a go first.
+
+92
+00:05:27,809 --> 00:05:28,738
+Welcome back.
+
+93
+00:05:28,738 --> 00:05:31,524
+Two unknowns, so we need two equations.
+
+94
+00:05:31,524 --> 00:05:34,025
+Twenty has ten percent on its left.
+
+95
+00:05:34,025 --> 00:05:37,169
+z is about negative one point two eight two.
+
+96
+00:05:38,589 --> 00:05:44,127
+Thirty five has twenty percent on its right, so eighty percent on its left.
+
+97
+00:05:44,127 --> 00:05:46,859
+z is about zero point eight four two.
+
+98
+00:05:48,299 --> 00:05:51,661
+Turn each one into x equals mu plus z sigma.
+
+99
+00:05:51,661 --> 00:05:55,406
+Twenty is mu minus one point two eight two sigma.
+
+100
+00:05:55,406 --> 00:05:59,609
+Thirty five is mu plus zero point eight four two sigma.
+
+101
+00:06:00,949 --> 00:06:02,047
+Subtract them.
+
+102
+00:06:02,047 --> 00:06:03,458
+The mu disappears.
+
+103
+00:06:03,458 --> 00:06:06,595
+Fifteen is two point one two four sigma.
+
+104
+00:06:06,595 --> 00:06:09,889
+So sigma is about seven point one minutes.
+
+105
+00:06:11,409 --> 00:06:14,065
+Put that back in, with the unrounded sigma.
+
+106
+00:06:14,065 --> 00:06:16,659
+Mu is about twenty nine point one minutes.
+
+107
+00:06:16,659 --> 00:06:20,179
+That's between twenty and thirty five, so it makes sense.
+
+108
+00:06:21,599 --> 00:06:26,510
+So, sketch it, and turn the question into an area on the left.
+
+109
+00:06:26,510 --> 00:06:30,550
+If you know mu and sigma, inverse norm gives you x.
+
+110
+00:06:30,550 --> 00:06:33,402
+If one's missing, find z, and solve.
+
+111
+00:06:33,402 --> 00:06:36,729
+And if x is below the mean, z is negative.
+
+112
+00:06:38,149 --> 00:06:40,709
+Next up is random sampling and bias.
+
+113
+00:06:42,159 --> 00:06:46,529
+And if you want more practice questions like these, the Show Your Working study
+
+114
+00:06:46,529 --> 00:06:48,631
+guide for your course is linked below.
+
+115
+00:06:48,631 --> 00:06:49,959
+See you in the next one.

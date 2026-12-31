@@ -76,10 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T14:10",
-   "text": "Interactive run: SFG02 and its Short published (public)"
-  },
-  {
    "at": "2026-12-31T14:25",
    "text": "Interactive run: STR03 and its Short published (public)"
   },
@@ -314,6 +310,10 @@
   {
    "at": "2026-12-31T22:29",
    "text": "Made 'Normal Distribution: 3 Examples, With and Without Tech' (+ Short): ready for the next upload"
+  },
+  {
+   "at": "2026-12-31T22:29",
+   "text": "Made 'Inverse Normal: Find x, μ or σ in 3 Steps' (+ Short): ready for the next upload"
   }
  ]
 }

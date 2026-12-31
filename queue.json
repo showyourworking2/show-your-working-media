@@ -17019,11 +17019,12 @@
     }
    ],
    "order": 264,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e"
   },
   {
    "id": "PRB15",
