@@ -77,10 +77,6 @@
  "log": [
   {
    "at": "2026-12-31T17:02",
-   "text": "Made 'Parametric Equations: 2 Ways to Eliminate t' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T17:02",
    "text": "Made 'Rational Inequalities: Why x ≤ 5 Is Wrong' (+ Short): ready for the next upload"
   },
   {
@@ -314,6 +310,10 @@
   {
    "at": "2027-01-01T03:07",
    "text": "Interactive run: PRB15 and its Short published (public)"
+  },
+  {
+   "at": "2027-01-01T03:22",
+   "text": "Interactive run: PRB16 and its Short published (public)"
   }
  ]
 }
