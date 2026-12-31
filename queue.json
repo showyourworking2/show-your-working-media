@@ -2056,10 +2056,11 @@
      "status": "live",
      "yt_id": "CKphnpURwp8",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2026-12-31T12:25:13+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b21e12789519810f4c62fc840c238f8f5fb0a40d/short0.mp4",
-     "ig_caption_file": "work/TRG02/short0.json"
+     "ig_caption_file": "work/TRG02/short0.json",
+     "ig_permalink": null
     }
    ],
    "notes": "",
