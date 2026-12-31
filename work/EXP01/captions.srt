@@ -1,0 +1,563 @@
+1
+00:00:00,750 --> 00:00:04,050
+A sheet of paper is a tenth of a millimetre thick.
+
+2
+00:00:04,050 --> 00:00:06,756
+Fold it in half, and it's twice as thick.
+
+3
+00:00:06,756 --> 00:00:09,660
+Fold it again, and it's four times as thick.
+
+4
+00:00:11,090 --> 00:00:15,480
+If you could keep going, how many folds would it take to reach the Moon?
+
+5
+00:00:15,480 --> 00:00:16,089
+A million?
+
+6
+00:00:16,089 --> 00:00:16,760
+A thousand?
+
+7
+00:00:18,090 --> 00:00:18,684
+Forty two.
+
+8
+00:00:18,684 --> 00:00:20,823
+That's what exponential growth does.
+
+9
+00:00:20,823 --> 00:00:25,160
+Let's see what the graph looks like, and how to sketch any version of it.
+
+10
+00:00:26,580 --> 00:00:31,985
+Start with y equals b to the x, where b is positive and isn't one.
+
+11
+00:00:31,985 --> 00:00:33,458
+Take b equals two.
+
+12
+00:00:33,458 --> 00:00:35,260
+That's the blue curve.
+
+13
+00:00:36,710 --> 00:00:38,650
+When x is zero, y is one.
+
+14
+00:00:38,650 --> 00:00:42,220
+Anything positive to the power of zero is one.
+
+15
+00:00:42,220 --> 00:00:46,100
+So every basic exponential goes through zero, one.
+
+16
+00:00:47,510 --> 00:00:50,707
+Go right, and it doubles each step.
+
+17
+00:00:50,707 --> 00:00:52,260
+Two, four, eight.
+
+18
+00:00:52,260 --> 00:00:54,361
+Go left, and it halves.
+
+19
+00:00:54,361 --> 00:00:57,010
+A half, a quarter, an eighth.
+
+20
+00:00:58,500 --> 00:01:02,725
+It gets closer and closer to zero, and never gets there.
+
+21
+00:01:02,725 --> 00:01:06,950
+So the x axis, y equals zero, is a horizontal asymptote.
+
+22
+00:01:08,380 --> 00:01:09,732
+x can be anything.
+
+23
+00:01:09,732 --> 00:01:11,310
+y is always positive.
+
+24
+00:01:12,740 --> 00:01:18,651
+If b is between zero and one, like one half, it's the mirror image in the y axis.
+
+25
+00:01:18,651 --> 00:01:20,621
+It goes down instead of up.
+
+26
+00:01:20,621 --> 00:01:21,570
+That's decay.
+
+27
+00:01:22,990 --> 00:01:25,237
+Now the general version.
+
+28
+00:01:25,237 --> 00:01:29,450
+y equals a, times b to the x minus h, plus k.
+
+29
+00:01:30,870 --> 00:01:35,015
+k moves it up or down, and it takes the asymptote with it.
+
+30
+00:01:35,015 --> 00:01:37,230
+So the asymptote is y equals k.
+
+31
+00:01:38,700 --> 00:01:40,226
+h moves it right.
+
+32
+00:01:40,226 --> 00:01:43,008
+x minus three goes right three.
+
+33
+00:01:43,008 --> 00:01:45,610
+x plus three goes left three.
+
+34
+00:01:47,060 --> 00:01:49,495
+a stretches it away from the asymptote.
+
+35
+00:01:49,495 --> 00:01:53,490
+If a is negative, the graph flips, and sits below the asymptote.
+
+36
+00:01:54,950 --> 00:01:57,464
+So to sketch one, do three things.
+
+37
+00:01:57,464 --> 00:01:58,869
+Draw the asymptote.
+
+38
+00:01:58,869 --> 00:02:01,901
+Find the y intercept, with x equals zero.
+
+39
+00:02:01,901 --> 00:02:06,190
+Find the x intercept, with y equals zero, if there is one.
+
+40
+00:02:07,610 --> 00:02:08,551
+Example one.
+
+41
+00:02:08,551 --> 00:02:12,630
+Sketch y equals three times two to the x, minus six.
+
+42
+00:02:14,070 --> 00:02:15,347
+Asymptote first.
+
+43
+00:02:15,347 --> 00:02:19,257
+k is negative six, so it's y equals negative six.
+
+44
+00:02:19,257 --> 00:02:22,210
+It'll be a dashed line on the sketch.
+
+45
+00:02:23,650 --> 00:02:24,744
+y intercept.
+
+46
+00:02:24,744 --> 00:02:26,386
+Put x equals zero.
+
+47
+00:02:26,386 --> 00:02:30,580
+Three times one, minus six, is negative three.
+
+48
+00:02:32,010 --> 00:02:33,138
+x intercept.
+
+49
+00:02:33,138 --> 00:02:34,830
+Put y equals zero.
+
+50
+00:02:34,830 --> 00:02:41,410
+Three times two to the x is six, so two to the x is two, and x is one.
+
+51
+00:02:42,910 --> 00:02:48,256
+a is positive and the base is bigger than one, so it rises from the asymptote.
+
+52
+00:02:48,256 --> 00:02:49,010
+Join it up.
+
+53
+00:02:49,010 --> 00:02:51,820
+The range is y greater than negative six.
+
+54
+00:02:53,240 --> 00:02:54,239
+Example two.
+
+55
+00:02:54,239 --> 00:02:58,320
+Sketch y equals four minus two to the x plus one.
+
+56
+00:02:59,830 --> 00:03:01,896
+The asymptote is y equals four.
+
+57
+00:03:01,896 --> 00:03:07,160
+The minus sign in front of the two flips the graph, so it sits below that line.
+
+58
+00:03:08,670 --> 00:03:10,278
+Put x equals zero.
+
+59
+00:03:10,278 --> 00:03:13,227
+Four minus two to the one is two.
+
+60
+00:03:13,227 --> 00:03:15,550
+So the y intercept is two.
+
+61
+00:03:17,080 --> 00:03:18,667
+Put y equals zero.
+
+62
+00:03:18,667 --> 00:03:23,253
+Two to the x plus one is four, which is two squared.
+
+63
+00:03:23,253 --> 00:03:26,340
+So x plus one is two, and x is one.
+
+64
+00:03:27,820 --> 00:03:33,341
+It starts just under y equals four on the left, and drops faster and faster.
+
+65
+00:03:33,341 --> 00:03:35,520
+The range is y less than four.
+
+66
+00:03:36,868 --> 00:03:39,312
+Example three goes backwards.
+
+67
+00:03:39,312 --> 00:03:45,550
+A graph has the rule y equals a times b to the x, plus k, with b positive.
+
+68
+00:03:45,550 --> 00:03:52,378
+Its asymptote is y equals one, and it goes through zero, four, and two, thirteen.
+
+69
+00:03:52,378 --> 00:03:53,558
+Find the rule.
+
+70
+00:03:55,048 --> 00:03:57,872
+The asymptote gives you k straight away.
+
+71
+00:03:57,872 --> 00:03:58,508
+k is one.
+
+72
+00:03:59,988 --> 00:04:01,259
+Use zero, four.
+
+73
+00:04:01,259 --> 00:04:04,986
+b to the zero is one, so a plus one is four.
+
+74
+00:04:04,986 --> 00:04:05,918
+a is three.
+
+75
+00:04:07,318 --> 00:04:08,924
+Use two, thirteen.
+
+76
+00:04:08,924 --> 00:04:12,225
+Three b squared plus one is thirteen.
+
+77
+00:04:12,225 --> 00:04:14,099
+So b squared is four.
+
+78
+00:04:14,099 --> 00:04:16,508
+b is positive, so b is two.
+
+79
+00:04:18,048 --> 00:04:21,878
+The rule is y equals three times two to the x, plus one.
+
+80
+00:04:23,298 --> 00:04:24,583
+Back to the paper.
+
+81
+00:04:24,583 --> 00:04:30,508
+After n folds, the thickness is zero point one, times two to the n, in millimetres.
+
+82
+00:04:31,938 --> 00:04:37,328
+It's an exponential, with a equal to zero point one, base two, and no shift.
+
+83
+00:04:38,608 --> 00:04:40,946
+Ten folds is about ten centimetres.
+
+84
+00:04:40,946 --> 00:04:43,551
+Twenty folds is about a hundred metres.
+
+85
+00:04:43,551 --> 00:04:45,688
+It still doesn't look like much.
+
+86
+00:04:47,268 --> 00:04:48,700
+But it keeps doubling.
+
+87
+00:04:48,700 --> 00:04:53,517
+At forty two folds, it's about four hundred and forty thousand kilometres.
+
+88
+00:04:53,517 --> 00:04:57,228
+The Moon is about three hundred and eighty four thousand.
+
+89
+00:04:58,658 --> 00:05:00,500
+That's the shape of the graph.
+
+90
+00:05:00,500 --> 00:05:02,648
+Nearly flat, and then suddenly not.
+
+91
+00:05:04,068 --> 00:05:06,258
+Now, the mistakes that cost marks.
+
+92
+00:05:07,698 --> 00:05:08,535
+Mistake one.
+
+93
+00:05:08,535 --> 00:05:11,533
+Multiplying the front number into the base.
+
+94
+00:05:11,533 --> 00:05:15,508
+Students turn three times two to the x into six to the x.
+
+95
+00:05:16,958 --> 00:05:19,687
+The power only belongs to the two.
+
+96
+00:05:19,687 --> 00:05:21,051
+Try x equals two.
+
+97
+00:05:21,051 --> 00:05:23,218
+Three times four is twelve.
+
+98
+00:05:23,218 --> 00:05:25,304
+Six squared is thirty six.
+
+99
+00:05:25,304 --> 00:05:26,508
+Leave it alone.
+
+100
+00:05:27,968 --> 00:05:28,863
+Mistake two.
+
+101
+00:05:28,863 --> 00:05:32,369
+Drawing the asymptote on the x axis every time.
+
+102
+00:05:32,369 --> 00:05:38,636
+For y equals two to the x plus five, with the five outside the power, students leave
+
+103
+00:05:38,636 --> 00:05:40,128
+it at y equals zero.
+
+104
+00:05:41,658 --> 00:05:45,661
+The whole graph moved up five, so the asymptote did too.
+
+105
+00:05:45,661 --> 00:05:47,019
+It's y equals five.
+
+106
+00:05:47,019 --> 00:05:49,878
+And label it, because it's worth a mark.
+
+107
+00:05:51,298 --> 00:05:53,634
+Here's an exam style question.
+
+108
+00:05:53,634 --> 00:05:57,918
+f of x equals nine times one third to the x, minus one.
+
+109
+00:05:57,918 --> 00:05:58,463
+Part a.
+
+110
+00:05:58,463 --> 00:06:03,213
+Sketch the graph, with the asymptote and intercepts labelled.
+
+111
+00:06:03,213 --> 00:06:03,758
+Part b.
+
+112
+00:06:03,758 --> 00:06:06,951
+For which values of x is f of x positive?
+
+113
+00:06:06,951 --> 00:06:07,496
+Part c.
+
+114
+00:06:07,496 --> 00:06:14,038
+Describe two translations that take y equals one third to the x onto the graph of f.
+
+115
+00:06:15,448 --> 00:06:17,718
+Pause the video and have a go first.
+
+116
+00:06:19,158 --> 00:06:20,338
+Welcome back.
+
+117
+00:06:20,338 --> 00:06:23,877
+The asymptote is y equals negative one.
+
+118
+00:06:23,877 --> 00:06:27,144
+When x is zero, y is nine minus one.
+
+119
+00:06:27,144 --> 00:06:27,688
+Eight.
+
+120
+00:06:29,118 --> 00:06:33,055
+When y is zero, nine times one third to the x is one.
+
+121
+00:06:33,055 --> 00:06:35,655
+So one third to the x is one ninth.
+
+122
+00:06:35,655 --> 00:06:38,478
+That's one third squared, so x is two.
+
+123
+00:06:39,978 --> 00:06:42,967
+The base is less than one, so it's a decay curve.
+
+124
+00:06:42,967 --> 00:06:47,908
+It comes down through eight, crosses at two, and flattens out above negative one.
+
+125
+00:06:49,258 --> 00:06:49,777
+Part b.
+
+126
+00:06:49,777 --> 00:06:51,483
+Read it off the sketch.
+
+127
+00:06:51,483 --> 00:06:54,376
+It's above the axis to the left of two.
+
+128
+00:06:54,376 --> 00:06:56,008
+So x is less than two.
+
+129
+00:06:57,338 --> 00:06:57,835
+Part c.
+
+130
+00:06:57,835 --> 00:07:00,530
+Nine is one third to the negative two.
+
+131
+00:07:00,530 --> 00:07:05,141
+So nine times one third to the x is one third to the x minus two.
+
+132
+00:07:05,141 --> 00:07:07,623
+That's a shift of two to the right.
+
+133
+00:07:07,623 --> 00:07:10,248
+The minus one is a shift of one down.
+
+134
+00:07:11,595 --> 00:07:14,715
+So, find the asymptote first, y equals k.
+
+135
+00:07:14,715 --> 00:07:17,987
+Then the y intercept, then the x intercept.
+
+136
+00:07:17,987 --> 00:07:23,238
+A base bigger than one grows, and a base between zero and one decays.
+
+137
+00:07:23,238 --> 00:07:25,445
+A negative in front flips it.
+
+138
+00:07:26,925 --> 00:07:29,595
+Next up is solving exponential equations.
+
+139
+00:07:31,075 --> 00:07:35,227
+And if you want more practice questions like these, the Show Your Working study
+
+140
+00:07:35,227 --> 00:07:37,224
+guide for your course is linked below.
+
+141
+00:07:37,224 --> 00:07:38,485
+See you in the next one.
