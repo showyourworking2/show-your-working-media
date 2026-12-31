@@ -1,0 +1,395 @@
+1
+00:00:00,750 --> 00:00:05,056
+A poll of four hundred voters shows fifty two percent for one candidate.
+
+2
+00:00:05,056 --> 00:00:06,970
+The headline says she's winning.
+
+3
+00:00:08,410 --> 00:00:08,880
+Is she?
+
+4
+00:00:08,880 --> 00:00:11,300
+From this poll alone, you can't say.
+
+5
+00:00:12,790 --> 00:00:16,570
+In a few minutes you'll calculate the margin of error, and see why.
+
+6
+00:00:17,990 --> 00:00:20,405
+We don't know the true proportion, p.
+
+7
+00:00:20,405 --> 00:00:24,320
+We only have p hat, and p hat wobbles from sample to sample.
+
+8
+00:00:25,730 --> 00:00:28,966
+So instead of one number, we give a range.
+
+9
+00:00:28,966 --> 00:00:31,970
+p hat, plus or minus a margin of error.
+
+10
+00:00:33,470 --> 00:00:39,660
+The margin is z, times the square root of p hat, times one minus p hat, over n.
+
+11
+00:00:41,090 --> 00:00:44,106
+z depends on how confident you want to be.
+
+12
+00:00:44,106 --> 00:00:49,708
+One point six four five for ninety percent, one point nine six for ninety five
+
+13
+00:00:49,708 --> 00:00:54,160
+percent, and two point five seven six for ninety nine percent.
+
+14
+00:00:55,580 --> 00:00:56,409
+Example one.
+
+15
+00:00:56,409 --> 00:01:00,693
+One hundred and twenty out of two hundred students own a bike.
+
+16
+00:01:00,693 --> 00:01:03,940
+Find a ninety five percent confidence interval.
+
+17
+00:01:05,410 --> 00:01:10,200
+p hat is one hundred and twenty over two hundred, which is zero point six.
+
+18
+00:01:11,670 --> 00:01:17,767
+The margin is one point nine six, times the square root of zero point six times zero
+
+19
+00:01:17,767 --> 00:01:19,799
+point four over two hundred.
+
+20
+00:01:19,799 --> 00:01:22,630
+That's about zero point zero six eight.
+
+21
+00:01:24,090 --> 00:01:29,425
+So the interval runs from about zero point five three two to zero point six six
+
+22
+00:01:29,425 --> 00:01:29,830
+eight.
+
+23
+00:01:31,250 --> 00:01:32,121
+Example two.
+
+24
+00:01:32,121 --> 00:01:35,750
+Same data, but now ninety nine percent confidence.
+
+25
+00:01:37,220 --> 00:01:38,380
+Only z changes.
+
+26
+00:01:38,380 --> 00:01:44,643
+It becomes two point five seven six, so the margin is about zero point zero eight
+
+27
+00:01:44,643 --> 00:01:45,030
+nine.
+
+28
+00:01:46,500 --> 00:01:51,980
+The interval is now zero point five one one to zero point six eight nine.
+
+29
+00:01:53,540 --> 00:01:55,781
+More confidence means a wider net.
+
+30
+00:01:55,781 --> 00:01:58,220
+A bigger sample means a narrower one.
+
+31
+00:01:59,640 --> 00:02:00,486
+Example three.
+
+32
+00:02:00,486 --> 00:02:05,197
+How many people do you need, for a ninety five percent margin of at most three
+
+33
+00:02:05,197 --> 00:02:05,680
+percent?
+
+34
+00:02:07,160 --> 00:02:10,020
+If you have no estimate of p, use one half.
+
+35
+00:02:10,020 --> 00:02:13,080
+That gives the biggest margin, so you're safe.
+
+36
+00:02:14,450 --> 00:02:20,343
+Set one point nine six times the square root of zero point two five over n to be at
+
+37
+00:02:20,343 --> 00:02:22,260
+most zero point zero three.
+
+38
+00:02:23,680 --> 00:02:28,195
+Solving gives n at least one thousand and sixty seven point one.
+
+39
+00:02:28,195 --> 00:02:29,324
+Always round up.
+
+40
+00:02:29,324 --> 00:02:32,710
+So you need one thousand and sixty eight people.
+
+41
+00:02:34,130 --> 00:02:37,090
+Now, what does ninety five percent actually mean?
+
+42
+00:02:38,620 --> 00:02:42,940
+Imagine taking many samples, and building an interval from each one.
+
+43
+00:02:44,450 --> 00:02:49,150
+In the long run, about ninety five percent of those intervals contain the true p.
+
+44
+00:02:50,690 --> 00:02:55,520
+It does not mean there's a ninety five percent chance that p is inside the one
+
+45
+00:02:55,520 --> 00:02:57,006
+interval you calculated.
+
+46
+00:02:57,006 --> 00:02:58,244
+p is a fixed number.
+
+47
+00:02:58,244 --> 00:03:00,040
+It's the interval that moves.
+
+48
+00:03:01,460 --> 00:03:03,062
+Back to the election.
+
+49
+00:03:03,062 --> 00:03:07,030
+p hat is zero point five two, and n is four hundred.
+
+50
+00:03:08,540 --> 00:03:14,118
+For ninety five percent confidence, the margin is one point nine six times the
+
+51
+00:03:14,118 --> 00:03:19,911
+square root of zero point five two times zero point four eight over four hundred.
+
+52
+00:03:19,911 --> 00:03:22,700
+That's about zero point zero four nine.
+
+53
+00:03:24,200 --> 00:03:29,508
+So the interval is zero point four seven one to zero point five six nine.
+
+54
+00:03:29,508 --> 00:03:31,980
+It includes values below one half.
+
+55
+00:03:33,440 --> 00:03:34,649
+She could be behind.
+
+56
+00:03:34,649 --> 00:03:39,607
+To get a margin under two percent here, you'd need about two thousand four hundred
+
+57
+00:03:39,607 --> 00:03:40,030
+voters.
+
+58
+00:03:41,330 --> 00:03:43,410
+Now, the mistakes that cost marks.
+
+59
+00:03:44,870 --> 00:03:45,584
+Mistake one.
+
+60
+00:03:45,584 --> 00:03:49,810
+Saying there's a ninety five percent chance that p is in your interval.
+
+61
+00:03:51,270 --> 00:03:56,040
+Say instead that ninety five percent of intervals made this way capture p.
+
+62
+00:03:57,420 --> 00:03:58,210
+Mistake two.
+
+63
+00:03:58,210 --> 00:04:01,700
+Rounding the sample size to the nearest whole number.
+
+64
+00:04:03,180 --> 00:04:07,301
+One thousand and sixty seven people gives a margin that's just too big.
+
+65
+00:04:07,301 --> 00:04:08,230
+Always round up.
+
+66
+00:04:09,651 --> 00:04:11,822
+Here's an exam style question.
+
+67
+00:04:11,822 --> 00:04:17,682
+A ninety five percent confidence interval for the proportion of people who prefer
+
+68
+00:04:17,682 --> 00:04:22,168
+online banking is zero point two four to zero point three six.
+
+69
+00:04:22,168 --> 00:04:22,675
+Part a.
+
+70
+00:04:22,675 --> 00:04:24,556
+Find p hat and the margin.
+
+71
+00:04:24,556 --> 00:04:25,063
+Part b.
+
+72
+00:04:25,063 --> 00:04:26,872
+Estimate the sample size.
+
+73
+00:04:26,872 --> 00:04:27,378
+Part c.
+
+74
+00:04:27,378 --> 00:04:30,851
+A bank claims the proportion is zero point four.
+
+75
+00:04:30,851 --> 00:04:31,430
+Comment.
+
+76
+00:04:32,971 --> 00:04:35,261
+Pause the video and have a go first.
+
+77
+00:04:36,740 --> 00:04:37,802
+Welcome back.
+
+78
+00:04:37,802 --> 00:04:38,374
+Part a.
+
+79
+00:04:38,374 --> 00:04:41,477
+p hat is the middle, zero point three.
+
+80
+00:04:41,477 --> 00:04:45,561
+The margin is half the width, zero point zero six.
+
+81
+00:04:46,930 --> 00:04:47,399
+Part b.
+
+82
+00:04:47,399 --> 00:04:52,822
+Zero point zero six equals one point nine six times the square root of zero point
+
+83
+00:04:52,822 --> 00:04:53,826
+two one over n.
+
+84
+00:04:53,826 --> 00:04:56,638
+So n is about two hundred and twenty four.
+
+85
+00:04:56,638 --> 00:05:02,128
+We round to the nearest person, because we're estimating the sample that was used,
+
+86
+00:05:02,128 --> 00:05:03,601
+not finding a minimum.
+
+87
+00:05:05,061 --> 00:05:05,542
+Part c.
+
+88
+00:05:05,542 --> 00:05:10,904
+Zero point four is outside the interval, so the data gives reason to doubt the
+
+89
+00:05:10,904 --> 00:05:11,316
+claim.
+
+90
+00:05:11,316 --> 00:05:13,791
+It doesn't prove the claim is false.
+
+91
+00:05:15,211 --> 00:05:18,002
+So, confidence intervals in three lines.
+
+92
+00:05:18,002 --> 00:05:23,375
+p hat, plus or minus z times the square root part, called the standard error.
+
+93
+00:05:23,375 --> 00:05:26,725
+More confidence widens it, more data narrows it.
+
+94
+00:05:26,725 --> 00:05:31,121
+And the confidence is about the method, not about one interval.
+
+95
+00:05:32,681 --> 00:05:37,551
+Next up in the playlist is confidence intervals for a population mean, using the
+
+96
+00:05:37,551 --> 00:05:38,951
+same idea for averages.
+
+97
+00:05:40,371 --> 00:05:44,579
+And if you want more practice questions like these, the Show Your Working study
+
+98
+00:05:44,579 --> 00:05:46,603
+guide for your course is linked below.
+
+99
+00:05:46,603 --> 00:05:47,881
+See you in the next one.
