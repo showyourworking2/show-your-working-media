@@ -118,7 +118,7 @@ SCENES.append(dict(padtop=0, label="Exam-style question", pause=1, beats=[
   "Part b. Here the minus sign is already in the model, so k is positive. The half life is log two over k. About nine point six hours.",
   "Part c. Fifty is a quarter of two hundred. e to the negative k t is one quarter. Same flip as before, so k t is log four, and t is log four over k.",
   "That's about nineteen point three hours. And it should be two half lives, because a quarter is a half of a half. It is, if you use the unrounded half life."], els=[
-  (0, "up", exam("M = 200" + pw("e", "−kt") + " mg after t hours, and M = 150 when t = 4. (a) Show that k = (1/4) ln(4/3). (b) Find the half-life. (c) When is M = 50?"), None, ""),
+  (0, "up", exam("M = 200" + pw("e", "−kt") + " mg after t hours, and M = 150 when t = 4. (a) Show that k = (1/4)\u00a0ln(4/3). (b) Find the half-life. (c) When is M = 50?"), None, ""),
   (2, "pen", L(1, "200" + pw("e", "−4k") + " = 150 ⇒ " + pw("e", "−4k") + " = 3/4", "wl s"), "Two hundred e", ""),
   (3, "pen", L(2, "−4k = ln(3/4) ⇒ 4k = ln(4/3)", "wl s"), "Negative four k", ""),
   (3, "up", res("(a) k = (1/4) ln(4/3)", "res s"), "Divide by four", ""),

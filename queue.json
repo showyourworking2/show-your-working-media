@@ -16278,11 +16278,12 @@
     }
    ],
    "order": 256,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
-   "notes": ""
+   "notes": "",
+   "upload_sha": "40a3be7eaef65246c4ac3c77516bd585e1d5a868"
   },
   {
    "id": "CAL02",
