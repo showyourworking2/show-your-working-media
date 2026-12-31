@@ -16545,12 +16545,13 @@
     }
    ],
    "order": 257,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "4c13d01bc49e246cc11545a5cf4b6e538036717a"
+   "upload_sha": "4c13d01bc49e246cc11545a5cf4b6e538036717a",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "CAL04",
@@ -16631,12 +16632,13 @@
     }
    ],
    "order": 258,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b"
+   "upload_sha": "f45f6e103f2d6eb0a614e3bd990f68ea3b3a414b",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "CAL05",
@@ -16717,12 +16719,13 @@
     }
    ],
    "order": 259,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7"
+   "upload_sha": "588aed326d1d7955841de1bec8ef7763f5866da7",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "INT07",
@@ -16925,12 +16928,13 @@
     }
    ],
    "order": 262,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd"
+   "upload_sha": "3976fe118484082624bd46a01ecc8ad2d76a5ddd",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "PRB13",
@@ -17011,12 +17015,13 @@
     }
    ],
    "order": 263,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1"
+   "upload_sha": "c30b30318856c9aa02a56a827f1b8d61041c37b1",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "PRB14",
@@ -17097,12 +17102,13 @@
     }
    ],
    "order": 264,
-   "status": "rendered",
+   "status": "uploading",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e"
+   "upload_sha": "54e5c560357fba2ffa67a701274e40b3bcf3584e",
+   "claimed_at": "2026-12-31T14:18:34.876760+00:00"
   },
   {
    "id": "PRB15",
