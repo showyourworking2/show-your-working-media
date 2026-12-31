@@ -133,7 +133,7 @@ if VERT:   # burned-in captions: most Shorts and Reels are watched muted
                 caps.append((pos, pos + d, c)); pos += d
     cap_html = []
     for k, (c0, c1, c) in enumerate(caps):
-        cap_html.append(f'<div id="cap{k}" class="cap">{html.escape(c)}</div>')
+        cap_html.append(f'<div id="cap{k}" class="cap">{html.escape(re.sub(r"\bsis\b", "cis", c))}</div>')
         tl.append(f'tl.set("#cap{k}", {{opacity:1}}, {c0:.3f});')
         nxt = caps[k + 1][0] if k + 1 < len(caps) else c1
         tl.append(f'tl.set("#cap{k}", {{opacity:0}}, {min(c1 + 0.25, nxt):.3f});')

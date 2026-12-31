@@ -98,7 +98,7 @@ def cmd_meta(vid):
     def ts(s):
         ms = int(round(s * 1000)); return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}"
     srt = "\n".join(f"{i}\n{ts(a)} --> {ts(z)}\n{c}\n" for i, (a, z, c) in enumerate(cues, 1))
-    open(os.path.join(ROOT, "work", vid, "captions.srt"), "w").write(srt)
+    open(os.path.join(ROOT, "work", vid, "captions.srt"), "w").write(re.sub(r"\bsis\b", "cis", srt))  # "sis" is the spoken spelling of cis
     print(json.dumps(out, indent=1, ensure_ascii=False)[:1500])
 
 
