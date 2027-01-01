@@ -1,0 +1,391 @@
+1
+00:00:00,750 --> 00:00:05,239
+A school wants to give a five thousand dollar scholarship every year.
+
+2
+00:00:05,239 --> 00:00:06,410
+Not for ten years.
+
+3
+00:00:06,410 --> 00:00:06,930
+Forever.
+
+4
+00:00:08,330 --> 00:00:12,780
+How much money has to be donated, if the fund earns four percent a year?
+
+5
+00:00:14,270 --> 00:00:16,938
+It sounds like you'd need an infinite amount.
+
+6
+00:00:16,938 --> 00:00:20,140
+You need one hundred and twenty five thousand dollars.
+
+7
+00:00:21,560 --> 00:00:25,090
+A perpetuity is an annuity that never runs out.
+
+8
+00:00:26,570 --> 00:00:27,735
+The trick is simple.
+
+9
+00:00:27,735 --> 00:00:32,280
+Each period, take out exactly the interest the money earned, and nothing more.
+
+10
+00:00:33,870 --> 00:00:38,940
+Then the balance never changes, so next period it earns the same interest again.
+
+11
+00:00:40,390 --> 00:00:44,920
+So the payment equals the balance, times the interest rate per period.
+
+12
+00:00:46,340 --> 00:00:52,000
+Here A is the amount invested, Q is the regular payment, and i is the interest rate
+
+13
+00:00:52,000 --> 00:00:54,250
+per period, written as a decimal.
+
+14
+00:00:55,560 --> 00:00:56,872
+Payments monthly?
+
+15
+00:00:56,872 --> 00:00:59,420
+Divide the yearly rate by twelve.
+
+16
+00:00:59,420 --> 00:01:00,192
+Quarterly?
+
+17
+00:01:00,192 --> 00:01:01,350
+Divide by four.
+
+18
+00:01:02,820 --> 00:01:04,630
+r is the yearly rate.
+
+19
+00:01:04,630 --> 00:01:09,630
+Now let V n be the balance after n periods, starting at A.
+
+20
+00:01:09,630 --> 00:01:16,267
+As a recurrence relation, V n plus one equals one plus i, times V n, minus Q.
+
+21
+00:01:16,267 --> 00:01:19,370
+In a perpetuity, every V n equals A.
+
+22
+00:01:20,790 --> 00:01:21,593
+Example one.
+
+23
+00:01:21,593 --> 00:01:26,610
+Two hundred thousand dollars is invested at four point five percent a year,
+
+24
+00:01:26,610 --> 00:01:27,947
+compounding monthly.
+
+25
+00:01:27,947 --> 00:01:30,690
+What monthly payment can it make forever?
+
+26
+00:01:32,160 --> 00:01:38,577
+The monthly rate is zero point zero four five divided by twelve, which is zero point
+
+27
+00:01:38,577 --> 00:01:40,640
+zero zero three seven five.
+
+28
+00:01:42,070 --> 00:01:44,282
+Multiply by two hundred thousand.
+
+29
+00:01:44,282 --> 00:01:47,970
+The payment is seven hundred and fifty dollars a month.
+
+30
+00:01:49,310 --> 00:01:49,811
+Check it.
+
+31
+00:01:49,811 --> 00:01:54,320
+The balance grows to two hundred thousand seven hundred and fifty, you take seven
+
+32
+00:01:54,320 --> 00:01:57,270
+hundred and fifty, and you're back where you started.
+
+33
+00:01:58,690 --> 00:01:59,479
+Example two.
+
+34
+00:01:59,479 --> 00:02:04,801
+You want one thousand two hundred dollars every quarter, forever, and the account
+
+35
+00:02:04,801 --> 00:02:07,890
+pays six percent a year, compounding quarterly.
+
+36
+00:02:09,370 --> 00:02:12,320
+The quarterly rate is one point five percent.
+
+37
+00:02:13,750 --> 00:02:14,559
+Rearrange.
+
+38
+00:02:14,559 --> 00:02:16,500
+A equals Q divided by i.
+
+39
+00:02:16,500 --> 00:02:22,000
+That's one thousand two hundred divided by zero point zero one five.
+
+40
+00:02:23,430 --> 00:02:26,030
+So you need to invest eighty thousand dollars.
+
+41
+00:02:27,450 --> 00:02:28,399
+Example three.
+
+42
+00:02:28,399 --> 00:02:34,028
+A fund of two hundred and fifty thousand dollars pays out two thousand five hundred
+
+43
+00:02:34,028 --> 00:02:36,130
+dollars every quarter, forever.
+
+44
+00:02:36,130 --> 00:02:37,690
+What's the yearly rate?
+
+45
+00:02:39,140 --> 00:02:41,830
+The rate per quarter is Q divided by A.
+
+46
+00:02:41,830 --> 00:02:47,555
+That's two thousand five hundred over two hundred and fifty thousand, which is zero
+
+47
+00:02:47,555 --> 00:02:48,590
+point zero one.
+
+48
+00:02:50,040 --> 00:02:51,418
+That's per quarter.
+
+49
+00:02:51,418 --> 00:02:52,650
+Multiply by four.
+
+50
+00:02:52,650 --> 00:02:54,970
+The yearly rate is four percent.
+
+51
+00:02:56,390 --> 00:02:58,173
+Back to the scholarship.
+
+52
+00:02:58,173 --> 00:03:02,260
+It pays once a year, so i is just zero point zero four.
+
+53
+00:03:03,780 --> 00:03:07,750
+A equals five thousand divided by zero point zero four.
+
+54
+00:03:09,290 --> 00:03:12,270
+One hundred and twenty five thousand dollars.
+
+55
+00:03:12,270 --> 00:03:17,832
+It earns exactly five thousand a year, so the scholarship never ends, as long as the
+
+56
+00:03:17,832 --> 00:03:18,560
+rate holds.
+
+57
+00:03:19,910 --> 00:03:22,050
+Now, the mistakes that cost marks.
+
+58
+00:03:23,480 --> 00:03:24,291
+Mistake one.
+
+59
+00:03:24,291 --> 00:03:27,330
+Using the yearly rate with a monthly payment.
+
+60
+00:03:27,330 --> 00:03:30,100
+That gives nine thousand dollars a month.
+
+61
+00:03:31,510 --> 00:03:34,006
+Match the rate to the payment period first.
+
+62
+00:03:34,006 --> 00:03:35,690
+It's seven hundred and fifty.
+
+63
+00:03:37,160 --> 00:03:37,962
+Mistake two.
+
+64
+00:03:37,962 --> 00:03:41,640
+Thinking a slightly bigger payment still lasts forever.
+
+65
+00:03:43,100 --> 00:03:46,265
+Take eight hundred, and you eat into the balance.
+
+66
+00:03:46,265 --> 00:03:50,400
+It earns less each month, falls faster, and eventually runs out.
+
+67
+00:03:51,820 --> 00:03:53,913
+Here's an exam style question.
+
+68
+00:03:53,913 --> 00:03:59,634
+Four hundred and eighty thousand dollars is invested in a perpetuity at five point
+
+69
+00:03:59,634 --> 00:04:02,494
+four percent a year, compounding monthly.
+
+70
+00:04:02,494 --> 00:04:02,983
+Part a.
+
+71
+00:04:02,983 --> 00:04:04,727
+Find the monthly payment.
+
+72
+00:04:04,727 --> 00:04:05,215
+Part b.
+
+73
+00:04:05,215 --> 00:04:07,308
+Write the recurrence relation.
+
+74
+00:04:07,308 --> 00:04:07,797
+Part c.
+
+75
+00:04:07,797 --> 00:04:12,750
+How much extra is needed for two thousand five hundred dollars a month?
+
+76
+00:04:14,220 --> 00:04:16,560
+Pause the video and have a go first.
+
+77
+00:04:18,020 --> 00:04:18,964
+Welcome back.
+
+78
+00:04:18,964 --> 00:04:19,472
+Part a.
+
+79
+00:04:19,472 --> 00:04:25,568
+The monthly rate is zero point zero five four divided by twelve, which is zero point
+
+80
+00:04:25,568 --> 00:04:31,520
+zero zero four five, so the payment is two thousand one hundred and sixty dollars.
+
+81
+00:04:32,950 --> 00:04:33,526
+Part b.
+
+82
+00:04:33,526 --> 00:04:40,272
+V zero is four hundred and eighty thousand, and V n plus one equals one point zero
+
+83
+00:04:40,272 --> 00:04:45,290
+zero four five V n, minus two thousand one hundred and sixty.
+
+84
+00:04:46,740 --> 00:04:47,210
+Part c.
+
+85
+00:04:47,210 --> 00:04:52,787
+Two thousand five hundred divided by zero point zero zero four five is five hundred
+
+86
+00:04:52,787 --> 00:04:58,229
+and fifty five thousand, five hundred and fifty five dollars and fifty six cents.
+
+87
+00:04:58,229 --> 00:05:01,387
+Take away the four hundred and eighty thousand.
+
+88
+00:05:01,387 --> 00:05:06,695
+You need another seventy five thousand, five hundred and fifty five dollars and
+
+89
+00:05:06,695 --> 00:05:07,770
+fifty six cents.
+
+90
+00:05:09,190 --> 00:05:11,200
+So, perpetuities in one line.
+
+91
+00:05:11,200 --> 00:05:14,249
+Payment equals amount times rate per period.
+
+92
+00:05:14,249 --> 00:05:19,586
+Rearrange it to find the amount or the rate, and always match the rate to the
+
+93
+00:05:19,586 --> 00:05:20,140
+payment.
+
+94
+00:05:21,660 --> 00:05:27,009
+Next up in the financial maths videos is interest only loans, and how to compare
+
+95
+00:05:27,009 --> 00:05:27,410
+loans.
+
+96
+00:05:28,880 --> 00:05:33,071
+And if you want more practice questions like these, the Show Your Working study
+
+97
+00:05:33,071 --> 00:05:35,087
+guide for your course is linked below.
+
+98
+00:05:35,087 --> 00:05:36,360
+See you in the next one.
