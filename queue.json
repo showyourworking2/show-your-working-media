@@ -2353,10 +2353,11 @@
      "status": "live",
      "yt_id": "kamRC4dl8Wg",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2027-01-01T19:26:22+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/0dc9d27aca3c75a54a0fb7434e9bc0d27e84d2e4/short0.mp4",
-     "ig_caption_file": "work/TRG04/short0.json"
+     "ig_caption_file": "work/TRG04/short0.json",
+     "ig_permalink": null
     }
    ],
    "notes": "",
