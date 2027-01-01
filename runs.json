@@ -76,14 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T17:28",
-   "text": "Interactive run: SCA04 and its Short published (public)"
-  },
-  {
-   "at": "2026-12-31T17:45",
-   "text": "Interactive run: SCA05 and its Short published (public)"
-  },
-  {
    "at": "2026-12-31T17:47",
    "text": "Made 'Proving Inequalities: x + 1/x ≥ 2 for Every Positive x' (+ Short): ready for the next upload"
   },
@@ -318,6 +310,10 @@
   {
    "at": "2027-01-01T12:24",
    "text": "Reel posted: Simplify this trig fraction in 2 lines"
+  },
+  {
+   "at": "2027-01-01T16:45",
+   "text": "Upload run: nothing to upload. Every finished video is already live; 9 are still being narrated."
   }
  ]
 }
