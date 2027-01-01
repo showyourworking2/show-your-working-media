@@ -99,5 +99,5 @@ YT = dict(title="Perpetuities: Payments That Last Forever in 1 Formula",
  problems=[(3,"What monthly payment can $200 000 at 4.5% p.a. make forever?"),(8,"$480 000 at 5.4% p.a. monthly: payment, recurrence and extra needed.")],
  tags=["perpetuity","perpetuities","perpetuity formula","perpetuity general maths","annuities","financial maths","recursion and financial modelling","general maths loans investments","how to calculate a perpetuity"],
  hashtags=["maths","generalmaths","finance"])
-THUMB = dict(title_a="PERPET", title_b="UITIES", pen="Q = A × i", head='PAID <span class="hlwrap">FOREVER?<b></b></span>', stamp_big="∞", stamp_small="$125k")
+THUMB = dict(title_a="PERPETUITIES", title_b="", pen="Q = A × i", head='PAID <span class="hlwrap">FOREVER?<b></b></span>', stamp_big="∞", stamp_small="$125k")
 SHORTS = [dict(title="$5000 a year FOREVER costs how much?", scenes=[0, 6], caption_hook="Forever does not need infinite money.")]

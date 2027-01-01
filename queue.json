@@ -17451,12 +17451,12 @@
     }
    ],
    "order": 268,
-   "status": "narrating",
+   "status": "rendered",
    "yt_id": null,
    "publish_at": null,
    "shorts": [],
    "notes": "",
-   "claimed_at": "2026-12-31T17:40:55+00:00"
+   "upload_sha": "45138703dbcbfba6e99c472d5a3274cf7f226dc9"
   },
   {
    "id": "NET07",
