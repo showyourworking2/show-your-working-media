@@ -293,3 +293,27 @@ SYW.sortPlaylists = async function (p, target, ms) {
   }
   console.log("all sorted");
 };
+
+// Faster playlist sort (2 Jan 2027, sorted 59 playlists in about 8 minutes). SYW.sortPlaylists above can stall because a YouTube page does not
+// load while the browser pane is hidden: take tab.screenshot({scale: 0.1}) after goto until rows appear. Then start SYW.sortJob in the page; it
+// keeps running between browser_repl calls (about 1.5 s a move), so 4 tabs can work at once. Poll window.__job until .end ("ok" or "ERR ...").
+//   await p.goto("https://www.youtube.com/playlist?list=" + ID); await tab.screenshot({scale: 0.1}) (repeat until rows load)
+//   await p.evaluate(SYW.sortJob, TARGET[name]);
+// A playlist in "Date published" order fails its first move with "not moved", which also switches it to Manual: reload and run it again.
+// Only the first 100 rows load, so longer playlists (A-level, IB AA HL) need scrolling to the end first. Not tried yet.
+SYW.sortJob = (want) => { window.__job = { done: 0 }; (async () => {
+  const S = ms => new Promise(r => setTimeout(r, ms));
+  const rows = () => [...document.querySelectorAll("ytd-playlist-video-renderer")], vid = r => (r.querySelector('a[href*="v="]').href.match(/v=([\w-]+)/) || [])[1];
+  const until = async (f, ms) => { const t = Date.now(); let x; while (!(x = f()) && Date.now() - t < ms) await S(60); return x; };
+  const cur = rows().map(vid).filter(v => want.includes(v)), ww = want.filter(v => cur.includes(v)), pos = Object.fromEntries(cur.map((v, i) => [v, i]));
+  let k = 0; for (; k <= ww.length; k++) { const t = ww.slice(k); if (t.every((v, i) => i == 0 || pos[t[i - 1]] < pos[v])) break; }
+  window.__job.k = k;
+  for (const v of ww.slice(0, k).reverse()) {
+    if (vid(rows()[0]) !== v) {
+      const r = rows().find(r => vid(r) === v); r.scrollIntoView({ block: "center" }); r.querySelector('#menu button, button[aria-label="Action menu"]').click();
+      const it = await until(() => [...document.querySelectorAll("tp-yt-paper-item, yt-list-item-view-model")].find(e => /Move to top/.test(e.innerText) && e.offsetParent), 6000);
+      if (!it) throw "no menu " + v; it.click(); if (!await until(() => vid(rows()[0]) === v, 8000)) throw "not moved " + v; await S(300);
+    }
+    window.__job.done++;
+  }
+  window.__job.end = "ok"; })().catch(e => window.__job.end = "ERR " + e); };
