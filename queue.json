@@ -2541,10 +2541,12 @@
      "yt_id": "1iyr0rYF-bI",
      "publish_at": "2026-12-15T15:14:54+10:00",
      "related": "done",
-     "ig_status": "queued",
-     "ig_posted_at": null,
+     "ig_status": "posted",
+     "ig_posted_at": "2027-01-02T12:24:37+10:00",
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/6f0e4dacbe6ea20e480504735548ab3647db1554/short0.mp4",
-     "ig_caption_file": "work/PRB02/short0.json"
+     "ig_caption_file": "work/PRB02/short0.json",
+     "ig_media_id": "18035376539866726",
+     "ig_permalink": null
     }
    ],
    "notes": "",
