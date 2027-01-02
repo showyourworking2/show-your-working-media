@@ -240,19 +240,20 @@ var SYW = {
     await done.getByRole("button", { name: "Close" }).last().click().catch(() => {});
     return link ? link[0] : "published (link not read)";
   },
-  async related(p, shortId, longTitle) {   // the picker after verification is untested: if it fails, read the dialog's ariaSnapshot and adapt
+  async related(p, shortId, longTitle) {   // the picker lists PUBLIC videos only: for a scheduled long video run this after it goes live
     await p.goto(`https://studio.youtube.com/video/${shortId}/edit`);
-    await p.getByText("Related video", { exact: true }).filter({ visible: true }).first().click({ timeout: 10000 });
-    await p.waitForTimeout(1500);
-    const body = await p.locator('body').innerText();
-    if (/One-time verification needed|verification in review/i.test(body)) {
-      await p.getByRole("dialog").filter({ visible: true }).getByRole("button", { name: /^(Cancel|OK)$/ }).first().click().catch(() => {});
-      return "pending";
+    await p.getByText("Related video", { exact: true }).filter({ visible: true }).first().click({ timeout: 12000 });
+    const box = p.getByPlaceholder("Search your videos").filter({ visible: true }).first();
+    try { await box.waitFor({ timeout: 8000 }); } catch (e) {
+      if (/One-time verification needed|verification in review/i.test(await p.locator('body').innerText())) return "pending";
+      throw e;
     }
-    await p.getByRole("dialog").filter({ visible: true }).getByText(longTitle, { exact: false }).first().click({ timeout: 10000 });
+    await box.fill(longTitle.replace(/[^\w :]/g, " ").slice(0, 40));
+    const card = p.getByRole("dialog").filter({ visible: true }).getByText(longTitle, { exact: true }).filter({ visible: true }).first();
+    try { await card.click({ timeout: 10000 }); } catch (e) { return "pending"; }   // not public yet
     await p.waitForTimeout(800);
     await p.getByRole("button", { name: "Save", exact: true }).filter({ visible: true }).first().click();
-    await p.waitForTimeout(1500);
+    await p.waitForFunction(() => /Changes saved/i.test(document.body.innerText), null, { timeout: 8000 });
     return "done";
   },
 };

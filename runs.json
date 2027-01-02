@@ -76,18 +76,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-31T17:47",
-   "text": "Made 'Proving Inequalities: x + 1/x ≥ 2 for Every Positive x' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T17:47",
-   "text": "Made 'Geometric Proofs Using Vectors: 5 Facts, 5 Proofs' (+ Short): ready for the next upload"
-  },
-  {
-   "at": "2026-12-31T17:47",
-   "text": "Made 'Argand Plane: Why arg(−1 + i) Isn't −π/4' (+ Short): ready for the next upload"
-  },
-  {
    "at": "2026-12-31T17:48",
    "text": "Made 'Exponential Form of Complex Numbers: Why e^(iπ) = −1' (+ Short): ready for the next upload"
   },
@@ -322,6 +310,10 @@
   {
    "at": "2027-01-02T12:24",
    "text": "Reel posted: Heart or king? Most students get this wrong"
+  },
+  {
+   "at": "2027-01-02T17:00",
+   "text": "Scheduled 'Perpetuities: Payments That Last Forever in 1 Formula' for 5:30pm (+ Short 5:35pm)"
   }
  ]
 }

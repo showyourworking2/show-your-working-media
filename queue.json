@@ -2742,7 +2742,7 @@
      "status": "live",
      "yt_id": "RxGq8AXlWz8",
      "publish_at": "2026-12-21T19:35:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "queued",
      "ig_posted_at": null,
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/3e5e5ce266bf509b6bf7ff1b9b7aee6b09c830af/short0.mp4",
@@ -6206,7 +6206,7 @@
      "status": "live",
      "yt_id": "5khzbe1_TLY",
      "publish_at": "2026-12-21T20:35:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "queued",
      "ig_posted_at": null,
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/b9dcfc0fe3fdf96a8dbe36b8b3bd8b00ba606f8e/short0.mp4",
@@ -6766,7 +6766,7 @@
      "status": "live",
      "yt_id": "YX7ps2Mw74Y",
      "publish_at": "2026-12-22T17:35:00+10:00",
-     "related": "pending",
+     "related": "done",
      "ig_status": "queued",
      "ig_posted_at": null,
      "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/bfdacce1d59b6a6034877806ed2c4f90bd17a77f/short0.mp4",
@@ -17456,7 +17456,20 @@
    "status": "scheduled",
    "yt_id": "OFx8jnaw-rc",
    "publish_at": "2027-01-02T17:30:00+10:00",
-   "shorts": [],
+   "shorts": [
+    {
+     "n": 0,
+     "title": "$5000 a year FOREVER costs how much? #shorts",
+     "status": "scheduled",
+     "yt_id": "g8pj36EUL7w",
+     "publish_at": "2027-01-02T17:35:00+10:00",
+     "related": "pending",
+     "ig_status": "queued",
+     "ig_posted_at": null,
+     "ig_url": "https://raw.githubusercontent.com/showyourworking2/show-your-working-media/45138703dbcbfba6e99c472d5a3274cf7f226dc9/short0.mp4",
+     "ig_caption_file": "work/FIN15/short0.json"
+    }
+   ],
    "notes": "",
    "upload_sha": "45138703dbcbfba6e99c472d5a3274cf7f226dc9",
    "yt_title": "Perpetuities: Payments That Last Forever in 1 Formula"
