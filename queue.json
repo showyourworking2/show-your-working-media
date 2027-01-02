@@ -17453,12 +17453,13 @@
     }
    ],
    "order": 268,
-   "status": "uploading",
-   "yt_id": null,
-   "publish_at": null,
+   "status": "scheduled",
+   "yt_id": "OFx8jnaw-rc",
+   "publish_at": "2027-01-02T17:30:00+10:00",
    "shorts": [],
    "notes": "",
-   "upload_sha": "45138703dbcbfba6e99c472d5a3274cf7f226dc9"
+   "upload_sha": "45138703dbcbfba6e99c472d5a3274cf7f226dc9",
+   "yt_title": "Perpetuities: Payments That Last Forever in 1 Formula"
   },
   {
    "id": "NET07",
